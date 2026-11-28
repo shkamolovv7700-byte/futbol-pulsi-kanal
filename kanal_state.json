@@ -490,45 +490,6 @@
   "last_video_source": "LaLiga",
   "table_idx": 1,
   "live": {
-    "401874773": {
-      "goals": [
-        "110-4740.0",
-        "110-4894.0"
-      ],
-      "ft": true,
-      "score": [
-        0,
-        2
-      ],
-      "lag": 0
-    },
-    "401874988": {
-      "goals": [
-        "3263-1679.0",
-        "3263-692.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        0
-      ],
-      "lag": 0
-    },
-    "401874799": {
-      "goals": [
-        "114-2878.0",
-        "114-3698.0",
-        "114-4015.0",
-        "114-582.0",
-        "4007-2548.0"
-      ],
-      "ft": true,
-      "score": [
-        1,
-        4
-      ],
-      "lag": 0
-    },
     "401876421": {
       "goals": [
         "160-1535.0",
@@ -1589,6 +1550,44 @@
         2
       ],
       "lag": 0
+    },
+    "401879226": {
+      "goals": [
+        "337-1089.0",
+        "337-1880.0",
+        "337-4865.0",
+        "337-5400.0"
+      ],
+      "ft": true,
+      "score": [
+        0,
+        4
+      ],
+      "lag": 0
+    },
+    "401882793": {
+      "goals": [
+        "1068-2448.0",
+        "1068-290.0",
+        "1068-368.0",
+        "3751-1560.0",
+        "3751-2871.0"
+      ],
+      "ft": false,
+      "score": [
+        2,
+        3
+      ],
+      "lag": 0
+    },
+    "401884722": {
+      "goals": [],
+      "ft": true,
+      "score": [
+        0,
+        0
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1596,7 +1595,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 943,
+    "last_id": 945,
     "strikes": {},
     "reset_day": "2026-11-24"
   },
@@ -2524,7 +2523,9 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Keane_Lewis-Potter_02082025_%282%29_%28cropped%29.jpg/1280px-Keane_Lewis-Potter_02082025_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Timmy96",
       "license": "CC0"
-    }
+    },
+    "Buba Sangaré": null,
+    "Buba Sangaré (footballer)": null
   },
   "matchday": {
     "401915312": "2026-10-21",
