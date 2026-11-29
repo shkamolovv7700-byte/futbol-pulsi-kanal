@@ -379,7 +379,8 @@
     "https://sports.uz/oz/news/view/nuri-shaxin-kambek-qilish-uchun-shomurodovga-nima-deganini-aytdi",
     "https://daryo.uz/2026/11/26/ychl-rahmonaliyev-toliq-oynagan-bahsda-sabah-barselonaga-yirik-hisobda-yutqazdi-psj-esa-durang-oynadi/",
     "https://daryo.uz/2026/11/26/manchester-yunayted-ketma-ket-7-oyindan-beri-chempionlar-ligasi-safar-oyinida-galaba-qozona-olmayapti/",
-    "yt:bpCtUyLXPuc"
+    "yt:bpCtUyLXPuc",
+    "yt:xWz2xe_UOeo"
   ],
   "used_quiz": [
     23,
@@ -485,9 +486,9 @@
     "YCHL. Rahmonaliyev to‘liq o‘ynagan bahsda “Sabah” “Barselona”ga yirik hisobda yutqazdi, “PSJ” esa durang o‘ynadi",
     "“Manchester Yunayted” ketma-ket 7 o‘yindan beri Chempionlar Ligasi safar o‘yinida g‘alaba qozona olmayapti"
   ],
-  "last_slot": "2026-11-28 16:30",
+  "last_slot": "2026-11-29 16:30",
   "scorers_idx": 5,
-  "last_video_source": "LaLiga",
+  "last_video_source": "Serie A",
   "table_idx": 1,
   "live": {
     "401884753": {
@@ -1591,7 +1592,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 945,
+    "last_id": 950,
     "strikes": {},
     "reset_day": "2026-11-24"
   },
@@ -2521,7 +2522,14 @@
       "license": "CC0"
     },
     "Buba Sangaré": null,
-    "Buba Sangaré (footballer)": null
+    "Buba Sangaré (footballer)": null,
+    "Vasilije Adzic": null,
+    "Vasilije Adzic (footballer)": null,
+    "Cameron Archer": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cameron_Archer_221202024.jpg/1280px-Cameron_Archer_221202024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Timmy96",
+      "license": "CC0"
+    }
   },
   "matchday": {
     "401915312": "2026-10-21",
@@ -2562,7 +2570,10 @@
     "401879243": "2026-11-08",
     "401879239": "2026-11-08",
     "401884722": "2026-11-28",
-    "401879226": "2026-11-28"
+    "401879226": "2026-11-28",
+    "401874992": "2026-11-29",
+    "401876393": "2026-11-29",
+    "401879224": "2026-11-29"
   },
   "kickoff": {
     "401876422": "2026-10-27",
