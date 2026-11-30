@@ -491,18 +491,6 @@
   "last_video_source": "Serie A",
   "table_idx": 1,
   "live": {
-    "401879246": {
-      "goals": [
-        "359-930.0",
-        "359-931.0"
-      ],
-      "ft": true,
-      "score": [
-        0,
-        1
-      ],
-      "lag": 0
-    },
     "401874949": {
       "goals": [
         "111-4174.0",
@@ -1544,12 +1532,14 @@
     },
     "401884727": {
       "goals": [
-        "124-476.0"
+        "124-476.0",
+        "131-4113.0",
+        "131-4757.0"
       ],
-      "ft": false,
+      "ft": true,
       "score": [
         1,
-        0
+        2
       ],
       "lag": 0
     },
@@ -1564,6 +1554,19 @@
         2
       ],
       "lag": 0
+    },
+    "401874994": {
+      "goals": [
+        "2572-2700.0",
+        "2572-3777.0",
+        "2572-4757.0"
+      ],
+      "ft": true,
+      "score": [
+        3,
+        0
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1571,9 +1574,9 @@
     "admins": [
       8456959367
     ],
-    "last_id": 951,
+    "last_id": 953,
     "strikes": {},
-    "reset_day": "2026-11-24"
+    "reset_day": "2026-11-30"
   },
   "foto_cache": {
     "Camp Nou": {
@@ -2508,6 +2511,12 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cameron_Archer_221202024.jpg/1280px-Cameron_Archer_221202024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Timmy96",
       "license": "CC0"
+    },
+    "Ezequiel Fernández": null,
+    "Ezequiel Fernández (footballer)": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Equi-Fern%C3%A1ndez-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Fuguito",
+      "license": "CC BY-SA 4.0"
     }
   },
   "matchday": {
