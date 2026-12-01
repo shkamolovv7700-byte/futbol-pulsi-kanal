@@ -381,7 +381,8 @@
     "https://daryo.uz/2026/11/26/manchester-yunayted-ketma-ket-7-oyindan-beri-chempionlar-ligasi-safar-oyinida-galaba-qozona-olmayapti/",
     "yt:bpCtUyLXPuc",
     "yt:xWz2xe_UOeo",
-    "https://sports.uz/oz/news/view/trent-aleksandr-arnold-real-dagi-kelajagi-bo-yicha-qarorini-malum-qildi"
+    "https://sports.uz/oz/news/view/trent-aleksandr-arnold-real-dagi-kelajagi-bo-yicha-qarorini-malum-qildi",
+    "https://sports.uz/oz/news/view/goli-inobatga-olinmagan-shomurodovga-kutilmagan-baho-berishdi"
   ],
   "used_quiz": [
     23,
@@ -426,7 +427,6 @@
   ],
   "feed_initialized": true,
   "recent_titles": [
-    "«Manchester Yunayted» «Milan» himoyachisi De Vinterga qiziqmoqda",
     "\"Barsa\" chempionatda madridliklarni ketma-ket beshinchi bor mag‘lub etdi",
     "Fahrlanaman! Simeone \"Barsa\"ga yutqazganidan keyin bor gapni aytdi",
     "«Barselona» La Liga tarixidagi ikkinchi eng yaxshi natijani ko‘rsatdi",
@@ -485,25 +485,14 @@
     "Nuri Shahin kambek qilish uchun Shomurodovga nima deganini aytdi!",
     "YCHL. Rahmonaliyev to‘liq o‘ynagan bahsda “Sabah” “Barselona”ga yirik hisobda yutqazdi, “PSJ” esa durang o‘ynadi",
     "“Manchester Yunayted” ketma-ket 7 o‘yindan beri Chempionlar Ligasi safar o‘yinida g‘alaba qozona olmayapti",
-    "Trent Aleksandr-Arnold «Real»dagi kelajagi bo‘yicha qarorini ma’lum qildi."
+    "Trent Aleksandr-Arnold «Real»dagi kelajagi bo‘yicha qarorini ma’lum qildi.",
+    "Goli inobatga olinmagan Shomurodovga kutilmagan baho berishdi"
   ],
-  "last_slot": "2026-11-30 18:00",
+  "last_slot": "2026-12-01 8:30",
   "scorers_idx": 5,
   "last_video_source": "Serie A",
   "table_idx": 1,
   "live": {
-    "401874949": {
-      "goals": [
-        "111-4174.0",
-        "111-5189.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        0
-      ],
-      "lag": 0
-    },
     "401876417": {
       "goals": [
         "176-1475.0",
@@ -1568,6 +1557,17 @@
         0
       ],
       "lag": 0
+    },
+    "401875019": {
+      "goals": [
+        "103-476.0"
+      ],
+      "ft": true,
+      "score": [
+        0,
+        1
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1575,7 +1575,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 955,
+    "last_id": 956,
     "strikes": {},
     "reset_day": "2026-11-30"
   },
