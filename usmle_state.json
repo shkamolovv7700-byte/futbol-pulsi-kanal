@@ -21,15 +21,16 @@
       "10:savollar",
       "11:postlar",
       "11:savollar",
-      "12:postlar"
+      "12:postlar",
+      "12:savollar"
     ],
-    "pos": 17,
-    "joriy": "12:savollar",
-    "kun": "2026-12-01",
+    "pos": 1,
+    "joriy": "aralash:7,8",
+    "kun": "2026-12-02",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
-    "oxirgi_vaqt": "2026-12-01T21:11",
+    "oxirgi_vaqt": "2026-12-02T21:07",
     "takrorlash_ok": 58,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')"
   },
@@ -38,7 +39,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1207,
+    "last_id": 1209,
     "strikes": {},
     "reset_day": "2026-12-01"
   },
@@ -56,7 +57,8 @@
     "2026-11-27": "11:postlar",
     "2026-11-28": "11:savollar",
     "2026-11-30": "12:postlar",
-    "2026-12-01": "12:savollar"
+    "2026-12-01": "12:savollar",
+    "2026-12-02": "aralash:7,8"
   },
   "takrorlash": {
     "kun": "2026-11-29",
@@ -1080,6 +1082,12 @@
       "dars": 11,
       "k": 16,
       "sana": "2026-12-01"
+    },
+    {
+      "id": 1628,
+      "dars": 6,
+      "k": 0,
+      "sana": "2026-12-02"
     }
   ],
   "takrorlangan": [
