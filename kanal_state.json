@@ -382,7 +382,8 @@
     "yt:bpCtUyLXPuc",
     "yt:xWz2xe_UOeo",
     "https://sports.uz/oz/news/view/trent-aleksandr-arnold-real-dagi-kelajagi-bo-yicha-qarorini-malum-qildi",
-    "https://sports.uz/oz/news/view/goli-inobatga-olinmagan-shomurodovga-kutilmagan-baho-berishdi"
+    "https://sports.uz/oz/news/view/goli-inobatga-olinmagan-shomurodovga-kutilmagan-baho-berishdi",
+    "yt:N2gHQtiNtsU"
   ],
   "used_quiz": [
     23,
@@ -488,9 +489,9 @@
     "Trent Aleksandr-Arnold «Real»dagi kelajagi bo‘yicha qarorini ma’lum qildi.",
     "Goli inobatga olinmagan Shomurodovga kutilmagan baho berishdi"
   ],
-  "last_slot": "2026-12-01 8:30",
+  "last_slot": "2026-12-02 22:00",
   "scorers_idx": 5,
-  "last_video_source": "Serie A",
+  "last_video_source": "LaLiga",
   "table_idx": 1,
   "live": {
     "401876417": {
@@ -1575,7 +1576,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 956,
+    "last_id": 960,
     "strikes": {},
     "reset_day": "2026-11-30"
   },
@@ -2518,6 +2519,11 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Equi-Fern%C3%A1ndez-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "author": "Fuguito",
       "license": "CC BY-SA 4.0"
+    },
+    "Jørgen Strand Larsen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg/1280px-Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0"
     }
   },
   "matchday": {
@@ -2562,7 +2568,10 @@
     "401879226": "2026-11-28",
     "401874992": "2026-11-29",
     "401876393": "2026-11-29",
-    "401879224": "2026-11-29"
+    "401879224": "2026-11-29",
+    "401879222": "2026-12-02",
+    "401879219": "2026-12-02",
+    "401879218": "2026-12-02"
   },
   "kickoff": {
     "401876422": "2026-10-27",
