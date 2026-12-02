@@ -22,11 +22,12 @@
       "11:postlar",
       "11:savollar",
       "12:postlar",
-      "12:savollar"
+      "12:savollar",
+      "aralash:7,8"
     ],
-    "pos": 34,
-    "joriy": "aralash:7,8",
-    "kun": "2026-12-02",
+    "pos": 0,
+    "joriy": "13:postlar",
+    "kun": "2026-12-03",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
@@ -58,7 +59,8 @@
     "2026-11-28": "11:savollar",
     "2026-11-30": "12:postlar",
     "2026-12-01": "12:savollar",
-    "2026-12-02": "aralash:7,8"
+    "2026-12-02": "aralash:7,8",
+    "2026-12-03": "13:postlar"
   },
   "takrorlash": {
     "kun": "2026-11-29",
