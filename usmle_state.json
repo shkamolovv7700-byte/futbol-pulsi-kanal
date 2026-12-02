@@ -24,13 +24,13 @@
       "12:postlar",
       "12:savollar"
     ],
-    "pos": 4,
+    "pos": 5,
     "joriy": "aralash:7,8",
     "kun": "2026-12-02",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
-    "oxirgi_vaqt": "2026-12-02T21:10",
+    "oxirgi_vaqt": "2026-12-02T21:11",
     "takrorlash_ok": 58,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')"
   },
@@ -39,7 +39,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1215,
+    "last_id": 1217,
     "strikes": {},
     "reset_day": "2026-12-01"
   },
@@ -1105,6 +1105,12 @@
       "id": 1634,
       "dars": 7,
       "k": 1,
+      "sana": "2026-12-02"
+    },
+    {
+      "id": 1636,
+      "dars": 6,
+      "k": 2,
       "sana": "2026-12-02"
     }
   ],
