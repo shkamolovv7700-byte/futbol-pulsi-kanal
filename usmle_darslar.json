@@ -10915,6 +10915,1108 @@
         "N. fibularis communis fibula bo'ynida eng ko'p shikastlanadi - oyoq osilishi, steppage (PED); n. tibialis - oyoq uchiga tura olmaydi (TIP).",
         "Meralgia paresthetica - LFCN; n. genitofemoralis - kremaster refleksi; n. pudendus - tug'ruqda cho'zilish, blok spina ischiadica da."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 1-dars: nerv to'qimasi gistologiyasi, miya pardalari va likvor",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/1-lesson._Histology_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Cells of the nervous system",
+          "bandlar": [
+            "Neurons: signal-transmitting, permanent cells",
+            "Glia: astrocytes, oligodendrocytes, microglia, ependyma",
+            "PNS glia: Schwann cells",
+            "Microglia = mesoderm; Schwann = neural crest"
+          ],
+          "izoh": "🧠 Nerv tizimi hujayralari - umumiy xarita:\n\n🔸 Neyronlar - signal uzatuvchi asosiy hujayralar.\n🔸 Neyrogliya (\"tayanch\" hujayralar):\n• Astrotsitlar - tayanch, BBB, ta'mirlash;\n• Oligodendrotsitlar - MNS (markaziy nerv sistemasi)da miyelin;\n• Mikrogliya - MNS makrofaglari;\n• Ependima hujayralari - qorinchalarni qoplaydi;\n• Shvann hujayralari - PNS (periferik nerv sistemasi)da miyelin.\n\n🔸 Kelib chiqishi (USMLE juda yaxshi ko'radi):\n• neyroektoderma - neyronlar, astrotsitlar, oligodendrotsitlar, ependima;\n• neyral qirra (crista neuralis) - Shvann hujayralari (va PNS neyronlari);\n• MEZODERMA - mikrogliya (monotsitlardan).\n\n💡 USMLE: \"qaysi gliya hujayrasi mezodermadan?\" - javob doim mikrogliya.\n\n🖼 Rasmda: hujayralar jadvali - Functio (vazifa) va Origo (kelib chiqishi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_01.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neuron structure and markers",
+          "bandlar": [
+            "Dendrites receive input, axon sends output",
+            "Permanent cells - do not divide in adults",
+            "Nissl substance (RER) in soma and dendrites, not axon",
+            "Markers: neurofilament protein, synaptophysin"
+          ],
+          "izoh": "🧠 Neyron tuzilishi:\n\n🔸 Uch qism:\n• dendritlar - signalni QABUL qiladi (input);\n• tana (soma, perikarion) - yadro, organellalar, oqsil sintezi;\n• akson - signalni UZATADI (output), oxirida sinaps.\n\n🔸 Neyronlar - doimiy (permanent) hujayralar: kattalarda bo'linmaydi, shuning uchun nobud bo'lgan neyron o'rnini gliya chandig'i egallaydi.\n\n🔸 Nissl bo'yog'i:\n• Nissl substansiyasi = donador endoplazmatik to'r (RER) + ribosomalar;\n• tana va dendritlarda ko'rinadi;\n• AKSON va akson tepachasida (colliculus axonis) RER YO'Q - shuning uchun akson Nissl bilan bo'yalmaydi va o'zi oqsil sintez qila olmaydi (hammasi tanadan tashiladi).\n\n🔸 Immunogistokimyoviy markerlar: neyrofilament oqsili, sinaptofizin.\n\n💡 USMLE: \"Nissl bilan bo'yalmaydigan qism\" - akson.\n\n🖼 Rasmda: Dendrita, Substantia Nissl, Nucleus, Colliculus axonis, Vagina myelini, Nodus Ranvier, Terminationes.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_02.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Action potential",
+          "bandlar": [
+            "Resting potential about -70 mV",
+            "Depolarization: voltage-gated Na+ channels open",
+            "Repolarization: Na+ inactivation, K+ efflux",
+            "Refractory periods limit firing frequency"
+          ],
+          "izoh": "⚡ Harakat potensiali (action potential):\n\n🔸 Tinch potensial ~ -70 mV: Na+/K+-ATPaza va K+ \"oqish\" kanallari hisobiga.\n🔸 Bosqichlar:\n1️⃣ Ostona (~ -55 mV) ga yetganda kuchlanishga bog'liq Na+ kanallari ochiladi.\n2️⃣ Depolyarizatsiya - Na+ hujayraga kiradi, membrana +30...+40 mV gacha.\n3️⃣ Na+ kanallari inaktivatsiyalanadi, K+ kanallari ochiladi - K+ chiqadi = repolyarizatsiya.\n4️⃣ Giperpolyarizatsiya - K+ kanallari sekin yopilgani uchun potensial qisqa vaqt tinchlikdan pastga tushadi.\n\n🔸 Refrakter davr:\n• absolyut - Na+ kanallari inaktiv, yangi impuls mumkin emas;\n• nisbiy - faqat kuchli stimul javob beradi.\n🔸 \"Hammasi yoki hech narsa\" qonuni.\n\n💡 USMLE: mahalliy anestetiklar Na+ kanallarini to'sadi - depolyarizatsiya bo'lmaydi.\n\n🖼 Rasmda: membrana potensiali grafigi (mV), Limen, Depolarisatio, Repolarisatio, Hyperpolarisatio.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_03.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Local anesthetics: esters vs amides",
+          "bandlar": [
+            "Block voltage-gated Na+ channels from inside",
+            "Esters: benzocaine, chloroprocaine, cocaine, tetracaine",
+            "Amides: bupivacaine, lidocaine, mepivacaine, prilocaine, ropivacaine",
+            "Amides have two 'i's in the name"
+          ],
+          "izoh": "💉 Mahalliy anestetiklar (klinik bog'liqlik):\n\n🔸 Mexanizm: Na+ kanallarini hujayra ichidan to'sadi - harakat potensiali hosil bo'lmaydi. Membranadan neytral (ionlanmagan) shakl o'tadi.\n\n🔸 Ikki guruh:\n• ESTERLAR - benzokain, xloroprokain, kokain, tetrakain (prokain);\n• AMIDLAR - bupivakain, lidokain, mepivakain, prilokain, ropivakain.\n➡️ Mnemonika: amidlar nomida ikkita \"i\" bor (lIdocaIne, bupIvacaIne).\n\n🔸 Klinik farqlar:\n• esterlar PABA ga parchalanadi - allergiya ko'proq;\n• amidlar jigarda metabolizmlanadi, allergiya kam.\n🔸 Yallig'langan (kislotali) to'qimada ionlangan shakl ko'payadi - ta'sir susayadi.\n🔸 Blok tartibi: mayda miyelinli tolalar birinchi; sezgi yo'qolishi: og'riq -> harorat -> teginish -> bosim.\n\n💡 USMLE: esterga allergiya bo'lsa - amid (lidokain) tanlanadi.\n\n🖼 Rasmda: Esteres va Amida ro'yxati, PABA, metabolizm.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_04.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Fast anterograde axonal transport",
+          "bandlar": [
+            "Direction: cell body -> synaptic terminal",
+            "Motor protein: kinesin (ATPase) on microtubules",
+            "Carries precursors of peptide neurotransmitters",
+            "Fastest form of axonal transport"
+          ],
+          "izoh": "🚚 Tez anterograd aksonal transport:\n\n🔸 Nima uchun kerak: aksonda RER yo'q, demak oqsillar va pufakchalar neyron tanasida yasalib, akson bo'ylab tashilishi shart.\n\n🔸 Tez anterograd transport:\n• yo'nalish - tanadan sinaptik oxirga (anterograd = \"oldinga\");\n• \"relslar\" - mikronaychalar (microtubuli);\n• motor - KINEZIN (ATPaza), ATP energiyasi bilan yuradi;\n• tezligi - kuniga yuzlab mm (~200-400 mm/kun).\n\n🔸 Nimani tashiydi:\n• PEPTID neyromediatorlar prekursorlari (pufakchalarda);\n• membrana oqsillari, mitoxondriyalar.\n\n💡 USMLE: \"kinezin - anterograd, dinein - retrograd\". Mikronaychalarni buzuvchi dorilar (vinkristin) aksonal transportni izdan chiqarib, periferik neyropatiya beradi.\n\n🖼 Rasmda: Soma, Microtubuli, Vesiculae cum kinesino, Terminatio synaptica.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Slow anterograde axonal transport",
+          "bandlar": [
+            "Speed about 1-2 mm/day",
+            "Moves soluble cytoplasmic components",
+            "Cytoskeletal proteins, enzymes, small-molecule NT precursors",
+            "Not dependent on microtubules or ATPase motors"
+          ],
+          "izoh": "🐢 Sekin anterograd aksonal transport:\n\n🔸 Xususiyatlari:\n• yo'nalish - tanadan terminalga (anterograd);\n• juda sekin - kuniga 1-2 mm;\n• sitoplazmaning eruvchan qismlari bilan birga \"oqib\" boradi;\n• mikronaychalar va ATPaza-motorlarga BOG'LIQ EMAS.\n\n🔸 Nimani tashiydi:\n• sitoskelet oqsillari (neyrofilamentlar, tubulin, aktin);\n• fermentlar;\n• KICHIK molekulali neyromediatorlar prekursorlari (masalan, atsetilxolin, katexolaminlar sintezi fermentlari) - ular terminalning o'zida sintezlanadi.\n\n🔸 Taqqoslash:\n• tez anterograd - pufakchalar, peptidlar, kinezin;\n• sekin anterograd - sitoskelet, fermentlar, motor yo'q;\n• retrograd - dinein, terminaldan tanaga.\n\n💡 USMLE: \"peptid mediator\" - tez transport; \"kichik molekulali mediator fermentlari\" - sekin transport.\n\n🖼 Rasmda: uch xil transport jadvali - Velocitas, Motor, Quid fert.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Retrograde axonal transport",
+          "bandlar": [
+            "Direction: synaptic terminal -> cell body",
+            "Motor protein: dynein on microtubules (60-100 mm/day)",
+            "Returns material for recycling and trophic factors",
+            "Route for polio, rabies, herpes, tetanus toxin"
+          ],
+          "izoh": "🔄 Retrograd aksonal transport:\n\n🔸 Xususiyatlari:\n• yo'nalish - sinaptik terminaldan TANAGA;\n• motor - DINEIN (ATPaza), mikronaychalar bo'ylab;\n• tez anterograddan sekinroq (60-100 mm/kun).\n🔸 Vazifasi:\n• eskirgan materialni tanaga qaytarish (lizosomalarda hazm, qayta ishlash);\n• nishon to'qimadan TROFIK omillarni yetkazish - terminal va tana o'rtasida \"aloqa\".\n\n🔸 Klinik bog'liqlik - patogenlar uchun \"lift\":\n• poliomielit virusi, quturish (rabies) virusi, qoqshol (tetanus) toksini skelet mushagini innervatsiya qiluvchi aksonlarga kirib, retrograd yo'l bilan MNS ga yetadi;\n• gerpes virusi sezuvchi tolalar orqali tashilib, sezuvchi gangliyalarda yashirin (latent) holatda qoladi - keyin qayta faollashadi (o'rab oluvchi temiratki).\n\n💡 USMLE: \"toksin/virus MNS ga qanday yetdi?\" - retrograd transport, dinein.\n\n🖼 Rasmda: Soma, retrograd yo'nalish, viruslar va toksin ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neuronal inclusions: Lewy and Negri bodies",
+          "bandlar": [
+            "Lewy bodies: substantia nigra pars compacta (Parkinson)",
+            "Lewy bodies also in cortex in some dementias",
+            "Negri bodies: eosinophilic inclusions in rabies",
+            "Negri bodies: hippocampus and cerebellar cortex"
+          ],
+          "izoh": "🔬 Neyronlardagi sitoplazmatik kiritmalar:\n\n🔸 Lewy tanachalari:\n• degeneratsiyalanayotgan neyronlar sitoplazmasidagi eozinofil kiritmalar (alfa-sinuklein);\n• Parkinson kasalligida - qora moddaning (substantia nigra) kompakt qismida;\n• ayrim demensiyalarda (Lewy tanachali demensiya) - po'stloq va miya stvoli neyronlarida.\n\n🔸 Negri tanachalari:\n• quturish (rabies) da;\n• eozinofil sitoplazmatik kiritmalar;\n• gippokamp neyronlari va miyacha po'stlog'ida (Purkinye hujayralari).\n\n🔸 Boshqa misol (taqqoslash uchun): Alzheimerda - neyrofibrilyar chigallar (tau), Pik kasalligida - Pik tanachalari.\n\n💡 USMLE: \"it tishlagan, gidrofobiya, autopsiyada gippokampda eozinofil kiritmalar\" - Negri.\n\n🖼 Rasmda: miya asosi - Substantia nigra, Pedunculus cerebri, Tegmentum, Aquaeductus cerebri [Sylvii], Corpus mamillare.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_08.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Dementia and its reversible causes",
+          "bandlar": [
+            "Decline in cognition/memory with intact consciousness",
+            "Rule out depression (pseudodementia)",
+            "Reversible: hypothyroidism, B12 deficiency",
+            "Reversible: neurosyphilis, normal pressure hydrocephalus"
+          ],
+          "izoh": "🧓 Demensiya:\n\n🔸 Ta'rif: kognitiv qobiliyat, xotira yoki funksiyaning pasayishi, lekin ONG SAQLANGAN (deliriydan farqi - deliriyda ong va diqqat buziladi, o'tkir va o'zgaruvchan).\n\n🔸 Avvalo DEPRESSIYANI istisno qilish kerak - \"psevdodemensiya\": bemor \"bilmayman\" deb javob beradi, kayfiyat past, davolansa xotira tiklanadi.\n\n🔸 Qaytar (davolanadigan) sabablar:\n• gipotireoz - TSH tekshiriladi;\n• B12 vitamini yetishmovchiligi - makrotsitar anemiya, orqa ustun simptomlari;\n• neyrosifilis - RPR/VDRL;\n• normal bosimli gidrotsefaliya - yurish, demensiya, siydik tuta olmaslik.\n\n🔸 Neyrodegenerativ sabablar: Alzheimer (eng ko'p), Lewy tanachali, frontotemporal, Parkinson (kech), Huntington.\n\n💡 USMLE: keksa bemorda xotira pasaysa birinchi qadam - qaytar sabablarni (TSH, B12, RPR) tekshirish.\n\n🖼 Rasmda: Causae reversibiles va Neurodegenerativae ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Parkinson disease",
+          "bandlar": [
+            "Loss of dopaminergic neurons in substantia nigra pars compacta",
+            "TRAP: Tremor, Rigidity, Akinesia, Postural instability",
+            "Lewy bodies = alpha-synuclein inclusions",
+            "Onset usually after 60; dementia is late"
+          ],
+          "izoh": "🤲 Parkinson kasalligi:\n\n🔸 Patologiya:\n• qora moddaning kompakt qismidagi (substantia nigra pars compacta) DOFAMINERGIK neyronlar nobud bo'ladi - makroskopik depigmentatsiya;\n• qolgan neyronlarda Lewy tanachalari - alfa-sinukleindan iborat eozinofil kiritmalar (\"Parkinsynuclein\").\n\n🔸 Klinika (odatda 60 yoshdan keyin) - \"TRAP\":\n• T - tinch holatdagi tremor (\"tanga sanash\", pill-rolling);\n• R - rigidlik (tishli g'ildirak yoki qo'rg'oshin quvur);\n• A - akineziya/bradikineziya: mayda qadamli (sudraluvchi) yurish, mayda xat (mikrografiya), niqobsimon yuz;\n• P - postural beqarorlik (yiqilishga moyillik).\n🔸 Demensiya - odatda kech belgi.\n\n💡 USMLE: harakat tremori (intensional) - miyacha; TINCH tremor - Parkinson.\n\n🖼 Rasmda: o'rta miya kesimi - Substantia nigra, Basis pedunculi, Tegmentum, Lamina quadrigemina, Fossa interpeduncularis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_10.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Huntington disease",
+          "bandlar": [
+            "Autosomal dominant CAG repeat in HTT gene (chromosome 4)",
+            "Loss of GABAergic neurons in the striatum",
+            "Chorea, aggression, depression, dementia at 30-50 y",
+            "Caudate atrophy; increased dopamine, decreased GABA and ACh"
+          ],
+          "izoh": "💃 Huntington kasalligi:\n\n🔸 Genetika:\n• autosom-DOMINANT, huntingtin (HTT) genida CAG trinukleotid takrorlarining ko'payishi;\n• 4-xromosomada (eslab qolish: \"Hunt\" - 4 harf, 4-xromosoma);\n• toksik funksiya ortishi (gain of function);\n• ANTITSIPATSIYA - avloddan avlodga takrorlar uzayib, kasallik ertaroq boshlanadi (ayniqsa otadan).\n\n🔸 Patologiya:\n• striatumdagi GABAergik neyronlar nobud bo'ladi - kaudat yadrosi va putamen atrofiyasi, ex vacuo ventrikulomegaliya;\n• dofamin ortadi, GABA va atsetilxolin kamayadi;\n• neyron o'limi - NMDA retseptorlari orqali glutamat eksitotoksikligi.\n\n🔸 Klinika (30-50 yosh): xoreya, atetoz, agressiya, depressiya, demensiya (ba'zan avval giyohvandlik deb o'ylanadi).\n\n💡 USMLE: KT/MRT da kaudat boshi yassilangan, yon qorinchalar oldingi shoxlari kengaygan.\n\n🖼 Rasmda: Caput nuclei caudati, Putamen, Globus pallidus, Capsula interna, Cornu anterius ventriculi lateralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_11.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Lewy body dementia",
+          "bandlar": [
+            "Visual hallucinations ('haLewycinations')",
+            "Fluctuating cognition/alertness, REM sleep behavior disorder",
+            "Parkinsonism; Lewy bodies mainly in cortex",
+            "Cognitive and motor onset < 1 year apart"
+          ],
+          "izoh": "👁 Lewy tanachali demensiya:\n\n🔸 Klinik tetrada:\n• KO'RISH gallyutsinatsiyalari (\"haLewycinations\") - erta va yorqin;\n• kognitiv funksiya va hushyorlikning tebranib turishi (bir kun yaxshi, ertasi yomon);\n• REM uyqu xulq buzilishi - bemor tushida \"harakat qiladi\";\n• parkinsonizm.\n\n🔸 Patologiya: Lewy tanachalari (alfa-sinuklein) asosan PO'STLOQ neyronlarida.\n\n🔸 \"1 yil qoidasi\":\n• kognitiv va harakat belgilari 1 yildan kam farq bilan boshlansa - Lewy tanachali demensiya;\n• harakat belgilari demensiyadan 1 yildan ko'proq oldin boshlangan bo'lsa - Parkinson kasalligiga ikkilamchi demensiya.\n\n💡 USMLE: bu bemorlar tipik antipsixotiklarga (galoperidol) o'ta sezgir - og'ir parkinsonizm va hatto o'lim xavfi.\n\n🖼 Rasmda: Signa ro'yxati va \"< 1 annus\" qoidasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Astrocytes",
+          "bandlar": [
+            "Largest and most abundant glial cell in CNS",
+            "Support, repair, neurotransmitter removal, glycogen reserve",
+            "Foot processes are part of the blood-brain barrier",
+            "Neuroectoderm; GFAP positive; reactive gliosis"
+          ],
+          "izoh": "⭐ Astrotsitlar:\n\n🔸 MNS dagi eng katta va eng ko'p gliya hujayrasi (yulduzsimon).\n\n🔸 Vazifalari:\n• fizik tayanch (neyronlar uchun \"karkas\");\n• ta'mirlash - shikastdan keyin REAKTIV GLIOZ (gliya chandig'i);\n• ortiqcha neyromediatorni (glutamat) va K+ ni olib tashlash;\n• \"oyoqchalari\" kapillyarlarni o'rab, gematoensefalik to'siq (BBB) tarkibiga kiradi;\n• glikogen zaxirasi - neyronlar uchun energiya buferi.\n\n🔸 Kelib chiqishi: neyroektoderma.\n🔸 Marker: GFAP (glial fibrillary acidic protein) musbat.\n\n💡 USMLE: GFAP musbat o'smalar - astrotsitar (pilotsitar astrotsitoma, glioblastoma). Infarktdan bir necha hafta keyin o'choq atrofida reaktiv glioz kuzatiladi.\n\n🖼 Rasmda: Astrocytus, Pes astrocyti (BBB), Capillare, Neuronum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Oligodendrocytes",
+          "bandlar": [
+            "Myelinate CNS axons - one cell myelinates ~30 axons",
+            "Predominant glial cell in white matter",
+            "'Fried egg' appearance; neuroectoderm",
+            "Injured in MS, PML, leukodystrophies"
+          ],
+          "izoh": "🍳 Oligodendrotsitlar:\n\n🔸 Vazifasi: MNS aksonlarini miyelinlash. Bitta oligodendrotsit o'z o'simtalari bilan KO'P aksonni (~30 ta) miyelinlaydi.\n🔸 Oq moddadagi asosiy gliya hujayrasi.\n🔸 Kelib chiqishi: neyroektoderma.\n🔸 Gistologiya: dumaloq yadro atrofida tiniq sitoplazma - \"qovurilgan tuxum\" (fried egg) ko'rinishi.\n\n🔸 Qachon shikastlanadi:\n• tarqoq skleroz (multiple sclerosis) - autoimmun demiyelinizatsiya;\n• progressiv multifokal leykoensefalopatiya (PML) - JC virusi oligodendrotsitlarni zararlaydi (immunitet tanqisligi, OITS);\n• leykodistrofiyalar (masalan, metaxromatik, Krabbe) - miyelin hosil bo'lishining irsiy buzilishi.\n\n💡 USMLE: bitta oligodendrotsit nobud bo'lsa, ko'p akson birdaniga miyelinsiz qoladi; PNS dagi Shvann hujayrasida esa 1:1.\n\n🖼 Rasmda: Oligodendrocytus, Vagina myelini, Axon, \"ovum frictum\" yadro.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Microglia",
+          "bandlar": [
+            "Phagocytic scavenger cells of the CNS",
+            "Activation -> release of NO, glutamate",
+            "Mesoderm (monocyte lineage); hard to see on Nissl",
+            "HIV: fuse into multinucleated giant cells"
+          ],
+          "izoh": "🦠 Mikrogliya:\n\n🔸 MNS ning fagotsit (\"axlat yig'uvchi\") hujayralari - to'qima makrofaglari.\n🔸 Kelib chiqishi: MEZODERMA (qon monotsitlari qatori) - gliya orasida yagona istisno.\n🔸 Tinch holatda - mayda, cho'zinchoq yadroli, ko'p shoxlangan; Nissl bo'yog'ida deyarli ko'rinmaydi.\n\n🔸 Faollashuv: to'qima shikastlanganda mikrogliya faollashadi, fagotsitoz qiladi va yallig'lanish mediatorlarini chiqaradi - azot oksidi (NO), glutamat, sitokinlar.\n\n🔸 Klinik bog'liqlik:\n• OIV bilan bog'liq demensiyada infitsirlangan mikrogliya hujayralari qo'shilib, KO'P YADROLI GIGANT HUJAYRALAR hosil qiladi;\n• mikrogliya tugunchalari - virusli ensefalitlar belgisi.\n\n💡 USMLE: \"MNS dagi qaysi hujayra OIV ning asosiy rezervuari?\" - mikrogliya (makrofaglar).\n\n🖼 Rasmda: Microglia, Nucleus elongatus, Processus ramosi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ependymal cells and choroid plexus",
+          "bandlar": [
+            "Ciliated simple columnar cells lining ventricles",
+            "Also line the central canal of the spinal cord",
+            "Cilia circulate CSF; microvilli help absorb CSF",
+            "Specialized ependyma (choroid plexus) produces CSF"
+          ],
+          "izoh": "🌊 Ependima hujayralari:\n\n🔸 Joylashuvi: miya qorinchalari va orqa miya markaziy kanalini qoplaydi.\n🔸 Tuzilishi: kiprikli bir qavatli silindrik (simple columnar) gliya hujayralari.\n🔸 Apikal yuzasida:\n• kiprikchalar - likvorni (CSF) harakatlantiradi;\n• mikrovorsinkalar - likvor so'rilishiga yordam beradi.\n🔸 Kelib chiqishi: neyroektoderma.\n\n🔸 Ixtisoslashgan ependima = tomirli chigal (plexus chorioideus): yon, III va IV qorinchalarda joylashib, LIKVOR ishlab chiqaradi.\n\n💡 USMLE: ependimoma - bolalarda ko'pincha IV qorinchada, obstruktiv gidrotsefaliya beradi; gistologiyada perivaskulyar psevdorozetkalar.\n\n🖼 Rasmda: Ependymocyti, Cilia, Microvilli, Lumen ventriculi, liquor (CSF).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Myelin and saltatory conduction",
+          "bandlar": [
+            "Increases conduction velocity",
+            "AP jumps between nodes of Ranvier (high Na+ channel density)",
+            "Decreases capacitance, increases resistance",
+            "Increases length constant, decreases time constant"
+          ],
+          "izoh": "⚡ Miyelin va saltator o'tkazuvchanlik:\n\n🔸 Miyelin aksonni o'rab, uni \"izolyatsiya\" qiladi va impuls tezligini keskin oshiradi.\n🔸 Saltator (sakrovchi) o'tkazish: harakat potensiali faqat Ranvye bo'g'ilmalarida (nodus Ranvier) hosil bo'ladi - u yerda Na+ kanallari juda zich; miyelinli segmentlar ustidan impuls \"sakrab\" o'tadi.\n\n🔸 Kabel xossalariga ta'siri:\n• membrana sig'imi (capacitance) KAMAYADI - zaryad kam sarflanadi;\n• membrana qarshiligi ORTADI - tok tashqariga \"oqmaydi\";\n• uzunlik doimiysi (length/space constant) ORTADI - signal uzoqqa boradi;\n• vaqt doimiysi (time constant) KAMAYADI - membrana tezroq depolyarizatsiyalanadi.\n\n💡 USMLE: demiyelinizatsiyada (tarqoq skleroz, Guillain-Barre) o'tkazish sekinlashadi yoki blok bo'ladi - ENMG da tezlik pasayadi.\n\n🖼 Rasmda: Nodus Ranvier, Vagina myelini (internodium), Na+, saltator yoylar va kabel xossalari jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Myelin in CNS vs PNS (COPS)",
+          "bandlar": [
+            "CNS (including CN II): oligodendrocytes",
+            "PNS (including CN III-XII): Schwann cells",
+            "Mnemonic COPS: CNS-Oligodendrocytes, PNS-Schwann",
+            "Explains why MS can affect the optic nerve"
+          ],
+          "izoh": "🧩 Miyelin: MNS va PNS farqi:\n\n🔸 MNS da (shu jumladan II juft - ko'ruv nervi!) miyelinni OLIGODENDROTSITLAR hosil qiladi.\n🔸 PNS da (shu jumladan III-XII juft kalla nervlari) miyelinni SHVANN hujayralari hosil qiladi.\n➡️ Mnemonika \"COPS\": CNS - Oligodendrocytes, PNS - Schwann.\n\n🔸 Nima uchun n. opticus MNS? Embrional jihatdan u oraliq miyaning o'simtasi (\"miya trakti\"), shuning uchun oligodendrotsit bilan miyelinlanadi va meninges bilan o'ralgan.\n\n🔸 Klinik natijalar:\n• tarqoq skleroz (MNS kasalligi) ko'ruv nervini zararlaydi - optik nevrit, lekin periferik nervlarga tegmaydi;\n• Guillain-Barre (PNS) - kalla nervlari (VII) va periferik nervlar, ko'ruv nervi odatda saqlanadi.\n\n💡 USMLE: \"optik nevrit + MRT da periventrikulyar oq modda o'choqlari\" - tarqoq skleroz.\n\n🖼 Rasmda: SNC va SNP solishtirma jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Schwann cells",
+          "bandlar": [
+            "Each Schwann cell myelinates only 1 PNS axon",
+            "Derived from neural crest",
+            "Promote axonal regeneration",
+            "Marker S-100; injured in Guillain-Barre syndrome"
+          ],
+          "izoh": "🌀 Shvann hujayralari:\n\n🔸 Vazifasi: periferik nerv sistemasida (PNS) aksonlarni miyelinlash. Har bir Shvann hujayrasi faqat BITTA aksonning bitta segmentini miyelinlaydi (\"Schwone\" = Schwann + one).\n🔸 Kelib chiqishi: NEYRAL QIRRA (crista neuralis).\n🔸 Marker: S-100 musbat.\n\n🔸 Regeneratsiyadagi roli: akson shikastlanganda Shvann hujayralari distal qismda qator bo'lib \"naycha\" hosil qiladi va o'sib kelayotgan aksonga yo'l ko'rsatadi - shuning uchun PNS da regeneratsiya mumkin, MNS da esa deyarli yo'q.\n\n🔸 Klinik bog'liqlik: Guillain-Barre sindromi - Shvann hujayralari/miyelinga qarshi autoimmun hujum (ko'pincha Campylobacter jejuni dan keyin), ko'tariluvchi simmetrik falaj, areflexia.\n\n💡 USMLE: neyral qirra hosilalari ro'yxatida Shvann hujayralari, melanotsitlar, xromaffin hujayralar, arachnoid va pia bor.\n\n🖼 Rasmda: Lamellae myelini, Axon, Nucleus cellulae Schwann.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_19.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Schwannoma (vestibular schwannoma)",
+          "bandlar": [
+            "Benign Schwann cell tumor, S-100 positive",
+            "Classically at cerebellopontine angle (CN VIII)",
+            "Hearing loss and tinnitus; bilateral in NF-2",
+            "Biphasic: dense spindle-cell and loose myxoid areas"
+          ],
+          "izoh": "👂 Shvannoma:\n\n🔸 Shvann hujayralaridan kelib chiqadigan XAVFSIZ o'sma (S-100 musbat).\n🔸 Klassik joyi - ko'prik-miyacha burchagi (cerebellopontine angle); V, VII, VIII nervlarni zararlashi mumkin, lekin har qanday periferik nervda ham bo'ladi.\n🔸 Ko'pincha ichki eshitish yo'lida VIII nervda - VESTIBULYAR SHVANNOMA (akustik neyroma):\n• bir tomonlama sensonevral eshitish pasayishi;\n• quloqda shang'illash (tinnitus), muvozanat buzilishi;\n• kattalashsa - V (yuz sezgisi, korneal refleks) va VII nerv belgilari.\n🔸 IKKI tomonlama vestibulyar shvannoma - neyrofibromatoz 2-tur (NF-2, 22-xromosoma).\n\n🔸 Gistologiya: ikki fazali - zich, hujayraga boy duksimon hujayrali sohalar (Antoni A, Verocay tanachalari) va siyrak miksoid sohalar (Antoni B).\n🔸 Davosi: rezeksiya yoki stereotaktik radiojarrohlik.\n\n🖼 Rasmda: miya asosi - N. facialis, N. intermedius, N. acusticus, Flocculus, Pons [Varoli], Brachium pontis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_20.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Oligodendroglioma",
+          "bandlar": [
+            "Rare, slow-growing glial tumor of adults",
+            "Most often in frontal lobes; often calcified",
+            "'Fried egg' cells: round nuclei, clear cytoplasm",
+            "'Chicken-wire' capillary pattern"
+          ],
+          "izoh": "🍳 Oligodendroglioma:\n\n🔸 Oligodendrotsitlardan kelib chiqadigan, nisbatan kam uchraydigan, SEKIN o'suvchi o'sma; asosan kattalarda.\n🔸 Joylashuvi: ko'pincha PESHONA (frontal) bo'lagida, oq moddada.\n🔸 Ko'pincha KALSIFIKATSIYALANGAN - KT da kalsinatlar (talvasa bilan kelgan bemorda frontal kalsinatli massa).\n\n🔸 Gistologiya:\n• \"qovurilgan tuxum\" hujayralar - dumaloq yadro va atrofida tiniq (och) sitoplazma;\n• \"tovuq to'ri\" (chicken-wire) ko'rinishidagi ingichka shoxlangan kapillyarlar.\n\n🔸 Klinika: ko'pincha birinchi belgi - tutqanoq (talvasa).\n\n💡 USMLE taqqoslash: glioblastoma - psevdopalisad nekroz, \"kapalak\" o'sma; pilotsitar astrotsitoma - Rozental tolalari; meningioma - psammoma tanachalari.\n\n🖼 Rasmda: \"ovum frictum\" hujayralar va \"rete gallinarium\" kapillyarlar sxemasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Peripheral nerve connective tissue layers",
+          "bandlar": [
+            "Endoneurium: around single nerve fibers (GBS)",
+            "Perineurium: around a fascicle; blood-nerve barrier",
+            "Epineurium: dense tissue around whole nerve and vessels",
+            "Endo = inner, Peri = around, Epi = outer"
+          ],
+          "izoh": "🧵 Periferik nervning biriktiruvchi to'qima qavatlari:\n\n🔸 ENDONEVRIY - har bir alohida (miyelinli) nerv tolasini o'rab turuvchi yupqa tayanch to'qima. Guillain-Barre sindromida yallig'lanish shu yerda bo'lishi mumkin.\n\n🔸 PERINEVRIY - bir guruh tolalarni, ya'ni FASCIKULNI o'raydi; qon-nerv to'sig'ini (blood-nerve permeability barrier) hosil qiladi.\n\n🔸 EPINEVRIY - butun nervni (barcha fascikullar va ularni oziqlantiruvchi qon tomirlari bilan birga) o'rab turuvchi zich biriktiruvchi to'qima.\n\n➡️ Eslab qolish: Endo = ichki, Peri = atrofida, Epi = tashqi.\n\n💡 USMLE / jarrohlik: kesilgan nervni tiklashda (neyrorafiya) epinevriy (yoki perinevriy) tikiladi - fascikullar to'g'ri qarama-qarshi qo'yilsa regeneratsiya yaxshiroq.\n\n🖼 Rasmda: Epineurium, Perineurium, Endoneurium, fasciculi, Vasa.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Chromatolysis",
+          "bandlar": [
+            "Reaction of the neuronal cell body to axonal injury",
+            "Round cellular swelling",
+            "Nucleus displaced to the periphery",
+            "Nissl substance dispersed throughout cytoplasm"
+          ],
+          "izoh": "🔬 Xromatoliz - aksonal shikastlanishga neyron tanasining javobi:\n\n🔸 Akson kesilganda yoki ezilganda bir necha kun ichida neyron TANASIDA o'zgarishlar boshlanadi. Ular aksonni tiklash uchun OQSIL SINTEZINING kuchayishini aks ettiradi.\n\n🔸 Uchta belgi:\n• hujayra tanasining dumaloq shishishi;\n• yadroning chetga (periferiyaga) surilishi;\n• Nissl substansiyasining (RER) sitoplazma bo'ylab tarqalib ketishi - mayda donachalar, \"to'q bo'laklar\" yo'qoladi (shuning uchun \"xromatoliz\" - bo'yaluvchi moddaning erishi).\n\n🔸 Xromatoliz qaytar jarayon: akson tiklansa, neyron asta-sekin normal ko'rinishga qaytadi; tiklanmasa - neyron nobud bo'lishi mumkin.\n\n💡 USMLE: gistologik rasmda \"shishgan neyron, chetga surilgan yadro, Nissl yo'q\" - xromatoliz (aksonal shikast). Qizil neyron (eozinofil, piknotik yadro) esa ishemiyani bildiradi.\n\n🖼 Rasmda: Normale va Post laesionem neyronlar - Nissl, Nucleus ad peripheriam.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wallerian degeneration and regeneration",
+          "bandlar": [
+            "Distal axon and myelin disintegrate after injury",
+            "Macrophages remove the debris",
+            "Proximal axon retracts; cell body sprouts new processes",
+            "Prepares for regeneration and functional recovery"
+          ],
+          "izoh": "✂️ Waller degeneratsiyasi:\n\n🔸 Ta'rif: shikastlanish joyidan DISTAL qismda akson va miyelin qobig'ining parchalanib ketishi; parchalarni MAKROFAGLAR tozalaydi.\n\n🔸 Shikast joyidan PROKSIMAL tomonda:\n• akson biroz orqaga tortiladi;\n• neyron tanasi (xromatoliz bilan birga) yangi o'simtalar - kurtaklar chiqaradi;\n• bu kurtaklar boshqa neyronlar/nishonlarga qarab o'sib, qayta innervatsiya qilishga harakat qiladi.\n\n🔸 Ma'nosi: Waller degeneratsiyasi - aksonal REGENERATSIYA va funksiyaning tiklanishiga tayyorgarlik (\"yo'lni tozalash\").\n\n🔸 PNS vs MNS:\n• PNS da Shvann hujayralari yo'naltiruvchi naycha hosil qiladi - akson taxminan 1 mm/kun tezlikda o'sadi;\n• MNS da oligodendrotsitlar yordam bermaydi, gliya chandig'i to'sqinlik qiladi - regeneratsiya juda kam.\n\n💡 USMLE: nerv kesilgandan keyin distal qism bir necha kun impuls o'tkazishi mumkin, keyin degeneratsiyalanadi.\n\n🖼 Rasmda: Laesio, Proximaliter, Distaliter, Macrophagi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Free nerve endings: A-delta and C fibers",
+          "bandlar": [
+            "A-delta: fast, thinly myelinated fibers",
+            "C: slow, unmyelinated fibers",
+            "Found in all tissues except cartilage and eye lens",
+            "Sense pain and temperature; numerous in skin"
+          ],
+          "izoh": "🔥 Erkin nerv uchlari - og'riq va harorat retseptorlari:\n\n🔸 Ikki turdagi tolalar:\n• A-delta - yupqa MIYELINLI, TEZ tolalar: o'tkir, aniq joylashgan \"birinchi\" og'riq, sovuq;\n• C - MIYELINSIZ, SEKIN tolalar: kuydiruvchi, tarqoq \"ikkinchi\" og'riq, issiqlik, qichishish.\n➡️ Mnemonika: \"A Delta plane is fast, but a taxC is slow\" - A-delta samolyot kabi tez, C esa taksi kabi sekin.\n\n🔸 Joylashuvi: TOG'AY va ko'z GAVHARIDAN tashqari deyarli barcha to'qimalarda; terida eng ko'p.\n🔸 Erkin uchlar maxsus kapsulaga ega emas (kapsulali retseptorlardan farqi).\n\n💡 USMLE: siringomieliyada (orqa miya markaziy kanali kengayishi) oldingi oq bitishmada kesishuvchi og'riq/harorat tolalari zararlanadi - \"plash\" ko'rinishida og'riq va harorat sezgisi yo'qoladi.\n\n🖼 Rasmda: A-delta va C tolalari jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meissner and Pacinian corpuscles",
+          "bandlar": [
+            "Both: large myelinated fibers, adapt quickly",
+            "Meissner: glabrous skin - light touch, low-frequency vibration",
+            "Pacinian: deep skin, ligaments, joints",
+            "Pacinian: high-frequency vibration and pressure"
+          ],
+          "izoh": "✋ Tez moslashuvchi mexanoretseptorlar:\n\n🔸 Meissner tanachalari:\n• yirik miyelinli tolalar, TEZ moslashadi;\n• joyi - tuksiz (glabrous) teri: barmoq uchlari, kaft, tovon - derma so'rg'ichlarida;\n• sezgi - dinamik, nozik/yengil teginish, PAST chastotali tebranish, teri botishi.\n\n🔸 Pachini (Pacinian) tanachalari:\n• yirik miyelinli tolalar, TEZ moslashadi;\n• joyi - terining chuqur qavatlari (gipoderma), boylamlar, bo'g'imlar;\n• piyoz kabi qatlamli kapsula;\n• sezgi - YUQORI chastotali tebranish va bosim.\n\n🔸 \"Tez moslashish\" - stimul boshlanganda va tugaganda javob beradi, doimiy stimulni \"sezmay qo'yadi\" - shuning uchun harakat va tebranishni sezadi.\n\n💡 USMLE: kamerton (128 Hz) bilan tebranish sezgisini tekshirish - orqa ustun-medial lemniskus yo'li; B12 tanqisligi va diabetik neyropatiyada erta yo'qoladi.\n\n🖼 Rasmda: Corpusculum Meissner, Corpusculum Pacini, Disci Merkel, Corpusculum Ruffini, Terminationes liberae, Epidermis, Dermis, Hypodermis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Merkel discs and Ruffini corpuscles",
+          "bandlar": [
+            "Both: large myelinated fibers, adapt slowly",
+            "Merkel: fingertips, superficial skin",
+            "Merkel: pressure, deep static touch (shapes, edges)",
+            "Ruffini: fingertips, joints - stretch, joint angle change"
+          ],
+          "izoh": "🖐 Sekin moslashuvchi mexanoretseptorlar:\n\n🔸 Merkel disklari:\n• yirik miyelinli tolalar, SEKIN moslashadi;\n• joyi - barmoq uchlari, terining yuzaki qavati (epidermis bazasi);\n• sezgi - bosim, chuqur STATIK teginish: buyumning shakli, qirralari (Brayl yozuvini o'qish).\n\n🔸 Ruffini tanachalari:\n• yirik miyelinli tolalar, kollagen tolalari orasiga chirmashgan;\n• SEKIN moslashadi;\n• joyi - barmoq uchlari, bo'g'imlar;\n• sezgi - terining cho'zilishi, bo'g'im burchagining o'zgarishi.\n\n🔸 Umumiy qoida:\n• tez moslashuvchi (Meissner, Pachini) - o'zgarish, tebranish;\n• sekin moslashuvchi (Merkel, Ruffini) - doimiy bosim, holat;\n• erkin uchlar - og'riq, harorat.\n\n💡 USMLE: \"qaysi retseptor buyum shaklini sezadi?\" - Merkel; \"yuqori chastotali tebranish?\" - Pachini.\n\n🖼 Rasmda: retseptorlar jadvali - Adaptatio, Locus, Sensus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meninges: dura, arachnoid, pia",
+          "bandlar": [
+            "Dura mater: thick outer layer; mesoderm",
+            "Arachnoid mater: middle, web-like; neural crest",
+            "Pia mater: thin, adheres to brain/cord; neural crest",
+            "CSF flows in subarachnoid space (arachnoid-pia)"
+          ],
+          "izoh": "🧠 Miya pardalari (meninges):\n\n🔸 Uchta parda bosh va orqa miyani o'rab himoya qiladi:\n• DURA MATER (qattiq parda) - eng qalin, tashqi, suyakka yaqin; kelib chiqishi MEZODERMA;\n• ARACHNOIDEA (o'rgimchaksimon parda) - o'rta qavat, to'rsimon tortmalari bor; NEYRAL QIRRADAN;\n• PIA MATER (yumshoq parda) - yupqa, miya va orqa miya yuzasiga mahkam yopishgan, egatlarga kiradi; NEYRAL QIRRADAN.\n➡️ Arachnoid va pia birgalikda \"leptomeninges\".\n\n🔸 Bo'shliqlar:\n• subaraxnoid bo'shliq - araxnoid va pia orasida; LIKVOR shu yerda oqadi;\n• arachnoid granulyatsiyalari (Paxion) venoz sinuslarga botib kirib, likvorni qonga qaytaradi.\n\n💡 USMLE: meningioma - araxnoid qopqoq hujayralaridan; subaraxnoid qon ketish - \"hayotimdagi eng kuchli bosh og'rig'i\" (anevrizma yorilishi).\n\n🖼 Rasmda: Dura mater encephali, Arachnoidea encephali, Pia mater encephali, Cavum subarachnoideale, Cavum subdurale, Granulatio arachnoidealis, Sinus sagittalis superior, Falx cerebri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_28.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Epidural, subdural and subarachnoid spaces",
+          "bandlar": [
+            "Epidural space: between dura and skull/vertebral column",
+            "Contains fat and blood vessels (spinal canal)",
+            "Epidural hematoma: middle meningeal artery injury",
+            "Subarachnoid space contains CSF"
+          ],
+          "izoh": "🩸 Parda oraliq bo'shliqlari:\n\n🔸 EPIDURAL bo'shliq - dura mater va bosh suyagi/umurtqa pog'onasi orasida:\n• orqa miya kanalida haqiqiy bo'shliq - yog' va venoz chigal (plexus venosus vertebralis internus) bor; epidural anesteziya shu yerga yuboriladi;\n• kalla ichida - potensial bo'shliq (dura suyakka yopishgan).\n🔸 Klinika: EPIDURAL GEMATOMA - chakka suyagi (pterion) sinishida a. meningea media yirtiladi; arterial qon - \"yorug' oraliq\" (lucid interval), KT da linzasimon (bikonveks), choklardan o'tmaydi.\n\n🔸 SUBDURAL bo'shliq - dura va araxnoid orasida; ko'prik venalar yirtilishi - yarim oysimon gematoma (keksalar, alkogoliklar, \"silkitilgan bola\").\n🔸 SUBARAXNOID bo'shliq - araxnoid va pia orasida; likvor.\n\n💡 USMLE: lumbal punksiyada igna teri -> ... -> lig. flavum -> epidural bo'shliq -> dura -> araxnoid -> subaraxnoid bo'shliqqa (likvor) yetadi.\n\n🖼 Rasmda: Cavum epidurale, Dura mater spinalis, Cavum subdurale, Arachnoidea spinalis, Cavum subarachnoideale, Plexus venosus vertebralis internus, Lig. denticulatum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_29.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Blood-brain barrier: structure",
+          "bandlar": [
+            "Tight junctions between nonfenestrated endothelial cells",
+            "Basement membrane and pericytes",
+            "Astrocyte foot processes",
+            "Lipid-soluble cross fast; glucose, amino acids via carriers"
+          ],
+          "izoh": "🛡 Gematoensefalik to'siq (BBB):\n\n🔸 Vazifasi: qondagi moddalar (bakteriyalar, dorilar, toksinlar) likvor va MNS ga erkin o'tmasligi.\n\n🔸 To'rt tuzilma:\n1️⃣ Fenestrasiz (teshiksiz) kapillyar endoteliy hujayralari orasidagi ZICH birikmalar (tight junctions) - asosiy to'siq;\n2️⃣ Bazal membrana;\n3️⃣ Peritsitlar;\n4️⃣ Astrotsitlarning \"oyoqchalari\".\n\n🔸 Moddalar o'tishi:\n• yog'da eriydigan, qutbsiz moddalar (O2, CO2, alkogol, anestetiklar) - diffuziya yo'li bilan TEZ;\n• glyukoza va aminokislotalar - tashuvchi oqsillar (carrier) orqali SEKIN;\n• qutbli, katta molekulalar - deyarli o'tmaydi.\n\n💡 USMLE: L-DOPA BBB dan aminokislota tashuvchisi orqali o'tadi, dofaminning o'zi esa o'tmaydi - shuning uchun Parkinsonda L-DOPA beriladi (+ karbidopa periferik parchalanishni to'sadi).\n\n🖼 Rasmda: Iunctiones arctae, Endothelium non fenestratum, Membrana basalis, Pericytus, Pedes astrocytorum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Circumventricular organs and BBB disruption",
+          "bandlar": [
+            "Fenestrated capillaries, no blood-brain barrier",
+            "Area postrema: vomiting after chemotherapy",
+            "OVLT: osmoreceptors; neurohypophysis: ADH release",
+            "BBB disruption -> vasogenic edema; mannitol opens BBB"
+          ],
+          "izoh": "🚪 Sirkumventrikulyar organlar va BBB buzilishi:\n\n🔸 Sirkumventrikulyar organlar - qorinchalar atrofidagi kichik sohalar, ularda kapillyarlar FENESTRALI va BBB YO'Q. Ikki maqsad:\n• qondagi moddalar miya funksiyasiga ta'sir qilishi:\n - area postrema - kimyoretseptor trigger zonasi, ximioterapiyadan keyingi qusish;\n - OVLT (organum vasculosum laminae terminalis) - osmoretseptorlar (chanqoq, ADH);\n• neyrosekretor mahsulotlarning qonga chiqishi: neyrogipofiz - ADH (va oksitotsin) chiqarish.\n\n🔸 BBB buzilishi (insult, o'sma, infeksiya) - VAZOGEN SHISH: plazma oqsillari va suyuqlik hujayradan tashqari bo'shliqqa chiqadi (asosan oq moddada).\n🔸 Giperosmolyar moddalar (mannitol) BBB ni vaqtincha ochib, dorilarning miyaga o'tishini oshiradi.\n\n💡 USMLE: sitotoksik shish (ishemiyaning birinchi soatlari) - hujayra ichida, BBB saqlangan; vazogen - BBB buzilgan.\n\n🖼 Rasmda: Organa circumventricularia jadvali, Oedema vasogenicum, Mannitolum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Vomiting center",
+          "bandlar": [
+            "Coordinated by NTS in the medulla",
+            "Inputs: CTZ (area postrema), GI via vagus, vestibular, CNS",
+            "CTZ lies in area postrema of the 4th ventricle",
+            "Receptors: H1, M1, NK-1, D2, 5-HT3"
+          ],
+          "izoh": "🤢 Qusish markazi:\n\n🔸 Uzunchoq miyadagi YOLG'IZ TRAKT YADROSI (NTS - nucleus tractus solitarii) qusishni muvofiqlashtiradi.\n\n🔸 NTS to'rt manbadan signal oladi:\n• kimyoretseptor trigger zonasi (CTZ) - IV qorinchadagi AREA POSTREMA da (BBB yo'q, qondagi toksinlar va dorilarni \"sezadi\"); \"area puke-strema\" deb eslab qolish oson;\n• oshqozon-ichak trakti - adashgan nerv (n. vagus) orqali (cho'zilish, ta'sirlanish);\n• vestibulyar tizim - harakat kasalligi (dengiz kasalligi);\n• MNS - og'riq, hid, qo'rquv, yuqori ICP.\n\n🔸 CTZ va qo'shni qusish yadrolari 5 asosiy retseptor orqali signal oladi:\n• gistamin H1;\n• muskarin M1;\n• neyrokinin NK-1;\n• dofamin D2;\n• serotonin 5-HT3.\n\n💡 USMLE: dofamin agonistlari (L-DOPA, bromokriptin) va opioidlar CTZ orqali ko'ngil aynishini chaqiradi.\n\n🖼 Rasmda: NTS va unga keluvchi signallar - CTZ (area postrema), tractus GI, systema vestibulare, cortex.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Antiemetic receptor targets",
+          "bandlar": [
+            "5-HT3, D2, NK-1 antagonists: chemotherapy-induced vomiting",
+            "H1 and M1 antagonists: motion sickness",
+            "H1 antagonists: hyperemesis gravidarum",
+            "Example: ondansetron = 5-HT3 antagonist"
+          ],
+          "izoh": "💊 Qusishga qarshi dorilar - retseptor bo'yicha:\n\n🔸 Ximioterapiya keltirgan qusish:\n• 5-HT3 antagonistlari - ondansetron (eng ko'p ishlatiladi; nojo'ya: QT uzayishi, qabziyat);\n• D2 antagonistlari - metoklopramid, proxlorperazin (nojo'ya: ekstrapiramid belgilar);\n• NK-1 antagonistlari - aprepitant (kechki qusishda ham samarali).\n\n🔸 Harakat (dengiz) kasalligi:\n• H1 antagonistlari - meklizin, dimengidrinat;\n• M1 (muskarin) antagonistlari - skopolamin (teriga plastir).\n\n🔸 Homiladorlikdagi kuchli qusish (hyperemesis gravidarum) - H1 antagonistlari (masalan, doksilamin + piridoksin).\n\n➡️ Mantiq: ximioterapiya - CTZ va ichak (serotonin, dofamin, P-modda); harakat kasalligi - vestibulyar yo'l (gistamin, atsetilxolin).\n\n💡 USMLE: metoklopramid Parkinson kasalligida berilmaydi (D2 blokadasi simptomlarni kuchaytiradi).\n\n🖼 Rasmda: Antiemetica jadvali - receptor, exemplum, indicatio.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "The ventricular system",
+          "bandlar": [
+            "Two lateral ventricles, a third and a fourth ventricle",
+            "Lateral -> 3rd via interventricular foramina (Monro)",
+            "3rd -> 4th via cerebral aqueduct (Sylvius) in midbrain",
+            "4th ventricle continues as central canal of cord"
+          ],
+          "izoh": "🏛 Miya qorinchalari tizimi:\n\n🔸 To'rtta o'zaro tutashgan qorincha:\n• 2 ta YON qorincha - har bir katta yarimshar ichida chuqur; oldingi (peshona), markaziy, orqa (ensa) va pastki (chakka) shoxlari bor;\n• III qorincha - o'rta chiziqda, ORALIQ MIYA (diensefalon) ichida, ikkala talamus orasida;\n• IV qorincha - ko'prik va uzunchoq miyaning yuqori qismi (dorsal yuza) bilan miyacha orasida.\n\n🔸 Tutashuvlar:\n• yon qorincha -> III qorincha: qorinchalararo teshik (foramen interventriculare, Monro);\n• III -> IV qorincha: miya suv yo'li (aquaeductus cerebri, Silviy) - O'RTA MIYADAN o'tadi;\n• IV qorincha pastda orqa miyaning markaziy kanaliga davom etadi.\n\n💡 USMLE: har bir MNS bo'limida qorincha tizimining bir qismi bor: yarimshar - yon qorincha, diensefalon - III, o'rta miya - suv yo'li, ko'prik/uzunchoq miya - IV.\n\n🖼 Rasmda: Ventriculus tertius, Foramen interventriculare [Monroi], Apertura medialis ventriculi quarti [Foramen Magendii], Cavum subarachnoideale, Cisterna cerebellomedullaris.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_34.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CSF circulation pathway",
+          "bandlar": [
+            "4th ventricle -> subarachnoid space via foramina",
+            "Foramina of Luschka = lateral; Magendie = medial",
+            "Reabsorbed by arachnoid granulations",
+            "Drains into dural venous sinuses"
+          ],
+          "izoh": "🔁 Likvor (CSF) aylanishi:\n\n🔸 Yo'l:\n1️⃣ Tomirli chigal (yon, III, IV qorinchalarda) likvor ishlab chiqaradi.\n2️⃣ Yon qorinchalar -> o'ng va chap Monro teshiklari -> III qorincha.\n3️⃣ III qorincha -> Silviy suv yo'li -> IV qorincha.\n4️⃣ IV qorincha -> subaraxnoid bo'shliq:\n• LUSHKA teshiklari (aperturae laterales) - LATERAL, juft;\n• MAJANDI teshigi (apertura mediana) - MEDIAL, toq.\n➡️ Eslab qolish: Luschka - Lateral, Magendie - Medial.\n5️⃣ Subaraxnoid bo'shliq (sisternalar, miya va orqa miya atrofi) -> ARAXNOID GRANULYATSIYALARI orqali so'riladi -> DURAL VENOZ SINUSLAR (asosan yuqori sagittal sinus) -> v. jugularis interna.\n\n💡 USMLE: qaysi joyda to'siq bo'lsa, undan YUQORIDAGI qorinchalar kengayadi - bu obstruktiv gidrotsefaliya darajasini aniqlashning kaliti.\n\n🖼 Rasmda: IV qorincha - Apertura lateralis ventriculi quarti, Apertura medialis [Foramen Magendii], Plexus chorioideus ventriculi quarti, Tela chorioidea, Recessus lateralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_35.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Choroid plexus and CSF production",
+          "bandlar": [
+            "Choroid plexus secretes CSF into all ventricles",
+            "400-500 mL of CSF produced per day",
+            "Ventricles + subarachnoid space hold 90-150 mL",
+            "All CSF is turned over 2-3 times per day"
+          ],
+          "izoh": "💧 Tomirli chigal va likvor ishlab chiqarilishi:\n\n🔸 Tomirli chigal (plexus chorioideus) - ixtisoslashgan ependima + pia mater qon tomirlari; yon, III va IV qorinchalarda joylashib, barcha qorinchalarga likvor ajratadi (eng ko'pi - yon qorinchalarda).\n\n🔸 Raqamlar (USMLE uchun):\n• bir kunda 400-500 ml likvor ishlab chiqariladi;\n• qorinchalar va subaraxnoid bo'shliqda bir vaqtda faqat 90-150 ml bo'ladi;\n• demak, likvor kuniga 2-3 marta to'liq yangilanadi.\n🔸 So'rilish joyi - araxnoid granulyatsiyalari (venoz sinuslarga).\n\n🔸 Likvor vazifalari: miyani \"suzdirib\" og'irligini kamaytiradi, zarbani yumshatadi, metabolitlarni olib ketadi.\n\n💡 USMLE: atsetazolamid (karboangidraza ingibitori) likvor ishlab chiqarilishini kamaytiradi - idiopatik intrakranial gipertenziyada (pseudotumor cerebri) ishlatiladi.\n\n🖼 Rasmda: Plexus chorioideus ventriculi lateralis, Tela chorioidea ventriculi tertii, Glomus chorioideum, Cornu inferius, Pars centralis ventriculi lateralis, Septum pellucidum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_36.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CSF composition: normal and abnormal",
+          "bandlar": [
+            "CSF protein (incl. immunoglobulins) much lower than serum",
+            "Normal: 0-4 lymphocytes/mononuclear cells per mm3",
+            "Neutrophils (PMNs) are always abnormal",
+            "RBCs: traumatic tap or subarachnoid hemorrhage"
+          ],
+          "izoh": "🧪 Likvor tarkibi (klinik bog'liqlik):\n\n🔸 Normal likvor:\n• oqsil (shu jumladan barcha immunoglobulinlar) qon zardobidagidan ancha KAM;\n• 1 mm3 da 0-4 ta limfotsit yoki mononuklear hujayra - bir nechta limfotsit/monotsit normal;\n• eritrotsitlar YO'Q;\n• glyukoza - qondagi miqdorning taxminan 2/3 qismi.\n\n🔸 Patologik topilmalar:\n• NEYTROFILLAR (polimorfonuklear leykotsitlar) - har doim patologik, masalan bakterial meningitda;\n• eritrotsitlar - travmatik punksiya (probirkadan probirkaga kamayadi) yoki subaraxnoid qon ketish (kamaymaydi, ksantoxromiya);\n• oqsil ortishi - MNS o'smasi (va yallig'lanish, Guillain-Barre);\n• o'sma hujayralari - pardalar zararlanganda (karsinomatoz meningit).\n\n💡 USMLE: Guillain-Barre - \"albuminositologik dissotsiatsiya\": oqsil yuqori, hujayralar normal.\n\n🖼 Rasmda: Liquor - Normalis va Pathologica ro'yxatlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CSF findings in meningitis",
+          "bandlar": [
+            "Bacterial: high pressure, PMNs, high protein, low glucose",
+            "Fungal/TB: high pressure, lymphocytes, high protein, low glucose",
+            "Viral: normal/high pressure, lymphocytes, normal glucose",
+            "Normal glucose points strongly to viral"
+          ],
+          "izoh": "🧫 Meningitda likvor:\n\n🔸 BAKTERIAL:\n• bosim ortgan;\n• NEYTROFILLAR (PMN) ko'p;\n• oqsil ortgan;\n• glyukoza KAMAYGAN (bakteriyalar va neytrofillar iste'mol qiladi).\n\n🔸 ZAMBURUG'LI / SIL (TB):\n• bosim ortgan;\n• LIMFOTSITLAR ko'p;\n• oqsil ortgan;\n• glyukoza KAMAYGAN.\n\n🔸 VIRUSLI:\n• bosim normal yoki biroz ortgan;\n• LIMFOTSITLAR ko'p;\n• oqsil normal yoki biroz ortgan;\n• glyukoza NORMAL.\n\n➡️ Tezkor algoritm: glyukoza normal - virus; glyukoza past + neytrofil - bakteriya; glyukoza past + limfotsit - sil yoki zamburug'.\n\n💡 USMLE: bakterial meningitga shubha bo'lsa, antibiotikni KT/punksiya natijasini kutmasdan boshlash kerak.\n\n🖼 Rasmda: jadval - Pressio, Cellulae, Proteinum, Glucosum (bacterialis, fungalis/TB, viralis).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dural venous sinuses",
+          "bandlar": [
+            "Venous channels between periosteal and meningeal dura",
+            "Drain cerebral veins",
+            "Receive CSF from arachnoid granulations",
+            "Empty into the internal jugular vein"
+          ],
+          "izoh": "🩸 Qattiq pardaning venoz sinuslari:\n\n🔸 Tuzilishi: dura materning ikki qavati - periostal (tashqi) va meningeal (ichki) - orasidagi yirik venoz kanallar; devorida klapan yo'q.\n\n🔸 Vazifasi:\n• miya venalaridan qonni yig'adi;\n• araxnoid granulyatsiyalari orqali LIKVORNI qabul qiladi;\n• oxir-oqibat ichki bo'yinturuq venaga (v. jugularis interna) quyiladi.\n\n🔸 Asosiy yo'l: yuqori sagittal sinus -> sinuslar quyilishi (confluens sinuum) -> ko'ndalang sinus -> sigmasimon sinus -> v. jugularis interna. Pastki sagittal sinus + Galen venasi -> to'g'ri sinus (sinus rectus) -> confluens.\n🔸 G'orsimon sinus (sinus cavernosus) - turk egari yonida; ichidan a. carotis interna va III, IV, V1, V2, VI nervlar o'tadi.\n\n💡 USMLE: yuz \"xavfli uchburchagi\" infeksiyasi v. ophthalmica orqali g'orsimon sinus trombozini berishi mumkin.\n\n🖼 Rasmda: Sinus sagittalis superior, Sinus sagittalis inferior, Sinus rectus, V. cerebri magna [Galeni], Sinus transversus, Sinus occipitalis, Falx cerebri, Sinus petrosus inferior.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_39.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Cerebral venous sinus thrombosis",
+          "bandlar": [
+            "Signs of increased ICP: headache, seizures, papilledema",
+            "Focal neurologic deficits; may cause venous hemorrhage",
+            "Hypercoagulable states: pregnancy, OCPs",
+            "Factor V Leiden and other thrombophilias"
+          ],
+          "izoh": "⛔ Venoz sinus trombozi:\n\n🔸 Patogenez: sinusda tromb - venoz oqim va likvor so'rilishi buziladi - kalla ichi bosimi (ICP) ortadi; venoz bosim oshib, venoz infarkt va gemorragiya bo'lishi mumkin.\n\n🔸 Klinika - ICP ortishi belgilari:\n• bosh og'rig'i (eng ko'p, ko'pincha asta kuchayuvchi);\n• tutqanoqlar;\n• papilloshish (ko'ruv nervi diski shishi);\n• o'choqli nevrologik defitsit;\n• venoz qon quyilish.\n\n🔸 Xavf omillari - giperkoagulyatsiya holatlari:\n• homiladorlik va tug'ruqdan keyingi davr;\n• og'iz orqali kontratseptivlar (OCP);\n• V omil Leiden va boshqa trombofiliyalar;\n• suvsizlanish, infeksiya, saraton.\n\n🔸 Tashxis: MR- yoki KT-venografiya (\"bo'sh delta\" belgisi). Davosi: antikoagulyatsiya (hatto gemorragiya bo'lsa ham).\n\n💡 USMLE: \"tug'ruqdan keyin bosh og'rig'i + tutqanoq + papilloshish\" - sinus trombozi.\n\n🖼 Rasmda: Signa va Factores ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Communicating hydrocephalus",
+          "bandlar": [
+            "Increased CSF volume -> ventricular dilation",
+            "Decreased absorption by arachnoid granulations",
+            "Example: arachnoid scarring after meningitis",
+            "Leads to increased ICP, papilledema, herniation"
+          ],
+          "izoh": "💧 Gidrotsefaliya - umumiy va kommunikatsiyalovchi tur:\n\n🔸 Gidrotsefaliya: likvor hajmi ortishi -> qorinchalar kengayishi, ICP oshishi bilan yoki oshmasdan.\n\n🔸 KOMMUNIKATSIYALOVCHI (tutashgan) gidrotsefaliya:\n• qorincha tizimi ichida to'siq YO'Q - likvor qorinchalardan subaraxnoid bo'shliqqa erkin chiqadi;\n• muammo - araxnoid granulyatsiyalari orqali SO'RILISH kamaygan;\n• sabab: meningitdan keyingi araxnoid chandiqlari, subaraxnoid qon ketish (granulyatsiyalarni qon \"tiqadi\").\n🔸 Natija: BARCHA qorinchalar (yon, III, IV) kengayadi.\n🔸 Asoratlar: ICP oshishi - bosh og'rig'i, qusish, papilloshish; og'ir holatda miya CHURRASI (herniatsiya).\n\n💡 USMLE: chaqaloqlarda choklar ochiq bo'lgani uchun bosh aylanasi tez kattalashadi, liqildoq bo'rtib chiqadi, \"botayotgan quyosh\" ko'z belgisi.\n\n🖼 Rasmda: kengaygan qorinchalar, chandiqlangan Granulationes arachnoideales.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Normal pressure hydrocephalus",
+          "bandlar": [
+            "Older adults, idiopathic; CSF pressure up only episodically",
+            "Ventricular expansion distorts corona radiata fibers",
+            "Triad: gait apraxia, cognitive dysfunction, urinary incontinence",
+            "'Wobbly, wacky, wet' - potentially reversible"
+          ],
+          "izoh": "🚶 Normal bosimli gidrotsefaliya (NPH):\n\n🔸 Kimda: keksalar; ko'pincha idiopatik (sababsiz).\n🔸 Xususiyati: likvor bosimi faqat EPIZODIK ortadi (punksiyada odatda normal); subaraxnoid bo'shliq hajmi ortmaydi - kommunikatsiyalovchi gidrotsefaliya turi.\n🔸 Mexanizm: kengaygan qorinchalar atrofdagi CORONA RADIATA tolalarini cho'zadi - ayniqsa oyoqlar va siydik pufagini boshqaruvchi tolalar (paramedial).\n\n🔸 Triada - \"Wobbly, wacky, wet\":\n• wobbly - yurish apraksiyasi: \"magnit\" yurish (oyoq yerdan uzilmaydi, keng asosli, mayda qadam);\n• wacky - kognitiv buzilish, demensiya;\n• wet - siydik tuta olmaslik.\n\n🔸 Davosi: QAYTAR bo'lishi mumkin - lumbal punksiya bilan likvor chiqarish (yurish yaxshilansa - test musbat), keyin ventrikuloperitoneal shunt.\n\n💡 USMLE: Alzheimerdan farqi - yurish buzilishi ERTA va birinchi belgi.\n\n🖼 Rasmda: kengaygan qorinchalar, Wobbly - Wacky - Wet.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Noncommunicating (obstructive) hydrocephalus",
+          "bandlar": [
+            "Structural blockage within the ventricular system",
+            "Aqueductal stenosis (Sylvius)",
+            "Colloid cyst blocking foramen of Monro",
+            "Tumor; ventricles above the block dilate"
+          ],
+          "izoh": "🚧 Kommunikatsiyalanmaydigan (obstruktiv) gidrotsefaliya:\n\n🔸 Sabab: likvor aylanishining QORINCHA TIZIMI ICHIDA mexanik to'silishi.\n\n🔸 Misollar:\n• Silviy suv yo'lining stenozi (ko'pincha tug'ma) - yon va III qorincha kengayadi, IV qorincha NORMAL;\n• kolloid kista - III qorincha tomida, Monro teshigini to'sadi - yon qorinchalar kengayadi; holat o'zgarganda to'satdan bosh og'rig'i, hatto to'satdan o'lim;\n• o'sma - masalan, pineal o'sma suv yo'lini bosadi; IV qorincha/orqa chuqurcha o'smasi (medulloblastoma, ependimoma) chiqish teshiklarini to'sadi.\n\n🔸 Qoida: to'siqdan YUQORIDAGI qorinchalar kengayadi, pastdagilari normal - shu bilan to'siq darajasi aniqlanadi.\n🔸 Davosi: shunt yoki endoskopik III ventrikulostomiya.\n\n💡 USMLE: obstruktiv gidrotsefaliyada lumbal punksiya xavfli - churra (herniatsiya) yuzaga kelishi mumkin.\n\n🖼 Rasmda: Ventriculi laterales -> Foramen interventriculare -> Ventriculus tertius -> Aquaeductus cerebri -> Ventriculus quartus -> Aperturae; obstruktsiya joylari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hydrocephalus mimic: ex vacuo ventriculomegaly",
+          "bandlar": [
+            "Imaging looks like increased CSF",
+            "Actually due to loss of brain tissue (atrophy)",
+            "Alzheimer, advanced HIV, frontotemporal dementia, Huntington",
+            "ICP normal; NPH triad absent"
+          ],
+          "izoh": "🪞 Gidrotsefaliyaga o'xshash holat - ex vacuo ventrikulomegaliya:\n\n🔸 Mohiyati: tasvirda (KT/MRT) likvor ko'paygandek ko'rinadi - qorinchalar katta, egatlar keng. Lekin sabab likvor ortiqchaligi EMAS, balki miya to'qimasining kamayishi (neyronlar atrofiyasi) - bo'shagan joyni likvor passiv egallaydi (\"ex vacuo\" = bo'shliqdan).\n\n🔸 Sabablari:\n• Alzheimer kasalligi (gippokamp, chakka-tepa po'stlog'i);\n• rivojlangan OIV infeksiyasi;\n• frontotemporal demensiya (Pik);\n• Huntington kasalligi (kaudat yadrosi atrofiyasi - yon qorinchalar oldingi shoxlari kengayadi).\n\n🔸 Haqiqiy gidrotsefaliyadan farqi:\n• ICP NORMAL;\n• NPH triadasi (yurish, demensiya, siydik) yo'q;\n• shunt yordam bermaydi.\n\n💡 USMLE: \"qorinchalar kengaygan + egatlar ham keng\" - atrofiya (ex vacuo); \"qorinchalar kengaygan, egatlar tekislangan\" - haqiqiy gidrotsefaliya.\n\n🖼 Rasmda: atrofik miya - keng sulci, passiv kengaygan qorinchalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d13_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 68-year-old man has a 2-year history of resting tremor of the right hand, slowness of movement, cogwheel rigidity and small handwriting. He dies of pneumonia. Autopsy shows pallor of a pigmented midbrain nucleus.",
+          "savol": "Which finding is most likely in the remaining neurons of that nucleus?",
+          "javoblar": [
+            "Eosinophilic alpha-synuclein inclusions",
+            "Neurofibrillary tangles of tau",
+            "Eosinophilic Negri bodies",
+            "Round tau inclusions (Pick bodies)",
+            "Intranuclear huntingtin aggregates"
+          ],
+          "togri": 0,
+          "izoh": "Parkinson: substantia nigra pars compacta dofaminergik neyronlari yo'qoladi; qolganlarida Lewy tanachalari (alfa-sinuklein).",
+          "vinyetka_uz": "68 yoshli erkakda 2 yildan beri o'ng qo'lda tinch tremor, harakat sekinligi, tishli g'ildirak rigidligi va mayda xat bor. U pnevmoniyadan vafot etdi. Autopsiyada o'rta miyaning pigmentli yadrosi oqargan.",
+          "savol_uz": "Shu yadroning qolgan neyronlarida eng ehtimolli topilma qaysi?",
+          "javoblar_uz": [
+            "alfa-sinuklein kiritmalari",
+            "tau neyrofibrilyar chigallari",
+            "Negri tanachalari",
+            "Pik tanachalari",
+            "yadro ichidagi huntingtin"
+          ]
+        },
+        {
+          "vinyetka": "A 41-year-old man has 1 year of irritability, depression and involuntary jerky movements of the face and limbs. His father had similar symptoms that began at age 50. MRI shows atrophy of the caudate nuclei with enlarged frontal horns.",
+          "savol": "What is the underlying genetic defect?",
+          "javoblar": [
+            "CAG repeat expansion in HTT on chromosome 4",
+            "GAA repeat expansion in frataxin",
+            "CGG repeat expansion in FMR1",
+            "CTG repeat expansion in DMPK",
+            "Point mutation in alpha-synuclein"
+          ],
+          "togri": 0,
+          "izoh": "Huntington: autosom-dominant, 4-xromosomadagi HTT genida CAG takrorlari; striatum GABA neyronlari yo'qoladi; antitsipatsiya.",
+          "vinyetka_uz": "41 yoshli erkakda 1 yildan beri jahldorlik, depressiya va yuz hamda qo'l-oyoqlarda ixtiyorsiz tortishuvchi harakatlar. Otasida ham 50 yoshdan shunday belgilar boshlangan. MRT da kaudat yadrolari atrofiyasi va oldingi shoxlar kengaygan.",
+          "savol_uz": "Asosiy genetik nuqson qaysi?",
+          "javoblar_uz": [
+            "4-xromosoma HTT da CAG",
+            "frataksinda GAA",
+            "FMR1 da CGG",
+            "DMPK da CTG",
+            "alfa-sinuklein mutatsiyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 30-year-old man was bitten by a stray dog 6 weeks ago. He now has fever, agitation, difficulty swallowing and spasms when offered water, and dies. Autopsy shows eosinophilic cytoplasmic inclusions in hippocampal and Purkinje neurons.",
+          "savol": "How did the pathogen reach the CNS?",
+          "javoblar": [
+            "Retrograde axonal transport by dynein",
+            "Fast anterograde transport by kinesin",
+            "Slow anterograde transport",
+            "Hematogenous spread across the BBB",
+            "Direct spread through the cribriform plate"
+          ],
+          "togri": 0,
+          "izoh": "Quturish: virus mushak nerv uchlariga kirib, dinein yordamida retrograd tashiladi; Negri tanachalari - gippokamp, Purkinye.",
+          "vinyetka_uz": "30 yoshli erkakni 6 hafta oldin daydi it tishlagan. Hozir isitma, qo'zg'aluvchanlik, yutishning qiyinligi, suv ko'rganda tortishishlar bor va u vafot etdi. Autopsiyada gippokamp va Purkinye neyronlarida eozinofil sitoplazmatik kiritmalar.",
+          "savol_uz": "Qo'zg'atuvchi MNS ga qanday yetgan?",
+          "javoblar_uz": [
+            "dinein, retrograd transport",
+            "kinezin, tez anterograd",
+            "sekin anterograd transport",
+            "qon orqali BBB dan",
+            "g'alvirsimon plastinka orqali"
+          ]
+        },
+        {
+          "vinyetka": "A 52-year-old unvaccinated farmer stepped on a rusty nail 10 days ago. He now has jaw stiffness, a fixed grin and painful generalized muscle spasms. The toxin blocks release of glycine and GABA from spinal inhibitory interneurons.",
+          "savol": "Which motor protein carried the toxin to the spinal cord?",
+          "javoblar": [
+            "Dynein",
+            "Kinesin",
+            "Myosin II",
+            "Actin",
+            "Synaptophysin"
+          ],
+          "togri": 0,
+          "izoh": "Qoqshol toksini (tetanospazmin) motor nerv uchlaridan dinein yordamida retrograd tashilib, orqa miya tormozlovchi neyronlariga yetadi.",
+          "vinyetka_uz": "Emlanmagan 52 yoshli fermer 10 kun oldin zanglagan mixni bosib olgan. Hozir jag' qotishi, \"sardonik tabassum\" va og'riqli umumiy mushak tortishishlari bor. Toksin orqa miya tormozlovchi oraliq neyronlaridan glitsin va GABA chiqishini to'sadi.",
+          "savol_uz": "Toksinni orqa miyaga qaysi motor oqsil olib borgan?",
+          "javoblar_uz": [
+            "dinein",
+            "kinezin",
+            "miozin II",
+            "aktin",
+            "sinaptofizin"
+          ]
+        },
+        {
+          "vinyetka": "A 73-year-old woman has 8 months of fluctuating confusion, vivid visual hallucinations of children in her room, and acting out her dreams. Exam shows bradykinesia and rigidity, which began 4 months ago. After a dose of haloperidol she became severely rigid.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Lewy body dementia",
+            "Alzheimer disease",
+            "Parkinson disease dementia",
+            "Frontotemporal dementia",
+            "Normal pressure hydrocephalus"
+          ],
+          "togri": 0,
+          "izoh": "Ko'rish gallyutsinatsiyasi, tebranuvchi kognitsiya, REM xulq buzilishi, parkinsonizm <1 yil farq bilan - Lewy tanachali demensiya.",
+          "vinyetka_uz": "73 yoshli ayolda 8 oydan beri tebranuvchi chalkashlik, xonasida bolalarni ko'rish kabi yorqin gallyutsinatsiyalar va tushini \"harakat bilan ko'rsatish\". Ko'rikda 4 oy oldin boshlangan bradikineziya va rigidlik. Galoperidoldan keyin og'ir rigidlik bo'ldi.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "Lewy tanachali demensiya",
+            "Alzheimer kasalligi",
+            "Parkinsondagi demensiya",
+            "frontotemporal demensiya",
+            "normal bosimli gidrotsefaliya"
+          ]
+        },
+        {
+          "vinyetka": "A 76-year-old man has 6 months of a slow, broad-based gait in which his feet seem stuck to the floor, forgetfulness and urinary incontinence. CT shows enlarged lateral ventricles without widened sulci. Opening pressure on lumbar puncture is normal.",
+          "savol": "What is the most appropriate next step?",
+          "javoblar": [
+            "Remove CSF by lumbar puncture and reassess gait",
+            "Start donepezil",
+            "Start levodopa-carbidopa",
+            "Start oxybutynin",
+            "Reassure; this is normal aging"
+          ],
+          "togri": 0,
+          "izoh": "NPH (yurish, demensiya, siydik tuta olmaslik): likvor chiqarilsa yurish yaxshilanadi - keyin ventrikuloperitoneal shunt.",
+          "vinyetka_uz": "76 yoshli erkakda 6 oydan beri sekin, keng asosli yurish (oyoqlari polga yopishgandek), unutuvchanlik va siydik tuta olmaslik. KT da yon qorinchalar kengaygan, egatlar kengaymagan. Lumbal punksiyada bosim normal.",
+          "savol_uz": "Keyingi eng to'g'ri qadam qaysi?",
+          "javoblar_uz": [
+            "punksiya bilan likvor chiqarish",
+            "donepezil boshlash",
+            "levodopa-karbidopa",
+            "oksibutinin boshlash",
+            "tinchlantirish - yosh o'zgarishi"
+          ]
+        },
+        {
+          "vinyetka": "A 49-year-old woman has progressive hearing loss and ringing in the left ear for a year, and now mild unsteadiness. MRI shows a mass at the left cerebellopontine angle extending into the internal acoustic meatus. Histology: S-100 positive spindle cells in dense and loose myxoid areas.",
+          "savol": "From which cells does this tumor arise?",
+          "javoblar": [
+            "Schwann cells (neural crest)",
+            "Arachnoid cap cells",
+            "Oligodendrocytes",
+            "Ependymal cells",
+            "Astrocytes"
+          ],
+          "togri": 0,
+          "izoh": "Vestibulyar shvannoma: Shvann hujayralaridan (neyral qirra), S-100 musbat, ikki fazali; ikki tomonlama bo'lsa - NF-2.",
+          "vinyetka_uz": "49 yoshli ayolda bir yildan beri chap quloqda eshitish pasayishi va shang'illash, hozir yengil beqarorlik. MRT da chap ko'prik-miyacha burchagida ichki eshitish yo'liga kiruvchi massa. Gistologiya: zich va siyrak miksoid sohalarda S-100 musbat duksimon hujayralar.",
+          "savol_uz": "Bu o'sma qaysi hujayralardan kelib chiqadi?",
+          "javoblar_uz": [
+            "Shvann hujayralari",
+            "araxnoid qopqoq hujayralari",
+            "oligodendrotsitlar",
+            "ependima hujayralari",
+            "astrotsitlar"
+          ]
+        },
+        {
+          "vinyetka": "A 38-year-old man has a first generalized seizure. CT shows a calcified mass in the right frontal lobe white matter. Biopsy shows uniform round nuclei surrounded by clear cytoplasm and a delicate branching capillary network.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Oligodendroglioma",
+            "Glioblastoma",
+            "Meningioma",
+            "Pilocytic astrocytoma",
+            "Ependymoma"
+          ],
+          "togri": 0,
+          "izoh": "Oligodendroglioma: peshona bo'lagi, kalsinat, \"qovurilgan tuxum\" hujayralar, \"tovuq to'ri\" kapillyarlar.",
+          "vinyetka_uz": "38 yoshli erkakda birinchi marta umumiy tutqanoq bo'ldi. KT da o'ng peshona bo'lagi oq moddasida kalsinatli massa. Biopsiyada tiniq sitoplazma bilan o'ralgan bir xil dumaloq yadrolar va nozik shoxlangan kapillyarlar to'ri.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "oligodendroglioma",
+            "glioblastoma",
+            "meningioma",
+            "pilotsitar astrotsitoma",
+            "ependimoma"
+          ]
+        },
+        {
+          "vinyetka": "A 35-year-old man with untreated HIV (CD4 count 40/mm3) has weeks of progressive weakness, visual field loss and confusion. MRI shows multiple non-enhancing white matter lesions without mass effect. PCR of CSF detects JC virus DNA.",
+          "savol": "Which cells are primarily infected and destroyed?",
+          "javoblar": [
+            "Oligodendrocytes",
+            "Schwann cells",
+            "Microglia",
+            "Ependymal cells",
+            "Purkinje neurons"
+          ],
+          "togri": 0,
+          "izoh": "PML: JC virusi oligodendrotsitlarni zararlaydi - MNS oq moddasida demiyelinizatsiya; immunitet tanqisligida.",
+          "vinyetka_uz": "Davolanmagan OIV bilan 35 yoshli erkak (CD4 40/mm3) bir necha hafta ichida kuchayib boruvchi zaiflik, ko'rish maydoni yo'qolishi va chalkashlik bilan keldi. MRT da massa effektsiz, kontrast olmaydigan ko'p oq modda o'choqlari. Likvor PZR da JC virusi DNK si.",
+          "savol_uz": "Asosan qaysi hujayralar zararlanib, nobud bo'ladi?",
+          "javoblar_uz": [
+            "oligodendrotsitlar",
+            "Shvann hujayralari",
+            "mikrogliya",
+            "ependima hujayralari",
+            "Purkinye neyronlari"
+          ]
+        },
+        {
+          "vinyetka": "Two weeks after a diarrheal illness, a 27-year-old man develops symmetric ascending weakness of the legs and areflexia. CSF shows protein 120 mg/dL with 2 cells/mm3. Nerve conduction studies show markedly slowed velocities.",
+          "savol": "Which cell type is the main target of the immune attack?",
+          "javoblar": [
+            "Schwann cells of peripheral nerves",
+            "Oligodendrocytes",
+            "Astrocytes",
+            "Anterior horn motor neurons",
+            "Microglia"
+          ],
+          "togri": 0,
+          "izoh": "Guillain-Barre: PNS miyelini va Shvann hujayralariga autoimmun hujum; likvorda oqsil yuqori, hujayralar normal.",
+          "vinyetka_uz": "Ich ketishidan 2 hafta keyin 27 yoshli erkakda oyoqlardan yuqoriga ko'tariluvchi simmetrik zaiflik va arefleksiya rivojlandi. Likvorda oqsil 120 mg/dL, hujayralar 2/mm3. Nerv o'tkazuvchanligi keskin sekinlashgan.",
+          "savol_uz": "Immun hujumning asosiy nishoni qaysi hujayra?",
+          "javoblar_uz": [
+            "periferik nervlar Shvann hujayralari",
+            "oligodendrotsitlar",
+            "astrotsitlar",
+            "oldingi shox motoneyronlari",
+            "mikrogliya"
+          ]
+        },
+        {
+          "vinyetka": "A 24-year-old woman needs a laceration repaired. She reports hives and wheezing after a dental procedure with procaine years ago. The physician wants an agent with the least cross-reactivity.",
+          "savol": "Which local anesthetic is the best choice?",
+          "javoblar": [
+            "Lidocaine",
+            "Benzocaine",
+            "Tetracaine",
+            "Chloroprocaine",
+            "Cocaine"
+          ],
+          "togri": 0,
+          "izoh": "Prokain - ester (PABA allergiyasi). Esterlar orasida kesishgan allergiya bor; amid (lidokain, ikki \"i\") xavfsizroq.",
+          "vinyetka_uz": "24 yoshli ayolga yarani tikish kerak. U yillar oldin prokain bilan tish davolashdan keyin eshakemi va xirillash bo'lganini aytadi. Shifokor kesishgan reaksiyasi eng kam dorini tanlamoqchi.",
+          "savol_uz": "Qaysi mahalliy anestetik eng yaxshi tanlov?",
+          "javoblar_uz": [
+            "lidokain",
+            "benzokain",
+            "tetrakain",
+            "xloroprokain",
+            "kokain"
+          ]
+        },
+        {
+          "vinyetka": "A 19-year-old man is hit on the side of the head by a baseball. He loses consciousness briefly, then talks normally for an hour before becoming drowsy with a dilated right pupil. CT shows a biconvex hyperdense collection that does not cross suture lines.",
+          "savol": "Where is the blood located?",
+          "javoblar": [
+            "Between the dura mater and the skull",
+            "Between the dura and arachnoid mater",
+            "Between the arachnoid and pia mater",
+            "Within the brain parenchyma",
+            "Within the lateral ventricles"
+          ],
+          "togri": 0,
+          "izoh": "Epidural gematoma: a. meningea media yirtilishi, \"yorug' oraliq\", linzasimon; qon dura va suyak orasida.",
+          "vinyetka_uz": "19 yoshli yigitning boshining yon tomoniga beysbol to'pi tegdi. Qisqa hushdan ketib, bir soat normal gaplashdi, keyin uyquchanlik va o'ng qorachiq kengayishi paydo bo'ldi. KT da choklardan o'tmaydigan ikki tomonlama qavariq giperdens to'plam.",
+          "savol_uz": "Qon qayerda joylashgan?",
+          "javoblar_uz": [
+            "dura va suyak orasida",
+            "dura va araxnoid orasida",
+            "araxnoid va pia orasida",
+            "miya to'qimasi ichida",
+            "yon qorinchalar ichida"
+          ]
+        },
+        {
+          "vinyetka": "A 20-year-old college student has fever, severe headache and neck stiffness for 1 day. Lumbar puncture: opening pressure elevated, 2,500 WBC/mm3 (90% neutrophils), protein elevated, glucose 20 mg/dL (serum 100 mg/dL).",
+          "savol": "Which type of meningitis do these CSF findings indicate?",
+          "javoblar": [
+            "Bacterial",
+            "Viral",
+            "Tuberculous",
+            "Fungal",
+            "No meningitis - traumatic tap"
+          ],
+          "togri": 0,
+          "izoh": "Bakterial meningit: bosim yuqori, neytrofillar, oqsil yuqori, glyukoza past. Virusli - limfotsit va normal glyukoza.",
+          "vinyetka_uz": "20 yoshli talabada 1 kundan beri isitma, kuchli bosh og'rig'i va ensa qotishi. Lumbal punksiya: bosim yuqori, 2500 leykotsit/mm3 (90% neytrofil), oqsil yuqori, glyukoza 20 mg/dL (qonda 100 mg/dL).",
+          "savol_uz": "Bu likvor topilmalari qaysi meningitni ko'rsatadi?",
+          "javoblar_uz": [
+            "bakterial",
+            "virusli",
+            "sil",
+            "zamburug'li",
+            "meningit yo'q - travmatik punksiya"
+          ]
+        },
+        {
+          "vinyetka": "A 58-year-old woman receiving cisplatin develops severe nausea and vomiting within hours of each infusion. The drug added to her regimen acts on receptors in the chemoreceptor trigger zone of the area postrema and on vagal afferents.",
+          "savol": "Which drug blocks 5-HT3 receptors to prevent this?",
+          "javoblar": [
+            "Ondansetron",
+            "Meclizine",
+            "Scopolamine",
+            "Diphenhydramine",
+            "Loperamide"
+          ],
+          "togri": 0,
+          "izoh": "Ximioterapiya qusishi: 5-HT3 (ondansetron), D2, NK-1 antagonistlari. H1/M1 antagonistlari - harakat kasalligi uchun.",
+          "vinyetka_uz": "Sisplatin olayotgan 58 yoshli ayolda har bir infuziyadan keyin bir necha soat ichida kuchli ko'ngil aynishi va qusish. Qo'shilgan dori area postrema dagi kimyoretseptor trigger zonasi va vagus afferentlaridagi retseptorlarga ta'sir qiladi.",
+          "savol_uz": "Buning oldini olish uchun 5-HT3 ni qaysi dori to'sadi?",
+          "javoblar_uz": [
+            "ondansetron",
+            "meklizin",
+            "skopolamin",
+            "difengidramin",
+            "loperamid"
+          ]
+        },
+        {
+          "vinyetka": "A 3-month-old boy has a rapidly enlarging head, a bulging anterior fontanelle and downward deviation of the eyes. MRI shows markedly dilated lateral and third ventricles, while the fourth ventricle is normal in size.",
+          "savol": "Where is the obstruction most likely located?",
+          "javoblar": [
+            "Cerebral aqueduct (of Sylvius)",
+            "Foramen of Monro",
+            "Foramina of Luschka and Magendie",
+            "Arachnoid granulations",
+            "Central canal of the spinal cord"
+          ],
+          "togri": 0,
+          "izoh": "Yon va III qorincha kengaygan, IV normal - to'siq ular orasida: Silviy suv yo'li stenozi (obstruktiv gidrotsefaliya).",
+          "vinyetka_uz": "3 oylik o'g'il bolada boshi tez kattalashmoqda, oldingi liqildoq bo'rtgan, ko'zlari pastga og'gan. MRT da yon va III qorinchalar keskin kengaygan, IV qorincha esa normal o'lchamda.",
+          "savol_uz": "To'siq qayerda bo'lishi eng ehtimolli?",
+          "javoblar_uz": [
+            "Silviy suv yo'li",
+            "Monro teshigi",
+            "Lushka va Majandi teshiklari",
+            "araxnoid granulyatsiyalari",
+            "orqa miya markaziy kanali"
+          ]
+        },
+        {
+          "vinyetka": "Ten days after delivery, a 29-year-old woman has a worsening headache for 4 days, a focal seizure and blurred vision. Fundoscopy shows bilateral papilledema. Her mother had recurrent DVTs. CT shows a small parasagittal hemorrhage.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Cerebral venous sinus thrombosis",
+            "Subarachnoid hemorrhage from aneurysm",
+            "Idiopathic intracranial hypertension",
+            "Postpartum migraine",
+            "Epidural hematoma"
+          ],
+          "togri": 0,
+          "izoh": "Tug'ruqdan keyingi giperkoagulyatsiya + ICP belgilari (bosh og'rig'i, tutqanoq, papilloshish) + venoz qon quyilish - sinus trombozi.",
+          "vinyetka_uz": "Tug'ruqdan 10 kun keyin 29 yoshli ayolda 4 kundan beri kuchayib boruvchi bosh og'rig'i, o'choqli tutqanoq va ko'rish xiralashuvi. Ko'z tubida ikki tomonlama papilloshish. Onasida takroriy chuqur vena trombozi bo'lgan. KT da parasagittal kichik qon quyilish.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "venoz sinus trombozi",
+            "anevrizmadan SAQ",
+            "idiopatik intrakranial gipertenziya",
+            "tug'ruqdan keyingi migren",
+            "epidural gematoma"
+          ]
+        },
+        {
+          "vinyetka": "A 32-year-old man's sciatic nerve is transected in an accident. Two weeks later, a biopsy of an anterior horn motor neuron in the corresponding spinal segment shows a swollen, rounded cell body with an eccentric nucleus.",
+          "savol": "Which additional change is expected in this cell body?",
+          "javoblar": [
+            "Dispersion of Nissl substance",
+            "Increased Nissl staining in the axon",
+            "Formation of Lewy bodies",
+            "Formation of Negri bodies",
+            "Intense eosinophilia with a pyknotic nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Xromatoliz: tana shishadi, yadro chetga suriladi, Nissl (RER) tarqaladi - akson tiklash uchun oqsil sintezi ortadi.",
+          "vinyetka_uz": "32 yoshli erkakning quymich nervi avariyada kesildi. 2 haftadan keyin tegishli orqa miya segmentidagi oldingi shox motoneyroni biopsiyasida tanasi shishgan, dumaloq, yadrosi chetga surilgan.",
+          "savol_uz": "Bu hujayra tanasida yana qanday o'zgarish kutiladi?",
+          "javoblar_uz": [
+            "Nissl moddasi tarqalishi",
+            "aksonda Nissl kuchayishi",
+            "Lewy tanachalari",
+            "Negri tanachalari",
+            "eozinofiliya va piknotik yadro"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Qaysi gliya hujayrasi mezodermadan kelib chiqadi?",
+          "javob": "Microglia - mikrogliya (monotsitlar qatori)"
+        },
+        {
+          "savol": "Shvann hujayralarining kelib chiqishi va markeri?",
+          "javob": "Crista neuralis - neyral qirra; S-100 musbat"
+        },
+        {
+          "savol": "Astrotsitlarning immunogistokimyoviy markeri?",
+          "javob": "GFAP - gliya fibrillyar kislotali oqsili"
+        },
+        {
+          "savol": "Neyronning qaysi qismi Nissl bilan bo'yalmaydi?",
+          "javob": "Axon - akson (va akson tepachasi): RER yo'q"
+        },
+        {
+          "savol": "Tez anterograd va retrograd transport motorlari?",
+          "javob": "Kinesinum - kinezin (anterograd); Dyneinum - dinein (retrograd)"
+        },
+        {
+          "savol": "Bitta oligodendrotsit nechta aksonni miyelinlaydi?",
+          "javob": "~30 ta (Shvann hujayrasi esa faqat 1 ta)"
+        },
+        {
+          "savol": "Ko'ruv nervini (II juft) qaysi hujayra miyelinlaydi?",
+          "javob": "Oligodendrocytus - oligodendrotsit (n. opticus = MNS)"
+        },
+        {
+          "savol": "Yuqori chastotali tebranish va bosimni qaysi retseptor sezadi?",
+          "javob": "Corpusculum Pacini - Pachini tanachasi (tez moslashadi)"
+        },
+        {
+          "savol": "Meninges qavatlarining kelib chiqishi?",
+          "javob": "Dura mater - mezoderma; arachnoidea va pia mater - neyral qirra"
+        },
+        {
+          "savol": "IV qorinchaning lateral va medial teshiklari?",
+          "javob": "Apertura lateralis (Luschka) va apertura mediana (Magendie)"
+        },
+        {
+          "savol": "Bir kunda qancha likvor ishlab chiqariladi?",
+          "javob": "400-500 ml; hajmi 90-150 ml - kuniga 2-3 marta yangilanadi"
+        },
+        {
+          "savol": "NPH triadasi?",
+          "javob": "Wobbly, wacky, wet - yurish apraksiyasi, demensiya, siydik tuta olmaslik"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t13_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miyaning frontal kesimi (bazal yadrolar). '?' bilan belgilangan, Huntington kasalligida kaudat yadrosi bilan birga atrofiyaga uchraydigan striatum qismi qaysi?",
+          "javoblar": [
+            "Putamen - po'stloq yadro (qobiq)",
+            "Thalamus - ko'ruv do'mbog'i",
+            "Nucleus ruber - qizil yadro",
+            "Substantia nigra - qora modda"
+          ],
+          "togri": 0,
+          "izoh": "Striatum = nucleus caudatus + putamen. Huntingtonda ularning GABAergik neyronlari nobud bo'ladi - xoreya."
+        },
+        {
+          "fayl": "usmle_rasmlar/t13_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "IV qorincha, orqadan va o'ngdan. '?' bilan belgilangan, likvorni IV qorinchadan subaraxnoid bo'shliqqa chiqaruvchi juft lateral teshik qaysi?",
+          "javoblar": [
+            "Apertura lateralis (Luschka) - lateral teshik",
+            "Apertura mediana (Magendie) - o'rta teshik",
+            "Foramen interventriculare (Monro) - qorinchalararo teshik",
+            "Aquaeductus cerebri (Sylvius) - miya suv yo'li"
+          ],
+          "togri": 0,
+          "izoh": "Lushka - Lateral (juft), Majandi - Medial (toq): ikkalasi IV qorinchadan subaraxnoid bo'shliqqa ochiladi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t13_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Bosh suyagi, pardalar va miyaning frontal kesimi. '?' bilan belgilangan, qattiq parda ostidagi, neyral qirradan kelib chiqadigan o'rta parda qaysi?",
+          "javoblar": [
+            "Arachnoidea - o'rgimchaksimon parda",
+            "Dura mater - qattiq parda",
+            "Pia mater - yumshoq parda",
+            "Tentorium cerebelli - miyacha chodiri"
+          ],
+          "togri": 0,
+          "izoh": "Arachnoidea - o'rta parda; u bilan pia orasidagi subaraxnoid bo'shliqda likvor oqadi; granulyatsiyalari sinusga so'radi."
+        }
+      ],
+      "xulosa": [
+        "Neyronlar doimiy hujayralar; Nissl (RER) tana va dendritlarda bor, aksonda yo'q; markerlar - neyrofilament, sinaptofizin.",
+        "Tez anterograd transport - kinezin, sekin - 1-2 mm/kun motorsiz, retrograd - dinein; polio, quturish, qoqshol, gerpes retrograd yo'l bilan yetadi.",
+        "Parkinson - qora modda dofaminergik neyronlari, Lewy tanachalari (alfa-sinuklein), TRAP; Negri tanachalari - quturish.",
+        "Huntington - AD, 4-xromosoma HTT da CAG, striatum GABA neyronlari, kaudat atrofiyasi; Lewy demensiyasi - gallyutsinatsiya, <1 yil qoidasi.",
+        "Astrotsit - GFAP, BBB, glioz; oligodendrotsit - MNS miyelini (~30 akson), PML/MS; mikrogliya - mezoderma; ependima - kiprikli, plexus chorioideus.",
+        "COPS: MNS (II juft ham) - oligodendrotsit, PNS - Shvann (1 akson, neyral qirra, S-100, Guillain-Barre); miyelin uzunlik doimiysini oshiradi.",
+        "Shvannoma - ko'prik-miyacha burchagi, VIII nerv, ikki tomonlama - NF-2; oligodendroglioma - peshona, kalsinat, \"qovurilgan tuxum\".",
+        "Akson shikastida: xromatoliz (shish, yadro chetda, Nissl tarqaladi) va distal Waller degeneratsiyasi; A-delta tez, C sekin; Pachini - yuqori tebranish.",
+        "Dura - mezoderma, araxnoid va pia - neyral qirra; BBB - zich birikmalar, bazal membrana, peritsit, astrotsit oyoqchasi; area postrema - BBB yo'q.",
+        "Likvor: 400-500 ml/kun, Monro -> III -> Silviy -> IV -> Lushka/Majandi -> granulyatsiyalar -> sinuslar; NPH - wobbly, wacky, wet; ex vacuo - ICP normal."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [
