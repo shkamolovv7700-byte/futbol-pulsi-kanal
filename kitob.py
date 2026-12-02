@@ -39,8 +39,18 @@ def save_state() -> None:
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+# kitob haqida umumiy postlar: kitobning birinchi posti - tanishtiruv, oxirgisi - xulosa
+INFO = {"tanishtiruv": ("📚", "YANGI KITOB"), "xulosa": ("📌", "KITOB XULOSASI")}
+
+
 def is_long(q: dict) -> bool:
     return q.get("turi") == "parcha"
+
+
+def label(q: dict) -> str:
+    if q.get("turi") in INFO:
+        return INFO[q["turi"]][1]
+    return "KITOBDAN PARCHA" if is_long(q) else kitob_rasm.BRAND
 
 
 def next_quote(quotes: list[dict], priority: list[str] = (), long: bool = False) -> tuple[int, dict]:
@@ -54,6 +64,9 @@ def next_quote(quotes: list[dict], priority: list[str] = (), long: bool = False)
     for author in priority:  # ro'yxat tartibida: muallif butunlay tugamaguncha faqat u chiqadi
         mine = [i for i in free if quotes[i]["muallif"] == author]
         if mine:
+            intro = [i for i in mine if quotes[i].get("turi") == "tanishtiruv"]
+            if intro:  # kitob doim tanishtiruvdan boshlanadi (slot turidan qat'i nazar)
+                return intro[0], quotes[intro[0]]
             idx = next((i for i in mine if is_long(quotes[i]) == long), mine[0])
             return idx, quotes[idx]
     free = [i for i in free if is_long(quotes[i]) == long] or free
@@ -69,8 +82,12 @@ def caption(q: dict) -> str:
     tail = (f"— <b>{html.escape(q['muallif'])}</b>{source}\n\n"
             f"💬 Sizga qaysi so'z yoqdi? Izohlarda yozing\n\n#iqtibos {TAGS.get(q.get('turkum'), '')} {author_tag}"
             f"\n\n📲 @{USERNAME}")
-    head = "📜 <b>KITOBDAN PARCHA</b>\n\n" if is_long(q) else "📖 "
-    text = f"{head}<i>«{html.escape(q['matn'])}»</i>\n\n" + tail
+    if q.get("turi") in INFO:
+        icon, name = INFO[q["turi"]]
+        text = f"{icon} <b>{name}</b>\n\n{html.escape(q['matn'])}\n\n" + tail
+    else:
+        head = "📜 <b>KITOBDAN PARCHA</b>\n\n" if is_long(q) else "📖 "
+        text = f"{head}<i>«{html.escape(q['matn'])}»</i>\n\n" + tail
     # Telegram rasm izohi 1024 belgigacha: juda uzun parcha faqat kartochkada qoladi
     return text if len(re.sub(r"<[^>]+>", "", html.unescape(text))) <= 1024 else "📖 " + tail
 
@@ -93,7 +110,7 @@ async def run_once(client: TelegramClient) -> None:
         long = int(slot.split()[1]) in LONG_SLOTS
         idx, q = next_quote(content["iqtiboslar"], content.get("ustuvor", []), long)
         card = kitob_rasm.quote_card(q["matn"], q["muallif"], q.get("manba", ""), style=len(state["used"]),
-                                     label="KITOBDAN PARCHA" if is_long(q) else kitob_rasm.BRAND)
+                                     label=label(q), quote_mark=q.get("turi") not in INFO)
         await client.send_file(channel, card, caption=caption(q), parse_mode="html")
         state["used"].append(idx)
         state["last_slot"] = slot

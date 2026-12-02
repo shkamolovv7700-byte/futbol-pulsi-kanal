@@ -75,7 +75,8 @@ def _background(W: int, H: int, pal) -> Image.Image:
     return Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), img, vig)
 
 
-def quote_card(quote: str, author: str, source: str = "", style: int = 0, label: str = BRAND) -> io.BytesIO:
+def quote_card(quote: str, author: str, source: str = "", style: int = 0, label: str = BRAND,
+               quote_mark: bool = True) -> io.BytesIO:
     """Iqtibos kartochkasi: katta qo'shtirnoq, iqtibos (kursiv), muallif va asar nomi."""
     W, H = 1080, 1350
     pal = PALETTES[style % len(PALETTES)]
@@ -87,7 +88,8 @@ def quote_card(quote: str, author: str, source: str = "", style: int = 0, label:
     d.line((W / 2 - 60, 120, W / 2 + 60, 120), fill=pal[4] + (180,), width=2)
     # katta qo'shtirnoq
     fq = font("Lora.ttf", 260, "Bold")
-    d.text((90, 150), "“", font=fq, fill=pal[4] + (90,))
+    if quote_mark:  # kitob tanishtiruvi/xulosasida qo'shtirnoq yo'q
+        d.text((90, 150), "“", font=fq, fill=pal[4] + (90,))
     # iqtibos: uzunligiga qarab shrift o'lchami tanlanadi
     n = len(quote)
     size = 64 if n < 90 else 56 if n < 160 else 48 if n < 260 else 40 if n < 380 else 34
