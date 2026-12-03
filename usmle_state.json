@@ -25,13 +25,13 @@
       "12:savollar",
       "aralash:7,8"
     ],
-    "pos": 20,
+    "pos": 21,
     "joriy": "13:postlar",
     "kun": "2026-12-03",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 6,
-    "oxirgi_vaqt": "2026-12-03T14:03",
+    "oxirgi_vaqt": "2026-12-03T14:22",
     "takrorlash_ok": 58,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')"
   },
