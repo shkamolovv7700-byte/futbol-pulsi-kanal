@@ -489,24 +489,11 @@
     "Trent Aleksandr-Arnold «Real»dagi kelajagi bo‘yicha qarorini ma’lum qildi.",
     "Goli inobatga olinmagan Shomurodovga kutilmagan baho berishdi"
   ],
-  "last_slot": "2026-12-02 22:00",
-  "scorers_idx": 5,
+  "last_slot": "2026-12-04 15:00",
+  "scorers_idx": 1,
   "last_video_source": "LaLiga",
   "table_idx": 1,
   "live": {
-    "401876417": {
-      "goals": [
-        "176-1475.0",
-        "176-60.0",
-        "179-4062.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        0
-      ],
-      "lag": 0
-    },
     "401915386": {
       "goals": [
         "132-3202.0",
@@ -1569,6 +1556,18 @@
         1
       ],
       "lag": 0
+    },
+    "401878749": {
+      "goals": [
+        "367-3575.0",
+        "370-1216.0"
+      ],
+      "ft": true,
+      "score": [
+        1,
+        1
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1576,7 +1575,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 960,
+    "last_id": 961,
     "strikes": {},
     "reset_day": "2026-11-30"
   },
