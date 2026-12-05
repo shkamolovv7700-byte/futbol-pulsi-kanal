@@ -12021,6 +12021,1164 @@
         "Dura - mezoderma, araxnoid va pia - neyral qirra; BBB - zich birikmalar, bazal membrana, peritsit, astrotsit oyoqchasi; area postrema - BBB yo'q.",
         "Likvor: 400-500 ml/kun, Monro -> III -> Silviy -> IV -> Lushka/Majandi -> granulyatsiyalar -> sinuslar; NPH - wobbly, wacky, wet; ex vacuo - ICP normal."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 2-dars: dermatomlar, reflekslar va neyromediatorlar",
+      "fan": "Neuroanatomy",
+      "manba": "USMLE-neyroanatomiya/2-lesson._Dermatomes_and_Reflexes.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Spinal nerve numbering vs vertebrae",
+          "bandlar": [
+            "31 pairs of spinal nerves: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal",
+            "C1-C7 exit ABOVE the vertebra of the same number",
+            "C8 has no vertebra: exits between C7 and T1",
+            "T1 and below exit BELOW the vertebra of the same number"
+          ],
+          "izoh": "🦴 Orqa miya nervlari va umurtqalar raqamlanishi:\n\n🔸 Asosiy qoida:\n• bo'yin umurtqasi 7 ta, lekin bo'yin nervi 8 juft;\n• C1-C7 nervlar o'z raqamidagi umurtqaning USTIDAN chiqadi (masalan, C6 nervi C5 va C6 umurtqalar orasidan);\n• C8 nervi uchun \"o'z\" umurtqasi yo'q - u C7 va T1 umurtqalar orasidan chiqadi;\n• T1 dan boshlab har bir nerv o'z umurtqasining OSTIDAN chiqadi.\n\n🔸 Jami 31 juft: 8 bo'yin, 12 ko'krak, 5 bel, 5 dumg'aza, 1 dum.\n\n🔸 Klinik ahamiyati:\n• bo'yinda C5/C6 disk churrasi C6 ildizini bosadi;\n• belda postero-lateral churra pastdagi (o'tib ketayotgan) ildizni bosadi: L4/L5 - L5, L5/S1 - S1.\n\n💡 USMLE: \"qaysi ildiz?\" savolida avval disk sathini, keyin ushbu qoidani eslang.\n\n🖼 Rasmda: Vert. C1-T2 va ular orasidan chiqayotgan N. C1-T2, C8 qizil rangda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_01.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Landmark dermatomes: C2, C3, C4",
+          "bandlar": [
+            "C2: posterior half of the skull (occiput)",
+            "C3: high turtleneck area of the neck",
+            "C4: low-collar shirt area (base of neck, top of shoulder)",
+            "C3-C5 phrenic nerve explains referred shoulder pain"
+          ],
+          "izoh": "🧣 Dermatom - bitta orqa miya ildizining sezuvchi tolalari innervatsiya qiladigan teri sohasi.\n\n🔸 Bosh va bo'yin nuqtalari:\n• C2 - ensa, bosh suyagining orqa yarmi (C1 da odatda teri sohasi yo'q, u asosan harakatlantiruvchi);\n• C3 - baland yoqali \"turtleneck\" kofta qoplaydigan soha - bo'yinning yuqori qismi;\n• C4 - past yoqali ko'ylak sohasi: bo'yin asosi va yelka usti (o'mrov sohasi).\n\n🔸 Yuz terisi esa orqa miya emas, V juft - n. trigeminus (V1, V2, V3) sohasi.\n\n🔸 Nega muhim:\n• C3-C4 yelka terisi va diafragma bir xil segmentlardan innervatsiyalanadi, shuning uchun diafragma ta'sirlanishi yelkaga tarqaladi.\n\n💡 USMLE: \"C3, 4, 5 keeps the diaphragm alive\" - n. phrenicus segmentlari.\n\n🖼 Rasmda: C2, C3, C4 sohalari qizil; o'ngda barcha muhim dermatom nuqtalari ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_02.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dermatome C6: the thumb",
+          "bandlar": [
+            "C6 covers the lateral forearm and the thumb (pollex)",
+            "Mnemonic: a thumbs-up on the left hand looks like a 6",
+            "C5/C6 disc herniation compresses the C6 root",
+            "C6 root: biceps and brachioradialis reflexes"
+          ],
+          "izoh": "👍 C6 dermatomi - bosh barmoq:\n\n🔸 Soha: bilakning lateral (bosh barmoq tomoni) yuzasi va bosh barmoq (pollex).\n\n🔸 Eslab qolish: chap qo'l bilan \"like\" (thumbs-up) ko'rsatsangiz, bosh barmoq va musht shakli 6 raqamiga o'xshaydi.\n\n🔸 Qo'shni dermatomlar:\n• C7 - o'rta barmoq;\n• C8 - jimjiloq va bilakning medial tomoni;\n• T1 - yelkaning medial yuzasi.\n\n🔸 Klinika:\n• C5/C6 disk churrasi - C6 ildizi: bosh barmoqda sezgi buzilishi, bilak bukilishi zaiflashuvi, brachioradialis (va biceps) refleksi pasayishi;\n• karpal kanal sindromida ham bosh barmoq jabrlanadi, lekin u periferik (n. medianus) - bilak terisi saqlanadi.\n\n💡 USMLE: bosh barmoqdagi sezgi yo'qligi + bilak lateralida ham sezgi yo'q - ildiz (C6), faqat kaft tomonida - n. medianus.\n\n🖼 Rasmda: C6 sohasi - bilak lateral yuzasi va bosh barmoq.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_03.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dermatome T4: the nipple",
+          "bandlar": [
+            "T4 dermatome passes at the level of the nipple",
+            "Mnemonic: 'T4 at the teat pore'",
+            "Useful landmark for spinal cord lesion level",
+            "Used to check the height of spinal anesthesia"
+          ],
+          "izoh": "🎯 T4 dermatomi - ko'krak so'rg'ichi chizig'i:\n\n🔸 Soha: ko'krak qafasining so'rg'ich (papilla mammae) sathidagi gorizontal belbog'.\n\n🔸 Eslab qolish: \"T4 at the teat pore\" - T4 so'rg'ich teshigida.\n\n🔸 Klinik qo'llanish:\n• orqa miya shikastlanishida sezgi chegarasi so'rg'ich sathida bo'lsa - T4 segment darajasidagi zararlanish;\n• kesar kesish uchun spinal anesteziyada blok T4 gacha ko'tarilishi kerak (qorin pardasi manipulyatsiyasi og'rig'ini yo'qotish uchun);\n• T6 va undan yuqori (shu jumladan T4) orqa miya shikastida avtonom disrefleksiya xavfi bor.\n\n🔸 Herpes zoster ko'pincha ko'krak dermatomlarida (T3-T12) chiqadi - so'rg'ich sathidagi belbog'simon toshma T4 ni ko'rsatadi.\n\n💡 USMLE: so'rg'ich - T4, xanjarsimon o'simta - T7, kindik - T10.\n\n🖼 Rasmda: so'rg'ichlar chizig'i bo'ylab qizil belbog'.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_04.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dermatome T7: xiphoid process",
+          "bandlar": [
+            "T7 dermatome lies at the xiphoid process",
+            "Mnemonic: 'xiphoid' has 7 letters",
+            "Sits between T4 (nipple) and T10 (umbilicus)",
+            "Epigastric pain often maps to T5-T9 segments"
+          ],
+          "izoh": "🗡 T7 dermatomi - xanjarsimon o'simta:\n\n🔸 Soha: to'sh suyagi xanjarsimon o'simtasi (processus xiphoideus) sathidagi belbog'.\n\n🔸 Eslab qolish: inglizcha \"xiphoid\" so'zida 7 ta harf bor (x-i-p-h-o-i-d) - demak T7.\n\n🔸 Ko'krak-qorin dermatomlari zanjiri:\n• T4 - so'rg'ich;\n• T7 - xanjarsimon o'simta;\n• T10 - kindik;\n• L1 - chov boylami.\n\n🔸 Klinika:\n• epigastral sohadagi visseral og'riq (oshqozon, o'n ikki barmoqli ichak, o't pufagi) T5-T9 segmentlariga tarqaladi - shuning uchun \"to'sh ostidagi\" og'riq ko'pincha shu sathda seziladi;\n• orqa miya shikastida sezgi chegarasi xanjarsimon o'simtada bo'lsa - taxminan T7 segmenti.\n\n💡 USMLE: dermatom nuqtalari \"sezgi darajasi\" bo'yicha lezion sathini aniqlash uchun so'raladi.\n\n🖼 Rasmda: xanjarsimon o'simta sathidagi qizil belbog' (T7).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dermatome T10: the umbilicus",
+          "bandlar": [
+            "T10 dermatome is at the umbilicus (belly button)",
+            "Early appendicitis: vague pain referred to periumbilical area",
+            "Midgut visceral afferents enter cord at about T10",
+            "Later, parietal peritoneum irritation localizes pain to RLQ"
+          ],
+          "izoh": "🎯 T10 dermatomi - kindik:\n\n🔸 Soha: kindik (umbilicus) sathidagi belbog'.\n\n🔸 Appenditsitda yo'naltirilgan og'riq:\n• dastlab og'riq KINDIK atrofida, noaniq, \"ichdan\" seziladi - appendiks (o'rta ichak) visseral afferentlari orqa miyaga taxminan T10 segmentida kiradi, miya buni T10 terisidan kelgan og'riq deb \"tushunadi\";\n• keyinchalik yallig'lanish parietal qorin pardani ta'sirlaydi - u somatik innervatsiyaga ega, og'riq o'ng yonbosh sohasiga (McBurney nuqtasi) aniq ko'chadi.\n\n🔸 Boshqa misollar:\n• o'rta ichak (ingichka ichak, ko'r ichak) - kindik atrofi;\n• oldingi ichak - epigastriy; orqa ichak - qorin pastki qismi.\n\n💡 USMLE: \"kindik atrofidagi og'riq, keyin o'ng pastga ko'chdi\" - appenditsitning klassik tavsifi; T10 - kindik dermatomi.\n\n🖼 Rasmda: kindik sathidagi qizil belbog' - T10.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dermatome L1: inguinal ligament",
+          "bandlar": [
+            "L1 dermatome lies along the inguinal ligament",
+            "Iliohypogastric and ilioinguinal nerves come from L1",
+            "Groin pain may reflect L1 root or kidney stone (T10-L1)",
+            "Cremasteric reflex uses L1-L2"
+          ],
+          "izoh": "📐 L1 dermatomi - chov boylami:\n\n🔸 Soha: chov boylami (lig. inguinale) bo'ylab, chov sohasi va jinsiy a'zo ildizi atrofidagi tor tasma.\n\n🔸 L1 dan chiqadigan nervlar:\n• n. iliohypogastricus - qorinning pastki qismi terisi;\n• n. ilioinguinalis - chov, yorg'oq/katta jinsiy lab old qismi;\n• n. genitofemoralis (L1-L2) - kremaster mushagi va son yuqori-medial qismi.\n\n🔸 Klinika:\n• siydik yo'li toshida og'riq beldan chov va jinsiy a'zolarga tarqaladi - siydik nayi afferentlari T10-L2 segmentlariga kiradi;\n• chov churrasi operatsiyasida n. ilioinguinalis shikastlansa, chov va yorg'oq old qismida sezgi buziladi;\n• L1 ildizi - kremaster refleksining (L1-L2) afferent qismi bilan bog'liq.\n\n💡 USMLE: L1 - chov boylami, L4 - tizza qopqog'i.\n\n🖼 Rasmda: chov boylamlari bo'ylab ikki qizil tasma - L1.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dermatome L4: the kneecap",
+          "bandlar": [
+            "L4 dermatome includes the kneecap and medial leg",
+            "Mnemonic: 'Down on ALL 4s' - kneeling on your knees",
+            "L4 is the main root of the patellar reflex",
+            "L3/L4 disc herniation compresses the L4 root"
+          ],
+          "izoh": "🦵 L4 dermatomi - tizza qopqog'i:\n\n🔸 Soha: tizza qopqog'i (patella) va boldirning medial yuzasi (medial to'piqqacha).\n\n🔸 Eslab qolish: \"Down on ALL 4's\" - to'rt oyoqqa (tizzaga) tushgan odam tizzasi bilan yerga tegadi.\n\n🔸 L4 ildizi:\n• tizza refleksining (patellar) asosiy ildizi (L2-L4, asosiysi L4);\n• m. quadriceps femoris (tizzani yozish) va m. tibialis anterior (oyoq panjasini dorsal bukish) qisman L4;\n• L3/L4 disk churrasi - L4 radikulopatiyasi: tizza oldi va boldir medial yuzasida og'riq, tizza refleksi pasayadi.\n\n🔸 Qo'shnilari: L5 - boldir lateral yuzasi va oyoq panjasi usti (katta barmoq), S1 - oyoq panjasi lateral qirrasi va tovon.\n\n💡 USMLE: tizza refleksi yo'q + tizza sohasida sezgi buzilishi - L4.\n\n🖼 Rasmda: ikkala tizza qopqog'i qizil doira bilan - L4.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_08.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dermatomes S2-S4: perineum",
+          "bandlar": [
+            "S2-S4 supply penile/genital and perianal skin",
+            "Mnemonic: 'S2, 3, 4 keep the penis off the floor' (erection)",
+            "Pelvic splanchnic nerves (S2-S4): parasympathetic outflow",
+            "Saddle anesthesia suggests cauda equina syndrome"
+          ],
+          "izoh": "🪑 S2-S4 dermatomlari - oraliq (perineum):\n\n🔸 Soha: jinsiy olat (penis)/vulva va anus atrofi terisi - \"egar\" sohasi.\n\n🔸 Eslab qolish: \"S2, 3, 4 keep the penis off the floor\" - S2-S4 erektsiyani ta'minlaydi (nn. splanchnici pelvici - parasimpatik).\n\n🔸 S2-S4 vazifalari:\n• n. pudendus (S2-S4) - oraliq terisi, tashqi anal va uretral sfinkterlar;\n• parasimpatik tolalar - siydik pufagi detruzori qisqarishi, erektsiya;\n• anal refleks (\"anal wink\") - S3-S4.\n\n🔸 Klinika:\n• \"egar anesteziyasi\" + siydik/najas tuta olmaslik + oyoqlarda zaiflik - ot dumi (cauda equina) sindromi: shoshilinch MRT va jarrohlik dekompressiya;\n• conus medullaris shikasti ham shunga o'xshash, lekin ko'proq simmetrik.\n\n💡 USMLE: egar sohasida sezgi yo'q - S2-S5 ildizlari, darhol cauda equina haqida o'ylang.\n\n🖼 Rasmda: oraliq sohasi qizil - S2-S4.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Phrenic nerve anatomy (C3-C5)",
+          "bandlar": [
+            "Arises from C3, C4, C5 roots ('keeps the diaphragm alive')",
+            "Descends on anterior scalene, then in mediastinum",
+            "Runs anterior to lung root with pericardiacophrenic vessels",
+            "Motor to diaphragm; sensory to central diaphragm and pericardium"
+          ],
+          "izoh": "🫁 N. phrenicus (diafragma nervi):\n\n🔸 Kelib chiqishi: bo'yin chigalining C3, C4, C5 ildizlari (asosan C4). \"C3, 4, 5 keeps the diaphragm alive\".\n\n🔸 Yo'li:\n• bo'yinda m. scalenus anterior ustida pastga tushadi;\n• o'mrov osti arteriyasi va venasi orasidan ko'krak qafasiga kiradi;\n• o'pka ildizining OLDIDAN, perikard yon yuzasi bo'ylab a. et v. pericardiacophrenica bilan birga diafragmagacha boradi (n. vagus esa o'pka ildizi ORTIDAN o'tadi).\n\n🔸 Vazifasi:\n• harakat - diafragmaning yagona harakatlantiruvchi nervi;\n• sezgi - diafragma markaziy qismi plevra va qorin pardasi, perikard, mediastinal plevra.\n\n🔸 Diafragmaning periferik qismi esa pastki qovurg'alararo nervlardan sezgi oladi.\n\n💡 USMLE: C3-C5 dan yuqori (masalan C2) orqa miya shikasti - mustaqil nafas to'xtaydi, ventilyator kerak.\n\n🖼 Rasmda: o'ng ko'krak bo'shlig'i, o'pka olingan; N. phrenicus dexter perikard yonida, N. vagus dexter orqada ko'rinadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_10.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Referred shoulder pain (phrenic nerve)",
+          "bandlar": [
+            "Diaphragm irritation -> pain referred to the shoulder (C3-C4)",
+            "Classic: gallbladder disease -> right shoulder/scapula pain",
+            "Also lower lung masses, subphrenic abscess, splenic rupture (Kehr sign)",
+            "Irritation may also cause hiccups and dyspnea"
+          ],
+          "izoh": "🎯 Yelkaga yo'naltirilgan og'riq:\n\n🔸 Mexanizm: diafragma (markaziy qismi) sezgisi n. phrenicus (C3-C5) orqali orqa miyaga keladi. Yelka terisi ham C3-C4 dermatomi. Bosh miya og'riqni teri sohasiga \"yozib qo'yadi\" - bemor yelkasi og'riyotganini sezadi.\n\n🔸 Klassik misollar:\n• o'tkir xoletsistit/o't tosh kasalligi - o'ng yelka va o'ng kurak ostiga og'riq;\n• o'pkaning pastki bo'lagi o'smasi, diafragma ostidagi abssess;\n• taloq yorilishi - chap yelkaga og'riq (Kehr belgisi);\n• laparoskopiyadan keyin CO2 diafragmani ta'sirlaydi - yelka og'rig'i.\n\n🔸 Boshqa ta'sirlanish belgilari:\n• hiqichoq (singultus) - diafragmaning ixtiyorsiz qisqarishi;\n• hansirash (dispnoe).\n\n💡 USMLE: \"yog'li ovqatdan keyin o'ng qovurg'a ostida og'riq va o'ng yelkaga tarqalish\" - o't pufagi, nerv - n. phrenicus.\n\n🖼 Rasmda: diafragma ta'sirlanishi -> n. phrenicus (C3-C5) -> o'ng yelka (C3-C4 dermatomi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Phrenic nerve injury",
+          "bandlar": [
+            "Cut/paralyzed phrenic nerve -> ipsilateral hemidiaphragm elevation",
+            "Dyspnea, worse when supine; paradoxical motion on sniff test",
+            "Causes: cardiac/neck surgery, lung or mediastinal tumor, trauma",
+            "Bilateral palsy -> orthopnea and respiratory failure"
+          ],
+          "izoh": "✂️ N. phrenicus shikastlanishi:\n\n🔸 Oqibatlar:\n• shu tomondagi diafragma gumbazi falajlanib YUQORIGA ko'tariladi (rentgenda baland turgan gumbaz);\n• hansirash, ayniqsa chalqancha yotganda (qorin a'zolari diafragmani yuqoriga suradi);\n• \"sniff test\" (burun bilan keskin nafas olish) floroskopiyada falajlangan gumbaz paradoksal ravishda yuqoriga harakat qiladi;\n• ikki tomonlama falajda - ortopnoe, nafas yetishmovchiligi.\n\n🔸 Sabablari:\n• yurak operatsiyalari (sovuq kardioplegiya, mediastinal manipulyatsiya), bo'yin operatsiyalari;\n• o'pka raki (ayniqsa mediastinal limfa tugunlari), mediastinal o'smalar;\n• bo'yin shikastlari, interskalen blokada (vaqtinchalik);\n• tug'ruq travmasi (Erb falaji bilan birga C3-C5).\n\n💡 USMLE: \"yurak operatsiyasidan keyin ko'tarilgan o'ng diafragma gumbazi va hansirash\" - n. phrenicus shikasti.\n\n🖼 Rasmda: falajlangan tomon diafragmasi baland, sabablari va oqibatlari ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Primary varicella (chickenpox)",
+          "bandlar": [
+            "Primary VZV infection = chickenpox",
+            "Fever, pharyngitis, itchy vesicular rash",
+            "Lesions in different stages (macules, vesicles, crusts)",
+            "Virus then travels to sensory ganglia and stays latent"
+          ],
+          "izoh": "🦠 Varicella (suvchechak) - VZV birlamchi infeksiyasi:\n\n🔸 Qo'zg'atuvchi: varicella-zoster virusi (VZV, HHV-3) - DNK-li gerpes virusi; havo-tomchi yo'li bilan juda yuqumli.\n\n🔸 Klinika:\n• isitma, tomoq og'rig'i (faringit), holsizlik;\n• qichiydigan vezikulyar toshma - avval tanada, keyin qo'l-oyoqlarga tarqaladi;\n• \"shudring tomchisi gul bargida\" - qizil asosdagi pufakcha;\n• bir vaqtning o'zida turli bosqichdagi elementlar: dog', pufakcha, qobiq (chechakdan farqi - u yerda hammasi bir bosqichda).\n\n🔸 Keyingi taqdiri: virus teri sezuvchi nerv uchlari orqali retrograd tashilib, orqa miya ildizlari tugunlarida (ganglion spinale) va uch shoxli nerv tugunida umrbod latent qoladi.\n\n🔸 Asoratlar: teri bakterial infeksiyasi, pnevmoniya (kattalarda), ensefalit, serebellit (ataksiya).\n\n💡 USMLE: bolalarga aspirin bermang - Reye sindromi.\n\n🖼 Rasmda: varicella belgilari va virusning ganglionga o'tishi sxemasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dorsal root ganglion: site of VZV latency",
+          "bandlar": [
+            "Dorsal root (spinal) ganglion holds pseudounipolar sensory neurons",
+            "Lies in the intervertebral foramen on the posterior root",
+            "VZV lies dormant here (and in trigeminal ganglion)",
+            "Reactivation spreads along one root -> one dermatome"
+          ],
+          "izoh": "🔬 Orqa ildiz tuguni (ganglion spinale) - VZV yashirinadigan joy:\n\n🔸 Anatomiya:\n• orqa (sezuvchi) ildizda, umurtqalararo teshik ichida joylashgan;\n• unda psevdounipolyar sezuvchi neyronlar tanasi bor: periferik o'simtasi teriga, markaziy o'simtasi orqa shox orqali orqa miyaga boradi;\n• oldingi (harakat) ildizi tugun hosil qilmaydi.\n\n🔸 Shingles bilan aloqasi:\n• suvchechakdan keyin VZV shu tugunlardagi neyronlarda latent holda yashaydi;\n• immunitet pasayganda virus faollashadi va BITTA ildizning sezuvchi tolalari bo'ylab teriga tushadi - natijada toshma bitta dermatomda chiqadi;\n• ganglion va nervning yallig'lanishi - kuchli og'riq (toshmadan oldin ham).\n\n💡 USMLE: \"VZV qayerda latent?\" - orqa ildiz tugunlari (sezuvchi ganglionlar). HSV-1 - uch shoxli nerv tugunida, HSV-2 - dumg'aza tugunlarida.\n\n🖼 Rasmda: ko'krak umurtqasi ko'ndalang kesimi - Ganglion spinale, Radix posterior va anterior, dura va araxnoid pardalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_14.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Herpes zoster (shingles)",
+          "bandlar": [
+            "Reactivation of latent VZV from a dorsal root ganglion",
+            "Painful vesicular rash in ONE dermatome; does not cross midline",
+            "Common in elderly and immunocompromised",
+            "Complications: postherpetic neuralgia, zoster ophthalmicus (V1)"
+          ],
+          "izoh": "🔥 Herpes zoster (o'rab oluvchi temiratki, shingles):\n\n🔸 Mohiyati: orqa ildiz tugunidagi latent VZV qayta faollashishi.\n\n🔸 Klinika:\n• prodrom - 1-3 kun davomida teri sohasida achishish, sanchiq og'riq;\n• so'ng qizil asosda guruhlangan pufakchalar;\n• toshma BITTA dermatom bo'ylab, belbog'simon, bir tomonlama - O'RTA CHIZIQDAN O'TMAYDI;\n• ko'pincha ko'krak dermatomlarida (T3-T12) va V1 sohasida.\n\n🔸 Xavf guruhi: keksalar (hujayra immuniteti pasayishi), immunosupressiya (OIV, transplantatsiya, kimyoterapiya, glyukokortikoidlar).\n\n🔸 Asoratlar:\n• postgerpetik nevralgiya - toshma bitgandan keyin ham oylab davom etadigan og'riq;\n• zoster ophthalmicus (V1) - burun uchida pufakcha (Hutchinson belgisi) ko'z zararlanishidan dalolat beradi;\n• Ramsay Hunt sindromi (genikulyar tugun) - yuz falaji, quloqda pufakcha.\n\n💊 Davo: atsiklovir/valatsiklovir 72 soat ichida; profilaktika - rekombinant zoster vaksinasi (≥50 yosh).\n\n🖼 Rasmda: bir tomonlama dermatom bo'ylab pufakchalar, o'rta chiziqda to'xtaydi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Clinically tested reflexes",
+          "bandlar": [
+            "Biceps - C5 (C5-C6), musculocutaneous nerve",
+            "Brachioradialis - C6 (C5-C6), radial nerve",
+            "Triceps - C7 (C7-C8), radial nerve",
+            "Patellar - L4 (L2-L4), femoral; Achilles - S1 (S1-S2), tibial"
+          ],
+          "izoh": "🔨 Klinikada tekshiriladigan pay reflekslari:\n\n🔸 Asosiy ildiz va nerv:\n• biceps refleksi - C5 (C5-C6), n. musculocutaneus;\n• brachioradialis refleksi - C6 (C5-C6), n. radialis;\n• triceps refleksi - C7 (C7-C8; ba'zi manbalarda C6-C8), n. radialis;\n• tizza (patellar) refleksi - L4 (L2-L4), n. femoralis;\n• Axill (to'piq) refleksi - S1 (S1-S2), n. tibialis.\n\n🔸 Refleks yoyi: mushak urchug'i -> Ia afferent -> orqa ildiz -> oldingi shoxdagi alfa-motoneyron (monosinaptik) -> mushak qisqarishi.\n\n🔸 Klinik mantiq:\n• refleks pasaygan/yo'q - yoyning biror qismi uzilgan (ildiz, nerv, mushak) = pastki motoneyron;\n• refleks kuchaygan - yuqori motoneyron tormozlashi yo'qolgan.\n\n💡 USMLE: biceps C5, triceps C7, tizza L4, Axill S1 - eng ko'p so'raladigan juftliklar.\n\n🖼 Rasmda: refleks - asosiy ildiz - yordamchi ildizlar - nerv jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Reflex mnemonic: count 1 to 8",
+          "bandlar": [
+            "S1, S2 - 'buckle my shoe' (Achilles)",
+            "L3, L4 - 'kick the door' (patellar)",
+            "C5, C6 - 'pick up sticks' (biceps, brachioradialis)",
+            "C7, C8 - 'lay them straight' (triceps)"
+          ],
+          "izoh": "🎵 Reflekslar mnemonikasi - pastdan yuqoriga 1 dan 8 gacha sanaladi:\n\n🔸 Bolalar qo'shig'i asosida (\"One, two, buckle my shoe...\"):\n• 1, 2 - \"buckle my shoe\" (poyabzal bog'ichi = to'piq) - Axill refleksi S1, S2;\n• 3, 4 - \"kick the door\" (eshikni tepish = tizza) - tizza refleksi L3, L4;\n• 5, 6 - \"pick up sticks\" (cho'p ko'tarish = bilakni bukish) - biceps va brachioradialis C5, C6;\n• 7, 8 - \"lay them straight\" (to'g'rilash = bilakni yozish) - triceps C7, C8.\n\n🔸 Qo'shimcha:\n• \"testicles move\" - kremaster refleksi L1, L2;\n• \"winks galore\" - anal refleks S3, S4.\n\n🔸 Eslatma: har refleksning bitta ASOSIY ildizi bor (S1, L4, C5, C7) - test savollarida aynan shu so'raladi.\n\n💡 USMLE: oyoqdan boshlab sanash - ildizlar raqami tana bo'ylab yuqoriga ko'tariladi.\n\n🖼 Rasmda: 1-2, 3-4, 5-6, 7-8 raqamli to'rtta kartochka va mos reflekslar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cremasteric and anal wink reflexes",
+          "bandlar": [
+            "Cremasteric: stroke medial thigh -> testis elevates (L1-L2)",
+            "Afferent femoral branch, efferent genital branch of genitofemoral n.",
+            "Anal wink: perianal stroke -> external sphincter contracts (S3-S4)",
+            "Absent cremasteric reflex: testicular torsion"
+          ],
+          "izoh": "♂️ Kremaster va anal reflekslar:\n\n🔸 Kremaster refleksi (L1-L2) - \"testicles move\":\n• son ichki yuzasini yengil silash;\n• afferent - n. genitofemoralis son shoxi (va n. ilioinguinalis);\n• efferent - n. genitofemoralis jinsiy shoxi;\n• javob: m. cremaster qisqarib, moyak yuqoriga ko'tariladi.\n\n🔸 Anal refleks (S3-S4) - \"winks galore\" (\"anal wink\"):\n• anus atrofi terisini silash/sanchish;\n• afferent va efferent - n. pudendus;\n• javob: tashqi anal sfinkter qisqaradi.\n\n🔸 Klinika:\n• moyak buralishi (torsio testis) - shu tomonda kremaster refleksi YO'Q (epididimitda odatda saqlanadi);\n• anal refleks yo'qligi - conus medullaris yoki ot dumi (cauda equina) shikasti, sakral ildizlar zararlanishi;\n• ikkalasi ham yuqori motoneyron shikastida susayishi mumkin (yuza reflekslar).\n\n💡 USMLE: o'tkir moyak og'rig'i + refleks yo'q + moyak baland turgan - buralish, shoshilinch operatsiya.\n\n🖼 Rasmda: ikki refleks - stimul, afferent, efferent va javob.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Reflex grading scale",
+          "bandlar": [
+            "0 - absent; 1+ - diminished (LMN lesion)",
+            "2+ - normal",
+            "3+ - brisk/hyperactive (UMN lesion)",
+            "4+ - very brisk, clonus; some scales: 5+ sustained clonus"
+          ],
+          "izoh": "📏 Pay reflekslarini baholash shkalasi:\n\n🔸 Standart shkala (0-4+):\n• 0 - refleks yo'q;\n• 1+ - susaygan (pasaygan) - pastki motoneyron (LMN) shikastida, neyropatiyada, gipotireozda;\n• 2+ - NORMA;\n• 3+ - jonli, kuchaygan (\"brisk\") - yuqori motoneyron (UMN) shikasti;\n• 4+ - juda kuchli, klonus bilan.\n\n🔸 Ba'zi manbalarda kengaytirilgan shkala: 4+ - juda jonli, 5+ - doimiy (to'xtamaydigan) klonus.\n\n🔸 Klonus - mushakni keskin cho'zganda (masalan, oyoq panjasini dorsal bukish) ritmik qisqarishlar seriyasi; UMN shikastining belgisi.\n\n🔸 Muhim: simmetriya baholanadi - ikki tomon farqi yakka \"1+\" yoki \"3+\" dan ko'ra muhimroq; sog'lom odamlarda ham 1+ yoki 3+ uchrashi mumkin.\n\n💡 USMLE: \"3+ reflekslar, Babinski musbat\" - UMN; \"0-1+, atrofiya, fastsikulyatsiya\" - LMN.\n\n🖼 Rasmda: 0 dan 5+ gacha shkala, pastki qism LMN, yuqori qism UMN tomoni.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_19.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "UMN vs LMN lesion signs",
+          "bandlar": [
+            "UMN: hyperreflexia, spasticity, Babinski sign, mild disuse atrophy",
+            "LMN: hyporeflexia, flaccidity, marked atrophy, fasciculations",
+            "UMN normally inhibits spinal reflexes -> lesion = disinhibition",
+            "ALS: mixed UMN + LMN signs"
+          ],
+          "izoh": "⚖️ Yuqori (UMN) va pastki (LMN) motoneyron shikastlanishi:\n\n🔸 UMN (po'stloq, kortikospinal yo'l):\n• gipertonus - spastiklik (\"pichoq\" belgisi);\n• giperrefleksiya (3+, 4+), klonus;\n• Babinski belgisi musbat;\n• atrofiya kam (faqat harakatsizlikdan);\n• fastsikulyatsiya yo'q.\n\n🔸 LMN (oldingi shox, ildiz, periferik nerv):\n• gipotoniya - flaksid (bo'shashgan) falaj;\n• giporefleksiya/arefleksiya (0-1+);\n• kuchli atrofiya;\n• fastsikulyatsiyalar;\n• Babinski manfiy.\n\n🔸 Nega UMN shikastida reflekslar kuchayadi: kortikospinal yo'l normal holatda orqa miya refleks yoylarini TORMOZLAYDI; uzilganda tormoz yo'qoladi (disinhibitsiya).\n\n🔸 Misollar: insult, orqa miya shikasti - UMN; poliomiyelit, disk churrasi, neyropatiya - LMN; ALS - aralash.\n\n💡 USMLE: o'tkir orqa miya shikastida dastlab spinal shok (arefleksiya), keyin haftalar ichida UMN belgilari paydo bo'ladi.\n\n🖼 Rasmda: UMN va LMN belgilari yonma-yon jadval.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "L5 radiculopathy (L4/L5 disc)",
+          "bandlar": [
+            "Most common lumbar root syndrome",
+            "Pain down lateral leg to dorsum of foot and big toe",
+            "Weak dorsiflexion and big toe extension (foot drop)",
+            "Reflexes usually NORMAL (no major L5 reflex)"
+          ],
+          "izoh": "🦶 L5 radikulopatiyasi (L4/L5 disk churrasi):\n\n🔸 Mexanizm: belda postero-lateral churra o'sha sathda o'tib, pastroqdan chiqadigan ildizni bosadi - L4/L5 disk -> L5 ildizi.\n\n🔸 Belgilar:\n• bel og'rig'i, sonning orqa-lateral va boldirning LATERAL yuzasi bo'ylab oyoq panjasi ustiga, katta barmoqqa tarqaladigan og'riq;\n• sezgi buzilishi - oyoq panjasi orqasi, katta barmoq;\n• zaiflik - oyoq panjasini dorsal bukish va katta barmoqni yozish (m. extensor hallucis longus) - \"osilgan panja\" (foot drop), tovonda yura olmaslik;\n• REFLEKSLAR odatda NORMAL - L5 ning standart refleksi yo'q.\n\n🔸 Chastota: eng ko'p uchraydigan bel radikulopatiyasi (L5/S1 bilan birga 90% dan ortiq).\n\n🔸 Farqlash: n. peroneus communis shikastida ham foot drop bor, lekin bel og'rig'i yo'q va oyoq panjasining inversiyasi saqlanadi (L5 da u ham zaif).\n\n💡 USMLE: \"foot drop + reflekslar normal + bel og'rig'i\" - L5.\n\n🖼 Rasmda: L4/L5 disk churrasi L5 ildizini bosmoqda; o'ngda belgilar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "S1 radiculopathy (L5/S1 disc)",
+          "bandlar": [
+            "Second most common lumbar root syndrome",
+            "Pain down the back of the leg to sole and lateral foot",
+            "Weak plantar flexion (hard to stand on toes)",
+            "Achilles (ankle) reflex lost"
+          ],
+          "izoh": "👣 S1 radikulopatiyasi (L5/S1 disk churrasi):\n\n🔸 Mexanizm: L5/S1 diskning postero-lateral churrasi S1 ildizini bosadi.\n\n🔸 Belgilar:\n• og'riq sonning va boldirning ORQA yuzasi bo'ylab tovon, oyoq kafti va panjaning lateral qirrasiga tarqaladi (klassik \"ishias\");\n• sezgi buzilishi - oyoq panjasi lateral qirrasi, kichik barmoq, tovon;\n• zaiflik - plantar bukilish (m. gastrocnemius, m. soleus): barmoqlar uchida turish qiyin;\n• Axill (to'piq) refleksi PASAYADI yoki YO'QOLADI.\n\n🔸 Chastota: ikkinchi eng ko'p uchraydigan bel radikulopatiyasi.\n\n🔸 Tekshiruv: to'g'ri oyoqni ko'tarish sinovi (Lasegue) musbat - L5 va S1 ildizlari tortilishi.\n\n🔸 Taqqoslash:\n• L4 - tizza refleksi pasayadi;\n• L5 - reflekslar normal, foot drop;\n• S1 - Axill refleksi yo'q, plantar bukilish zaif.\n\n💡 USMLE: \"barmoq uchida tura olmaydi + to'piq refleksi yo'q\" - S1.\n\n🖼 Rasmda: L5/S1 disk churrasi S1 ildizini bosmoqda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Primitive reflexes: overview",
+          "bandlar": [
+            "Present at birth in healthy infants; absent in normal adults",
+            "Normally disappear within the first year of life",
+            "Inhibited by the maturing frontal lobe",
+            "Six key: Moro, rooting, sucking, palmar, plantar, Galant"
+          ],
+          "izoh": "👶 Primitiv (ibtidoiy) reflekslar:\n\n🔸 Ta'rif: sog'lom chaqaloqda bor, lekin nevrologik sog'lom kattada YO'Q bo'lgan MNT reflekslari.\n\n🔸 Qonuniyatlar:\n• tug'ilganda barcha sog'lom chaqaloqlarda bo'ladi;\n• birinchi yil davomida (ko'pi 4-6 oyda) yo'qoladi;\n• yo'qolishining sababi - yetilayotgan peshona bo'lagi (va kortikospinal yo'l miyelinlanishi) ularni tormozlaydi.\n\n🔸 Patologiya belgilari:\n• chaqaloqda refleks YO'Q - MNT patologiyasi (asfiksiya, sedatsiya, miya shikasti) yoki periferik shikast;\n• kerakli muddatdan keyin SAQLANIB QOLISH - miya shikasti, masalan bolalar serebral falaji;\n• kattada QAYTA PAYDO BO'LISH - peshona bo'lagi shikasti (\"frontal release signs\"): demensiya, o'sma, insult.\n\n🔸 Asosiy oltita: Moro, qidirish (rooting), so'rish, kaft (palmar), plantar (Babinski), Galant.\n\n💡 USMLE: kattada ushlab olish (grasp) refleksi - peshona bo'lagi lezioni.\n\n🖼 Rasmda: oltita refleks ro'yxati va ularning yo'qligi/saqlanishi ma'nosi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Moro reflex",
+          "bandlar": [
+            "'Hang on for life' startle reflex",
+            "Test: lift supine baby slightly, then let head drop back",
+            "Response: arms abduct/extend, then adduct together, then cry",
+            "Asymmetry: clavicle fracture or brachial plexus (Erb) palsy"
+          ],
+          "izoh": "😲 Moro refleksi (\"cho'chish\", \"hang on for life\"):\n\n🔸 Tekshirish:\n• chaqaloq chalqancha yotqiziladi;\n• bir oz ko'tarilib, boshi to'satdan biroz orqaga \"tashlab\" yuboriladi (yoki kuchli tovush).\n\n🔸 Uch fazali javob:\n1) qo'llar yon tomonga yoyiladi va yoziladi (abduktsiya, ekstenziya), barmoqlar ochiladi;\n2) so'ng qo'llar \"quchoqlash\" kabi bir-biriga yaqinlashadi (adduktsiya);\n3) chaqaloq yig'laydi.\n\n🔸 Ma'nosi: evolyutsion \"onaga yopishib olish\" - \"hayot uchun ushlab qol\".\n\n🔸 Muddat: tug'ilganda bor, taxminan 4-6 oyda yo'qoladi.\n\n🔸 Patologiya:\n• ASSIMETRIK Moro - bir qo'l harakatlanmaydi: o'mrov singanligi, yelka chigali shikasti (Erb falaji, C5-C6) yoki yelka sinishi;\n• ikki tomonlama yo'qligi - MNT depressiyasi;\n• 6 oydan keyin saqlanishi - miya patologiyasi.\n\n💡 USMLE: og'ir tug'ruqdan keyin bir qo'lda Moro yo'q, qo'l \"ofitsiant uchi\" holatida - Erb falaji.\n\n🖼 Rasmda: stimul -> javob sxemasi va eslatmalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Rooting reflex",
+          "bandlar": [
+            "Stroke the cheek or corner of the mouth",
+            "Head turns toward the stimulus and mouth opens",
+            "Purpose: finding the nipple (feeding)",
+            "Disappears around 4 months"
+          ],
+          "izoh": "🍼 Qidirish refleksi (rooting):\n\n🔸 Tekshirish: chaqaloqning yonog'i yoki og'iz burchagi yengil silanadi.\n\n🔸 Javob: bosh stimul TOMONGA buriladi va og'iz ochiladi - chaqaloq ko'krak so'rg'ichini \"qidiradi\".\n\n🔸 Ma'nosi: emizish paytida so'rg'ichni topishga yordam beradi; so'rish refleksi bilan birga ovqatlanishni ta'minlaydi.\n\n🔸 Muddat:\n• tug'ilganda bor (chala tug'ilganlarda kuchsiz);\n• taxminan 4 oyda yo'qoladi - shu vaqtga kelib bola boshini ixtiyoriy buradi.\n\n🔸 Klinika:\n• yangi tug'ilganda yo'qligi - MNT depressiyasi (masalan, onaga berilgan sedativ dorilar, gipoksiya) yoki uch shoxli nerv/yuz sohasining shikasti;\n• kattada paydo bo'lishi - peshona bo'lagi shikasti belgisi (frontal release sign).\n\n💡 USMLE: \"nipple seeking\" - rooting; tanglayni teginish - so'rish refleksi.\n\n🖼 Rasmda: stimul (yonoq silanadi) -> javob (bosh buriladi, og'iz ochiladi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Sucking reflex",
+          "bandlar": [
+            "Touching the roof of the mouth (palate) triggers sucking",
+            "Rhythmic sucking coordinated with swallowing and breathing",
+            "Coordination matures at about 32-34 weeks' gestation",
+            "Weak in preterm infants -> feeding difficulty"
+          ],
+          "izoh": "👄 So'rish refleksi:\n\n🔸 Tekshirish: og'iz tomi (qattiq tanglay) barmoq yoki so'rg'ich bilan teginiladi.\n\n🔸 Javob: ritmik so'rish harakatlari.\n\n🔸 Fiziologiya:\n• so'rish - yutish - nafas olish uyg'unlashuvi homiladorlikning taxminan 32-34 haftasida yetiladi;\n• shuning uchun juda chala tug'ilgan chaqaloqlar ko'pincha zond orqali ovqatlantiriladi.\n\n🔸 Muddat: taxminan 4 oyda refleks sifatida yo'qoladi va ixtiyoriy so'rishga aylanadi.\n\n🔸 Klinika:\n• sust yoki yo'q so'rish - chala tug'ilganlik, gipoksik-ishemik ensefalopatiya, sepsis, gipotiroidizm, nerv-mushak kasalliklari (masalan, spinal mushak atrofiyasi, botulizm);\n• kattada lablarga teginish bilan so'rish harakati paydo bo'lishi - peshona bo'lagi shikasti (frontal release sign).\n\n💡 USMLE: chaqaloq botulizmida (asal) - sust so'rish, qabziyat, \"bo'shashgan bola\".\n\n🖼 Rasmda: stimul (tanglay) -> javob (ritmik so'rish).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Palmar grasp reflex",
+          "bandlar": [
+            "Stroking the palm -> fingers curl and grasp",
+            "Disappears around 4-6 months",
+            "Re-emerges in adults with frontal lobe lesions",
+            "Foot counterpart: plantar grasp"
+          ],
+          "izoh": "✊ Kaft (palmar grasp) refleksi:\n\n🔸 Tekshirish: chaqaloq kaftiga barmoq qo'yiladi yoki kaft silanadi.\n\n🔸 Javob: barmoqlar bukilib, buyumni mahkam ushlaydi; ba'zan chaqaloqni shu ushlash bilan biroz ko'tarish mumkin.\n\n🔸 Muddat: tug'ilganda bor, taxminan 4-6 oyda yo'qoladi - o'rniga ixtiyoriy ushlash rivojlanadi.\n\n🔸 Klinika:\n• bir tomonlama yo'qligi - yelka chigali pastki qismi shikasti (Klumpke falaji, C8-T1);\n• 6 oydan keyin saqlanishi - serebral falaj kabi MNT patologiyasi;\n• KATTADA paydo bo'lishi (\"grasp reflex\") - peshona bo'lagining medial qismi shikasti: frontotemporal demensiya, o'sma, oldingi miya arteriyasi insulti.\n\n🔸 Oyoqdagi analogi - plantar ushlash: oyoq kafti oldi bosilganda barmoqlar bukiladi (taxminan 9-12 oyda, yurishdan oldin yo'qoladi).\n\n💡 USMLE: \"keksa bemor qo'liga tekkan narsani qo'yib yubormaydi\" - frontal release sign.\n\n🖼 Rasmda: stimul (kaft) -> javob (barmoqlar bukiladi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Plantar reflex and Babinski sign",
+          "bandlar": [
+            "Stroke the lateral sole from heel to toes",
+            "Normal adult: big toe flexes downward (plantarflexion)",
+            "Babinski sign: big toe dorsiflexes and other toes fan out",
+            "Upgoing toe is NORMAL under ~12 months (incomplete myelination)"
+          ],
+          "izoh": "🦶 Plantar refleks va Babinski belgisi:\n\n🔸 Tekshirish: oyoq kaftining lateral qirrasi tovondan barmoqlar tomon to'mtoq narsa bilan chiziladi, so'ng barmoqlar asosi bo'ylab medialga buriladi.\n\n🔸 Javob:\n• normal katta odam - barmoqlar PASTGA bukiladi (plantar fleksiya) - \"manfiy\" javob;\n• Babinski belgisi - katta barmoq YUQORIGA (dorsal fleksiya), qolgan barmoqlar yelpig'ichsimon yoyiladi.\n\n🔸 Fiziologiya:\n• kortikospinal (UMN) yo'l bu primitiv \"chekinish\" refleksini bostiradi;\n• chaqaloqda kortikospinal yo'l to'liq miyelinlanmagan - shuning uchun 12 oygacha yuqoriga qaragan barmoq NORMA;\n• katta odamda Babinski - UMN shikasti (insult, tarqoq skleroz, orqa miya shikasti, ALS, B12 yetishmovchiligi).\n\n🔸 Vaqtinchalik musbat Babinski: chuqur uyqu, gipoglikemiya, tutqanoqdan keyin.\n\n💡 USMLE: 2 yoshli bolada Babinski musbat - patologiya; 3 oylikda - norma.\n\n🖼 Rasmda: chapda normal (plantar fleksiya), o'ngda Babinski (dorsal fleksiya + yelpig'ich).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_28.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Galant reflex",
+          "bandlar": [
+            "Infant held in ventral suspension (face down)",
+            "Stroke skin along one side of the spine",
+            "Response: lower trunk flexes laterally TOWARD the stimulated side",
+            "Disappears by about 4-6 months"
+          ],
+          "izoh": "🐟 Galant refleksi:\n\n🔸 Tekshirish: chaqaloq qorni bilan kaftga yotqizilib, yuz pastga qaratilgan holda ushlab turiladi (ventral suspenziya). Umurtqa pog'onasi yonidan (paravertebral) teri bir tomonda yuqoridan pastga silanadi.\n\n🔸 Javob: tananing pastki qismi STIMUL BERILGAN TOMONGA yon tomonlama bukiladi - \"baliq dumi\" harakati.\n\n🔸 Ma'nosi: tug'ruq yo'lidan o'tishda tana harakatlariga yordam beradi deb hisoblanadi.\n\n🔸 Muddat: tug'ilganda bor, taxminan 4-6 oyda yo'qoladi.\n\n🔸 Klinika:\n• bir tomonda yo'qligi - orqa miya shikasti shubhasi (o'sha sathda);\n• uzoq saqlanishi - MNT disfunktsiyasi (masalan, serebral falaj); maktab yoshida qolgan qoldiq refleks diqqat buzilishi va tungi enurez bilan bog'langan deb taxmin qilinadi.\n\n💡 USMLE: oltita primitiv refleksdan bittasi; tekshirish holati - \"yuz pastga\".\n\n🖼 Rasmda: stimul (paravertebral teri) -> javob (tana o'sha tomonga bukiladi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neurotransmitters: peripheral vs central",
+          "bandlar": [
+            "Peripheral: norepinephrine, acetylcholine, dopamine",
+            "Central key six: NE, ACh, DA, serotonin, GABA, glutamate",
+            "GABA = main inhibitory; glutamate = main excitatory",
+            "Each central NT has a classic nucleus of synthesis"
+          ],
+          "izoh": "🧪 Neyromediatorlar - umumiy ko'rinish:\n\n🔸 Periferik neyromediatorlar:\n• noradrenalin (NE) - simpatik postganglionar tolalar (ter bezlaridan tashqari);\n• atsetilxolin (ACh) - barcha preganglionar tolalar, parasimpatik postganglionar tolalar, nerv-mushak sinapsi, ter bezlari (simpatik xolinergik);\n• dofamin (DA) - buyrak tomirlari (D1 - vazodilatatsiya).\n\n🔸 MNT ning asosiy olti mediatori va sintez joyi:\n• NE - locus caeruleus (ko'prik);\n• ACh - Meynert bazal yadrosi;\n• DA - ventral tegmental soha va qora modda (o'rta miya);\n• serotonin (5-HT) - choc (raphe) yadrolari;\n• GABA - nucleus accumbens (USMLE jadvali bo'yicha);\n• glutamat - asosiy qo'zg'atuvchi, hamma joyda.\n\n💡 USMLE: har bir mediator uchun \"qayerda sintezlanadi + qaysi kasallikda ko'payadi/kamayadi\" juftligini yod oling.\n\n🖼 Rasmda: periferik va markaziy mediatorlar ro'yxati, sintez joylari bilan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neurotransmitter changes in disease",
+          "bandlar": [
+            "Anxiety: up NE; down GABA, down 5-HT",
+            "Depression: down NE, down 5-HT, down DA",
+            "Alzheimer: down ACh; Schizophrenia: up DA",
+            "Huntington: down GABA, down ACh, up DA; Parkinson: down DA, down 5-HT, up ACh"
+          ],
+          "izoh": "📊 Kasalliklarda neyromediator o'zgarishlari (USMLE jadvali):\n\n🔸 Xavotir (anxiety): NE ↑, GABA ↓, 5-HT ↓.\n🔸 Depressiya: NE ↓, 5-HT ↓, DA ↓.\n🔸 Shizofreniya: DA ↑ (mezolimbik yo'lda).\n🔸 Altsgeymer: ACh ↓ (Meynert bazal yadrosi neyronlari nobud bo'ladi).\n🔸 Huntington: GABA ↓, ACh ↓, DA ↑ - striatum GABAergik va xolinergik neyronlari halok bo'ladi, dofamin nisbatan ustun - xoreya.\n🔸 Parkinson: DA ↓, 5-HT ↓, ACh ↑ - qora modda neyronlari halok bo'ladi, xolinergik faollik nisbatan ortadi.\n\n🔸 Davo mantiqi shu jadvaldan kelib chiqadi:\n• Parkinson - levodopa, dofamin agonistlari, antixolinergiklar (tremor uchun);\n• shizofreniya - D2 blokatorlar;\n• Huntington - dofaminni kamaytiruvchilar (tetrabenazin - VMAT inhibitori);\n• depressiya, xavotir - SSRI/SNRI.\n\n💡 USMLE: \"Huntington va Parkinson qarama-qarshi\": DA va ACh o'zgarishlari teskari.\n\n🖼 Rasmda: mediator x kasallik jadvali (AUCT. - ortgan, DEM. - kamaygan).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Norepinephrine (NE)",
+          "bandlar": [
+            "Stress/'panic' neurotransmitter; made in locus ceruleus",
+            "Increased in anxiety, decreased in depression",
+            "Raised by SNRIs, TCAs (desipramine) and MAO inhibitors",
+            "Synthesis: tyrosine -> L-DOPA -> dopamine -> NE"
+          ],
+          "izoh": "⚡ Noradrenalin (norepinefrin, NE):\n\n🔸 Funksiya: \"stress/vahima\" mediatori - hushyorlik, diqqat, \"jang yoki qoch\" reaksiyasi.\n\n🔸 Sintez: tirozin -> (tirozin gidroksilaza) L-DOPA -> dofamin -> (dofamin-beta-gidroksilaza, pufakcha ichida) noradrenalin. Asosiy manba - locus caeruleus.\n\n🔸 Kasalliklarda:\n• xavotir - NE ↑;\n• depressiya - NE ↓.\n\n🔸 NE darajasini oshiruvchi antidepressantlar:\n• SNRI - venlafaksin, duloksetin (serotonin + NE qayta qamrab olinishini to'sadi);\n• trisiklik antidepressantlar - dezipramin (NE ga eng tanlab ta'sir qiluvchi TCA), nortriptilin;\n• MAO inhibitorlari - fenelzin, tranilsipromin, izokarboksazid (NE, 5-HT, DA parchalanishini to'sadi).\n\n🔸 Eslatma: MAOI qabul qilayotgan bemor tiramin (pishloq, vino) iste'mol qilsa - gipertonik kriz.\n\n💡 USMLE: dezipramin - NE; MAOI + tiramin - gipertonik kriz.\n\n🖼 Rasmda: locus caeruleus, xavotir/depressiyadagi o'zgarish va NE ni oshiruvchi dorilar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Locus ceruleus",
+          "bandlar": [
+            "Posterior pons, near the floor of the 4th ventricle",
+            "Main source of NE in the brain; projects very widely",
+            "Critical for the stress response and arousal",
+            "Hyperactive in opiate withdrawal (clonidine helps)"
+          ],
+          "izoh": "🔵 Locus caeruleus (\"ko'k dog'\"):\n\n🔸 Joylashuvi: ko'prikning (pons) orqa qismi, IV qorincha tubi (romboid chuqurcha) yuqori qismida, lateral. Neyronlarida neyromelanin borligi uchun ko'kimtir-qora rangda ko'rinadi.\n\n🔸 Vazifasi:\n• miyadagi noradrenalinning ASOSIY manbai;\n• proyeksiyalari juda keng - po'stloq, gippokamp, talamus, miyacha, orqa miya;\n• stressga javob, uyg'onish, diqqat; stress paytida faollashadi.\n\n🔸 Klinika:\n• opioid abstinentsiyasi - opioidlar odatda locus caeruleusni tormozlaydi; to'satdan to'xtatilganda u haddan tashqari faollashadi: xavotir, taxikardiya, terlash, midriaz, rinoreya, \"g'oz terisi\", diareya;\n• davo: klonidin/lofeksidin (alfa-2 agonist) - NE chiqishini kamaytiradi; metadon/buprenorfin.\n• Parkinson kasalligida qora moddadan tashqari locus caeruleus ham depigmentatsiyaga uchraydi.\n\n💡 USMLE: \"opioid withdrawal\" - locus caeruleus giperaktivligi.\n\n🖼 Rasmda: romboid chuqurcha (IV qorincha tubi) - Locus caeruleus, Colliculus facialis, Striae medullares.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_33.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Dopamine: sites of synthesis",
+          "bandlar": [
+            "Made in the midbrain: ventral tegmental area and substantia nigra",
+            "Increased in schizophrenia; decreased in Parkinson and depression",
+            "Increased (relative) in Huntington disease",
+            "Substantia nigra pars compacta: pigmented (neuromelanin) neurons"
+          ],
+          "izoh": "🟣 Dofamin (DA):\n\n🔸 Sintez joyi - o'rta miya (mesencephalon):\n• ventral tegmental soha (VTA) - mezolimbik va mezokortikal yo'llar;\n• qora modda (substantia nigra, pars compacta) - nigrostriatal yo'l;\n• gipotalamusning yoysimon yadrosi - tuberoinfundibulyar yo'l.\n\n🔸 Kasalliklarda:\n• shizofreniya - DA ↑ (mezolimbik);\n• Parkinson - DA ↓ (qora modda neyronlari halok);\n• depressiya - DA ↓;\n• Huntington - DA nisbatan ↑.\n\n🔸 Qora modda: neyromelanin pigmenti tufayli kesmada qora ko'rinadi; Parkinsonda depigmentatsiya, neyronlarda Lewy tanachalari (alfa-sinuklein).\n\n🔸 Sintez: tirozin -> L-DOPA (tirozin gidroksilaza - tezlikni cheklovchi) -> DA (DOPA-dekarboksilaza, B6 kofaktor).\n\n💡 USMLE: MPTP (noqonuniy opioid aralashmasi) qora modda neyronlarini yo'q qilib, o'tkir parkinsonizm chaqiradi.\n\n🖼 Rasmda: miya asosi, o'rta miya ko'ndalang kesilgan - Substantia nigra, Pedunculus cerebri, Tegmentum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_34.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Mesocortical and mesolimbic pathways",
+          "bandlar": [
+            "Both start in the ventral tegmental area (VTA)",
+            "Mesocortical: VTA -> prefrontal cortex; low activity -> negative symptoms",
+            "Mesolimbic: VTA -> nucleus accumbens; high activity -> positive symptoms",
+            "Mesolimbic = main target of antipsychotics; both involved in addiction"
+          ],
+          "izoh": "🧠 Mezokortikal va mezolimbik dofamin yo'llari:\n\n🔸 Mezokortikal yo'l:\n• VTA -> prefrontal po'stloq;\n• vazifasi - motivatsiya, rejalashtirish, ijroiya funktsiyalar;\n• faolligi PASAYSA - shizofreniyaning NEGATIV simptomlari: affekt so'nishi, aloqa qilmaslik (sotsial izolyatsiya), irodaning yo'qligi (abuliya), nutq kambag'alligi;\n• antipsixotiklar bu simptomlarga kam ta'sir qiladi.\n\n🔸 Mezolimbik yo'l:\n• VTA -> nucleus accumbens (ventral striatum), limbik tizim;\n• vazifasi - mukofot (\"reward\"), motivatsiya, rohatlanish;\n• faolligi OSHSA - POZITIV simptomlar: gallyutsinatsiyalar, vasvasa (delusion), tartibsiz fikrlash;\n• antipsixotiklarning (D2 blokatorlar) asosiy terapevtik nishoni.\n\n🔸 Ikkalasi ham giyohvandlik (addiksiya) mexanizmida ishtirok etadi.\n\n💡 USMLE: \"pozitiv simptomlar - mezolimbik ↑, negativ - mezokortikal ↓\".\n\n🖼 Rasmda: VTA dan prefrontal po'stloqqa (ko'k) va n. accumbensga (qizil) boruvchi yo'llar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Nigrostriatal pathway",
+          "bandlar": [
+            "Substantia nigra pars compacta -> dorsal striatum (caudate + putamen)",
+            "Function: motor control ('nigro-STRIDE-atal')",
+            "Lost in Parkinson: bradykinesia, rigidity, resting tremor",
+            "D2 blockade -> extrapyramidal symptoms (EPS)"
+          ],
+          "izoh": "🚶 Nigrostriatal dofamin yo'li:\n\n🔸 Yo'nalish: qora modda kompakt qismi -> dorsal striatum (n. caudatus + putamen).\n\n🔸 Vazifa: harakatni boshqarish - bazal yadrolarning to'g'ri yo'lini faollashtiradi (D1), bilvosita yo'lini tormozlaydi (D2). Eslab qolish: \"nigro-STRIDE-atal\" - qadam (stride) = harakat.\n\n🔸 Faolligi pasaysa:\n• Parkinson kasalligi - neyronlar halok bo'ladi: TRAP - tremor (tinch holatda, \"tanga sanash\"), rigidlik (\"tishli g'ildirak\"), akineziya/bradikineziya, posturaviy beqarorlik;\n• antipsixotiklar (D2 blokatorlar) - ekstrapiramidal simptomlar (EPS).\n\n🔸 EPS vaqt jadvali (\"4 A\" qoidasi):\n• soatlar ichida - o'tkir distoniya (bo'yin, ko'z qiyshayishi);\n• kunlar - akatiziya (bezovtalik);\n• haftalar - parkinsonizm;\n• oylar-yillar - kechki diskineziya.\n\n💊 O'tkir distoniya davosi: benztropin yoki difengidramin.\n\n🖼 Rasmda: Substantia nigra -> Striatum dorsale (DA), Parkinson va EPS.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Tuberoinfundibular pathway",
+          "bandlar": [
+            "Hypothalamus (arcuate nucleus) -> anterior pituitary via infundibulum",
+            "Dopamine tonically inhibits prolactin release",
+            "D2 blockade -> hyperprolactinemia",
+            "Effects: galactorrhea, amenorrhea, low libido, gynecomastia"
+          ],
+          "izoh": "🍼 Tuberoinfundibulyar dofamin yo'li:\n\n🔸 Yo'nalish: gipotalamus (yoysimon yadro, tuber cinereum) -> voronka (infundibulum) -> gipofiz portal tizimi -> gipofiz old bo'lagi.\n\n🔸 Vazifasi: dofamin laktotroflardagi D2 retseptorlarga ta'sir qilib PROLAKTIN ajralishini doimiy TORMOZLAYDI (dofamin = \"prolaktin ingibitorlovchi omil\").\n\n🔸 Faolligi pasaysa (antipsixotiklar, ayniqsa risperidon, galoperidol; metoklopramid; gipofiz oyoqchasi bosilishi):\n• giperprolaktinemiya;\n• prolaktin GnRH ni tormozlaydi -> FSH/LH ↓ -> estrogen/testosteron ↓;\n• ayollarda - galaktoreya, amenoreya, bepushtlik;\n• erkaklarda - libido pasayishi, impotensiya, ginekomastiya;\n• uzoq muddatda - osteoporoz.\n\n🔸 Davo mantig'i: prolaktinomada dofamin agonistlari (kabergolin, bromokriptin) ishlatiladi.\n\n💡 USMLE: \"antipsixotik qabul qilayotgan ayolda galaktoreya va amenoreya\" - tuberoinfundibulyar yo'l blokadasi.\n\n🖼 Rasmda: miyaning median kesimi - Infundibulum, Hypophysis, Chiasma opticum, Corpus mamillare, o'rta miya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_37.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "GABA: main inhibitory neurotransmitter",
+          "bandlar": [
+            "Gamma-aminobutyric acid - largely inhibitory",
+            "USMLE: synthesized in nucleus accumbens (subcortex)",
+            "Decreased in anxiety and in Huntington disease",
+            "GABAergic drugs: benzodiazepines, barbiturates, alcohol, zolpidem, propofol"
+          ],
+          "izoh": "🛑 GABA (gamma-aminomoy kislota):\n\n🔸 MNT ning asosiy TORMOZLOVCHI mediatori (orqa miyada glitsin ham muhim).\n\n🔸 Sintez joyi (USMLE jadvali bo'yicha): nucleus accumbens (po'stloq osti). Amalda GABAergik neyronlar ko'p joyda: striatum, miyacha Purkinje hujayralari, oraliq neyronlar.\n\n🔸 Kasalliklarda:\n• xavotir - GABA ↓ (shuning uchun benzodiazepinlar xavotirni kamaytiradi);\n• Huntington - GABA ↓: n. caudatus va putamendagi GABAergik o'rta tikanli neyronlar halok bo'ladi -> bilvosita yo'l susayadi -> ortiqcha harakatlar (xoreya).\n\n🔸 GABA-ergik dorilar:\n• benzodiazepinlar, barbituratlar;\n• alkogol, zolpidem (\"Z-dorilar\");\n• propofol, etomidat (anesteziya);\n• baklofen (GABA-B agonisti).\n\n🔸 Alkogol abstinentsiyasi - GABA tormozi to'satdan yo'qoladi -> tutqanoq, deliriy; davo - benzodiazepinlar.\n\n💡 USMLE: Huntington - GABA ↓, ACh ↓, DA ↑.\n\n🖼 Rasmda: GABA sintez joyi, xavotir va Huntingtondagi o'zgarishlar, GABAergik dorilar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "GABA synthesis and breakdown",
+          "bandlar": [
+            "Glutamate -> GABA by glutamate decarboxylase (GAD)",
+            "GABA broken down by GABA transaminase",
+            "Both enzymes need vitamin B6 (pyridoxal phosphate)",
+            "B6 deficiency (e.g. isoniazid) -> low GABA -> seizures"
+          ],
+          "izoh": "⚗️ GABA sintezi va parchalanishi:\n\n🔸 Sintez: glutamat -> GABA; ferment - glutamat-dekarboksilaza (GAD), faqat neyronlarda.\n• Qiziq tomoni: asosiy qo'zg'atuvchi mediatordan asosiy tormozlovchi mediator hosil bo'ladi.\n\n🔸 Parchalanish: GABA-transaminaza -> suksinat semialdegid -> suksinat (Krebs sikli).\n\n🔸 Ikkala ferment ham B6 vitamini (piridoksal-fosfat) kofaktorini talab qiladi.\n\n🔸 Klinika:\n• B6 yetishmovchiligi -> GAD sust ishlaydi -> GABA ↓ -> tutqanoqlar (qo'zg'alish > tormozlanish);\n• izoniazid B6 ni kamaytiradi - sil davosida piridoksin birga beriladi; izoniazid zaharlanishida tutqanoq davosi - vena ichiga piridoksin;\n• chaqaloqlarda piridoksinga bog'liq tutqanoqlar;\n• vigabatrin - GABA-transaminazani qaytmas ingibitsiya qiladi (antiepileptik); valproat ham GABA parchalanishini kamaytiradi.\n• GAD ga qarshi antitanachalar - \"qotib qolgan odam\" sindromi (stiff-person) va 1-tip qandli diabet.\n\n💡 USMLE: izoniazid + tutqanoq - B6 -> GABA ↓.\n\n🖼 Rasmda: Glutamatum -> GABA -> parchalanish mahsulotlari, B6 kofaktor.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "GABA receptor subtypes",
+          "bandlar": [
+            "GABA-A (brain): ligand-gated Cl- channel; Cl- influx hyperpolarizes",
+            "GABA-B (brain): Gi metabotropic, opens K+ channels (baclofen)",
+            "GABA-C: retina",
+            "Benzodiazepines: frequency of opening; barbiturates: duration"
+          ],
+          "izoh": "🔐 GABA retseptorlari:\n\n🔸 GABA-A (bosh miya):\n• ligand-boshqariladigan Cl- kanali (ionotrop);\n• GABA bog'langanda Cl- hujayraga KIRADI -> membrana giperpolyarizatsiyasi -> neyron tormozlanadi;\n• ta'sir qiluvchilar: benzodiazepinlar, barbituratlar, alkogol, zolpidem, propofol, etomidat, neyrosteroidlar.\n\n🔸 GABA-B (bosh miya va orqa miya):\n• metabotrop, Gi oqsil bilan bog'langan;\n• K+ kanallarini ochadi (K+ chiqadi) va Ca2+ kirishini kamaytiradi;\n• agonisti - baklofen (spastiklik, masalan tarqoq sklerozda).\n\n🔸 GABA-C: asosan to'r pardada (hozir GABA-A ning rho kichik turi deb ham ataladi).\n\n🔸 Benzodiazepin va barbiturat farqi:\n• benzodiazepinlar - Cl- kanali ochilish CHASTOTASINI oshiradi (\"FREnzodiazepines = FREquency\");\n• barbituratlar - ochiq turish DAVOMIYLIGINI oshiradi (\"BARbiturates = DURATION\"), yuqori dozada GABAsiz ham ochadi - shuning uchun xavfliroq.\n\n💡 USMLE: benzodiazepin zaharlanishi antidoti - flumazenil.\n\n🖼 Rasmda: Cl- kanali (GABA-A), GABA-B va GABA-C tavsifi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "GABA-A agonist anesthetics and sedatives",
+          "bandlar": [
+            "Etomidate, propofol, benzodiazepines, barbiturates",
+            "Activate GABA-A -> Cl- influx -> sedation/hypnosis",
+            "Etomidate: hemodynamically stable; may suppress adrenals",
+            "Propofol: rapid induction, hypotension; BZD reversed by flumazenil"
+          ],
+          "izoh": "💉 GABA-A orqali ta'sir qiluvchi anestetiklar va sedativlar:\n\n🔸 Umumiy mexanizm: GABA-A retseptorini faollashtiradi -> Cl- kirishi ↑ -> neyronlar giperpolyarizatsiyasi -> sedatsiya, uyqu, anesteziya.\n\n🔸 Etomidat:\n• induksiya uchun; yurak-qon tomir tizimiga deyarli ta'sir qilmaydi - gemodinamikasi beqaror bemorlarda tanlov;\n• kamchiligi - 11-beta-gidroksilazani to'sib, buyrak usti bezi funktsiyasini vaqtincha susaytiradi.\n\n🔸 Propofol:\n• tez induksiya va tez uyg'onish, ko'ngil aynishiga qarshi ta'sir;\n• gipotenziya, nafas depressiyasi; uzoq infuziyada propofol-infuziya sindromi.\n\n🔸 Benzodiazepinlar (midazolam): sedatsiya, anksioliz, anterograd amneziya; antidot - flumazenil.\n\n🔸 Barbituratlar (tiopental): induksiya, miya ichki bosimini kamaytirish; nafas depressiyasi; CYP450 induktorlari; o'tkir porfiriyada mumkin emas.\n\n💡 USMLE: \"gipotenziv travma bemorini intubatsiya uchun induksiya\" - etomidat.\n\n🖼 Rasmda: to'rtta GABA-A agonisti va ularning xususiyatlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Nucleus accumbens",
+          "bandlar": [
+            "Part of the ventral striatum - the brain's 'reward center'",
+            "Receives dopamine from VTA via the mesolimbic pathway",
+            "Activated in pleasure, drug addiction and fear",
+            "USMLE table: site of GABA synthesis"
+          ],
+          "izoh": "🎁 Nucleus accumbens (\"mukofot markazi\"):\n\n🔸 Joylashuvi: ventral striatum - n. caudatus boshi va putamen pastki-old qismida qo'shiladigan joy, septum pellucidum yonida.\n\n🔸 Aloqalari:\n• VTA dan mezolimbik dofamin tolalarini oladi;\n• amigdala, gippokamp, prefrontal po'stloqdan glutamat kirishlar;\n• neyronlarining asosiy qismi GABAergik (o'rta tikanli neyronlar) - shu sababli USMLE jadvalida GABA sintez joyi sifatida ko'rsatiladi.\n\n🔸 Vazifalari:\n• rohatlanish va mukofot (\"reward\") - ovqat, jinsiy aloqa, ijtimoiy mukofot;\n• motivatsiya va o'rganish;\n• qo'rquv va salbiy hissiyotlarga javob.\n\n🔸 Addiksiya: kokain (DA qayta qamrab olinishini to'sadi), amfetaminlar (DA chiqishini oshiradi), opioidlar, alkogol, nikotin - barchasi oxir-oqibat n. accumbensdagi dofaminni oshiradi.\n\n💡 USMLE: mezolimbik yo'l = VTA -> n. accumbens; giperfaolligi - pozitiv psixotik simptomlar.\n\n🖼 Rasmda: VTA (dofamin) -> Nucleus accumbens, uni faollashtiruvchi omillar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Serotonin (5-HT)",
+          "bandlar": [
+            "Synthesized in the raphe nuclei (brainstem, pons)",
+            "Decreased in anxiety, depression and Parkinson disease",
+            "Raised by SSRIs, SNRIs, MAO inhibitors, TCAs",
+            "Synthesis: tryptophan -> 5-HTP -> serotonin (needs B6)"
+          ],
+          "izoh": "🌙 Serotonin (5-gidroksitriptamin, 5-HT):\n\n🔸 Sintez joyi: miya ustunidagi choc (raphe) yadrolari - o'rta chiziq bo'ylab, ayniqsa ko'prik va o'rta miyada.\n\n🔸 Sintez: triptofan -> (triptofan gidroksilaza) 5-gidroksitriptofan -> (dekarboksilaza, B6) serotonin; parchalanishi - MAO orqali 5-HIAA (karsinoid sindromda siydikda 5-HIAA ↑).\n\n🔸 Funktsiyalari: kayfiyat, uyqu, ishtaha, og'riq, termoregulyatsiya, ichak motorikasi.\n\n🔸 Kasalliklarda:\n• xavotir - 5-HT ↓;\n• depressiya - 5-HT ↓;\n• Parkinson - 5-HT ↓.\n\n🔸 5-HT ni oshiruvchi antidepressantlar:\n• SSRI - fluoksetin, sertralin, paroksetin, sitalopram;\n• SNRI - venlafaksin, duloksetin;\n• MAOI;\n• TCA (amitriptilin va b.).\n\n⚠️ Bu dorilarning bir nechtasini birga berish (yoki tramadol, linezolid, triptanlar bilan) - serotonin sindromi.\n\n💡 USMLE: SSRI dan MAOI ga o'tishda kamida 2 hafta (fluoksetin - 5 hafta) tanaffus.\n\n🖼 Rasmda: sintez yo'li, kasalliklardagi kamayish va antidepressantlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Serotonin syndrome: classic triad",
+          "bandlar": [
+            "Any drug raising 5-HT: SSRIs, MAOIs, SNRIs, TCAs (often combined)",
+            "1) Mental status changes: anxiety, agitation, delirium, disorientation",
+            "2) Autonomic hyperactivity: diaphoresis, tachycardia, hyperthermia",
+            "3) Neuromuscular: tremor, CLONUS, hyperreflexia, bilateral Babinski"
+          ],
+          "izoh": "🌡 Serotonin sindromi:\n\n🔸 Sabablari: serotoninni oshiruvchi har qanday dori, ko'pincha kombinatsiyada:\n• SSRI, SNRI, MAOI, TCA;\n• tramadol, meperidin, dekstrometorfan, fentanil;\n• linezolid (MAO ni sust ingibitsiya qiladi), triptanlar, ondansetron;\n• MDMA (ekstazi), Avliyo Ioann o'ti (St John's wort).\n\n🔸 Klassik triada:\n1) ruhiy holat o'zgarishi - xavotir, qo'zg'alish, bezovtalik, deliriy, dezoriyentatsiya;\n2) avtonom giperfaollik - kuchli terlash, taxikardiya, gipertermiya, gipertenziya, midriaz, diareya;\n3) nerv-mushak buzilishlari - tremor, KLONUS (ayniqsa oyoqlarda, okulyar klonus), giperrefleksiya, ikki tomonlama Babinski.\n\n🔸 Boshlanishi: tez - dozani oshirgandan/yangi dori qo'shgandan keyin 24 soat ichida (ko'pincha bir necha soatda).\n\n💊 Davo: serotonergik dorilarni to'xtatish, benzodiazepinlar, sovutish, siproheptadin (5-HT2A antagonisti).\n\n💡 USMLE: \"klonus + giperrefleksiya + isitma + yangi antidepressant\" - serotonin sindromi.\n\n🖼 Rasmda: uch guruh belgilar - ruhiy, avtonom, nerv-mushak.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Serotonin syndrome vs NMS",
+          "bandlar": [
+            "Both: rigidity, fever, altered mental status, autonomic instability",
+            "NMS: antipsychotics, 'lead-pipe' rigidity, very high CK, slow onset",
+            "Serotonin syndrome: serotonergic drugs, CLONUS, hyperreflexia, fast onset",
+            "Treat SS: cyproheptadine; NMS: dantrolene, bromocriptine"
+          ],
+          "izoh": "⚔️ Serotonin sindromi (SS) va neyroleptik malign sindrom (NMS):\n\n🔸 Umumiy belgilar: mushak rigidligi, isitma, ruhiy holat o'zgarishi, avtonom beqarorlik.\n\n🔸 NMS:\n• sababi - antipsixotiklar (D2 blokada) yoki Parkinsonda levodopani to'satdan to'xtatish;\n• kunlar davomida sekin rivojlanadi;\n• \"qo'rg'oshin quvur\" (lead-pipe) rigidligi, BRADIrefleksiya;\n• KFK (CK) keskin ↑, mioglobinuriya -> buyrak yetishmovchiligi xavfi;\n• davo: antipsixotikni to'xtatish, dantrolen, bromokriptin.\n\n🔸 Serotonin sindromi:\n• sababi - serotonergik dorilar;\n• soatlar ichida tez boshlanadi;\n• KLONUS va giperrefleksiya (asosiy farqlovchi belgi), diareya, midriaz;\n• KFK odatda me'yorda yoki biroz oshgan;\n• davo: siproheptadin (5-HT antagonisti), benzodiazepinlar.\n\n🔸 Malign gipertermiyada ham rigidlik va isitma - lekin sababi galogenli anestetiklar/suksinilxolin (RYR1), davo dantrolen.\n\n💡 USMLE: antidepressant + isitma + chalkashlik + klonus - SS; antipsixotik + qattiq mushak + CK ↑ - NMS.\n\n🖼 Rasmda: SS va NMS taqqoslash jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Acetylcholine (ACh)",
+          "bandlar": [
+            "CNS source: basal nucleus of Meynert (subcortex)",
+            "Increased in REM sleep",
+            "Decreased in Alzheimer and Huntington disease",
+            "Increased (relative) in Parkinson disease"
+          ],
+          "izoh": "🔗 Atsetilxolin (ACh):\n\n🔸 Sintez: atsetil-KoA + xolin -> ACh, ferment - xolin-atsetiltransferaza; parchalanishi - atsetilxolinesteraza sinaptik yoriqda.\n\n🔸 MNT dagi asosiy manba: Meynert bazal yadrosi (nucleus basalis) - oldingi miya bazal qismida, po'stloq ostida; po'stloqqa keng xolinergik proyeksiyalar beradi.\n\n🔸 Funktsiyalar: xotira, diqqat, uyg'onish; REM uyqusida ACh ↑.\n\n🔸 Kasalliklarda:\n• Altsgeymer - ACh ↓: Meynert yadrosi neyronlari nobud bo'ladi; davo - atsetilxolinesteraza ingibitorlari (donepezil, rivastigmin, galantamin);\n• Huntington - ACh ↓;\n• Parkinson - ACh nisbatan ↑ (dofamin kamaygani uchun muvozanat buziladi) -> tremor; davo - antixolinergiklar (benztropin, trigeksifenidil).\n\n🔸 Antixolinergik dorilar keksalarda deliriy va xotira buzilishini kuchaytiradi.\n\n💡 USMLE: Altsgeymer - Meynert yadrosi, ACh ↓, donepezil.\n\n🖼 Rasmda: ACh sintezi, REM, Altsgeymer, Huntington va Parkinsondagi o'zgarishlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_46.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Glutamate and excitotoxicity",
+          "bandlar": [
+            "Major excitatory neurotransmitter of the CNS",
+            "Key target: NMDA receptor (Ca2+ channel)",
+            "Excess glutamate -> excessive Ca2+ influx -> neuronal death",
+            "Huntington, stroke, status epilepticus; memantine blocks NMDA"
+          ],
+          "izoh": "⚡ Glutamat - asosiy qo'zg'atuvchi mediator:\n\n🔸 Retseptorlari:\n• NMDA - ligand + kuchlanishga bog'liq Ca2+ kanali; Mg2+ bilan bloklangan, depolyarizatsiyada ochiladi; o'rganish va xotira (uzoq muddatli potentsiatsiya);\n• AMPA, kainat - tez Na+ kanallari;\n• metabotrop retseptorlar.\n\n🔸 Eksitotoksiklik:\n• glutamat haddan tashqari ko'p -> NMDA retseptorlari uzoq faollashadi -> hujayraga Ca2+ ortiqcha kiradi -> proteazalar, lipazalar faollashadi, erkin radikallar hosil bo'ladi -> neyron halok bo'ladi.\n\n🔸 Misollar:\n• Huntington kasalligi - striatum neyronlari glutamat toksikligi bilan nobud bo'ladi;\n• ishemik insult - energiya yo'qligida glutamat qayta qamrab olinmaydi;\n• status epileptikus, travmatik miya shikasti.\n\n💊 Memantin - NMDA antagonisti, o'rta-og'ir Altsgeymerda eksitotoksiklikni kamaytiradi. Riluzol (ALS) - glutamat chiqishini kamaytiradi.\n\n💡 USMLE: glutamat - NMDA - Ca2+ - hujayra o'limi.\n\n🖼 Rasmda: ortiqcha glutamat -> NMDA retseptor -> Ca2+ oqimi -> neyron o'limi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_47.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Phencyclidine (PCP, 'angel dust')",
+          "bandlar": [
+            "NMDA receptor antagonist (like ketamine)",
+            "Violent, agitated behavior; hallucinations; psychosis",
+            "Vertical + horizontal nystagmus, ataxia",
+            "Hypertension, tachycardia, diaphoresis; seizures, coma, death"
+          ],
+          "izoh": "😡 Fensiklidin (PCP, \"farishta changi\"):\n\n🔸 Mexanizm: NMDA retseptorlari antagonisti (ketamin bilan bir guruh - dissotsiativ anestetiklar); dofamin qayta qamrab olinishini ham kamaytiradi.\n\n🔸 Intoksikatsiya belgilari:\n• psixik - zo'ravonlik, tajovuzkorlik, kuchli qo'zg'alish, gallyutsinatsiyalar, psixoz, og'riq sezmaslik (bemor haddan tashqari \"kuchli\" ko'rinadi);\n• nevrologik - VERTIKAL va gorizontal nistagm, ataksiya, dizartriya;\n• avtonom - gipertenziya, taxikardiya, terlash, gipertermiya;\n• og'ir holatlarda - tutqanoq, koma, rabdomioliz, o'lim (ko'pincha travma tufayli).\n\n🔸 Farqlash: vertikal nistagm - PCP uchun xos; LSD - nistagm yo'q, zo'ravonlik kam; kokain - midriaz, ko'krak og'rig'i.\n\n💊 Davo: tinch muhit, benzodiazepinlar (qo'zg'alish va tutqanoq uchun), simptomatik; rabdomiolizda suyuqlik.\n\n💡 USMLE: \"yosh odam, zo'ravonlik, vertikal nistagm\" - PCP.\n\n🖼 Rasmda: PCP belgilari - psixik, nevrologik, avtonom guruhlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d14_48.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 46-year-old woman has 6 hours of constant right upper quadrant pain after a fatty meal, fever and a positive Murphy sign. She also reports aching pain at the tip of her right shoulder.",
+          "savol": "Which nerve carries the afferent signal explaining the shoulder pain?",
+          "javoblar": [
+            "Phrenic nerve (C3-C5)",
+            "Greater splanchnic nerve (T5-T9)",
+            "Right vagus nerve",
+            "Intercostal nerve T7",
+            "Suprascapular nerve (C5-C6)"
+          ],
+          "togri": 0,
+          "izoh": "Yallig'langan o't pufagi diafragmani ta'sirlaydi; sezgi n. phrenicus (C3-C5) orqali keladi va yelka terisiga (C3-C4) yo'naltiriladi.",
+          "vinyetka_uz": "46 yoshli ayolda yog'li ovqatdan keyin 6 soatdan beri o'ng qovurg'a ostida doimiy og'riq, isitma va musbat Murphy belgisi bor. U o'ng yelka uchida ham simillovchi og'riqni qayd etadi.",
+          "savol_uz": "Yelkadagi og'riqni qaysi nerv orqali kelgan afferent signal tushuntiradi?",
+          "javoblar_uz": [
+            "n. phrenicus",
+            "katta ichki a'zolar nervi",
+            "o'ng adashgan nerv",
+            "T7 qovurg'alararo nerv",
+            "kurak usti nervi"
+          ]
+        },
+        {
+          "vinyetka": "A 74-year-old man on long-term prednisone has burning pain on the left side of his trunk for 3 days, followed by grouped vesicles on a red base in a band at the level of his umbilicus. The rash stops at the midline.",
+          "savol": "Where was the causative virus latent before this episode?",
+          "javoblar": [
+            "Dorsal root ganglion",
+            "Anterior horn motor neurons",
+            "Sympathetic chain ganglia",
+            "Epidermal keratinocytes",
+            "B lymphocytes"
+          ],
+          "togri": 0,
+          "izoh": "Herpes zoster - orqa ildiz tugunida latent yotgan VZV faollashuvi; toshma bitta dermatomda (kindik - T10), o'rta chiziqdan o'tmaydi.",
+          "vinyetka_uz": "Uzoq vaqt prednizolon qabul qilayotgan 74 yoshli erkakda 3 kundan beri tananing chap tomonida achishtiruvchi og'riq bor, so'ng kindik sathida belbog' shaklida qizil asosda guruhlangan pufakchalar paydo bo'ldi. Toshma o'rta chiziqda to'xtaydi.",
+          "savol_uz": "Bu epizoddan oldin qo'zg'atuvchi virus qayerda latent bo'lgan?",
+          "javoblar_uz": [
+            "orqa ildiz tuguni",
+            "oldingi shox motoneyronlari",
+            "simpatik zanjir tugunlari",
+            "epidermis keratinotsitlari",
+            "B-limfotsitlar"
+          ]
+        },
+        {
+          "vinyetka": "A 68-year-old woman with lymphoma develops a painful unilateral band of vesicles that wraps from her spine around to the level of the nipple on the right side.",
+          "savol": "Which dermatome is involved?",
+          "javoblar": [
+            "T4",
+            "C6",
+            "T7",
+            "T10",
+            "L1"
+          ],
+          "togri": 0,
+          "izoh": "So'rg'ich sathi - T4 dermatomi (\"T4 at the teat pore\"). T7 - xanjarsimon o'simta, T10 - kindik.",
+          "vinyetka_uz": "Limfomasi bor 68 yoshli ayolda o'ng tomonda umurtqadan so'rg'ich sathigacha o'rab oluvchi og'riqli bir tomonlama pufakchalar tasmasi paydo bo'ldi.",
+          "savol_uz": "Qaysi dermatom zararlangan?",
+          "javoblar_uz": [
+            "T4",
+            "C6",
+            "T7",
+            "T10",
+            "L1"
+          ]
+        },
+        {
+          "vinyetka": "A 38-year-old warehouse worker has low back pain radiating down the lateral leg to the dorsum of the foot. He cannot walk on his heels and big toe extension is weak. Patellar and Achilles reflexes are 2+ and symmetric.",
+          "savol": "Which nerve root is most likely compressed?",
+          "javoblar": [
+            "L5",
+            "L4",
+            "S1",
+            "L3",
+            "S2"
+          ],
+          "togri": 0,
+          "izoh": "L4/L5 disk churrasi L5 ildizini bosadi: boldir lateral yuzasi, oyoq panjasi usti, foot drop; reflekslar normal.",
+          "vinyetka_uz": "38 yoshli ombor ishchisida boldirning lateral yuzasi bo'ylab oyoq panjasi ustiga tarqaluvchi bel og'rig'i bor. U tovonida yura olmaydi, katta barmoqni yozish zaif. Tizza va Axill reflekslari 2+ va simmetrik.",
+          "savol_uz": "Qaysi nerv ildizi bosilgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "L5",
+            "L4",
+            "S1",
+            "L3",
+            "S2"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old man has back pain shooting down the back of his thigh and calf to the sole and lateral edge of the foot. He cannot stand on his toes on that side, and the ankle jerk is absent.",
+          "savol": "Herniation of which intervertebral disc is most likely?",
+          "javoblar": [
+            "L5/S1",
+            "L4/L5",
+            "L3/L4",
+            "L2/L3",
+            "T12/L1"
+          ],
+          "togri": 0,
+          "izoh": "L5/S1 churrasi S1 ildizini bosadi: plantar bukilish zaif, Axill refleksi yo'q, og'riq oyoq orqasi va kaftiga.",
+          "vinyetka_uz": "45 yoshli erkakda bel og'rig'i son va boldir orqasi bo'ylab oyoq kafti va panjaning lateral qirrasigacha otadi. U shu tomonda barmoq uchida tura olmaydi, to'piq refleksi yo'q.",
+          "savol_uz": "Qaysi umurtqalararo disk churrasi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "L5/S1",
+            "L4/L5",
+            "L3/L4",
+            "L2/L3",
+            "T12/L1"
+          ]
+        },
+        {
+          "vinyetka": "After a motorcycle crash, a 24-year-old man has weak elbow flexion and shoulder abduction on the right. The right biceps reflex is absent; triceps and brachioradialis are only mildly reduced.",
+          "savol": "Which nerve root is the main root of the absent reflex?",
+          "javoblar": [
+            "C5",
+            "C7",
+            "C8",
+            "T1",
+            "C3"
+          ],
+          "togri": 0,
+          "izoh": "Biceps refleksi - C5 (C5-C6), n. musculocutaneus. Triceps - C7, Axill - S1, tizza - L4.",
+          "vinyetka_uz": "Mototsikl avariyasidan keyin 24 yoshli erkakda o'ng tirsakni bukish va yelkani uzoqlashtirish zaif. O'ng biceps refleksi yo'q; triceps va brachioradialis reflekslari biroz pasaygan.",
+          "savol_uz": "Yo'qolgan refleksning asosiy ildizi qaysi?",
+          "javoblar_uz": [
+            "C5",
+            "C7",
+            "C8",
+            "T1",
+            "C3"
+          ]
+        },
+        {
+          "vinyetka": "A 14-year-old boy has sudden severe left testicular pain and vomiting for 2 hours. The left testis lies high with a horizontal axis. Stroking the left inner thigh produces no testicular movement.",
+          "savol": "The absent reflex is mediated by which spinal segments?",
+          "javoblar": [
+            "L1-L2",
+            "S3-S4",
+            "L4-L5",
+            "T10-T11",
+            "S1-S2"
+          ],
+          "togri": 0,
+          "izoh": "Kremaster refleksi L1-L2 (n. genitofemoralis); moyak buralishida yo'qoladi. Anal refleks - S3-S4.",
+          "vinyetka_uz": "14 yoshli o'smirda 2 soatdan beri chap moyakda to'satdan kuchli og'riq va qusish bor. Chap moyak baland, gorizontal o'qda joylashgan. Chap son ichki yuzasini silaganda moyak qimirlamaydi.",
+          "savol_uz": "Yo'qolgan refleks qaysi orqa miya segmentlari orqali amalga oshadi?",
+          "javoblar_uz": [
+            "L1-L2",
+            "S3-S4",
+            "L4-L5",
+            "T10-T11",
+            "S1-S2"
+          ]
+        },
+        {
+          "vinyetka": "A 62-year-old man has 2 years of apathy and disinhibited behavior. On exam, when the examiner strokes his palm he grips the hand and cannot let go; stroking his lip makes him pucker and suck.",
+          "savol": "These findings most strongly indicate dysfunction of which region?",
+          "javoblar": [
+            "Frontal lobes",
+            "Cerebellum",
+            "Occipital lobes",
+            "Medulla",
+            "Dorsal columns"
+          ],
+          "togri": 0,
+          "izoh": "Primitiv reflekslarni yetilgan peshona bo'lagi tormozlaydi; kattada qaytishi (grasp, so'rish) - frontal lezion belgisi.",
+          "vinyetka_uz": "62 yoshli erkakda 2 yildan beri apatiya va o'zini tuta olmaydigan xulq bor. Ko'rikda vrach kaftini silaganda u qo'lni mahkam ushlab, qo'yib yubora olmaydi; labiga teginilganda lablarini cho'chchaytirib so'radi.",
+          "savol_uz": "Bu belgilar ko'proq qaysi soha disfunktsiyasini ko'rsatadi?",
+          "javoblar_uz": [
+            "peshona bo'laklari",
+            "miyacha",
+            "ensa bo'laklari",
+            "uzunchoq miya",
+            "orqa ustunlar"
+          ]
+        },
+        {
+          "vinyetka": "A healthy 3-month-old girl is seen for a routine visit. Stroking the lateral sole makes the big toe extend upward and the other toes fan out. Tone and other reflexes are normal.",
+          "savol": "What best explains this finding?",
+          "javoblar": [
+            "Incomplete myelination of corticospinal tracts",
+            "Lesion of the L5 root",
+            "Cerebellar hypoplasia",
+            "Peripheral neuropathy",
+            "Spinal muscular atrophy"
+          ],
+          "togri": 0,
+          "izoh": "12 oygacha Babinski musbatligi normal: kortikospinal yo'l hali to'liq miyelinlanmagan. Kattada - UMN shikasti.",
+          "vinyetka_uz": "Sog'lom 3 oylik qiz rejaviy ko'rikka keldi. Oyoq kafti lateral qirrasi silanganda katta barmoq yuqoriga yoziladi, qolganlari yelpig'ichsimon yoyiladi. Tonus va boshqa reflekslar normal.",
+          "savol_uz": "Bu topilmani nima eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "kortikospinal yo'l miyelinlanmagan",
+            "L5 ildizi shikasti",
+            "miyacha gipoplaziyasi",
+            "periferik neyropatiya",
+            "spinal mushak atrofiyasi"
+          ]
+        },
+        {
+          "vinyetka": "A newborn delivered with difficult shoulder extraction keeps the right arm adducted and internally rotated. When the head is allowed to drop back, only the left arm abducts and extends.",
+          "savol": "Which injury best explains the asymmetric reflex?",
+          "javoblar": [
+            "Upper trunk of brachial plexus (C5-C6)",
+            "Lower trunk of brachial plexus (C8-T1)",
+            "Left frontal lobe",
+            "Phrenic nerve",
+            "Radial nerve at the spiral groove"
+          ],
+          "togri": 0,
+          "izoh": "Assimetrik Moro: bir qo'l harakatsiz. Yelka distotsiyasidan keyin \"ofitsiant uchi\" holati - Erb falaji (C5-C6).",
+          "vinyetka_uz": "Yelkalari qiyinchilik bilan chiqarilgan yangi tug'ilgan chaqaloq o'ng qo'lini tanaga yaqinlashtirgan va ichkariga burgan holda tutadi. Boshi orqaga tushirilganda faqat chap qo'l yoyiladi va yoziladi.",
+          "savol_uz": "Assimetrik refleksni qaysi shikast eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "yelka chigali yuqori ustuni",
+            "yelka chigali pastki ustuni",
+            "chap peshona bo'lagi",
+            "n. phrenicus",
+            "spiral egatda n. radialis"
+          ]
+        },
+        {
+          "vinyetka": "A 34-year-old woman on phenelzine was given meperidine after surgery. Within hours she is agitated and diaphoretic, with temperature 39.4 C, pulse 128/min, dilated pupils, hyperreflexia and inducible ankle clonus.",
+          "savol": "Which drug is the specific antidote?",
+          "javoblar": [
+            "Cyproheptadine",
+            "Dantrolene",
+            "Bromocriptine",
+            "Flumazenil",
+            "Naloxone"
+          ],
+          "togri": 0,
+          "izoh": "MAOI + meperidin - serotonin sindromi (klonus, giperrefleksiya, tez boshlanish). Antidot - siproheptadin (5-HT2A antagonisti).",
+          "vinyetka_uz": "Fenelzin qabul qilayotgan 34 yoshli ayolga operatsiyadan keyin meperidin berildi. Bir necha soat ichida u qo'zg'algan, terlagan, harorati 39,4 C, puls 128/min, qorachiqlar kengaygan, giperrefleksiya va to'piq klonusi bor.",
+          "savol_uz": "Qaysi dori o'ziga xos antidot hisoblanadi?",
+          "javoblar_uz": [
+            "siproheptadin",
+            "dantrolen",
+            "bromokriptin",
+            "flumazenil",
+            "nalokson"
+          ]
+        },
+        {
+          "vinyetka": "A 29-year-old man with schizophrenia started haloperidol 5 days ago. He is confused, temperature 40.1 C, BP labile, with diffuse 'lead-pipe' rigidity and decreased reflexes. Creatine kinase is 18,000 U/L.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Neuroleptic malignant syndrome",
+            "Serotonin syndrome",
+            "Malignant hyperthermia",
+            "Acute dystonia",
+            "Anticholinergic toxicity"
+          ],
+          "togri": 0,
+          "izoh": "Antipsixotik + kunlar ichida + \"qo'rg'oshin quvur\" rigidligi + CK juda baland + bradirefleksiya - NMS. Davo: dantrolen, bromokriptin.",
+          "vinyetka_uz": "Shizofreniyali 29 yoshli erkak 5 kun oldin galoperidol boshladi. U chalkash, harorati 40,1 C, qon bosimi beqaror, tarqoq \"qo'rg'oshin quvur\" rigidligi va pasaygan reflekslar bor. Kreatinkinaza 18 000 U/L.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "neyroleptik malign sindrom",
+            "serotonin sindromi",
+            "malign gipertermiya",
+            "o'tkir distoniya",
+            "antixolinergik zaharlanish"
+          ]
+        },
+        {
+          "vinyetka": "A 31-year-old man who used heroin daily stopped 18 hours ago. He is anxious and restless with yawning, rhinorrhea, lacrimation, piloerection, dilated pupils, diarrhea and tachycardia.",
+          "savol": "Hyperactivity of which nucleus drives most of these signs?",
+          "javoblar": [
+            "Locus ceruleus",
+            "Raphe nuclei",
+            "Nucleus accumbens",
+            "Basal nucleus of Meynert",
+            "Substantia nigra"
+          ],
+          "togri": 0,
+          "izoh": "Opioid abstinentsiyasida locus caeruleus (NE manbai) tormozdan chiqib giperaktiv bo'ladi; klonidin NE chiqishini kamaytiradi.",
+          "vinyetka_uz": "Har kuni geroin iste'mol qilgan 31 yoshli erkak 18 soat oldin to'xtatgan. U xavotirli va bezovta, esnaydi, burnidan suv oqadi, ko'z yoshlanadi, \"g'oz terisi\", qorachiqlar keng, diareya va taxikardiya bor.",
+          "savol_uz": "Bu belgilarning ko'pini qaysi yadro giperaktivligi keltirib chiqaradi?",
+          "javoblar_uz": [
+            "locus caeruleus",
+            "choc yadrolari",
+            "nucleus accumbens",
+            "Meynert bazal yadrosi",
+            "qora modda"
+          ]
+        },
+        {
+          "vinyetka": "A 25-year-old man started treatment for latent tuberculosis 3 months ago without vitamin supplementation. He is brought in after a generalized tonic-clonic seizure; glucose and electrolytes are normal.",
+          "savol": "Reduced activity of which enzyme best explains the seizure?",
+          "javoblar": [
+            "Glutamate decarboxylase",
+            "GABA transaminase",
+            "Choline acetyltransferase",
+            "Tyrosine hydroxylase",
+            "Monoamine oxidase"
+          ],
+          "togri": 0,
+          "izoh": "Izoniazid B6 ni kamaytiradi; B6 ga bog'liq glutamat-dekarboksilaza GABA hosil qila olmaydi -> tormoz kamayadi -> tutqanoq.",
+          "vinyetka_uz": "25 yoshli erkak 3 oy oldin latent sil davosini vitamin qo'shimchasisiz boshlagan. U generalizatsiyalangan tonik-klonik tutqanoqdan keyin keltirildi; glyukoza va elektrolitlar normal.",
+          "savol_uz": "Tutqanoqni qaysi ferment faolligi pasayishi eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "glutamat-dekarboksilaza",
+            "GABA-transaminaza",
+            "xolin-atsetiltransferaza",
+            "tirozin gidroksilaza",
+            "monoaminoksidaza"
+          ]
+        },
+        {
+          "vinyetka": "A 19-year-old man is brought by police after attacking strangers. He is agitated, seems not to feel pain, and has vertical and horizontal nystagmus, ataxia, BP 170/100 mm Hg and heavy sweating.",
+          "savol": "The drug he used acts mainly by which mechanism?",
+          "javoblar": [
+            "NMDA receptor antagonism",
+            "Dopamine reuptake inhibition",
+            "5-HT2A receptor agonism",
+            "Mu-opioid receptor agonism",
+            "GABA-A receptor potentiation"
+          ],
+          "togri": 0,
+          "izoh": "PCP - NMDA antagonisti: zo'ravonlik, vertikal nistagm, ataksiya, gipertenziya, terlash. Ketamin ham shu mexanizmda.",
+          "vinyetka_uz": "19 yoshli yigitni notanish odamlarga hujum qilgani uchun politsiya olib keldi. U qo'zg'algan, og'riq sezmaydigandek, vertikal va gorizontal nistagm, ataksiya, QB 170/100 mm sim. ust. va kuchli terlash bor.",
+          "savol_uz": "U iste'mol qilgan modda asosan qaysi mexanizm orqali ta'sir qiladi?",
+          "javoblar_uz": [
+            "NMDA antagonizmi",
+            "dofamin qamrovini to'sish",
+            "5-HT2A agonizmi",
+            "mu-opioid agonizmi",
+            "GABA-A kuchaytirish"
+          ]
+        },
+        {
+          "vinyetka": "A 76-year-old woman has 3 years of progressive memory loss and getting lost in familiar places. MRI shows diffuse cortical and hippocampal atrophy. Donepezil is started.",
+          "savol": "Loss of neurons in which structure underlies the targeted deficit?",
+          "javoblar": [
+            "Basal nucleus of Meynert",
+            "Locus ceruleus",
+            "Raphe nuclei",
+            "Ventral tegmental area",
+            "Substantia nigra pars compacta"
+          ],
+          "togri": 0,
+          "izoh": "Altsgeymerda Meynert bazal yadrosi xolinergik neyronlari nobud bo'ladi -> ACh ↓; donepezil atsetilxolinesterazani to'sadi.",
+          "vinyetka_uz": "76 yoshli ayolda 3 yildan beri zo'rayib boruvchi xotira pasayishi bor, tanish joylarda adashib qoladi. MRTda tarqoq po'stloq va gippokamp atrofiyasi. Donepezil boshlandi.",
+          "savol_uz": "Davo nishonga olgan yetishmovchilik qaysi tuzilma neyronlari yo'qolishiga bog'liq?",
+          "javoblar_uz": [
+            "Meynert bazal yadrosi",
+            "locus caeruleus",
+            "choc yadrolari",
+            "ventral tegmental soha",
+            "qora modda"
+          ]
+        },
+        {
+          "vinyetka": "A 41-year-old man has 2 years of irritability and involuntary dance-like movements; his father had similar symptoms. MRI shows atrophy of the caudate nuclei.",
+          "savol": "Which neurotransmitter pattern is expected in this disease?",
+          "javoblar": [
+            "Decreased GABA and ACh, increased dopamine",
+            "Decreased dopamine, increased ACh",
+            "Increased GABA, decreased dopamine",
+            "Decreased NE, increased serotonin",
+            "Increased glutamate and ACh"
+          ],
+          "togri": 0,
+          "izoh": "Huntington: striatum GABAergik va xolinergik neyronlari nobud bo'ladi - GABA ↓, ACh ↓, DA nisbatan ↑ -> xoreya.",
+          "vinyetka_uz": "41 yoshli erkakda 2 yildan beri jahldorlik va ixtiyorsiz \"raqssimon\" harakatlar bor; otasida ham shunday belgilar bo'lgan. MRTda kaudat yadrolari atrofiyasi.",
+          "savol_uz": "Bu kasallikda qaysi neyromediator o'zgarishlari kutiladi?",
+          "javoblar_uz": [
+            "GABA, ACh ↓, DA ↑",
+            "DA ↓, ACh ↑",
+            "GABA ↑, DA ↓",
+            "NE ↓, 5-HT ↑",
+            "glutamat, ACh ↑"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Kindik sathi qaysi dermatom?",
+          "javob": "T10 - umbilicus (erta appenditsit og'rig'i)"
+        },
+        {
+          "savol": "So'rg'ich va xanjarsimon o'simta sathidagi dermatomlar?",
+          "javob": "T4 - papilla mammae; T7 - processus xiphoideus"
+        },
+        {
+          "savol": "Diafragmani qaysi nerv va qaysi segmentlar innervatsiya qiladi?",
+          "javob": "N. phrenicus - C3, C4, C5"
+        },
+        {
+          "savol": "VZV latent holda qayerda yashaydi?",
+          "javob": "Ganglion spinale - orqa ildiz tuguni (va uch shoxli nerv tuguni)"
+        },
+        {
+          "savol": "Biceps, triceps, tizza va Axill reflekslarining asosiy ildizlari?",
+          "javob": "C5, C7, L4, S1"
+        },
+        {
+          "savol": "Kremaster va anal reflekslar segmentlari?",
+          "javob": "Kremaster - L1-L2; anal - S3-S4"
+        },
+        {
+          "savol": "Foot drop, reflekslar normal - qaysi ildiz va qaysi disk?",
+          "javob": "L5 ildizi - L4/L5 disk churrasi"
+        },
+        {
+          "savol": "Katta odamda Babinski belgisi nimani bildiradi?",
+          "javob": "Yuqori motoneyron (tractus corticospinalis) shikasti"
+        },
+        {
+          "savol": "Miyada noradrenalin va serotoninning asosiy manbalari?",
+          "javob": "Locus caeruleus (NE); nuclei raphe (5-HT)"
+        },
+        {
+          "savol": "GABA sintezi fermenti va kofaktori?",
+          "javob": "Glutamat-dekarboksilaza (GAD) - vitamin B6"
+        },
+        {
+          "savol": "Benzodiazepin va barbiturat GABA-A ga ta'sir farqi?",
+          "javob": "BZD - ochilish chastotasi; barbiturat - ochilish davomiyligi"
+        },
+        {
+          "savol": "Serotonin sindromi antidoti?",
+          "javob": "Cyproheptadinum - siproheptadin (5-HT2A antagonisti)"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t14_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "O'ng ko'krak bo'shlig'i, o'pka olib tashlangan. '?' bilan belgilangan, perikard yon yuzasi bo'ylab o'pka ildizi OLDIDAN diafragmaga tushuvchi C3-C5 nervi qaysi?",
+          "javoblar": [
+            "N. phrenicus dexter - o'ng diafragma nervi",
+            "N. vagus dexter - o'ng adashgan nerv",
+            "Truncus sympathicus - simpatik ustun",
+            "N. splanchnicus major - katta ichki a'zolar nervi"
+          ],
+          "togri": 0,
+          "izoh": "N. phrenicus (C3-C5) o'pka ildizi oldidan perikard bo'ylab tushadi; ta'sirlanishi yelkaga og'riq beradi, uzilishi - diafragma ko'tariladi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t14_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miya pastdan, o'rta miya ko'ndalang kesilgan. '?' bilan belgilangan, oyoqcha asosi va tegmentum orasidagi qora pigmentli qatlam - nigrostriatal dofamin yo'lining boshlanishi qaysi?",
+          "javoblar": [
+            "Substantia nigra - qora modda",
+            "Nucleus ruber - qizil yadro",
+            "Tegmentum - qopqoq",
+            "Corpus mamillare - so'rg'ichsimon tana"
+          ],
+          "togri": 0,
+          "izoh": "Qora modda (pars compacta) dofaminni dorsal striatumga yuboradi; Parkinsonda uning neyronlari nobud bo'ladi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t14_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Ko'krak umurtqasi sathidagi ko'ndalang kesim. '?' bilan belgilangan, orqa ildizdagi yo'g'onlashma - suvchechakdan keyin VZV umrbod yashirinadigan joy qaysi?",
+          "javoblar": [
+            "Ganglion spinale - orqa ildiz tuguni",
+            "Ganglion trunci sympathici - simpatik ustun tuguni",
+            "Radix anterior - oldingi ildiz",
+            "Ramus communicans - biriktiruvchi shox"
+          ],
+          "togri": 0,
+          "izoh": "VZV orqa ildiz tugunidagi sezuvchi neyronlarda latent yotadi; faollashsa bitta dermatomda herpes zoster chiqadi."
+        }
+      ],
+      "xulosa": [
+        "Dermatom nuqtalari: C2 ensa, C3 baland yoqa, C4 past yoqa, C6 bosh barmoq, T4 so'rg'ich, T7 xanjarsimon o'simta, T10 kindik, L1 chov boylami, L4 tizza, S2-S4 oraliq.",
+        "C1-C7 nervlar o'z umurtqasi ustidan, C8 - C7 va T1 orasidan, T1 dan pastdagilar o'z umurtqasi ostidan chiqadi.",
+        "N. phrenicus (C3-C5): diafragma ta'sirlanishi yelkaga og'riq (o't pufagi), hiqichoq; uzilishi - diafragma gumbazi ko'tariladi, hansirash.",
+        "Herpes zoster - orqa ildiz tugunidagi VZV faollashuvi: bitta dermatom, bir tomonlama, o'rta chiziqdan o'tmaydi; keksalar va immunosupressiyada.",
+        "Reflekslar: Axill S1, tizza L4, biceps C5, triceps C7 (\"1-2 buckle my shoe ... 7-8 lay them straight\"); kremaster L1-L2, anal S3-S4.",
+        "Shkala: 0 yo'q, 1+ susaygan (LMN), 2+ norma, 3+ jonli (UMN), 4+ klonus; UMN - spastiklik, Babinski; LMN - atrofiya, fastsikulyatsiya.",
+        "L4/L5 churra - L5: foot drop, reflekslar normal; L5/S1 churra - S1: plantar bukilish zaif, Axill refleksi yo'q.",
+        "Primitiv reflekslar (Moro, rooting, so'rish, kaft, Babinski, Galant) 1 yoshgacha yo'qoladi; kattada qaytishi - peshona bo'lagi shikasti.",
+        "Sintez joylari: NE - locus caeruleus, DA - VTA va qora modda, 5-HT - choc yadrolari, ACh - Meynert yadrosi, GABA - n. accumbens; GAD va GABA-T B6 talab qiladi.",
+        "Serotonin sindromi - klonus, giperrefleksiya, tez boshlanish, siproheptadin; NMS - lead-pipe rigidlik, CK ↑, dantrolen; PCP - NMDA antagonisti, vertikal nistagm."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [
