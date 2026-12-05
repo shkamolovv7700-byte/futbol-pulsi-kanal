@@ -221,28 +221,58 @@ def step_items(lessons: list[dict], step: str | None) -> list[tuple[int, str, in
     return [(int(n) - 1, stage, k, x) for k, x in enumerate(lessons[int(n) - 1][stage])]
 
 
-def due_count(total: int, now: datetime) -> int:
-    """Hozirgacha nechta post chiqqan bo'lishi kerak: 10 tagacha - SLOTS soatlarida,
-    ko'proq bo'lsa (aralash kun) - 08:00-22:00 oralig'ida teng taqsimlanadi."""
-    if total <= len(SLOTS):
+DAY_ROLLOVER_H = 3  # kanal kuni soat 03:00 da almashadi (tungi postlar oldingi kunga tegishli)
+
+
+def eff_day(now: datetime) -> str:
+    """Kanal kuni: 00:00-02:59 hali oldingi kun hisoblanadi (masalan, tungi 02:00 gacha davom etgan dars)."""
+    return f"{now - timedelta(hours=DAY_ROLLOVER_H):%Y-%m-%d}"
+
+
+def eff_minutes(now: datetime) -> int:
+    """Kanal kuni boshidan daqiqalar: 01:30 -> 25*60+30."""
+    m = now.hour * 60 + now.minute
+    return m + 24 * 60 if now.hour < DAY_ROLLOVER_H else m
+
+
+def day_end(day: str) -> int:
+    """Bugungi postlar tugash vaqti (daqiqa). usmle_darslar.json 'kech_oyna': {"2026-12-05": "02:00"}."""
+    try:
+        late = json.loads(LESSONS_FILE.read_text(encoding="utf-8")).get("kech_oyna", {}).get(day)
+    except Exception:
+        late = None
+    if not late:
+        return DAY_END
+    h, m = map(int, late.split(":"))
+    return (h + (24 if h < DAY_ROLLOVER_H else 0)) * 60 + m
+
+
+def due_count(total: int, now: datetime, start_min: int = None, end_min: int = None) -> int:
+    """Hozirgacha nechta post chiqqan bo'lishi kerak: odatiy kunda 10 tagacha - SLOTS soatlarida,
+    aks holda oyna (odatda 08:00-22:00) bo'ylab teng taqsimlanadi."""
+    start_min = DAY_START if start_min is None else start_min
+    end_min = DAY_END if end_min is None else end_min
+    if total <= len(SLOTS) and start_min == DAY_START and end_min == DAY_END:
         return min(total, sum(1 for h in SLOTS if h <= now.hour))
-    minutes = now.hour * 60 + now.minute
-    if minutes < DAY_START:
+    minutes = eff_minutes(now)
+    if minutes < start_min:
         return 0
-    return min(total, int((minutes - DAY_START) / ((DAY_END - DAY_START) / total)) + 1)
+    span = max(end_min - start_min, 30)
+    return min(total, int((minutes - start_min) / (span / total)) + 1)
 
 
 def lesson_item(data: dict, now: datetime):
     """Har kuni bitta qadam. Kun tugaguncha chiqmay qolgan postlar ertasi kuni davom etadi (ma'lumot
     to'liq chiqishi uchun). Darsi hali qo'shilmagan qadam o'tkazib yuboriladi va dars qo'shilganda
     navbatdagi bo'ladi. Qaytaradi: (qadam, tartib, jami, (dars, bosqich, k, element)) yoki None."""
-    lessons, today = data["darslar"], f"{now:%Y-%m-%d}"
+    lessons, today = data["darslar"], eff_day(now)
     d = state.setdefault("dars", {})
     if "idx" in d:  # eski holat formati -> yangi
         d.update(joriy=f"{d.pop('idx') + 1}:{d.pop('bosqich')}", bajarildi=[])
     d.setdefault("bajarildi", [])
     d.setdefault("pos", 0)
-    if d.get("kun") != today:
+    late = d.get("kun") == today and not d.get("joriy")  # kun boshida dars yo'q edi - endi paydo bo'lgan bo'lishi mumkin
+    if d.get("kun") != today or late:
         cur = step_items(lessons, d.get("joriy"))
         if cur is None or d["pos"] >= len(cur):  # joriy qadam tugagan - keyingisini tanlaymiz
             if cur is not None:
@@ -261,11 +291,13 @@ def lesson_item(data: dict, now: datetime):
             if d["joriy"]:
                 state.setdefault("tarix", {})[today] = d["joriy"]  # yakshanba 'hafta xulosasi' uchun
         d["kun"], d["boshlanish"] = today, d["pos"]  # bugun shu tartibdan boshladik
+        # kech boshlangan qadam: postlar hozirdan kun oxirigacha teng taqsimlanadi
+        d["oyna_bosh"] = max(DAY_START, eff_minutes(now)) if (late and d.get("joriy")) else DAY_START
     cur = step_items(lessons, d.get("joriy"))
     if not cur or d["pos"] >= len(cur):
         return None  # bugungi qadam tugadi yoki yangi dars yo'q
     start = d.get("boshlanish", 0)
-    if d["pos"] - start >= due_count(len(cur) - start, now):
+    if d["pos"] - start >= due_count(len(cur) - start, now, d.get("oyna_bosh", DAY_START), day_end(today)):
         return None  # keyingi post vaqti hali kelmadi
     return d["joriy"], d["pos"], len(cur), cur[d["pos"]]
 
@@ -373,7 +405,8 @@ def extra_due(lessons: list[dict], now: datetime):
     nums = postlar_lessons(d.get("joriy"))
     if not nums or any(n > len(lessons) for n in nums):
         return None
-    gap = 5 if len(nums) > 1 else EXTRA_GAP_MIN  # ikki darsli kunda postlar zichroq
+    dense = len(nums) > 1 or d.get("oyna_bosh", DAY_START) != DAY_START or day_end(eff_day(now)) != DAY_END
+    gap = 4 if dense else EXTRA_GAP_MIN  # ikki darsli yoki kech boshlangan kunda postlar zichroq
     last = d.get("oxirgi_vaqt", "")
     if last and last > (now - timedelta(minutes=gap)).isoformat(timespec="minutes"):
         return None
@@ -385,7 +418,7 @@ def extra_due(lessons: list[dict], now: datetime):
         return n, lessons[n], k, len(extras), e
     summaries = [n - 1 for n in nums if lessons[n - 1].get("xulosa")]
     done = int(d.get("xulosa") or 0)  # eski holatda True bo'lishi mumkin
-    if posts_done and k >= len(extras) and done < len(summaries) and now.hour * 60 + now.minute >= SUMMARY_FROM:
+    if posts_done and k >= len(extras) and done < len(summaries) and eff_minutes(now) >= min(SUMMARY_FROM, day_end(eff_day(now)) - 30):
         n = summaries[done]
         return n, lessons[n], None, None, ("xulosa", lessons[n]["xulosa"])
     return None
@@ -618,7 +651,7 @@ async def run_once(client: TelegramClient) -> None:
     now = datetime.now()
     lessons = json.loads(LESSONS_FILE.read_text(encoding="utf-8"))
     skip = set(json.loads(LESSONS_FILE.read_text(encoding="utf-8")).get("takrorlashsiz_yakshanbalar", []))
-    if now.weekday() == REVIEW_DAY and f"{now:%Y-%m-%d}" not in skip:  # yakshanba - takrorlash kuni
+    if (now - timedelta(hours=DAY_ROLLOVER_H)).weekday() == REVIEW_DAY and eff_day(now) not in skip:  # yakshanba
         d = state.setdefault("dars", {})
         rv = review_due(lessons, now) if d.get("keyingi_urinish", "") <= now.isoformat(timespec="minutes") else None
         save_state()

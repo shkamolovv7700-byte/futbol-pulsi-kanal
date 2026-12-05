@@ -20,7 +20,7 @@ import logging
 import os
 import subprocess
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from telethon import TelegramClient
 from telethon.sessions import StringSession
@@ -47,7 +47,10 @@ def git_save(path) -> None:
 
 async def loop(module, client: TelegramClient, minutes: int, until_hour: int) -> None:
     end = time.monotonic() + minutes * 60
-    while time.monotonic() < end and datetime.now().hour < until_hour:
+    # --until soati kanal kuniga nisbatan (03:00 da almashadi): 23 - shu kuni 23:00, 27 - ertasi 03:00
+    base = (datetime.now() - timedelta(hours=3)).replace(hour=0, minute=0, second=0, microsecond=0)
+    deadline = base + timedelta(hours=until_hour)
+    while time.monotonic() < end and datetime.now() < deadline:
         try:
             await module.run_once(client)
         except Exception as e:

@@ -20,7 +20,9 @@
     "12:savollar",
     "aralash:7,8",
     "13:postlar",
-    "13:savollar"
+    "13:savollar",
+    "14:postlar",
+    "14:savollar"
   ],
   "darslar": [
     {
@@ -12023,5 +12025,8 @@
   ],
   "takrorlashsiz_yakshanbalar": [
     "2026-11-22"
-  ]
+  ],
+  "kech_oyna": {
+    "2026-12-05": "02:00"
+  }
 }
