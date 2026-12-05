@@ -224,27 +224,38 @@ def step_items(lessons: list[dict], step: str | None) -> list[tuple[int, str, in
 DAY_ROLLOVER_H = 3  # kanal kuni soat 03:00 da almashadi (tungi postlar oldingi kunga tegishli)
 
 
-def eff_day(now: datetime) -> str:
-    """Kanal kuni: 00:00-02:59 hali oldingi kun hisoblanadi (masalan, tungi 02:00 gacha davom etgan dars)."""
-    return f"{now - timedelta(hours=DAY_ROLLOVER_H):%Y-%m-%d}"
-
-
-def eff_minutes(now: datetime) -> int:
-    """Kanal kuni boshidan daqiqalar: 01:30 -> 25*60+30."""
-    m = now.hour * 60 + now.minute
-    return m + 24 * 60 if now.hour < DAY_ROLLOVER_H else m
-
-
-def day_end(day: str) -> int:
-    """Bugungi postlar tugash vaqti (daqiqa). usmle_darslar.json 'kech_oyna': {"2026-12-05": "02:00"}."""
+def _late_end(day: str):
+    """'kech_oyna' bo'yicha shu kanal kunining tugash vaqti (daqiqa, kun boshidan) yoki None.
+    12:00 dan kichik soat ertasi kunga tegishli: "02:00" -> 26*60, "08:00" -> 32*60."""
     try:
         late = json.loads(LESSONS_FILE.read_text(encoding="utf-8")).get("kech_oyna", {}).get(day)
     except Exception:
         late = None
     if not late:
-        return DAY_END
+        return None
     h, m = map(int, late.split(":"))
-    return (h + (24 if h < DAY_ROLLOVER_H else 0)) * 60 + m
+    return (h + (24 if h < 12 else 0)) * 60 + m
+
+
+def eff_day(now: datetime) -> str:
+    """Kanal kuni: odatda 03:00 da almashadi; oldingi kun uchun 'kech_oyna' bo'lsa - u tugaganidan 1 soat keyin."""
+    yesterday = f"{now - timedelta(days=1):%Y-%m-%d}"
+    late = _late_end(yesterday)
+    minutes = now.hour * 60 + now.minute
+    if now.hour < DAY_ROLLOVER_H or (late and minutes < late - 24 * 60 + 60):
+        return yesterday
+    return f"{now:%Y-%m-%d}"
+
+
+def eff_minutes(now: datetime) -> int:
+    """Kanal kuni boshidan daqiqalar: tungi 01:30 -> 25*60+30."""
+    m = now.hour * 60 + now.minute
+    return m + 24 * 60 if eff_day(now) != f"{now:%Y-%m-%d}" else m
+
+
+def day_end(day: str) -> int:
+    """Bugungi postlar tugash vaqti (daqiqa). usmle_darslar.json 'kech_oyna': {"2026-12-05": "08:00"}."""
+    return _late_end(day) or DAY_END
 
 
 def due_count(total: int, now: datetime, start_min: int = None, end_min: int = None) -> int:
@@ -651,7 +662,7 @@ async def run_once(client: TelegramClient) -> None:
     now = datetime.now()
     lessons = json.loads(LESSONS_FILE.read_text(encoding="utf-8"))
     skip = set(json.loads(LESSONS_FILE.read_text(encoding="utf-8")).get("takrorlashsiz_yakshanbalar", []))
-    if (now - timedelta(hours=DAY_ROLLOVER_H)).weekday() == REVIEW_DAY and eff_day(now) not in skip:  # yakshanba
+    if datetime.strptime(eff_day(now), "%Y-%m-%d").weekday() == REVIEW_DAY and eff_day(now) not in skip:  # yakshanba
         d = state.setdefault("dars", {})
         rv = review_due(lessons, now) if d.get("keyingi_urinish", "") <= now.isoformat(timespec="minutes") else None
         save_state()

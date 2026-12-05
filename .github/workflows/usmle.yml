@@ -39,11 +39,11 @@ jobs:
           git config user.name "kanal-bot"
           git config user.email "kanal-bot@users.noreply.github.com"
       # har daqiqada tekshiradi; holat har postdan keyin darhol repoga yoziladi
-      - run: python bulut.py usmle --loop 330 --until 27
+      - run: python bulut.py usmle --loop 330 --until 33
         timeout-minutes: 340
       - name: Keyingi nusxani ishga tushirish
         if: success()  # xato bo'lsa - zaxira jadval 20 daqiqada qayta urinadi
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          h=$(date +%-H); if [ "$h" -ge 7 ] || [ "$h" -lt 2 ]; then gh workflow run usmle.yml --ref main; fi
+          h=$(date +%-H); if [ "$h" -ge 6 ] || [ "$h" -lt 3 ]; then gh workflow run usmle.yml --ref main; fi
