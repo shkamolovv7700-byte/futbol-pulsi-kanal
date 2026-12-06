@@ -33,8 +33,8 @@
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 15,
-    "oxirgi_vaqt": "2026-12-06T07:56",
-    "takrorlash_ok": 58,
+    "oxirgi_vaqt": "2026-12-06T09:00",
+    "takrorlash_ok": 59,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')",
     "oyna_bosh": 1506,
     "xulosa": 1
@@ -69,113 +69,109 @@
     "2026-12-05": "14:postlar"
   },
   "takrorlash": {
-    "kun": "2026-11-29",
+    "kun": "2026-12-06",
     "reja": [
       {
         "t": "09:00",
         "turi": "hafta_xulosa",
         "darslar": [
-          6,
-          7,
-          8,
-          9,
-          10
+          11,
+          12,
+          13
         ]
       },
       {
         "t": "10:00",
         "turi": "masala",
-        "n": 10,
-        "k": 3
+        "n": 7,
+        "k": 12
       },
       {
         "t": "10:41",
         "turi": "karta",
-        "n": 7,
-        "k": 9
+        "n": 12,
+        "k": 2
       },
       {
         "t": "11:23",
         "turi": "masala",
-        "n": 9,
-        "k": 7
+        "n": 3,
+        "k": 11
       },
       {
         "t": "12:04",
         "turi": "rasm_test",
-        "n": 5,
+        "n": 6,
         "k": 2
       },
       {
         "t": "12:46",
         "turi": "masala",
-        "n": 2,
-        "k": 2
+        "n": 4,
+        "k": 16
       },
       {
         "t": "13:00",
         "turi": "eng_qiyin",
         "darslar": [
-          6,
-          7,
-          8,
-          9,
-          10
+          11,
+          12,
+          13
         ]
       },
       {
         "t": "13:27",
         "turi": "karta",
-        "n": 7,
+        "n": 12,
         "k": 7
       },
       {
         "t": "14:09",
         "turi": "masala",
-        "n": 9,
+        "n": 10,
         "k": 5
       },
       {
         "t": "14:50",
         "turi": "rasm_test",
-        "n": 9,
-        "k": 1
+        "n": 11,
+        "k": 0
       },
       {
         "t": "15:32",
         "turi": "masala",
-        "n": 4,
-        "k": 14
+        "n": 12,
+        "k": 5
       },
       {
         "t": "16:13",
         "turi": "karta",
-        "n": 6,
-        "k": 0
+        "n": 11,
+        "k": 11
       },
       {
         "t": "16:55",
         "turi": "masala",
-        "n": 10,
-        "k": 1
+        "n": 4,
+        "k": 11
       },
       {
         "t": "17:36",
         "turi": "rasm_test",
-        "n": 6,
-        "k": 0
+        "n": 11,
+        "k": 1
       },
       {
         "t": "18:18",
         "turi": "masala",
-        "n": 8,
-        "k": 6
+        "n": 1,
+        "k": 9
       },
       {
         "t": "19:00",
         "turi": "karta",
-        "n": 9,
-        "k": 9
+        "n": 13,
+        "k": 3
       },
       {
         "t": "19:55",
@@ -185,31 +181,31 @@
       {
         "t": "20:00",
         "turi": "imtihon",
-        "n": 6,
-        "k": 5,
+        "n": 12,
+        "k": 13,
         "i": 0,
         "soni": 10
       },
       {
         "t": "20:05",
         "turi": "imtihon",
-        "n": 8,
-        "k": 4,
+        "n": 11,
+        "k": 8,
         "i": 1,
         "soni": 10
       },
       {
         "t": "20:10",
         "turi": "imtihon",
-        "n": 6,
-        "k": 11,
+        "n": 13,
+        "k": 6,
         "i": 2,
         "soni": 10
       },
       {
         "t": "20:15",
         "turi": "imtihon",
-        "n": 8,
+        "n": 13,
         "k": 10,
         "i": 3,
         "soni": 10
@@ -217,48 +213,48 @@
       {
         "t": "20:20",
         "turi": "imtihon",
-        "n": 7,
-        "k": 5,
+        "n": 11,
+        "k": 13,
         "i": 4,
         "soni": 10
       },
       {
         "t": "20:25",
         "turi": "imtihon",
-        "n": 6,
-        "k": 6,
+        "n": 13,
+        "k": 4,
         "i": 5,
         "soni": 10
       },
       {
         "t": "20:30",
         "turi": "imtihon",
-        "n": 8,
-        "k": 13,
+        "n": 13,
+        "k": 0,
         "i": 6,
         "soni": 10
       },
       {
         "t": "20:35",
         "turi": "imtihon",
-        "n": 7,
-        "k": 11,
+        "n": 12,
+        "k": 14,
         "i": 7,
         "soni": 10
       },
       {
         "t": "20:40",
         "turi": "imtihon",
-        "n": 10,
-        "k": 12,
+        "n": 13,
+        "k": 5,
         "i": 8,
         "soni": 10
       },
       {
         "t": "20:45",
         "turi": "imtihon",
-        "n": 7,
-        "k": 10,
+        "n": 12,
+        "k": 16,
         "i": 9,
         "soni": 10
       },
@@ -272,7 +268,7 @@
         "turi": "reja"
       }
     ],
-    "pos": 29
+    "pos": 1
   },
   "sorovlar": [
     {
