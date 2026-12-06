@@ -25,26 +25,26 @@
       "12:savollar",
       "aralash:7,8",
       "13:postlar",
-      "13:savollar"
+      "13:savollar",
+      "14:postlar"
     ],
-    "pos": 48,
-    "joriy": "14:postlar",
-    "kun": "2026-12-05",
+    "pos": 0,
+    "joriy": "14:savollar",
+    "kun": "2026-12-07",
     "boshlanish": 0,
     "urinish": 0,
-    "qoshimcha": 15,
+    "qoshimcha": 0,
     "oxirgi_vaqt": "2026-12-06T21:30",
     "takrorlash_ok": 87,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')",
-    "oyna_bosh": 1506,
-    "xulosa": 1
+    "oyna_bosh": 480
   },
   "group_id": 3875410361,
   "moderator": {
     "admins": [
       8456959367
     ],
-    "last_id": 1599,
+    "last_id": 1654,
     "strikes": {},
     "reset_day": "2026-12-01"
   },
@@ -66,7 +66,8 @@
     "2026-12-02": "aralash:7,8",
     "2026-12-03": "13:postlar",
     "2026-12-04": "13:savollar",
-    "2026-12-05": "14:postlar"
+    "2026-12-05": "14:postlar",
+    "2026-12-07": "14:savollar"
   },
   "takrorlash": {
     "kun": "2026-12-07",
