@@ -13179,6 +13179,1150 @@
         "Sintez joylari: NE - locus caeruleus, DA - VTA va qora modda, 5-HT - choc yadrolari, ACh - Meynert yadrosi, GABA - n. accumbens; GAD va GABA-T B6 talab qiladi.",
         "Serotonin sindromi - klonus, giperrefleksiya, tez boshlanish, siproheptadin; NMS - lead-pipe rigidlik, CK ↑, dantrolen; PCP - NMDA antagonisti, vertikal nistagm."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 3-dars: orqa miya (1-qism): yo'llar, UMN/LMN va sindromlar",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/3-lesson._Spinal_cord_1-part_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Spinal cord: overall layout",
+          "bandlar": [
+            "Continuation of the medulla oblongata below the foramen magnum",
+            "Adult cord ends at the L1-L2 vertebral level",
+            "Two enlargements: cervical and lumbar",
+            "Tapers into conus medullaris, anchored by filum terminale"
+          ],
+          "izoh": "🧠 Orqa miya (medulla spinalis) - umumiy tuzilishi:\n\n🔸 Uzunchoq miyaning davomi; foramen magnum sathidan boshlanadi va umurtqa kanalida pastga tushadi.\n🔸 Kattalarda u L1-L2 umurtqalari sathida tugaydi (yangi tug'ilganda pastroq - L3 atrofida), chunki umurtqa pog'onasi miyadan tezroq o'sadi.\n\n🔸 Asosiy qismlari:\n• pars cervicalis, thoracica, lumbalis va sacralis;\n• ikki yo'g'onlashma - intumescentia cervicalis va lumbalis (qo'l-oyoq nervlari shu yerdan chiqadi);\n• pastki uchi - conus medullaris, undan filum terminale davom etadi;\n• conus ostida ildizlar to'plami - cauda equina.\n\n💡 USMLE: lyumbal punksiya L3/L4 yoki L4/L5 orasidan qilinadi - orqa miya bu sathdan yuqorida tugaydi, igna faqat ildizlarni chetga suradi.\n\n🖼 Rasmda: medulla spinalis oldidan - pyramis, decussatio pyramidum, intumescentiae, conus medullaris, filum terminale.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_01.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Conus medullaris",
+          "bandlar": [
+            "Cone-shaped caudal end of the spinal cord",
+            "Contains cord segments S3-S5 (and coccygeal)",
+            "In adults lies at the L1-L2 vertebral level",
+            "S2-S4 centres here control bladder, bowel and erection"
+          ],
+          "izoh": "🔻 Conus medullaris - orqa miyaning konussimon pastki uchi.\n\n🔸 Unda qaysi segmentlar bor:\n• eng pastki segmentlar - S3, S4, S5 va dum segmenti;\n• yaqinida S2-S4 parasimpatik markazlari: siydik pufagi, to'g'ri ichak va erektsiya nazorati.\n\n🔸 Joylashuvi:\n• kattalarda L1-L2 umurtqalari sathida (ko'pincha L1 ning pastki qirrasi);\n• bolalarda pastroq joylashadi.\n\n🔸 Klinik ahamiyati:\n• L1-L2 sathidagi shikastlanish yoki o'sma conus sindromini beradi: oraliq (saddle) sezgisi yo'qolishi, siydik-axlat tuta olmaslik, impotensiya;\n• bu sohadagi jarohatda orqa miya to'qimasi ham, ildizlar ham zararlanishi mumkin.\n\n💡 USMLE: \"Conus medullaris = S3-S5, L1-L2 umurtqa sathida\" - segment va umurtqa raqamlari bir xil emasligini unutmang.\n\n🖼 Rasmda: pastki uchi oldidan - conus medullaris, filum terminale, cauda equina, ganglion spinale.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_02.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Cauda equina",
+          "bandlar": [
+            "'Horse's tail': lumbar, sacral and coccygeal nerve roots",
+            "Roots descend below the conus inside the dural sac",
+            "Float in CSF of the lumbar cistern",
+            "LP needle pushes roots aside rather than piercing cord"
+          ],
+          "izoh": "🐎 Cauda equina - \"ot dumi\".\n\n🔸 Nima u:\n• bel, dumg'aza va dum orqa miya nervlarining ildizlari;\n• orqa miya umurtqa kanalidan qisqa bo'lgani uchun pastki ildizlar o'z teshigiga (foramen intervertebrale) yetish uchun uzoq pastga tushadi;\n• conus medullaris ostida ular to'plam bo'lib, ot dumiga o'xshaydi.\n\n🔸 Qayerda yotadi:\n• dura mater qopchasi ichida, cisterna lumbalis likvorida \"suzib\" yuradi;\n• dura qopchasi S2 umurtqa sathigacha davom etadi.\n\n🔸 Klinik ahamiyati:\n• lyumbal punksiyada igna ildizlarni teshmay, ularni chetga suradi - shu sababli xavfsiz;\n• katta disk churrasi yoki o'sma ularni bosganda cauda equina sindromi rivojlanadi (alohida postda).\n\n💡 Cauda equina - periferik nerv ildizlari, ya'ni zararlanishi LMN belgilarini beradi.\n\n🖼 Rasmda: umurtqa kanali orqadan ochilgan - cauda equina, dura mater spinalis, ganglion spinale.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Filum terminale",
+          "bandlar": [
+            "Thin pial strand extending from the tip of the conus",
+            "Pierces the dural sac and attaches to the coccyx",
+            "Anchors the spinal cord at the bottom of the column",
+            "Tight/thick filum causes tethered cord syndrome"
+          ],
+          "izoh": "🧵 Filum terminale - orqa miyaning \"langari\".\n\n🔸 Tuzilishi:\n• asosan yumshoq parda (pia mater) dan iborat ingichka ip;\n• conus medullaris uchidan boshlanadi;\n• ichki qismi dura qopchasi ichida, keyin qopchani teshib, dura qavati bilan qoplanadi (filum durae matris spinalis) va dum suyagiga yopishadi.\n\n🔸 Vazifasi:\n• orqa miyani pastki tomondan umurtqa pog'onasiga bog'lab, mahkamlab turadi.\n\n🔸 Klinik ahamiyati:\n• filum qalinlashgan yoki taranglashgan bo'lsa, o'sish davomida orqa miya pastga tortiladi - \"tethered cord\" sindromi: oyoqlarda kuchsizlik, siydik buzilishi, bel og'rig'i;\n• ko'pincha spina bifida bilan birga uchraydi.\n\n💡 Esda tuting: filum terminale - pia mater davomi, dura qopchasi esa S2 gacha boradi.\n\n🖼 Rasmda: filum terminale, cauda equina, n. coccygeus va filum durae matris spinalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_04.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Dorsal root ganglion",
+          "bandlar": [
+            "Swelling on the dorsal root in the intervertebral foramen",
+            "Holds cell bodies of primary (1st-order) sensory neurons",
+            "Neurons are pseudounipolar: one process splits in two",
+            "No synapses occur inside the ganglion"
+          ],
+          "izoh": "🟡 Ganglion spinale (orqa ildiz tuguni):\n\n🔸 Joylashuvi:\n• orqa (sezuvchi) ildizda, umurtqalararo teshik yonida.\n\n🔸 Tarkibi:\n• birinchi tartibli sezuvchi neyronlarning tanalari;\n• neyronlar psevdounipolyar: tanadan bitta o'simta chiqib, T shaklida ikkiga bo'linadi - periferik tarmoq teridagi retseptorga, markaziy tarmoq orqa miyaga boradi;\n• tugunda sinaps yo'q - signal to'g'ridan-to'g'ri orqa miyaga o'tadi.\n\n🔸 Klinik ahamiyati:\n• suvchechak virusi (VZV) shu yerda latent yotadi va herpes zoster sifatida dermatom bo'ylab qaytadi;\n• Tabes dorsalisda orqa ildizlar zararlanadi.\n\n💡 USMLE: barcha sezgi yo'llari (spinothalamic va dorsal column) birinchi neyroni ganglion spinale da joylashgan.\n\n🖼 Rasmda: orqa miya bo'lagi ikki nerv ildizi bilan - radix posterior, ganglion spinale, radix anterior, nervus spinalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_05.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Dorsal and ventral roots; spinal nerve",
+          "bandlar": [
+            "Every cord segment gives off one pair of dorsal and ventral roots",
+            "Dorsal root = sensory (afferent) fibres",
+            "Ventral root = motor (efferent) fibres",
+            "They join to form a mixed spinal nerve (31 pairs)"
+          ],
+          "izoh": "🔀 Ildizlar va orqa miya nervi:\n\n🔸 Har bir segmentdan bir juft (chap va o'ng) ildizlar chiqadi:\n• radix posterior (orqa) - sezuvchi, afferent tolalar; ganglion spinale shu ildizda;\n• radix anterior (old) - harakatlantiruvchi, efferent tolalar (oldingi shox motoneyronlari aksonlari).\n\n🔸 Orqa miya nervi:\n• ikki ildiz umurtqalararo teshik sohasida qo'shiladi;\n• hosil bo'lgan nervus spinalis ARALASH - ham sezuvchi, ham harakat tolalari bor;\n• jami 31 juft: 8 bo'yin, 12 ko'krak, 5 bel, 5 dumg'aza, 1 dum.\n\n🔸 Klinik:\n• faqat orqa ildiz zararlansa - sezgi yo'qoladi, kuch saqlanadi;\n• faqat old ildiz zararlansa - kuchsizlik, sezgi saqlanadi;\n• nervning o'zi zararlansa - ikkalasi ham.\n\n💡 Mnemonika: \"Dorsal = Sensory, Ventral = Motor\".\n\n🖼 Rasmda: kesma, radix posterior (ko'k), ganglion spinale, radix anterior (qizil), aralash nervus spinalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Gray matter: dorsal and ventral horns",
+          "bandlar": [
+            "Gray matter is H/butterfly-shaped, surrounding the central canal",
+            "Dorsal (posterior) horn: sensory neurons",
+            "Ventral (anterior) horn: alpha and gamma motor neurons",
+            "Lateral horn (T1-L2): preganglionic sympathetic neurons"
+          ],
+          "izoh": "🦋 Kulrang modda (substantia grisea) - kesmada \"kapalak\" yoki H shaklida.\n\n🔸 Orqa shox (columna posterior):\n• SEZUVCHI; kelayotgan tolalar bu yerda sinaps qiladi;\n• substantia gelatinosa - og'riq signallarining birinchi ishlov joyi.\n\n🔸 Old shox (columna anterior):\n• HARAKAT; alfa va gamma motoneyronlar - pastki motoneyronlar (LMN) tanalari;\n• poliomielit, SMA, ALS da aynan shu yer zararlanadi.\n\n🔸 Yon shox (columna lateralis):\n• T1-L2 segmentlarida; simpatik preganglionar neyronlar (shu jumladan ko'z simpatik yo'li T1 da).\n\n🔸 Markazda - canalis centralis; uning oldida commissura alba anterior (oq kesishma).\n\n💡 USMLE: kesmada qaysi qism zararlanganini topish - butun orqa miya patologiyasining kaliti.\n\n🖼 Rasmda: bel qismi kesmasi - columna anterior, columna lateralis, substantia gelatinosa, commissura anterior alba.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_07.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Cervical enlargement (C5-T1)",
+          "bandlar": [
+            "Thickening of the cord at segments C5-T1",
+            "Extra motor and sensory neurons for the upper limb",
+            "Its ventral rami form the brachial plexus",
+            "Lesion here produces arm signs (LMN) +/- leg signs (UMN)"
+          ],
+          "izoh": "💪 Intumescentia cervicalis - bo'yin yo'g'onlashmasi.\n\n🔸 Segmentlari: C5-T1.\n\n🔸 Nega yo'g'on:\n• qo'lning ko'p sonli mushaklari va keng terisi uchun ko'proq motoneyron va sezuvchi neyron kerak;\n• shu sababli kulrang modda (ayniqsa old shox) kattalashgan.\n\n🔸 Qayerga boradi:\n• bu segmentlar nervlarining old tarmoqlari plexus brachialis (yelka chigali) ni hosil qiladi - qo'lni innervatsiya qiladi.\n\n🔸 Klinik ahamiyati:\n• shu sathdagi shikastlanishda: qo'llarda LMN belgilari (atrofiya, hiporefleksiya), oyoqlarda esa UMN belgilari bo'lishi mumkin;\n• siringomieliya ko'pincha aynan shu sohada (C8-T1) boshlanadi.\n\n💡 Eslab qoling: \"C5-T1 - brachial plexus - qo'llar\".\n\n🖼 Rasmda: orqa miya orqadan - intumescentia cervicalis, funiculus gracilis va cuneatus, N. cervicalis I-VIII.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_08.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Lumbar enlargement (L2-S3)",
+          "bandlar": [
+            "Thickening of the cord at segments L2-S3",
+            "Supplies the lower limb",
+            "Gives rise to the lumbar and sacral plexuses",
+            "Lies at roughly T10-T12 vertebral level"
+          ],
+          "izoh": "🦵 Intumescentia lumbalis - bel yo'g'onlashmasi.\n\n🔸 Segmentlari: L2-S3 (darslikka qarab L1-S3 ham deyiladi).\n\n🔸 Vazifasi:\n• oyoq mushaklari va terisi uchun ko'p neyronlar;\n• bu segmentlardan plexus lumbalis va plexus sacralis hosil bo'ladi - n. femoralis, n. obturatorius, n. ischiadicus va boshqalar.\n\n🔸 Joylashuvi:\n• segmentlar umurtqalardan yuqoriroq bo'lgani uchun bel yo'g'onlashmasi taxminan T10-T12 umurtqalar sathida yotadi;\n• undan keyin conus medullaris va cauda equina keladi.\n\n🔸 Klinik:\n• pastki ko'krak umurtqalari sinishi bel yo'g'onlashmasini zararlashi va oyoqlarda aralash belgilar berishi mumkin.\n\n💡 Eslab qoling: \"L2-S3 - lumbar va sacral plexus - oyoqlar\".\n\n🖼 Rasmda: pastki qism orqadan - intumescentia lumbalis, conus medullaris, cauda equina, N. lumbalis va sacralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_09.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Major spinal tracts: cross-section map",
+          "bandlar": [
+            "Dorsal column (posterior funiculus): fine touch, vibration",
+            "Lateral corticospinal tract: voluntary movement",
+            "Spinothalamic tract (anterolateral): pain and temperature",
+            "Know where each tract lies to localise lesions"
+          ],
+          "izoh": "🗺 Orqa miya kesmasidagi asosiy yo'llar:\n\n🔵 Orqa tizimcha (funiculus posterior / dorsal column):\n• fasciculus gracilis va cuneatus;\n• bosim, vibratsiya, nozik tuyg'u, ongli proprioseptsiya;\n• YUQORIGA, o'z tomonida ko'tariladi.\n\n🔴 Lateral kortikospinal yo'l (tractus corticospinalis lateralis):\n• ixtiyoriy harakat; yon tizimchaning orqa qismida;\n• PASTGA tushadi (UMN aksonlari).\n\n🟢 Spinotalamik yo'l (anterolateral tizim):\n• og'riq, harorat, dag'al tuyg'u;\n• yon-old qismda; qarama-qarshi tomondan kelgan tolalar.\n\n🔸 Kulrang modda: orqa shox - sezuvchi, old shox - motoneyronlar; o'rtada commissura alba anterior.\n\n💡 USMLE: deyarli har bir orqa miya patologiyasi savoli shu 3 yo'l + old shox bilan yechiladi.\n\n🖼 Rasmda: ko'krak qismi kesmasi, uchta asosiy yo'l rangli.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Somatotopy of the spinal tracts",
+          "bandlar": [
+            "Lateral tracts: sacral/leg fibres most LATERAL",
+            "Dorsal column: legs medial (gracilis), arms lateral (cuneatus)",
+            "'Arms outside, legs inside' - like standing with hands at sides",
+            "Fasciculus cuneatus exists only above T6"
+          ],
+          "izoh": "🧍 Yo'llarning somatotopiyasi - tana qismlari yo'l ichida tartib bilan joylashgan.\n\n🔸 Lateral kortikospinal va spinotalamik yo'llar:\n• oyoq (sakral) tolalari eng TASHQARIDA (lateral);\n• bo'yin (qo'l) tolalari ichkarida (medial);\n• sababi: yangi kirgan tolalar ichkari tomonga qo'shilib boradi.\n\n🔸 Orqa tizimcha - \"qo'llar tashqarida, oyoqlar ichkarida\":\n• fasciculus gracilis (medial) - oyoqlar va pastki tana, T6 dan pastdan;\n• fasciculus cuneatus (lateral) - qo'llar va yuqori tana, T6 dan yuqoridan;\n• yonida qo'llari tushirilgan odamni tasavvur qiling.\n\n🔸 Klinik:\n• tashqaridan bosuvchi o'sma avval oyoqlarni (lateral tolalar) zararlaydi;\n• markaziy jarayon (siringomieliya) esa qo'llardan boshlanadi.\n\n💡 Pastki ko'krak (T10) kesmasida faqat fasciculus gracilis bor - cuneatus hali qo'shilmagan.\n\n🖼 Rasmda: kesmada C-T-L-S tartibi har bir yo'lda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dorsal column: gracilis and cuneatus",
+          "bandlar": [
+            "Fasciculus gracilis: medial, lower limb and trunk below T6",
+            "Fasciculus cuneatus: lateral, upper limb and trunk above T6",
+            "Ascend ipsilaterally to the same-named medullary nuclei",
+            "Visible on the posterior cord surface as two strands"
+          ],
+          "izoh": "🔵 Orqa tizimcha: fasciculus gracilis va cuneatus.\n\n🔸 Fasciculus gracilis (nozik tutam):\n• medial joylashgan;\n• oyoqlar va T6 dan pastki tana sezgisi;\n• uzunuchoq miyadagi nucleus gracilis da tugaydi.\n\n🔸 Fasciculus cuneatus (ponasimon tutam):\n• lateral joylashgan;\n• qo'llar va T6 dan yuqori tana sezgisi;\n• nucleus cuneatus da tugaydi.\n\n🔸 Umumiy:\n• vibratsiya, bosim, nozik (ikki nuqtali) tuyg'u, ongli proprioseptsiya;\n• orqa miyada O'Z tomonida ko'tariladi, faqat uzunchoq miyada kesishadi.\n\n🔸 Klinik: Tabes dorsalis, B12 tanqisligi orqa tizimchani zararlaydi - Romberg musbat, vibratsiya yo'qoladi.\n\n💡 Eslab qolish: \"arms outside, legs inside\" - qo'llar (cuneatus) tashqarida, oyoqlar (gracilis) ichkarida.\n\n🖼 Rasmda: orqa miya yuqori qismi orqadan - funiculus gracilis, funiculus cuneatus, sulcus medianus posterior.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_12.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Crossing rule: ascending vs descending tracts",
+          "bandlar": [
+            "Ascending sensory tracts: synapse FIRST, then cross",
+            "Corticospinal tract: crosses FIRST, then synapses",
+            "Spinothalamic crosses in cord; dorsal column in medulla",
+            "Corticospinal crosses at the caudal medulla"
+          ],
+          "izoh": "🔁 Kesishish qoidasi - yo'llarni eslab qolishning kaliti:\n\n🔸 Ko'tariluvchi (sezgi) yo'llar - \"avval sinaps, keyin kesishish\":\n• spinotalamik yo'l: 1-neyron orqa shoxda sinaps qiladi, 2-neyron aksoni darhol commissura alba anterior orqali qarama-qarshi tomonga o'tadi;\n• orqa tizimcha: 1-neyron uzunchoq miyagacha o'z tomonida ko'tariladi, nucleus gracilis/cuneatus da sinaps qiladi, keyin kesishib lemniscus medialis bo'ladi.\n\n🔸 Tushuvchi yo'l - \"avval kesishish, keyin sinaps\":\n• kortikospinal yo'l: UMN aksoni uzunchoq miyaning pastki qismida (decussatio pyramidum) kesishadi, keyin orqa miyaning old shoxida LMN bilan sinaps qiladi.\n\n🔸 Natija:\n• uchala yo'l ham oxir-oqibat miyaning qarama-qarshi yarim shari bilan bog'langan;\n• lekin orqa miyada kesishish SATHI turlicha - shu Brown-Séquard sindromini tushuntiradi.\n\n💡 USMLE: \"Sensory: synapse then cross; Motor: cross then synapse\".\n\n🖼 Rasmda: ikki ketma-ketlik va kesishish joylari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Spinothalamic tract: pathway",
+          "bandlar": [
+            "Pain, temperature and crude touch (A-delta and C fibres)",
+            "1st neuron: DRG -> synapses in dorsal horn",
+            "2nd neuron crosses in anterior white commissure, ascends contralaterally",
+            "3rd neuron: VPL thalamus -> primary somatosensory cortex"
+          ],
+          "izoh": "🟢 Spinotalamik yo'l (anterolateral tizim) - og'riq va harorat:\n\n🔸 Retseptorlar: erkin nerv uchlari; tolalar - A-delta (tez, o'tkir og'riq, sovuq) va C (sekin, simillovchi og'riq, issiq).\n\n🔸 Yo'l bosqichlari:\n1️⃣ Neyron I: ganglion spinale dagi psevdounipolyar neyron; orqa ildiz orqali orqa miyaga kiradi (Lissauer yo'li orqali 1-2 segment ko'tarilishi mumkin);\n2️⃣ Neyron II: orqa shoxda; aksoni commissura alba anterior orqali KESISHADI va qarama-qarshi tomonda yuqoriga ko'tariladi;\n3️⃣ Neyron III: talamusning VPL yadrosi; u yerdan birlamchi somatosensor po'stloqqa (gyrus postcentralis).\n\n🔸 Klinik:\n• orqa miyaning bir tomoni zararlansa, og'riq va harorat QARAMA-QARSHI tomonda, laesiyadan 1-2 segment pastdan yo'qoladi;\n• oldingi oq kesishma zararlansa (siringomieliya) - ikki tomonlama.\n\n💡 Yuzdan og'riq esa trigeminal yo'l orqali VPM ga boradi.\n\n🖼 Rasmda: 3 neyronli yo'l, kesishish orqa miyada.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dorsal column-medial lemniscus pathway",
+          "bandlar": [
+            "Pressure, vibration, fine touch, conscious proprioception",
+            "1st neuron ascends IPSILATERALLY to nucleus gracilis/cuneatus",
+            "2nd neuron crosses in the medulla as the medial lemniscus",
+            "3rd neuron: VPL thalamus -> somatosensory cortex"
+          ],
+          "izoh": "🔵 Orqa tizimcha - medial lemnisk yo'li:\n\n🔸 Vazifasi: bosim, vibratsiya, nozik (ikki nuqtani farqlash) tuyg'u, ongli proprioseptsiya (bo'g'im holatini sezish).\n\n🔸 Yo'l bosqichlari:\n1️⃣ Neyron I: ganglion spinale; markaziy o'simtasi orqa miyaga kiradi va O'Z TOMONIDA orqa tizimchada yuqoriga ko'tariladi;\n2️⃣ Neyron II: uzunchoq miyadagi nucleus gracilis va nucleus cuneatus (ipsilateral); aksonlari (fibrae arcuatae internae) uzunchoq miyada KESISHADI va lemniscus medialis bo'lib ko'tariladi;\n3️⃣ Neyron III: talamus VPL; u yerdan birlamchi somatosensor po'stloq.\n\n🔸 Klinik:\n• orqa miyada bir tomonlama zararlanish - shu yo'l bo'yicha sezgi O'Z TOMONIDA yo'qoladi;\n• uzunchoq miyadan yuqorida - qarama-qarshi tomonda.\n\n💡 Romberg sinamasi aynan shu yo'lni tekshiradi (ko'z yumilganda proprioseptsiyaga tayanish).\n\n🖼 Rasmda: yo'l uzunchoq miyagacha ipsilateral, keyin kesishadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Corticospinal tract: pathway",
+          "bandlar": [
+            "UMN: primary motor cortex (precentral gyrus)",
+            "Descends via posterior limb of internal capsule and cerebral peduncle",
+            "Crosses at the caudal medulla (pyramidal decussation)",
+            "Synapses on LMN in the ventral horn -> NMJ -> skeletal muscle"
+          ],
+          "izoh": "🔴 Kortikospinal yo'l - ixtiyoriy harakat.\n\n🔸 Yo'l bosqichlari:\n1️⃣ Yuqori motoneyron (UMN): birlamchi harakat po'stlog'i (gyrus precentralis);\n2️⃣ aksonlar o'z tomonida pastga tushadi: ichki kapsulaning ORQA oyoqchasi -> miya oyoqchasi (pedunculus cerebri) -> ko'prik -> uzunchoq miya piramidasi;\n3️⃣ uzunchoq miyaning pastki qismida (decussatio pyramidum) taxminan 85-90% tolalar KESISHADI va lateral kortikospinal yo'l bo'lib pastga tushadi;\n4️⃣ Pastki motoneyron (LMN): orqa miyaning old shoxida; aksoni old ildiz orqali chiqadi;\n5️⃣ nerv-mushak sinapsi (NMJ) -> skelet mushagi.\n\n🔸 Klinik:\n• ichki kapsula infarkti (lakunar) - qarama-qarshi tomonda yuz, qo'l, oyoq kuchsizligi;\n• kesishmagan kichik qism - oldingi kortikospinal yo'l (aksial mushaklar).\n\n💡 USMLE: \"cross then synapse\" - motor yo'l.\n\n🖼 Rasmda: UMN -> decussatio pyramidum -> LMN -> mushak.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Pyramidal decussation",
+          "bandlar": [
+            "Crossing of corticospinal fibres at the medulla-cord junction",
+            "Lies just below the medullary pyramids",
+            "About 85-90% of fibres cross to form the lateral tract",
+            "Landmark that decides ipsilateral vs contralateral weakness"
+          ],
+          "izoh": "✖️ Decussatio pyramidum - piramidalar kesishmasi.\n\n🔸 Qayerda:\n• uzunchoq miya va orqa miya chegarasida, uzunchoq miyaning old yuzasidagi piramidalar (pyramis) ostida;\n• tashqaridan ham ko'rinadi: fissura mediana anterior shu joyda kesishgan tolalar bilan to'silgan.\n\n🔸 Nima sodir bo'ladi:\n• kortikospinal tolalarning katta qismi (taxminan 85-90%) qarama-qarshi tomonga o'tib, lateral kortikospinal yo'lni hosil qiladi;\n• qolgan kichik qismi o'z tomonida oldingi kortikospinal yo'l bo'lib tushadi.\n\n🔸 Klinik ahamiyati:\n• bu nuqta - kuchsizlik qaysi tomonda bo'lishini belgilovchi chegara;\n• undan yuqorida (po'stloq, kapsula, miya ustuni) - qarama-qarshi tomon falaji;\n• undan pastda (orqa miya) - o'z tomoni.\n\n💡 Medial medullyar sindromda piramida zararlanadi - qarama-qarshi gemiparez.\n\n🖼 Rasmda: pons, pyramis, oliva, medulla oblongata va decussatio pyramidum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_17.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Corticospinal lesions: above vs below the decussation",
+          "bandlar": [
+            "Lesion ABOVE pyramidal decussation -> contralateral weakness",
+            "Lesion BELOW it (spinal cord) -> ipsilateral weakness",
+            "Examples above: cortex, internal capsule, brainstem",
+            "Examples below: cord hemisection, lateral tract damage"
+          ],
+          "izoh": "⚖️ Kortikospinal yo'l zararlanishi - qaysi tomonda kuchsizlik?\n\n🔸 Kesishmadan YUQORIDA:\n• po'stloq, ichki kapsula, miya oyoqchasi, ko'prik, yuqori uzunchoq miya;\n• tolalar hali kesishmagan -> kuchsizlik QARAMA-QARSHI tomonda;\n• misol: chap ichki kapsula insulti -> o'ng tomon gemiparezi.\n\n🔸 Kesishmadan PASTDA:\n• orqa miya (lateral kortikospinal yo'l);\n• tolalar allaqachon kesishgan -> kuchsizlik O'Z (ipsilateral) tomonida, laesiya sathidan pastda;\n• misol: o'ng tomonlama orqa miya yarim kesilishi -> o'ng oyoq spastik falaji.\n\n🔸 Ikkala holatda ham bu UMN belgilari: spastiklik, giperrefleksiya, Babinski.\n\n💡 USMLE: avval laesiya sathini aniqlang (sezgi darajasi, kranial nervlar), keyin tomonni chiqaring.\n\n🖼 Rasmda: ikki X - kesishmadan yuqori va pastda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Lower motor neuron lesions",
+          "bandlar": [
+            "LMN cell body is on the SAME side as the muscle it supplies",
+            "LMN lesion -> ipsilateral weakness at the level of the lesion",
+            "Flaccid paralysis, hypotonia, hyporeflexia",
+            "Atrophy and fasciculations develop"
+          ],
+          "izoh": "⬇️ Pastki motoneyron (LMN) zararlanishi:\n\n🔸 LMN nima:\n• orqa miya old shoxidagi (yoki miya ustunidagi kranial nerv yadrolaridagi) motoneyron va uning aksoni (old ildiz, periferik nerv);\n• tanasi innervatsiya qiladigan mushak bilan BIR tomonda - LMN yo'li kesishmaydi.\n\n🔸 Natija:\n• kuchsizlik o'z tomonida, aynan laesiya sathidagi segment mushaklarida;\n• flaksid (sust) falaj, tonus pasayadi;\n• reflekslar susayadi yoki yo'qoladi (reflektor yoy uzilgan);\n• mushak atrofiyasi (denervatsiya), fastsikulyatsiyalar.\n\n🔸 Sabablari: poliomielit, SMA, ALS (LMN qismi), radikulopatiya, periferik nerv shikastlanishi, cauda equina.\n\n💡 USMLE: \"atrofiya + fastsikulyatsiya + hiporefleksiya\" = LMN.\n\n🖼 Rasmda: o'ng old shox zararlangan; o'z tomonidagi mushak atrofiyalangan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_19.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Alpha motor neurons and the motor unit",
+          "bandlar": [
+            "Large ventral horn neurons supplying extrafusal fibres",
+            "Motor unit = one alpha neuron + all fibres it innervates",
+            "Basic unit of voluntary, postural and reflex activity",
+            "Small units for fine control, large units for power"
+          ],
+          "izoh": "🅰️ Alfa motoneyronlar va harakat birligi:\n\n🔸 Alfa motoneyron:\n• old shoxdagi yirik neyronlar;\n• aksonlari ekstrafuzal (oddiy, kuch hosil qiluvchi) mushak tolalarini innervatsiya qiladi;\n• bu - pastki motoneyron (LMN).\n\n🔸 Harakat birligi (motor unit):\n• bitta alfa motoneyron + u innervatsiya qiladigan barcha mushak tolalari;\n• ixtiyoriy harakat, qaddi-qomat (postura) va reflekslarning asosiy birligi;\n• neyron qo'zg'alsa, uning barcha tolalari birga qisqaradi.\n\n🔸 Hajmi:\n• nozik harakat mushaklari (ko'z, barmoqlar) - kichik birliklar, kam tola;\n• yirik mushaklar (son, orqa) - katta birliklar, minglab tola.\n\n🔸 Klinik:\n• LMN o'lganda uning birligi denervatsiyalanadi - fastsikulyatsiya va atrofiya;\n• EMG da yirik (qayta innervatsiyalangan) birliklar ko'rinadi.\n\n💡 Alfa va gamma motoneyronlar ikkalasi ham LMN va ikkalasi ham reflekslarda qatnashadi.\n\n🖼 Rasmda: ikki alfa neyron va ularning harakat birliklari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Gamma motor neurons and the muscle spindle",
+          "bandlar": [
+            "Gamma neurons supply intrafusal fibres (modified muscle fibres)",
+            "Intrafusal fibres form the muscle spindle",
+            "Spindle = sensory receptor of the stretch reflex (Ia afferent)",
+            "Gamma activity keeps the spindle sensitive during contraction"
+          ],
+          "izoh": "🅶 Gamma motoneyronlar va mushak duki (fusus neuromuscularis):\n\n🔸 Gamma motoneyronlar:\n• old shoxdagi kichik neyronlar (ular ham LMN);\n• intrafuzal tolalarni - o'zgargan skelet mushak tolalarini innervatsiya qiladi.\n\n🔸 Mushak duki:\n• intrafuzal tolalardan tuzilgan, kapsula bilan o'ralgan dukka o'xshash retseptor;\n• markaziy qismini Ia afferent tola (anulospiral uch) o'rab oladi;\n• mushak cho'zilganda dukning markazi ham cho'ziladi -> Ia tola qo'zg'aladi;\n• bu - cho'zilish (miotatik) refleksining sezuvchi retseptori.\n\n🔸 Gamma vazifasi:\n• mushak qisqarganda duk bo'shashib qolmasligi uchun uning uchlarini qisqartiradi;\n• shu tarzda duk sezuvchanligi saqlanadi (alfa-gamma birga faollashuvi).\n\n💡 Gamma faolligi oshsa (UMN laesiyasi) - duk o'ta sezgir, reflekslar kuchayadi.\n\n🖼 Rasmda: ekstrafuzal tolalar, ular orasida duk, alfa, gamma va Ia tolalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Muscle spindle: parallel arrangement",
+          "bandlar": [
+            "Both ends of the spindle attach in parallel with extrafusal fibres",
+            "Monitors muscle length and the rate of change of length",
+            "Fine-movement muscles have a high spindle density",
+            "Coarse postural muscles have fewer spindles"
+          ],
+          "izoh": "📏 Mushak duki - parallel joylashuv va vazifa:\n\n🔸 Joylashuvi:\n• dukning ikkala uchi ekstrafuzal tolalarga PARALLEL biriktirilgan;\n• shuning uchun mushak cho'zilsa - duk ham cho'ziladi, mushak qisqarsa - duk bo'shashadi.\n\n🔸 Nimani o'lchaydi:\n• mushak uzunligini;\n• uzunlik o'zgarish tezligini (dinamik javob).\n\n🔸 Zichligi:\n• nozik harakatlar qiladigan mushaklarda (qo'l panjasi, ko'z mushaklari, bo'yin) duklar ko'p;\n• dag'al harakat, katta postural mushaklarda - kam.\n\n🔸 Taqqoslang - Golgi pay organi:\n• mushak bilan KETMA-KET (payda) joylashgan;\n• uzunlikni emas, TARANGLIKNI o'lchaydi (keyingi postlarda).\n\n💡 USMLE: \"spindle - parallel - length\", \"Golgi - series - tension\".\n\n🖼 Rasmda: duk ekstrafuzal tolalarga parallel; cho'zilish uzunlikni o'zgartiradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Muscle stretch (myotatic) reflex",
+          "bandlar": [
+            "Stretch of a muscle causes reflex contraction of the same muscle",
+            "Spindle -> Ia afferent -> alpha motor neuron (monosynaptic)",
+            "Present in all muscles; basis of deep tendon reflexes",
+            "Example: patellar tap -> quadriceps contraction"
+          ],
+          "izoh": "🔨 Cho'zilish (miotatik) refleksi:\n\n🔸 Ta'rifi: mushak cho'zilganda o'sha mushakning stereotip (bir xil) refleks qisqarishi.\n\n🔸 Yoy (arc):\n1️⃣ bolg'acha payga uriladi -> mushak birdan cho'ziladi;\n2️⃣ mushak duki qo'zg'aladi -> Ia afferent tola;\n3️⃣ ganglion spinale orqali orqa miyaga kiradi;\n4️⃣ old shoxdagi alfa motoneyron bilan BITTA sinaps (monosinaptik);\n5️⃣ alfa motoneyron o'sha mushakni qisqartiradi.\n\n🔸 Xususiyatlari:\n• barcha mushaklarda mavjud asosiy refleks;\n• klinikadagi chuqur pay reflekslari (tizza - L4, Axill - S1, biceps - C5, triceps - C7) shu refleksdir;\n• mushak tonusini boshqaruvchi asosiy mexanizm.\n\n🔸 Klinik:\n• yoyning istalgan qismi uzilsa (ildiz, nerv, old shox) - refleks yo'qoladi (LMN);\n• yuqoridan tormozlash yo'qolsa - refleks kuchayadi (UMN).\n\n💡 Reflekslar 0 dan 4+ gacha baholanadi; normasi 2+.\n\n🖼 Rasmda: duk -> Ia -> ganglion spinale -> alfa neyron -> mushak.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Muscle tone",
+          "bandlar": [
+            "Tone = tension present in a resting muscle",
+            "Generated continuously by stretch reflexes",
+            "UMN lesion -> increased tone (spasticity)",
+            "LMN lesion / broken reflex arc -> decreased tone (flaccidity)"
+          ],
+          "izoh": "💪 Mushak tonusi:\n\n🔸 Ta'rifi: tinch holatdagi mushakda doimo mavjud bo'lgan taranglik; passiv harakatga mushakning yengil qarshiligi.\n\n🔸 Qanday hosil bo'ladi:\n• cho'zilish reflekslari doimiy ravishda past darajada ishlaydi;\n• duk -> Ia -> alfa motoneyron halqasi mushakni biroz qisqargan holda ushlab turadi;\n• yuqori markazlar (UMN) bu halqani asosan TORMOZLAB, me'yorda saqlaydi.\n\n🔸 Patologiya:\n• UMN zararlanishi: tormozlash yo'qoladi -> tonus OSHADI (spastiklik), reflekslar kuchayadi;\n• LMN zararlanishi yoki reflektor yoy uzilishi: tonus PASAYADI (gipotoniya, flaksidlik).\n\n🔸 Tekshirish: bemor bo'shashgan holda bo'g'imni passiv bukish-yozish; qarshilik baholanadi.\n\n💡 \"Floppy baby\" (SMA) - LMN tipidagi gipotoniyaning klassik misoli.\n\n🖼 Rasmda: tonus refleks halqasi va UMN / LMN laesiyasidagi o'zgarishlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Golgi tendon organ and clasp-knife response",
+          "bandlar": [
+            "Located at the muscle-tendon junction, in SERIES with fibres",
+            "Senses muscle TENSION via Ib afferents",
+            "Ib -> inhibitory interneuron -> alpha neuron inhibited -> relaxation",
+            "Oversensitive in UMN lesions -> clasp-knife spasticity"
+          ],
+          "izoh": "🔪 Golgi pay organi va \"clasp-knife\" (pichoq-qaychi) fenomeni:\n\n🔸 Golgi pay organi:\n• mushak-pay birikmasida, tolalar bilan KETMA-KET joylashgan;\n• mushak TARANGLIGINI o'lchaydi (asosan faol qisqarishda);\n• afferenti - Ib tola.\n\n🔸 Teskari miotatik refleks:\n• kuchli taranglik -> Ib -> orqa miyadagi TORMOZLOVCHI interneyron -> o'sha mushak alfa motoneyroni tormozlanadi -> mushak bo'shashadi;\n• mushak va payni haddan tashqari zo'riqishdan himoya qiladi.\n\n🔸 Clasp-knife spastiklik:\n• UMN laesiyasida passiv bukishda avval kuchli qarshilik, so'ng to'satdan bo'shashish - xuddi buklama pichoq yopilgandek;\n• darsda bu Golgi organlarining o'ta sezgirligi bilan tushuntiriladi.\n\n💡 USMLE: \"clasp-knife\" = UMN belgisi (piramidal spastiklik); Parkinsondagi \"tishli g'ildirak\" rigidlik bilan adashtirmang.\n\n🖼 Rasmda: Golgi organi, Ib tormozlash zanjiri va clasp-knife grafigi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Signs of an upper motor neuron lesion",
+          "bandlar": [
+            "Hyperactive muscle stretch reflexes (hyperreflexia), clonus",
+            "Clasp-knife spasticity (oversensitive Golgi tendon organs)",
+            "Positive Babinski sign (upgoing toe)",
+            "Weakness with little atrophy, no fasciculations"
+          ],
+          "izoh": "⬆️ Yuqori motoneyron (UMN) zararlanishi belgilari:\n\n🔸 UMN: po'stloqdan old shoxgacha bo'lgan kortikospinal (va kortikobulbar) neyronlar. Ular odatda orqa miya reflekslarini TORMOZLAYDI.\n\n🔸 Zararlanganda tormoz yo'qoladi:\n• giperrefleksiya - cho'zilish reflekslari kuchayadi (3+, 4+), klonus;\n• spastiklik - tonus oshadi, \"clasp-knife\" turi;\n• Babinski belgisi musbat - tovon tashqi qirrasi chizilganda bosh barmoq yuqoriga ko'tariladi;\n• kuchsizlik bor, lekin atrofiya yengil (faqat harakatsizlikdan), fastsikulyatsiya YO'Q.\n\n🔸 Muhim:\n• belgilar laesiya sathidan PASTDA;\n• o'tkir orqa miya jarohatida dastlab \"spinal shok\" - vaqtincha flaksid falaj va arefleksiya, keyin spastiklik paydo bo'ladi.\n\n💡 Sabablari: insult, orqa miya jarohati, tarqoq skleroz, ALS (UMN qismi), B12 tanqisligi.\n\n🖼 Rasmda: lateral kortikospinal yo'l zararlangan, UMN belgilari ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "UMN vs LMN signs: comparison table",
+          "bandlar": [
+            "Both: weakness",
+            "LMN only: atrophy, fasciculations, flaccid paralysis",
+            "UMN only: spastic paresis, Babinski, clasp-knife",
+            "Reflexes and tone: UP in UMN, DOWN in LMN"
+          ],
+          "izoh": "📋 UMN va LMN belgilari - jadval:\n\n• Kuchsizlik: UMN ➕, LMN ➕\n• Atrofiya: UMN ➖ (yengil), LMN ➕\n• Fastsikulyatsiya: UMN ➖, LMN ➕\n• Reflekslar: UMN ⬆️, LMN ⬇️\n• Tonus: UMN ⬆️, LMN ⬇️\n• Babinski: UMN ➕, LMN ➖\n• Spastik parez: UMN ➕, LMN ➖\n• Flaksid falaj: UMN ➖, LMN ➕\n• Clasp-knife spastiklik: UMN ➕, LMN ➖\n\n🔸 Qanday ishlatish:\n• savolda belgilarni ikki ustunga ajrating;\n• ikkalasi bir vaqtda (bir sohada) bo'lsa - ALS;\n• sathda LMN + pastda UMN - orqa miya o'choqli zararlanishi (masalan, old spinal arteriya okklyuziyasi, Brown-Séquard).\n\n💡 USMLE sevimli savoli: \"qaysi belgi LMN ni UMN dan ajratadi?\" - fastsikulyatsiya va kuchli atrofiya.\n\n🖼 Rasmda: to'liq taqqoslash jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Mnemonic: LMN 'lowered', UMN 'up'",
+          "bandlar": [
+            "LMN = everything lowered: muscle mass, tone, reflexes, toes down",
+            "UMN = everything up: tone, reflexes, toes (Babinski)",
+            "Fasciculations = visible muscle twitching (LMN sign)",
+            "Positive Babinski is normal in infants"
+          ],
+          "izoh": "🧠 Eslab qolish usuli:\n\n🔽 LMN = hammasi PASAYGAN (\"lowered\"):\n• mushak massasi kamaygan (atrofiya);\n• tonus pasaygan;\n• reflekslar susaygan;\n• oyoq barmoqlari pastga (normal plantar javob).\n\n🔼 UMN = hammasi YUQORIGA (\"up\"):\n• tonus oshgan;\n• chuqur pay reflekslari oshgan;\n• bosh barmoq yuqoriga - Babinski musbat.\n\n🔸 Fastsikulyatsiya:\n• teri ostida ko'rinadigan mayda mushak uchishlari;\n• denervatsiyalangan harakat birliklarining o'z-o'zidan qisqarishi - LMN belgisi.\n\n🔸 Babinski chaqaloqlarda:\n• taxminan 1-2 yoshgacha normal, chunki kortikospinal yo'l to'liq miyelinlanmagan;\n• kattalarda esa doimo patologik (UMN).\n\n💡 Bolada Babinski musbat bo'lsa, yoshiga qarang - 6 oylik uchun normal.\n\n🖼 Rasmda: LMN pasaygan, UMN ko'tarilgan belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_28.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Sensory system: two pathways compared",
+          "bandlar": [
+            "Dorsal column: vibration, fine touch, proprioception; crosses in medulla",
+            "Spinothalamic: pain, temperature, crude touch; crosses in cord",
+            "Both: 1st neuron in DRG, 3rd neuron in VPL thalamus",
+            "Dissociated sensory loss localises the lesion"
+          ],
+          "izoh": "🔀 Sezgi tizimi - ikki asosiy yo'l taqqoslanishi:\n\n🔵 Orqa tizimcha - medial lemnisk:\n• modallik: vibratsiya, bosim, nozik tuyg'u, proprioseptsiya;\n• I neyron: ganglion spinale; II: nucleus gracilis/cuneatus (uzunchoq miya);\n• kesishish: uzunchoq miyada;\n• miya ustunida: lemniscus medialis.\n\n🟢 Spinotalamik:\n• modallik: og'riq, harorat, dag'al tuyg'u;\n• I neyron: ganglion spinale (A-delta, C); II: orqa shox;\n• kesishish: orqa miyada, commissura alba anterior;\n• miya ustunida: tractus spinothalamicus.\n\n🔸 Umumiy: III neyron - talamus VPL, keyin somatosensor po'stloq.\n\n🔸 \"Dissotsiatsiyalangan\" sezgi yo'qolishi:\n• faqat og'riq/harorat yo'q, nozik tuyg'u bor - siringomieliya, ASA okklyuziyasi;\n• faqat vibratsiya/proprioseptsiya yo'q - tabes, B12.\n\n💡 USMLE: \"qaysi modallik qaysi tomonda yo'qolgan?\" - laesiyani aniqlashning eng tez usuli.\n\n🖼 Rasmda: ikki yo'l jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Brown-Séquard syndrome",
+          "bandlar": [
+            "Hemisection of the spinal cord (stab wound, tumour)",
+            "Ipsilateral UMN weakness and dorsal column loss below lesion",
+            "Contralateral pain and temperature loss below lesion",
+            "Ipsilateral all-sensation loss and LMN signs at the level"
+          ],
+          "izoh": "✂️ Brown-Séquard sindromi - orqa miyaning yarim (bir tomonlama) kesilishi.\n\n🔸 Sabablari: pichoq yoki o'q jarohati, o'sma, disk churrasi, tarqoq skleroz o'chog'i.\n\n🔸 Topilmalar:\n1️⃣ laesiya SATHIDA o'z tomonida barcha sezgi turlari yo'qoladi (kirib kelayotgan ildizlar zararlangan);\n2️⃣ laesiya sathida o'z tomonida LMN belgilari - flaksid falaj (old shox);\n3️⃣ laesiyadan PASTDA o'z tomonida UMN belgilari - spastiklik, Babinski (lateral kortikospinal yo'l allaqachon kesishgan);\n4️⃣ pastda o'z tomonida proprioseptsiya, vibratsiya, nozik tuyg'u yo'qoladi (orqa tizimcha hali kesishmagan);\n5️⃣ pastda QARAMA-QARSHI tomonda og'riq, harorat, dag'al tuyg'u yo'qoladi (spinotalamik yo'l kesishib bo'lgan).\n\n💡 USMLE: \"bir oyog'i kuchsiz va vibratsiyani sezmaydi, boshqa oyog'i issiqni sezmaydi\" = Brown-Séquard.\n\n🖼 Rasmda: o'ng tomonlama yarim kesilish, zararlangan yo'llar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Brown-Séquard: where and which side",
+          "bandlar": [
+            "At level, ipsilateral: all sensation lost + LMN signs",
+            "Below, ipsilateral: UMN signs + loss of vibration/proprioception",
+            "Below, contralateral: loss of pain, temperature, crude touch",
+            "Crossing level of each tract explains the pattern"
+          ],
+          "izoh": "🧩 Brown-Séquard - sxema bo'yicha tahlil:\n\n🔸 Ikki savol bering: \"qayerda?\" (sathda yoki pastda) va \"qaysi tomonda?\".\n\n🔴 O'z tomoni, SATHDA:\n• (1) barcha sezgi turlari yo'q - shu segmentning ildizlari va kirish zonasi kesilgan;\n• (2) LMN belgilari - shu segment old shoxi yo'q.\n\n🔴 O'z tomoni, PASTDA:\n• (3) UMN belgilari - lateral kortikospinal yo'l kesishib bo'lgan, shuning uchun o'z tomoni;\n• (4) vibratsiya, proprioseptsiya, nozik tuyg'u - orqa tizimcha hali kesishmagan.\n\n🔵 Qarama-qarshi tomon, PASTDA:\n• (5) og'riq, harorat, dag'al tuyg'u - spinotalamik tolalar orqa miyada (1-2 segment yuqoriroqda) kesishgan.\n\n💡 Yodlash: faqat og'riq-harorat \"boshqa tomonga qochadi\", qolgan hammasi o'z tomonida.\n\n🖼 Rasmda: 2x2 jadval - o'z/qarama-qarshi tomon va sath/past.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Brown-Séquard with Horner syndrome",
+          "bandlar": [
+            "Hemisection ABOVE T1 can also cause ipsilateral Horner syndrome",
+            "Interrupts descending hypothalamospinal (oculosympathetic) fibres",
+            "Horner: ptosis, miosis, anhidrosis on the same side",
+            "Fibres descend uncrossed to the lateral horn at C8-T2"
+          ],
+          "izoh": "👁 Brown-Séquard + Horner sindromi:\n\n🔸 Agar yarim kesilish T1 dan YUQORIDA (bo'yin qismida) bo'lsa, bemorda o'z tomonida Horner sindromi ham bo'lishi mumkin.\n\n🔸 Nega - ko'z simpatik (okulosimpatik) yo'li 3 neyronli:\n1️⃣ I neyron: gipotalamus -> miya ustuni va orqa miya bo'ylab O'Z tomonida pastga tushadi;\n2️⃣ II neyron: C8-T2 yon shoxi (siliospinal markaz) -> yuqori bo'yin simpatik tuguni;\n3️⃣ III neyron: uyqu arteriyasi chigali bo'ylab -> ko'z qorachig'ini kengaytiruvchi mushak, tarsal (Müller) mushagi, yuz ter bezlari.\n\n🔸 Bo'yin sathidagi yarim kesilish I neyron tolalarini uzadi.\n\n🔸 Horner triadasi (o'z tomonida):\n• ptoz (yengil, Müller mushagi);\n• mioz (qorachiq torayadi);\n• angidroz (terlamaslik).\n\n💡 USMLE: \"bo'yinga pichoq jarohati + bir tomonda mioz va ptoz\" - laesiya C8-T1 dan yuqorida.\n\n🖼 Rasmda: okulosimpatik yo'l 3 neyroni va laesiya joyi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Spinal cord lesions: overview map",
+          "bandlar": [
+            "Anterior horns only: poliomyelitis, SMA",
+            "Anterior horns + lateral corticospinal: ALS",
+            "Dorsal columns: tabes dorsalis; plus lateral tracts: B12 deficiency",
+            "Central: syringomyelia; anterior 2/3: ASA occlusion"
+          ],
+          "izoh": "🗺 Orqa miya zararlanishlari xaritasi - kesmada qaysi qism?\n\n🔸 Faqat old shoxlar (LMN):\n• poliomielit - asimmetrik;\n• spinal mushak atrofiyasi (SMA) - simmetrik.\n\n🔸 Old shox + lateral kortikospinal yo'l (LMN + UMN): ALS.\n\n🔸 Faqat orqa tizimchalar (va orqa ildizlar): tabes dorsalis.\n\n🔸 Markaziy kanal atrofi, commissura alba anterior: siringomieliya.\n\n🔸 Orqa tizimcha + lateral kortikospinal + spinoserebellar: B12 tanqisligi (subakut kombinatsiyalangan degeneratsiya).\n\n🔸 Oldingi 2/3 (orqa tizimchadan tashqari hammasi): old spinal arteriya okklyuziyasi.\n\n🔸 Bir yarmi: Brown-Séquard.\n\n💡 USMLE strategiyasi: belgilardan qaysi yo'llar zararlanganini toping, keyin shu xaritaga solishtiring.\n\n🖼 Rasmda: 8 ta kesma, zararlangan sohalar qizil.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Poliomyelitis: pathogenesis",
+          "bandlar": [
+            "Poliovirus destroys anterior horn cells (LMN)",
+            "Fecal-oral transmission",
+            "Replicates in oropharyngeal and small-intestinal lymphoid tissue",
+            "Reaches the CNS via the bloodstream"
+          ],
+          "izoh": "🦠 Poliomielit - patogenez:\n\n🔸 Qo'zg'atuvchi: poliovirus (enterovirus, pikornaviruslar oilasi).\n\n🔸 Bosqichlar:\n1️⃣ yuqish - fekal-oral yo'l (ifloslangan suv, ovqat);\n2️⃣ virus avval halqum (orofarinks) va ingichka ichak limfoid to'qimasida (Peyer pilakchalari) ko'payadi;\n3️⃣ qonga o'tadi (viremiya);\n4️⃣ qon orqali markaziy nerv tizimiga yetadi;\n5️⃣ orqa miya OLD SHOXLARI motoneyronlarini (va miya ustuni motor yadrolarini) tanlab yemiradi.\n\n🔸 Natija: LMN o'limi - flaksid falaj, atrofiya, arefleksiya.\n\n🔸 Muhim:\n• aksariyat yuqishlar simptomsiz yoki yengil;\n• falaj kam holatlarda rivojlanadi;\n• emlash (IPV, OPV) kasallikni deyarli yo'q qildi.\n\n💡 USMLE: \"emlanmagan bola, isitmadan keyin bir oyog'ida asimmetrik flaksid falaj, sezgi normal\" - poliomielit.\n\n🖼 Rasmda: viruning yuqishdan old shoxgacha yo'li.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_34.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Poliomyelitis: clinical picture and CSF",
+          "bandlar": [
+            "Acute asymmetric LMN weakness, sensation intact",
+            "Signs of viral meningitis: fever, headache, neck stiffness",
+            "CSF: lymphocytic pleocytosis, slightly raised protein, normal glucose",
+            "Respiratory muscle involvement -> respiratory failure"
+          ],
+          "izoh": "🩺 Poliomielit - klinika va laboratoriya:\n\n🔸 Klinika:\n• o'tkir LMN belgilari: ASIMMETRIK kuchsizlik, flaksid falaj, reflekslar yo'q, keyinroq atrofiya;\n• virusli meningit belgilari: isitma, bosh og'rig'i, ensa mushaklari rigidligi;\n• sezgi SAQLANGAN - faqat motoneyronlar zararlanadi;\n• nafas mushaklari (diafragma, qovurg'alararo) yoki bulbar markazlar zararlansa - nafas yetishmovchiligi, asosiy o'lim sababi.\n\n🔸 Likvor (LCR):\n• leykotsitlar oshgan - limfotsitar pleotsitoz;\n• oqsil biroz oshgan;\n• glyukoza normal (virusli jarayon).\n\n🔸 Tashxis: virusni axlat yoki tomoq ajralmasidan ajratish (PCR).\n\n💡 Farqlang: Guillain-Barré - simmetrik, ko'tariluvchi, likvorda albuminositologik dissotsiatsiya (oqsil yuqori, hujayra normal).\n\n🖼 Rasmda: old shoxlar asimmetrik zararlangan; likvor topilmalari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Spinal muscular atrophy (SMA)",
+          "bandlar": [
+            "Congenital degeneration of anterior horn cells",
+            "Autosomal recessive SMN1 mutation -> defective snRNP assembly",
+            "Pure symmetric LMN signs: 'floppy baby', tongue fasciculations",
+            "Type 1 (most common, severe) = Werdnig-Hoffmann disease"
+          ],
+          "izoh": "👶 Spinal mushak atrofiyasi (SMA):\n\n🔸 Ta'rifi: orqa miya old shoxlarining tug'ma degeneratsiyasi.\n\n🔸 Patogenez:\n• autosom-RETSESSIV irsiylanish;\n• SMN1 genida mutatsiya - \"survival motor neuron\" oqsili yetishmaydi;\n• bu oqsil snRNP (splaysing kichik yadro ribonukleoproteinlari) yig'ilishi uchun kerak;\n• natijada LMN lar apoptoz bilan nobud bo'ladi.\n\n🔸 Klinika:\n• FAQAT LMN belgilari, SIMMETRIK kuchsizlik;\n• \"floppy baby\" - kuchli gipotoniya, flaksid falaj;\n• til fastsikulyatsiyasi - klassik belgi;\n• arefleksiya; sezgi va intellekt normal.\n\n🔸 SMA 1-turi (eng ko'p uchraydigan va og'ir) - Werdnig-Hoffmann kasalligi: chaqaloqlik davrida boshlanadi, davolanmasa nafas yetishmovchiligidan erta o'lim.\n\n💡 USMLE: \"gipotonik chaqaloq + til fastsikulyatsiyasi\" = SMA. Davosi: nusinersen (SMN2 splaysingini o'zgartiradi), gen terapiya.\n\n🖼 Rasmda: old shoxlar simmetrik zararlangan, SMN1 zanjiri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Amyotrophic lateral sclerosis (ALS)",
+          "bandlar": [
+            "Combined UMN (corticospinal/corticobulbar) and LMN degeneration",
+            "Usually idiopathic; familial form linked to SOD1 mutations",
+            "Also called Lou Gehrig disease",
+            "Dorsal columns spared: no sensory loss"
+          ],
+          "izoh": "⚡ Amiotrofik lateral skleroz (ALS) - Lou Gehrig kasalligi.\n\n🔸 Ta'rifi: bir vaqtning o'zida yuqori va pastki motoneyronlarning degeneratsiyasi:\n• UMN - kortikospinal va kortikobulbar yo'llar (\"lateral sklerosis\" - lateral tizimchalar qotishi);\n• LMN - orqa miya old shoxlari va miya ustuni motor yadrolari (\"amiotrofik\" - mushak atrofiyasi).\n\n🔸 Sababi:\n• ko'pincha idiopatik (sporadik);\n• kam uchraydigan oilaviy shakli SOD1 (superoksid dismutaza 1) geni mutatsiyasi bilan bog'liq - oksidlovchi stress.\n\n🔸 Nima saqlanadi:\n• sezgi yo'llari (orqa tizimcha, spinotalamik);\n• ko'z harakatlantiruvchi mushaklar va siydik-axlat sfinkterlari odatda uzoq saqlanadi.\n\n💡 USMLE: \"bir qo'lda atrofiya va fastsikulyatsiya + o'sha qo'lda giperrefleksiya va Babinski, sezgi normal\" = ALS.\n\n🖼 Rasmda: old shoxlar va lateral kortikospinal yo'llar ikki tomonlama zararlangan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "ALS: presentation and treatment",
+          "bandlar": [
+            "LMN: flaccid weakness, fasciculations, atrophy, bulbar palsy",
+            "UMN: spastic weakness, hyperreflexia, clonus, pseudobulbar palsy",
+            "No sensory or bowel/bladder deficits; fatal by respiratory failure",
+            "Treatment: riluzole ('riLouzole') reduces glutamate release"
+          ],
+          "izoh": "🩺 ALS - klinika va davolash:\n\n🔵 LMN belgilari:\n• flaksid kuchsizlik, fastsikulyatsiyalar, atrofiya;\n• bulbar falaj: dizartriya, disfagiya, til atrofiyasi va fastsikulyatsiyasi.\n\n🔴 UMN belgilari:\n• spastik kuchsizlik, giperrefleksiya, klonus, Babinski;\n• psevdobulbar falaj: dizartriya, disfagiya, emotsional labillik (sababsiz kulish yoki yig'lash).\n\n🔸 YO'Q narsalar: sezgi buzilishi, siydik pufagi va ichak disfunksiyasi.\n\n🔸 Kechishi: zo'rayib boruvchi, oxir-oqibat o'limga olib keladi - ko'pincha nafas mushaklari yetishmovchiligidan.\n\n🔸 Davolash:\n• riluzol (\"riLOUzole\" - Lou Gehrig) - glutamat ajralishini kamaytiradi (eksitotoksiklikni pasaytiradi), umrni biroz uzaytiradi;\n• edaravon (antioksidant) ham ishlatiladi; qo'llab-quvvatlovchi nafas yordami.\n\n💡 USMLE: bir vaqtda UMN + LMN belgilari, sezgi normal - ALS dan boshqa kam narsa shunday ko'rinadi.\n\n🖼 Rasmda: LMN va UMN belgilari ustunlari, davolash.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Tabes dorsalis",
+          "bandlar": [
+            "Tertiary syphilis: degeneration of dorsal columns and dorsal roots",
+            "Sensory ataxia from lost proprioception; positive Romberg",
+            "Absent deep tendon reflexes",
+            "Shooting pains, Argyll Robertson pupils, Charcot joints"
+          ],
+          "izoh": "🦠 Tabes dorsalis - uchlamchi zaxm (neyrosifilis):\n\n🔸 Patologiya: Treponema pallidum orqa ildizlar va orqa tizimchalarning degeneratsiyasi va demiyelinizatsiyasini keltirib chiqaradi.\n\n🔸 Klinika:\n• sensor ataksiya - proprioseptsiya yo'qolgani uchun muvofiqlashtirish buziladi; bemor \"oyoqlariga qarab\" yuradi, gursillab qadam tashlaydi;\n• Romberg sinamasi MUSBAT;\n• chuqur pay reflekslari yo'q (refleks yoyining afferent qismi - orqa ildiz zararlangan);\n• vibratsiya sezgisi yo'q.\n\n🔸 Bog'liq belgilar:\n• \"chaqmoqsimon\", otiluvchi og'riqlar (lancinating pains);\n• Argyll Robertson qorachiqlari;\n• Charcot bo'g'imlari - sezgi yo'qolgani sababli bo'g'imning neyropatik yemirilishi (ko'pincha tizza).\n\n💡 Tashxis: qon VDRL/RPR + treponemal test, likvor VDRL. Davosi: penitsillin.\n\n🖼 Rasmda: orqa tizimchalar ikki tomonlama zararlangan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Romberg sign and sensory ataxia",
+          "bandlar": [
+            "Patient stands feet together, first eyes open, then closed",
+            "Positive: stable with eyes open, sways/falls with eyes closed",
+            "Indicates loss of proprioception (dorsal columns/roots)",
+            "Seen in tabes dorsalis and vitamin B12 deficiency"
+          ],
+          "izoh": "🧍 Romberg belgisi:\n\n🔸 Muvozanat uchun miya uchta manbaga tayanadi: ko'rish, vestibulyar apparat va proprioseptsiya. Ikkitasi ishlasa, odam tik turadi.\n\n🔸 Sinama:\n• bemor oyoqlarini jips qilib turadi;\n• avval ko'zi ochiq, so'ng ko'zini yumadi.\n\n🔸 Natija:\n• ko'z ochiqda barqaror, ko'z yumilganda chayqaladi yoki yiqiladi - Romberg MUSBAT;\n• ma'nosi: proprioseptsiya yo'qolgan, bemor uni ko'rish bilan almashtirib turgan.\n\n🔸 Sabablari (sensor ataksiya):\n• tabes dorsalis;\n• B12 tanqisligi (subakut kombinatsiyalangan degeneratsiya);\n• og'ir periferik sensor neyropatiya.\n\n🔸 Muhim farq: serebellar ataksiyada bemor ko'z OCHIQ holatda ham beqaror - Romberg bu holda \"musbat\" hisoblanmaydi.\n\n💡 USMLE: \"qorong'ida yiqilib ketaman\" degan shikoyat - sensor ataksiya.\n\n🖼 Rasmda: ko'z ochiq - barqaror, ko'z yumuq - chayqaladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Argyll Robertson pupils",
+          "bandlar": [
+            "Small, irregular pupils, usually bilateral",
+            "Do NOT constrict to light",
+            "DO constrict with accommodation/convergence (light-near dissociation)",
+            "Classic sign of neurosyphilis (tabes dorsalis)"
+          ],
+          "izoh": "👁 Argyll Robertson qorachiqlari:\n\n🔸 Belgilari:\n• qorachiqlar kichik, noto'g'ri shakldagi, odatda ikki tomonlama;\n• yorug'likka TORAYMAYDI (yorug'lik refleksi yo'q);\n• yaqindagi narsaga qaraganda (akkomodatsiya va konvergensiya) TORAYADI.\n\n🔸 Bu \"yorug'lik-yaqinlik dissotsiatsiyasi\" (light-near dissociation) deyiladi.\n\n🔸 Mexanizm: o'rta miyadagi pretektal soha zararlanadi - yorug'lik refleksi yo'li uziladi, akkomodatsiya yo'li esa boshqacha (ventralroq) o'tgani uchun saqlanadi.\n\n🔸 Sababi: klassik ravishda neyrosifilis (tabes dorsalis bilan birga). Diabet ham sabab bo'lishi mumkin.\n\n💡 Eslab qolish: \"prostitute's pupil\" - \"akkomodatsiya qiladi, lekin reaksiya bermaydi\" (accommodates but does not react). Inglizcha qisqartma: ARP - Accommodation Reflex Present, PRA - Pupillary Reflex Absent.\n\n🖼 Rasmda: yorug'likda qorachiq torayamaydi, yaqinga qaraganda torayadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Syringomyelia",
+          "bandlar": [
+            "Fluid-filled cavity (syrinx) expands in the central cord",
+            "Damages crossing spinothalamic fibres in anterior white commissure",
+            "Bilateral loss of pain/temperature in a cape-like distribution",
+            "Fine touch preserved (dissociated sensory loss)"
+          ],
+          "izoh": "💧 Siringomieliya:\n\n🔸 Ta'rifi: orqa miya markazida suyuqlik bilan to'lgan bo'shliq (siriks) hosil bo'lib, kengayib boradi.\n\n🔸 Birinchi zararlanadigan joy:\n• markaziy kanal oldidagi commissura alba anterior;\n• bu yerdan spinotalamik yo'lning 2-tartibli neyronlari tolalari kesishib o'tadi.\n\n🔸 Natija:\n• og'riq va harorat sezgisi IKKI TOMONLAMA, simmetrik yo'qoladi;\n• \"pelerina (cape)\" taqsimoti - yelkalar, qo'llar, ko'krak-orqaning yuqori qismi (ko'pincha C8-T1);\n• nozik tuyg'u va vibratsiya saqlanadi - dissotsiatsiyalangan sezgi yo'qolishi;\n• bemor qo'lini kuydirib olib, sezmay qolishi mumkin.\n\n🔸 Siriks kengaysa:\n• old shoxlar - qo'l mushaklari atrofiyasi (LMN);\n• lateral kortikospinal - oyoqlarda UMN belgilari;\n• yon shox - Horner.\n\n💡 USMLE: \"qo'llarda og'riqsiz kuyishlar + yelka sohasida harorat sezmaslik\" = siringomieliya.\n\n🖼 Rasmda: markaziy siriks va commissura alba anterior.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Syringomyelia and Chiari I malformation",
+          "bandlar": [
+            "Syringomyelia is classically associated with Chiari I malformation",
+            "Chiari I: cerebellar tonsils herniate below the foramen magnum",
+            "Disturbed CSF flow at the foramen magnum drives syrinx formation",
+            "Syrinx can extend to involve other tracts"
+          ],
+          "izoh": "🧠 Siringomieliya va Chiari I malformatsiyasi:\n\n🔸 Chiari I:\n• miyacha bodomsimon bo'lakchalari (tonsillae) foramen magnum dan pastga tushgan (taxminan 3-5 mm dan ko'p);\n• ko'pincha o'smirlik yoki kattalik davrida aniqlanadi;\n• ensa bosh og'rig'i (yo'talganda kuchayadi), miyacha belgilari bo'lishi mumkin.\n\n🔸 Bog'liqlik:\n• foramen magnum sohasida likvor oqimi buziladi;\n• natijada bo'yin qismida siriks hosil bo'ladi;\n• shuning uchun siringomieliya ko'pincha Chiari I bilan birga uchraydi.\n\n🔸 Boshqa sabablar: orqa miya jarohati, o'sma, araxnoidit.\n\n🔸 Siriks boshqa yo'llarga ham tarqalishi mumkin - qo'llarda atrofiya, oyoqlarda spastiklik, Horner, kranial nervlar (siringobulbiya).\n\n💡 Tashxis: MRT. Chiari II (Arnold-Chiari) - og'irroq, meningomiyelotsele va gidrotsefaliya bilan.\n\n🖼 Rasmda: tonsillalar foramen magnum dan pastda, bo'yin siriksi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Vitamin B12 deficiency: subacute combined degeneration",
+          "bandlar": [
+            "Demyelination of Spinocerebellar, lateral Corticospinal and Dorsal tracts (SCD)",
+            "Ataxic gait and paresthesias",
+            "Impaired position and vibration sense; positive Romberg",
+            "UMN signs: spasticity, hyperreflexia, Babinski"
+          ],
+          "izoh": "💊 Subakut kombinatsiyalangan degeneratsiya (SCD) - B12 vitamini tanqisligi:\n\n🔸 Patologiya: uchta yo'lning demiyelinizatsiyasi - qisqartma SCD:\n• S - Spinoserebellar yo'llar -> ataksiya;\n• C - lateral Kortikospinal yo'llar -> UMN belgilari;\n• D - Dorsal (orqa) tizimchalar -> proprioseptsiya va vibratsiya yo'qolishi.\n\n🔸 Klinika:\n• ataksik yurish;\n• paresteziyalar (qo'l-oyoqda chumoli yurishi);\n• holat va vibratsiya sezgisi buzilgan, Romberg musbat;\n• UMN belgilari: spastiklik, giperrefleksiya, Babinski (periferik neyropatiya qo'shilsa reflekslar pasayishi mumkin).\n\n🔸 Bog'liq: megaloblast anemiya (lekin nevrologik belgilar anemiyasiz ham bo'lishi mumkin); metilmalonat kislota va gomosistein oshgan.\n\n🔸 Sabablar: pernitsioz anemiya, vegan parhezi, Crohn, metformin, N2O.\n\n💡 Folat berish anemiyani tuzatadi, lekin nevrologik zararni to'xtatmaydi - B12 zarur.\n\n🖼 Rasmda: orqa tizimchalar, lateral kortikospinal va spinoserebellar yo'llar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Anterior spinal artery occlusion",
+          "bandlar": [
+            "Infarct of the anterior 2/3 of the cord; dorsal columns spared",
+            "UMN signs below the lesion (corticospinal tract)",
+            "LMN signs at the level of the lesion (anterior horn)",
+            "Loss of pain/temperature below; vibration/proprioception preserved"
+          ],
+          "izoh": "🩸 Old spinal arteriya (ASA) okklyuziyasi:\n\n🔸 Qon ta'minoti:\n• bitta old spinal arteriya - orqa miyaning OLD 2/3 qismini;\n• ikki orqa spinal arteriya - orqa tizimchalar va orqa shoxlarni ta'minlaydi.\n\n🔸 Infarkt sohasi: oldingi 2/3; orqa tizimchalar va Lissauer yo'li SAQLANADI.\n\n🔸 Klinika:\n• laesiya sathida LMN belgilari - old shox infarkti;\n• pastda UMN belgilari - lateral kortikospinal yo'l (ikki tomonlama);\n• pastda og'riq va harorat sezgisi yo'q - spinotalamik yo'l;\n• vibratsiya va proprioseptsiya NORMAL - orqa tizimchalar butun;\n• ko'pincha siydik pufagi disfunksiyasi.\n\n🔸 Klassik sabab: aorta anevrizmasi operatsiyasi (aortani qisish), aorta dissektsiyasi.\n\n💡 USMLE: \"aorta operatsiyasidan keyin ikkala oyoq falaji, og'riq sezmaydi, lekin vibratsiyani sezadi\" = ASA infarkti.\n\n🖼 Rasmda: oldingi 2/3 zararlangan, orqa tizimchalar saqlangan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Artery of Adamkiewicz and the watershed zone",
+          "bandlar": [
+            "Great anterior radiculomedullary artery from the aorta",
+            "Usually arises T9-T12, more often on the left",
+            "Supplies the ASA below about T8",
+            "Mid-thoracic ASA territory is a watershed zone"
+          ],
+          "izoh": "🩸 Adamkiewicz arteriyasi va \"watershed\" sohasi:\n\n🔸 Old spinal arteriya yuqorida umurtqa arteriyalaridan boshlanadi, lekin uzun yo'lda radikulomedulyar (segmentar) arteriyalar bilan to'ldiriladi.\n\n🔸 Arteria radicularis magna (Adamkiewicz):\n• eng yirik radikulomedulyar arteriya;\n• aortadan (qovurg'alararo yoki bel arteriyasi orqali) chiqadi;\n• odatda T9-T12 sathida, ko'proq CHAP tomonda;\n• taxminan T8 dan pastdagi ASA hududini (pastki ko'krak, bel qismi) qon bilan ta'minlaydi.\n\n🔸 Watershed (suvayirg'ich) soha:\n• o'rta ko'krak qismi (taxminan T4-T8) - yuqori va pastki manbalar chegarasi, kollaterallar kam;\n• gipotenziya yoki aortani qisishda shu yer birinchi infarkt bo'ladi.\n\n🔸 Klinik: aorta anevrizmasi plastikasi va qisish Adamkiewicz arteriyasini to'sib, paraplegiyaga olib kelishi mumkin.\n\n💡 Operatsiyada xavfni kamaytirish uchun likvor drenaji ishlatiladi.\n\n🖼 Rasmda: aorta, Adamkiewicz arteriyasi, ASA va watershed soha.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_46.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cauda equina syndrome",
+          "bandlar": [
+            "Compression of nerve roots L2 and below (disc herniation, tumour)",
+            "Radicular pain, absent knee and ankle reflexes (LMN)",
+            "Saddle anesthesia",
+            "Loss of bladder and anal sphincter control: surgical emergency"
+          ],
+          "izoh": "🚨 Cauda equina sindromi:\n\n🔸 Patogenez: L2 va undan pastdagi nerv ildizlarining bosilishi. Sabablari:\n• katta markaziy disk churrasi (ko'pincha L4/L5, L5/S1);\n• o'sma, metastaz, epidural abstsess yoki gematoma, travma.\n\n🔸 Klinika:\n• radikulyar og'riq - bel va oyoqqa tarqaluvchi, ko'pincha ikki tomonlama;\n• tizza (L4) va to'piq/Axill (S1) reflekslari yo'q;\n• oyoqlarda flaksid, ko'pincha asimmetrik kuchsizlik (LMN - ildizlar periferik nervlardir);\n• \"egar\" anesteziyasi - oraliq va son ichki yuzasida sezgi yo'q (S2-S5);\n• siydik pufagi (retensiya, to'lib oqish) va anal sfinkter nazorati yo'qoladi, anal refleks yo'q.\n\n🔸 Shoshilinch MRT va jarrohlik dekompressiyasi kerak (ideal 48 soat ichida).\n\n💡 Farqlang: conus medullaris sindromi - simmetrik, og'riq kam, sfinkter buzilishi erta, UMN+LMN aralash bo'lishi mumkin.\n\n🖼 Rasmda: dumg'aza kanalidagi cauda equina, filum durae matris spinalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d15_47.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 28-year-old man is stabbed in the back. Below the level of injury he has weakness and loss of vibration sense in the right leg, and loss of pain and temperature sensation in the left leg.",
+          "savol": "Which lesion best explains these findings?",
+          "javoblar": [
+            "Right spinal cord hemisection",
+            "Left spinal cord hemisection",
+            "Anterior spinal artery infarct",
+            "Central cord syrinx",
+            "Bilateral dorsal column lesion"
+          ],
+          "togri": 0,
+          "izoh": "Brown-Séquard: o'z tomonida kuchsizlik va vibratsiya yo'qoladi, og'riq-harorat esa qarama-qarshi tomonda. Kuchsiz oyoq o'ngda - o'ng yarim kesilish.",
+          "vinyetka_uz": "28 yoshli erkak orqasidan pichoq bilan yaralangan. Jarohat sathidan pastda o'ng oyog'ida kuchsizlik va vibratsiya sezgisi yo'qolgan, chap oyog'ida esa og'riq va harorat sezgisi yo'q.",
+          "savol_uz": "Qaysi zararlanish bu belgilarni eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "o'ng yarim kesilish",
+            "chap yarim kesilish",
+            "ASA infarkti",
+            "markaziy siriks",
+            "ikki tomonlama orqa tizimcha"
+          ]
+        },
+        {
+          "vinyetka": "A 35-year-old man has a stab wound to the left side of the neck. He has left-sided spastic weakness and loss of proprioception below the lesion, and the left pupil is smaller than the right with mild left ptosis.",
+          "savol": "The eye findings are due to interruption of which fibres?",
+          "javoblar": [
+            "Descending hypothalamospinal fibres",
+            "Oculomotor nerve parasympathetics",
+            "Edinger-Westphal nucleus",
+            "Medial longitudinal fasciculus",
+            "Optic tract"
+          ],
+          "togri": 0,
+          "izoh": "T1 dan yuqori yarim kesilish gipotalamusdan o'z tomonida tushuvchi okulosimpatik tolalarni uzadi - ipsilateral Horner (ptoz, mioz).",
+          "vinyetka_uz": "35 yoshli erkakning bo'ynining chap tomonida pichoq jarohati bor. Laesiyadan pastda chap tomonda spastik kuchsizlik va proprioseptsiya yo'qolgan, chap qorachiq o'ngdan kichik va chap tomonda yengil ptoz bor.",
+          "savol_uz": "Ko'zdagi belgilar qaysi tolalar uzilishi bilan bog'liq?",
+          "javoblar_uz": [
+            "gipotalamospinal tolalar",
+            "III nerv parasimpatigi",
+            "Edinger-Westphal yadrosi",
+            "medial bo'ylama tutam",
+            "ko'ruv yo'li"
+          ]
+        },
+        {
+          "vinyetka": "A 9-year-old unvaccinated boy recently returned from a region with endemic polio. After a febrile illness with headache and neck stiffness, he develops weakness of the left leg. The leg is flaccid with absent reflexes; sensation is normal.",
+          "savol": "Which CSF profile is most likely?",
+          "javoblar": [
+            "Lymphocytes up, protein mildly up, glucose normal",
+            "Neutrophils up, protein up, glucose low",
+            "Normal cells, protein markedly up",
+            "Normal CSF",
+            "Oligoclonal bands only"
+          ],
+          "togri": 0,
+          "izoh": "Poliomielit: virusli meningit manzarasi - limfotsitar pleotsitoz, oqsil biroz oshgan, glyukoza normal.",
+          "vinyetka_uz": "Emlanmagan 9 yoshli bola poliomielit endemik hududdan yaqinda qaytgan. Bosh og'rig'i va ensa rigidligi bilan kechgan isitmadan keyin chap oyog'ida kuchsizlik paydo bo'lgan. Oyoq flaksid, reflekslar yo'q, sezgi normal.",
+          "savol_uz": "Likvorda qaysi manzara eng ehtimoliy?",
+          "javoblar_uz": [
+            "limfotsit oshgan, oqsil biroz, glyukoza normal",
+            "neytrofil, oqsil oshgan, glyukoza past",
+            "hujayra normal, oqsil juda yuqori",
+            "normal likvor",
+            "faqat oligoklonal tasmalar"
+          ]
+        },
+        {
+          "vinyetka": "A 3-month-old girl is evaluated for poor feeding and weakness. She is markedly hypotonic, lies in a frog-leg posture, has absent reflexes and fine twitching of the tongue. Her eye movements and alertness are normal.",
+          "savol": "A mutation in which gene is most likely?",
+          "javoblar": [
+            "SMN1",
+            "SOD1",
+            "Dystrophin",
+            "FMR1",
+            "Frataxin"
+          ],
+          "togri": 0,
+          "izoh": "SMA (Werdnig-Hoffmann): autosom-retsessiv SMN1 mutatsiyasi - old shoxlar degeneratsiyasi, \"floppy baby\", til fastsikulyatsiyasi.",
+          "vinyetka_uz": "3 oylik qiz bola yomon emish va kuchsizlik sababli tekshirilmoqda. U kuchli gipotonik, \"baqa oyoq\" holatida yotadi, reflekslari yo'q va tilida mayda uchishlar bor. Ko'z harakatlari va hushyorligi normal.",
+          "savol_uz": "Qaysi gen mutatsiyasi eng ehtimoliy?",
+          "javoblar_uz": [
+            "SMN1",
+            "SOD1",
+            "distrofin",
+            "FMR1",
+            "frataksin"
+          ]
+        },
+        {
+          "vinyetka": "A 57-year-old man has 1 year of progressive weakness of the right hand. Exam shows atrophy and fasciculations of the hand muscles, hyperreflexia in the same arm, an extensor plantar response and normal sensation.",
+          "savol": "Which drug may modestly prolong survival in this disease?",
+          "javoblar": [
+            "Riluzole",
+            "Pyridostigmine",
+            "Levodopa",
+            "Interferon beta",
+            "Penicillin G"
+          ],
+          "togri": 0,
+          "izoh": "Bir vaqtda UMN va LMN belgilari, sezgi normal - ALS. Riluzol glutamat ajralishini kamaytirib, umrni biroz uzaytiradi.",
+          "vinyetka_uz": "57 yoshli erkakda 1 yildan beri o'ng qo'l panjasida zo'rayib boruvchi kuchsizlik bor. Ko'rikda panja mushaklari atrofiyasi va fastsikulyatsiyasi, o'sha qo'lda giperrefleksiya, Babinski musbat, sezgi normal.",
+          "savol_uz": "Bu kasallikda qaysi dori umrni biroz uzaytirishi mumkin?",
+          "javoblar_uz": [
+            "riluzol",
+            "piridostigmin",
+            "levodopa",
+            "interferon beta",
+            "penitsillin G"
+          ]
+        },
+        {
+          "vinyetka": "A 52-year-old man has a wide-based gait and lightning-like pains in his legs. He sways and falls when he closes his eyes while standing with feet together. Knee and ankle reflexes are absent. His pupils constrict when he focuses on a near object but not to light.",
+          "savol": "Which structures are primarily damaged in his spinal cord?",
+          "javoblar": [
+            "Dorsal columns and dorsal roots",
+            "Anterior horns",
+            "Lateral corticospinal tracts",
+            "Anterior white commissure",
+            "Spinocerebellar tracts only"
+          ],
+          "togri": 0,
+          "izoh": "Tabes dorsalis (uchlamchi zaxm): orqa tizimcha va orqa ildizlar - sensor ataksiya, Romberg, arefleksiya, Argyll Robertson.",
+          "vinyetka_uz": "52 yoshli erkakning yurishi keng asosli, oyoqlarida chaqmoqsimon og'riqlar bor. Oyoqlarini jips qilib turib ko'zini yumganda chayqalib yiqiladi. Tizza va to'piq reflekslari yo'q. Qorachiqlari yaqindagi narsaga qaraganda torayadi, yorug'likka esa yo'q.",
+          "savol_uz": "Orqa miyasida qaysi tuzilmalar birinchi navbatda zararlangan?",
+          "javoblar_uz": [
+            "orqa tizimcha va orqa ildizlar",
+            "old shoxlar",
+            "lateral kortikospinal yo'llar",
+            "commissura alba anterior",
+            "faqat spinoserebellar yo'llar"
+          ]
+        },
+        {
+          "vinyetka": "A 50-year-old woman with a history of untreated syphilis is examined. Her pupils are small and irregular. They do not constrict when a penlight is shone into either eye but constrict briskly when she looks at a near target.",
+          "savol": "Damage to which region best explains this?",
+          "javoblar": [
+            "Pretectal area of the midbrain",
+            "Optic nerve",
+            "Oculomotor nerve trunk",
+            "Superior cervical ganglion",
+            "Lateral geniculate body"
+          ],
+          "togri": 0,
+          "izoh": "Argyll Robertson qorachig'i: pretektal soha zararlanadi - yorug'lik refleksi yo'q, akkomodatsiya yo'li saqlangan.",
+          "vinyetka_uz": "Davolanmagan zaxm tarixi bor 50 yoshli ayol tekshirilmoqda. Qorachiqlari kichik va noto'g'ri shaklli. Har ikki ko'zga chiroq tutilganda torayamaydi, lekin yaqindagi nishonga qaraganda tez torayadi.",
+          "savol_uz": "Qaysi soha zararlanishi buni eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "o'rta miya pretektal sohasi",
+            "ko'ruv nervi",
+            "III nerv ustuni",
+            "yuqori bo'yin tuguni",
+            "lateral tizzasimon tana"
+          ]
+        },
+        {
+          "vinyetka": "A 32-year-old woman burned both hands on a stove without noticing. Exam shows loss of pain and temperature sensation over both shoulders and arms in a cape-like distribution; light touch and vibration are intact. MRI of the brain shows cerebellar tonsils 7 mm below the foramen magnum.",
+          "savol": "Which structure is damaged first by her spinal lesion?",
+          "javoblar": [
+            "Anterior white commissure",
+            "Dorsal columns",
+            "Lateral corticospinal tracts",
+            "Dorsal root ganglia",
+            "Posterior spinal arteries"
+          ],
+          "togri": 0,
+          "izoh": "Chiari I bilan siringomieliya: siriks commissura alba anterior dagi kesishuvchi spinotalamik tolalarni uzadi - \"pelerina\" og'riq-harorat yo'qolishi.",
+          "vinyetka_uz": "32 yoshli ayol plitada ikkala qo'lini kuydirib olgan, lekin sezmagan. Ko'rikda ikkala yelka va qo'lda \"pelerina\" ko'rinishida og'riq va harorat sezgisi yo'q; yengil tuyg'u va vibratsiya saqlangan. Bosh MRT sida miyacha tonsillalari foramen magnum dan 7 mm pastda.",
+          "savol_uz": "Orqa miyadagi jarayon birinchi navbatda qaysi tuzilmani zararlaydi?",
+          "javoblar_uz": [
+            "commissura alba anterior",
+            "orqa tizimchalar",
+            "lateral kortikospinal yo'llar",
+            "ganglion spinale",
+            "orqa spinal arteriyalar"
+          ]
+        },
+        {
+          "vinyetka": "A 64-year-old vegan man has 6 months of numbness in his feet and unsteady gait. Exam shows decreased vibration and position sense in the legs, positive Romberg, spasticity and bilateral extensor plantar responses. Hemoglobin is low with macrocytosis.",
+          "savol": "Which set of tracts is demyelinated?",
+          "javoblar": [
+            "Dorsal, corticospinal, spinocerebellar",
+            "Anterior horns and corticospinal",
+            "Spinothalamic tracts only",
+            "Dorsal roots and dorsal columns only",
+            "Anterior 2/3 of the cord"
+          ],
+          "togri": 0,
+          "izoh": "B12 tanqisligi - subakut kombinatsiyalangan degeneratsiya (SCD): spinoserebellar, lateral kortikospinal va orqa tizimchalar demiyelinizatsiyasi.",
+          "vinyetka_uz": "64 yoshli vegan erkakda 6 oydan beri oyoq panjalarida uvishish va yurishda beqarorlik bor. Ko'rikda oyoqlarda vibratsiya va holat sezgisi pasaygan, Romberg musbat, spastiklik va ikki tomonlama Babinski. Gemoglobin past, makrotsitoz.",
+          "savol_uz": "Qaysi yo'llar to'plami demiyelinizatsiyalangan?",
+          "javoblar_uz": [
+            "orqa tizimcha, kortikospinal, spinoserebellar",
+            "old shox va kortikospinal",
+            "faqat spinotalamik",
+            "faqat orqa ildiz va tizimcha",
+            "oldingi 2/3 qism"
+          ]
+        },
+        {
+          "vinyetka": "A 70-year-old man undergoes open repair of a thoracoabdominal aortic aneurysm. Afterwards he cannot move his legs and cannot feel a pinprick below the umbilicus, but vibration and joint position sense in his toes are normal.",
+          "savol": "Which artery's territory is infarcted?",
+          "javoblar": [
+            "Anterior spinal artery",
+            "Posterior spinal arteries",
+            "Basilar artery",
+            "Posterior inferior cerebellar artery",
+            "Superior gluteal artery"
+          ],
+          "togri": 0,
+          "izoh": "ASA infarkti: oldingi 2/3 - falaj va og'riq-harorat yo'q; orqa tizimchalar (orqa spinal arteriyalar) saqlanadi. Sabab - aortani qisish.",
+          "vinyetka_uz": "70 yoshli erkakda torakoabdominal aorta anevrizmasi ochiq usulda tuzatilgan. Operatsiyadan keyin u oyoqlarini qimirlata olmaydi va kindikdan pastda igna sanchilishini sezmaydi, lekin oyoq barmoqlarida vibratsiya va bo'g'im holati sezgisi normal.",
+          "savol_uz": "Qaysi arteriya hududi infarkt bo'lgan?",
+          "javoblar_uz": [
+            "old spinal arteriya",
+            "orqa spinal arteriyalar",
+            "asosiy (bazilyar) arteriya",
+            "PICA",
+            "yuqori dumba arteriyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old man has sudden severe low back pain radiating to both legs after lifting a heavy box. He now has urinary retention, numbness of the perineum and inner thighs, and absent ankle reflexes bilaterally.",
+          "savol": "What is the most appropriate next step?",
+          "javoblar": [
+            "Urgent MRI and surgical decompression",
+            "Bed rest and NSAIDs for 6 weeks",
+            "Lumbar puncture",
+            "Physical therapy referral",
+            "Oral steroids and follow-up"
+          ],
+          "togri": 0,
+          "izoh": "Cauda equina sindromi (egar anesteziyasi, siydik retensiyasi, Axill refleksi yo'q) - shoshilinch MRT va jarrohlik dekompressiyasi.",
+          "vinyetka_uz": "45 yoshli erkakda og'ir quti ko'targandan keyin to'satdan ikkala oyoqqa tarqaluvchi kuchli bel og'rig'i paydo bo'lgan. Hozir siydik tutilishi, oraliq va son ichki yuzasida uvishish, ikkala tomonda to'piq reflekslari yo'q.",
+          "savol_uz": "Keyingi eng to'g'ri qadam qaysi?",
+          "javoblar_uz": [
+            "shoshilinch MRT va dekompressiya",
+            "6 hafta yotish va NSAID",
+            "lyumbal punksiya",
+            "fizioterapiyaga yo'llash",
+            "og'iz orqali steroid va kuzatuv"
+          ]
+        },
+        {
+          "vinyetka": "A 66-year-old woman has an infarct of the right posterior limb of the internal capsule. She develops weakness with hyperreflexia and an extensor plantar response.",
+          "savol": "On which side are these motor signs found and why?",
+          "javoblar": [
+            "Left, fibres cross later at the medulla",
+            "Right, fibres already crossed",
+            "Left, fibres cross in the cord",
+            "Right, fibres never cross",
+            "Both sides equally"
+          ],
+          "togri": 0,
+          "izoh": "Ichki kapsula piramidalar kesishmasidan yuqorida - tolalar hali kesishmagan, shuning uchun UMN belgilari qarama-qarshi (chap) tomonda.",
+          "vinyetka_uz": "66 yoshli ayolda o'ng ichki kapsula orqa oyoqchasi infarkti bor. Unda giperrefleksiya va Babinski musbat bilan kuchsizlik rivojlangan.",
+          "savol_uz": "Bu harakat belgilari qaysi tomonda va nima uchun?",
+          "javoblar_uz": [
+            "chapda, tolalar keyin uzunchoq miyada kesishadi",
+            "o'ngda, tolalar kesishib bo'lgan",
+            "chapda, tolalar orqa miyada kesishadi",
+            "o'ngda, tolalar kesishmaydi",
+            "ikki tomonda teng"
+          ]
+        },
+        {
+          "vinyetka": "During a neurological exam a patient's knee is tapped with a reflex hammer and the quadriceps contracts.",
+          "savol": "Which receptor initiates this reflex?",
+          "javoblar": [
+            "Muscle spindle",
+            "Golgi tendon organ",
+            "Pacinian corpuscle",
+            "Free nerve endings",
+            "Merkel disc"
+          ],
+          "togri": 0,
+          "izoh": "Tizza refleksi - cho'zilish (miotatik) refleksi: mushak duki -> Ia afferent -> alfa motoneyron (monosinaptik).",
+          "vinyetka_uz": "Nevrologik ko'rikda bemor tizzasiga refleks bolg'achasi bilan urilganda to'rt boshli mushak qisqaradi.",
+          "savol_uz": "Bu refleksni qaysi retseptor boshlab beradi?",
+          "javoblar_uz": [
+            "mushak duki",
+            "Golgi pay organi",
+            "Pacini tanachasi",
+            "erkin nerv uchlari",
+            "Merkel diski"
+          ]
+        },
+        {
+          "vinyetka": "A 40-year-old man with a spinal cord injury 3 months ago has stiff legs. When the examiner passively flexes his knee, there is strong initial resistance that suddenly gives way.",
+          "savol": "This response is attributed to which mechanism?",
+          "javoblar": [
+            "Oversensitive Golgi tendon organs",
+            "Loss of gamma motor neurons",
+            "Basal ganglia rigidity",
+            "Denervated muscle fibres",
+            "Cerebellar hypotonia"
+          ],
+          "togri": 0,
+          "izoh": "\"Clasp-knife\" spastiklik - UMN belgisi; darsda Golgi pay organlarining o'ta sezgirligi (Ib tormozlash) bilan tushuntiriladi.",
+          "vinyetka_uz": "3 oy oldin orqa miya jarohati olgan 40 yoshli erkakning oyoqlari qotib qolgan. Shifokor tizzasini passiv bukkanida avval kuchli qarshilik bo'lib, keyin to'satdan bo'shab qoladi.",
+          "savol_uz": "Bu javob qaysi mexanizm bilan tushuntiriladi?",
+          "javoblar_uz": [
+            "Golgi organlari o'ta sezgir",
+            "gamma motoneyronlar yo'qolgan",
+            "bazal yadrolar rigidligi",
+            "denervatsiyalangan tolalar",
+            "miyacha gipotoniyasi"
+          ]
+        },
+        {
+          "vinyetka": "A patient has a lesion of the right dorsal horn and its entering fibres limited to segment T10.",
+          "savol": "Which finding is expected?",
+          "javoblar": [
+            "Loss of pain at right T10 dermatome",
+            "Loss of pain on left below T10",
+            "Left leg spastic weakness",
+            "Loss of vibration in right leg",
+            "Right leg fasciculations"
+          ],
+          "togri": 0,
+          "izoh": "Spinotalamik 1-neyron o'z tomonidagi orqa shoxda sinaps qiladi; shu segment zararlansa, o'z tomonida faqat shu dermatomda og'riq yo'qoladi.",
+          "vinyetka_uz": "Bemorda faqat T10 segmentida o'ng orqa shox va unga kiruvchi tolalar zararlangan.",
+          "savol_uz": "Qaysi topilma kutiladi?",
+          "javoblar_uz": [
+            "o'ngda T10 dermatomida og'riq yo'q",
+            "chapda T10 dan pastda og'riq yo'q",
+            "chap oyoq spastik kuchsizligi",
+            "o'ng oyoqda vibratsiya yo'q",
+            "o'ng oyoqda fastsikulyatsiya"
+          ]
+        },
+        {
+          "vinyetka": "A 10-month-old infant is examined. When the lateral sole is stroked, the big toe extends upward and the other toes fan out. Development is otherwise normal.",
+          "savol": "What is the best interpretation?",
+          "javoblar": [
+            "Normal finding at this age",
+            "Upper motor neuron lesion",
+            "Lower motor neuron lesion",
+            "Spinal muscular atrophy",
+            "Cerebellar lesion"
+          ],
+          "togri": 0,
+          "izoh": "Babinski chaqaloqlarda (taxminan 1 yoshgacha) normal - kortikospinal yo'l hali to'liq miyelinlanmagan; kattalarda UMN belgisi.",
+          "vinyetka_uz": "10 oylik chaqaloq tekshirilmoqda. Tovonning tashqi qirrasi chizilganda bosh barmoq yuqoriga ko'tariladi, boshqa barmoqlar yelpig'ichsimon yoyiladi. Rivojlanishi boshqa jihatdan normal.",
+          "savol_uz": "Eng to'g'ri talqin qaysi?",
+          "javoblar_uz": [
+            "bu yoshda normal",
+            "UMN zararlanishi",
+            "LMN zararlanishi",
+            "spinal mushak atrofiyasi",
+            "miyacha zararlanishi"
+          ]
+        },
+        {
+          "vinyetka": "A tumour compresses the dorsal column at the T10 level of the spinal cord, sparing other tracts.",
+          "savol": "Which fasciculus is affected and what deficit results?",
+          "javoblar": [
+            "Gracilis: ipsilateral leg vibration loss",
+            "Cuneatus: ipsilateral arm vibration loss",
+            "Gracilis: contralateral leg vibration loss",
+            "Cuneatus: contralateral leg pain loss",
+            "Both: bilateral arm loss"
+          ],
+          "togri": 0,
+          "izoh": "T10 da faqat fasciculus gracilis bor (cuneatus T6 dan yuqorida). U o'z tomonida ko'tariladi - o'sha oyoqda vibratsiya va proprioseptsiya yo'qoladi.",
+          "vinyetka_uz": "O'sma orqa miyaning T10 sathida orqa tizimchani bosmoqda, boshqa yo'llar zararlanmagan.",
+          "savol_uz": "Qaysi tutam zararlangan va qanday kamchilik paydo bo'ladi?",
+          "javoblar_uz": [
+            "gracilis: o'z tomon oyoq vibratsiyasi",
+            "cuneatus: o'z tomon qo'l vibratsiyasi",
+            "gracilis: qarama-qarshi oyoq vibratsiyasi",
+            "cuneatus: qarama-qarshi oyoq og'rig'i",
+            "ikkalasi: ikki qo'lda yo'qolish"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Kattalarda orqa miya qaysi umurtqa sathida tugaydi?",
+          "javob": "L1-L2 - conus medullaris (segmentlar S3-S5)"
+        },
+        {
+          "savol": "Intumescentia cervicalis va lumbalis segmentlari?",
+          "javob": "C5-T1 (plexus brachialis); L2-S3 (plexus lumbalis et sacralis)"
+        },
+        {
+          "savol": "Birlamchi sezuvchi neyron tanalari qayerda?",
+          "javob": "Ganglion spinale - psevdounipolyar neyronlar"
+        },
+        {
+          "savol": "Spinotalamik yo'l qayerda kesishadi?",
+          "javob": "Commissura alba anterior - orqa miyada"
+        },
+        {
+          "savol": "Orqa tizimcha yo'li qayerda kesishadi?",
+          "javob": "Uzunchoq miya - lemniscus medialis bo'lib"
+        },
+        {
+          "savol": "Kortikospinal yo'l qayerda kesishadi?",
+          "javob": "Decussatio pyramidum - uzunchoq miya pastki qismi"
+        },
+        {
+          "savol": "\"Arms outside, legs inside\" - qaysi yo'l?",
+          "javob": "Funiculus posterior: cuneatus lateral, gracilis medial"
+        },
+        {
+          "savol": "Gamma motoneyron nimani innervatsiya qiladi?",
+          "javob": "Intrafuzal tolalar - fusus neuromuscularis (mushak duki)"
+        },
+        {
+          "savol": "Golgi pay organi nimani o'lchaydi?",
+          "javob": "Taranglikni (Ib afferent); UMN laesiyasida clasp-knife"
+        },
+        {
+          "savol": "SMA geni va 1-turining nomi?",
+          "javob": "SMN1 (autosom-retsessiv); Werdnig-Hoffmann"
+        },
+        {
+          "savol": "ALS davosi va oilaviy shakl geni?",
+          "javob": "Riluzol; SOD1"
+        },
+        {
+          "savol": "SCD (B12) da zararlanadigan uch yo'l?",
+          "javob": "Spinoserebellar, lateral kortikospinal, dorsal tizimcha"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t15_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Bel qismi kesmasi. '?' bilan belgilangan, markaziy kanal oldida joylashgan va spinotalamik tolalar kesishib o'tadigan oq modda tuzilmasi qaysi?",
+          "javoblar": [
+            "Commissura alba anterior - oldingi oq kesishma",
+            "Commissura grisea anterior - oldingi kulrang kesishma",
+            "Funiculus anterior - old tizimcha",
+            "Fissura mediana anterior - old o'rta yoriq"
+          ],
+          "togri": 0,
+          "izoh": "Commissura alba anterior - spinotalamik 2-neyron tolalari shu yerda kesishadi; siringomieliyada birinchi zararlanadi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t15_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Orqa miya oldidan. '?' bilan belgilangan, uzunchoq miya va orqa miya chegarasidagi, kortikospinal tolalar qarama-qarshi tomonga o'tadigan joy qaysi?",
+          "javoblar": [
+            "Decussatio pyramidum - piramidalar kesishmasi",
+            "Oliva - zaytunsimon tana",
+            "Intumescentia cervicalis - bo'yin yo'g'onlashmasi",
+            "Lemniscus medialis - medial lemnisk"
+          ],
+          "togri": 0,
+          "izoh": "Decussatio pyramidum: undan yuqori laesiya - qarama-qarshi, pastdagi (orqa miya) laesiya - o'z tomonida kuchsizlik."
+        },
+        {
+          "fayl": "usmle_rasmlar/t15_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Orqa miya bo'lagi va ildizlar. '?' bilan belgilangan, orqa ildizdagi, birlamchi sezuvchi neyron tanalari joylashgan yo'g'onlashma qaysi?",
+          "javoblar": [
+            "Ganglion spinale - orqa miya tuguni",
+            "Truncus sympathicus - simpatik ustun",
+            "Radix anterior - old ildiz",
+            "Ramus communicans - biriktiruvchi tarmoq"
+          ],
+          "togri": 0,
+          "izoh": "Ganglion spinale: psevdounipolyar sezuvchi neyronlar; sinaps yo'q; VZV shu yerda latent yotadi."
+        }
+      ],
+      "xulosa": [
+        "Kattalarda orqa miya L1-L2 sathida conus medullaris (S3-S5) bilan tugaydi; filum terminale uni dum suyagiga bog'laydi, pastda cauda equina.",
+        "Yo'g'onlashmalar: bo'yin C5-T1 (plexus brachialis), bel L2-S3 (plexus lumbalis va sacralis).",
+        "Ganglion spinale - birlamchi sezuvchi neyronlar; orqa shox sezuvchi, old shox harakatlantiruvchi; nerv aralash.",
+        "Sezgi yo'llari: avval sinaps, keyin kesishish; kortikospinal: avval kesishish, keyin sinaps.",
+        "Spinotalamik - orqa miyada (commissura alba anterior), orqa tizimcha - uzunchoq miyada, kortikospinal - decussatio pyramidum da kesishadi.",
+        "Lateral yo'llarda oyoq tolalari lateral; orqa tizimchada qo'llar tashqarida (cuneatus), oyoqlar ichkarida (gracilis).",
+        "UMN: tonus, reflekslar, Babinski yuqori; LMN: atrofiya, fastsikulyatsiya, tonus va reflekslar past. Chaqaloqda Babinski normal.",
+        "Brown-Séquard: o'z tomonida UMN va vibratsiya yo'qolishi, qarama-qarshi tomonda og'riq-harorat; T1 dan yuqorida + Horner.",
+        "Polio va SMA - old shox; ALS - old shox + kortikospinal (riluzol); tabes - orqa tizimcha; B12 - SCD.",
+        "Siringomieliya - \"pelerina\" og'riq-harorat yo'qolishi (Chiari I); ASA okklyuziyasi - orqa tizimcha saqlanadi; cauda equina - shoshilinch."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [
