@@ -28,13 +28,13 @@
       "13:savollar",
       "14:postlar"
     ],
-    "pos": 15,
+    "pos": 16,
     "joriy": "14:savollar",
     "kun": "2026-12-07",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
-    "oxirgi_vaqt": "2026-12-07T19:32",
+    "oxirgi_vaqt": "2026-12-07T20:22",
     "takrorlash_ok": 87,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')",
     "oyna_bosh": 480
@@ -1584,6 +1584,12 @@
       "id": 2101,
       "dars": 13,
       "k": 14,
+      "sana": "2026-12-07"
+    },
+    {
+      "id": 2103,
+      "dars": 13,
+      "k": 15,
       "sana": "2026-12-07"
     }
   ],
