@@ -14323,6 +14323,1248 @@
         "Polio va SMA - old shox; ALS - old shox + kortikospinal (riluzol); tabes - orqa tizimcha; B12 - SCD.",
         "Siringomieliya - \"pelerina\" og'riq-harorat yo'qolishi (Chiari I); ASA okklyuziyasi - orqa tizimcha saqlanadi; cauda equina - shoshilinch."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 4-dars: miya ustuni va bosh miya nervlari",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/4-lesson._Brain_stem_Cranial_nerves.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Directional terms in the brainstem",
+          "bandlar": [
+            "Dorsal = posterior, toward the back",
+            "Ventral = anterior, toward the front",
+            "Rostral = toward the top of the head",
+            "Caudal = toward the tail, away from the head"
+          ],
+          "izoh": "🧭 Miya ustunida yo'nalish atamalari - kesmalarni o'qish uchun asos.\n\n🔸 Dorsalis - orqa tomon (posterior), ya'ni IV qorincha va miyacha tomoni.\n🔸 Ventralis - old tomon (anterior): piramidalar, pons asosi, miya oyoqchalari shu yerda.\n🔸 Rostralis - bosh cho'qqisi tomon (yuqoriga, mesencephalon tomon).\n🔸 Caudalis - \"dum\" tomon, ya'ni boshdan uzoqlashib, orqa miya tomon.\n\n🔸 Nega muhim:\n• miya ustuni kesmalarida dorsal qism - sezuvchi va vegetativ yadrolar, ventral qism - harakat yo'llari;\n• \"rostral\" va \"kaudal\" so'zlari bilan zararlanish sathi tasvirlanadi (masalan, \"ko'prikdan rostralroq\");\n• bosh miya yarim sharlarida o'q egiladi: u yerda rostral = anterior bo'ladi.\n\n💡 USMLE: savollarda \"dorsal pons\", \"ventral medulla\" iboralari ko'p uchraydi - avval tomonni aniqlang, keyin u yerdagi tuzilmalarni eslang.\n\n🖼 Sxemada: truncus encephali va to'rt yo'nalish - rostralis, caudalis, ventralis, dorsalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_01.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Brainstem: three parts and what to focus on",
+          "bandlar": [
+            "Midbrain, pons and medulla oblongata",
+            "Carries all ascending and descending tracts",
+            "Houses the nuclei of cranial nerves III-XII",
+            "Key: which CNs at each level, medial vs lateral"
+          ],
+          "izoh": "🧠 Truncus encephali (miya ustuni) - bosh miya va orqa miya orasidagi \"ko'prik\".\n\n🔸 Uch qismi (yuqoridan pastga):\n• mesencephalon - o'rta miya;\n• pons - ko'prik (Varoliy ko'prigi);\n• medulla oblongata - uzunchoq miya, foramen magnum sathida orqa miyaga o'tadi.\n\n🔸 Nimalarni o'z ichiga oladi:\n• sezuvchi (ko'tariluvchi) va harakat (tushuvchi) yo'llar - hammasi shu yerdan o'tadi;\n• III-XII bosh miya nervlarining yadrolari.\n\n🔸 Imtihon uchun 3 ta savol:\n1️⃣ har bir sathda qaysi bosh miya nervlari bor?\n2️⃣ bosh miya va orqa miya orasidagi yo'llar qayerdan o'tadi?\n3️⃣ tuzilma medial yoki lateral joylashganmi?\n\n💡 Shu uch savolga javob bilsangiz, har qanday miya ustuni insultini joylashtira olasiz.\n\n🖼 Rasmda: miya ustuni o'ngdan - colliculi, pedunculus cerebri, pons, oliva, n. trigeminus, n. facialis, n. hypoglossus va boshqalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_02.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Ventral view: rule of 4s by level",
+          "bandlar": [
+            "4 CNs above the pons: I, II, III, IV",
+            "4 CNs exit at the pons: V, VI, VII, VIII",
+            "4 CNs in the medulla: IX, X, XI, XII",
+            "Ventral brainstem view shows most exit points"
+          ],
+          "izoh": "4️⃣ \"To'rtlik qoidasi\" (rule of 4s) - bosh miya nervlarini sath bo'yicha eslash.\n\n🔸 Ko'prikdan yuqorida - 4 ta: I, II, III, IV\n• I va II aslida miya ustunidan emas (telencephalon va diencephalon);\n• III va IV - o'rta miyada.\n🔸 Ko'prikdan chiqadi - 4 ta: V, VI, VII, VIII\n• V - ko'prikning yon yuzasidan; VI, VII, VIII - ko'prik-uzunchoq miya chegarasidan.\n🔸 Uzunchoq miyada - 4 ta: IX, X, XI, XII\n• XII - piramida va oliva orasidan (old tomonda);\n• IX, X - olivaning orqasidan; XI ning asosiy qismi orqa miyadan ko'tariladi.\n\n🔸 Ventral ko'rinishda nervlar chiqish joylari bilan ko'rinadi; faqat IV nerv bu yerda yo'q - u dorsal chiqadi.\n\n💡 USMLE: insult belgilarida qaysi nerv zararlangani - zararlanish sathining eng ishonchli ko'rsatkichi.\n\n🖼 Rasmda: miya asosi pastdan - chiasma opticum, n. oculomotorius, n. trigeminus, pons, n. abducens, n. facialis, oliva, pyramis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Rule of 4s: the 4 midline motor nuclei",
+          "bandlar": [
+            "Motor nuclei of III, IV, VI, XII lie near the midline",
+            "They are factors of 12 (except 1 and 2)",
+            "V, VII, IX, XI do not divide 12 - they are lateral",
+            "Medial lesion = ipsilateral CN motor deficit"
+          ],
+          "izoh": "🔢 To'rtlik qoidasining ikkinchi qismi: qaysi nervlarning harakat yadrosi o'rtada?\n\n🔸 \"12 ning bo'luvchilari (1 va 2 dan tashqari)\":\n• 12 ÷ 3 = 4, 12 ÷ 4 = 3, 12 ÷ 6 = 2, 12 ÷ 12 = 1;\n• demak III, IV, VI, XII - harakat yadrolari o'rta chiziq yaqinida.\n\n🔸 12 ni bo'lmaydiganlar - V, VII, IX, XI:\n• ular lateral joylashgan (shuningdek VIII va X ham lateral).\n\n🔸 Klinik ma'nosi:\n• medial insult - shu sathdagi \"medial\" nerv (III, VI yoki XII) zararlanadi;\n• lateral insult - V, VII, IX/X kabi lateral nervlar zararlanadi.\n\n🔸 Misol:\n• uzunchoq miyaning medial qismi -> XII (til o'sha tomonga og'adi);\n• uzunchoq miyaning lateral qismi -> IX, X (yutish buziladi), V yadrosi.\n\n💡 Eslatma: \"12 ni bo'lsa - o'rtada\".\n\n🖼 Sxemada: miya ustuni kesmasi - o'rtada III, IV, VI, XII (qizil), yonlarda V, VII, IX, XI (ko'k).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_04.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "The 4 M's: medial structures and their deficits",
+          "bandlar": [
+            "Motor pathway (corticospinal): contralateral weakness",
+            "Medial lemniscus: contralateral loss of vibration/proprioception",
+            "MLF: ipsilateral internuclear ophthalmoplegia",
+            "Motor nucleus (III, IV, VI, XII): ipsilateral CN palsy"
+          ],
+          "izoh": "🅼 To'rtta \"M\" - miya ustunining o'rta chizig'iga yaqin tuzilmalar.\n\n1️⃣ Motor pathway - tractus corticospinalis\n• hali kesishmagan (piramidalar kesishuvi pastda) -> qarama-qarshi tomonda kuchsizlik.\n2️⃣ Medial lemniscus - lemniscus medialis\n• allaqachon kesishgan -> qarama-qarshi tomonda vibratsiya va proprioseptsiya yo'qoladi.\n3️⃣ MLF - fasciculus longitudinalis medialis\n• o'sha tomonda internuklear oftalmoplegiya (INO).\n4️⃣ Motor nucleus - III, IV, VI, XII yadrosi yoki nervi\n• o'sha tomonda shu nerv falaji.\n\n🔸 Klassik misol - medial uzunchoq miya sindromi:\n• o'sha tomonda til falaji (XII), qarama-qarshi tomonda gemiparez va vibratsiya yo'qolishi.\n\n💡 Uzun yo'llar - qarama-qarshi tomon, nerv - o'sha tomon: \"kesishgan\" belgilar miya ustunini ko'rsatadi.\n\n🖼 Sxemada: kesma - medial zona va 4 ta \"M\" tuzilmasi, o'ngda har birining yetishmovchiligi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "The 4 S's: lateral (side) structures and their deficits",
+          "bandlar": [
+            "Spinocerebellar tracts: ipsilateral ataxia",
+            "Spinothalamic tract: contralateral body pain/temperature loss",
+            "Sensory nucleus of CN V: ipsilateral facial pain/temperature loss",
+            "Sympathetic fibers: ipsilateral Horner syndrome"
+          ],
+          "izoh": "🆂 To'rtta \"S\" (side - yon) - miya ustunining lateral tuzilmalari.\n\n1️⃣ Spinocerebellar - spinoserebellyar yo'llar\n• miyachaga o'sha tomondan boradi -> o'sha tomonda ataksiya.\n2️⃣ Spinothalamic - tractus spinothalamicus\n• orqa miyada kesishgan -> tananing qarama-qarshi tomonida og'riq va harorat yo'qoladi.\n3️⃣ Sensory nucleus of CN V - uchlik nervning sezuvchi (spinal) yadrosi\n• hali kesishmagan tolalar -> YUZNING o'sha tomonida og'riq-harorat yo'qoladi.\n4️⃣ Sympathetic - gipotalamusdan tushuvchi simpatik tolalar\n• o'sha tomonda Horner sindromi: ptoz, mioz, angidroz.\n\n🔸 Klassik misol - lateral uzunchoq miya (Wallenberg) sindromi:\n• yuz - o'sha tomonda, tana - qarama-qarshi tomonda og'riq yo'qolishi + Horner + ataksiya + IX/X belgilari.\n\n💡 Yuz va tanadagi sezgi turli tomonda yo'qolsa - deyarli doim lateral miya ustuni zararlanishi.\n\n🖼 Sxemada: kesma - lateral zonadagi 4 ta \"S\" va ularning yetishmovchiligi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Localizing brainstem lesions",
+          "bandlar": [
+            "Long tracts tell you the side: medial vs lateral",
+            "Cranial nerves tell you the level",
+            "Midbrain III-IV, pons V-VIII, medulla IX-XII",
+            "Ipsilateral CN + contralateral body = brainstem"
+          ],
+          "izoh": "📍 Miya ustuni zararlanishini joylashtirish - 2 bosqich.\n\n1️⃣ Qaysi yo'llar zararlangan? -> MEDIAL yoki LATERAL\n• kuchsizlik, vibratsiya yo'qolishi, INO -> medial (\"4 M\");\n• ataksiya, og'riq-harorat yo'qolishi, Horner -> lateral (\"4 S\").\n\n2️⃣ Qaysi bosh miya nervi zararlangan? -> SATH\n• o'rta miya: III, IV;\n• pons: V, VI, VII, VIII;\n• uzunchoq miya: IX, X, XI, XII.\n\n🔸 Misollar:\n• III falaji + qarama-qarshi gemiplegiya -> o'rta miya, medial;\n• VI va VII falaji + qarama-qarshi gemiplegiya -> pons, ventral/medial;\n• IX/X + yuzda o'sha tomonda, tanada qarama-qarshi og'riq yo'qolishi + Horner -> uzunchoq miya, lateral.\n\n💡 \"Kesishgan\" (alternativ) sindrom: nerv o'sha tomonda, tana qarama-qarshi tomonda - bu faqat miya ustuniga xos.\n\n🖼 Sxemada: sath x tomon jadvali - har bir katakda qaysi nervlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Pineal gland",
+          "bandlar": [
+            "Midline structure on the dorsal midbrain, between superior colliculi",
+            "Secretes melatonin",
+            "Regulates circadian rhythms (sleep-wake cycle)",
+            "Light inhibits melatonin release via SCN"
+          ],
+          "izoh": "🌙 Corpus pineale (epifiz) - o'rta miyaning orqa yuzasida, ikki yuqori tepacha orasidagi kichik bez.\n\n🔸 Funksiyasi:\n• melatonin ishlab chiqaradi;\n• sirkadian ritmni (uyqu-uyg'oqlik sikli) boshqaradi;\n• qorong'ida melatonin ko'payadi, yorug'lik uni kamaytiradi (retina -> suprachiasmatik yadro -> simpatik yo'l -> epifiz).\n\n🔸 Klinik ahamiyati:\n• epifiz o'smalari (pinealoma, germinoma) yuqori tepachalarni bosadi -> Parinaud sindromi: yuqoriga qaray olmaslik;\n• suv yo'lini (aqueductus cerebri) bosib, gidrotsefaliya chaqirishi mumkin;\n• kattalarda ko'pincha kalsinatlanadi (rentgenda ko'rinadi).\n\n💡 USMLE: \"yuqoriga qaray olmaslik + gidrotsefaliya\" -> epifiz o'smasi.\n\n🖼 Rasmda: to'rt tepalik va atrofi - corpus pineale, colliculus superior/inferior, n. trochlearis, pulvinar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_08.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Superior and inferior colliculi",
+          "bandlar": [
+            "Superior colliculi: direct eye movements toward stimuli",
+            "Inferior colliculi: auditory relay",
+            "Eyes are above ears: visual above auditory",
+            "CN IV exits just below the inferior colliculi"
+          ],
+          "izoh": "👁👂 Colliculi - o'rta miya tomining (tectum) to'rt tepachasi.\n\n🔸 Colliculus superior (yuqori tepacha):\n• ko'zni qiziqarli ob'ekt, harakat yoki tovush tomon burish refleksi;\n• ko'rish bilan bog'liq.\n\n🔸 Colliculus inferior (pastki tepacha):\n• eshitish yo'lining stantsiyasi (lateral lemnisk -> pastki tepacha -> medial tizzasimon tana).\n\n🔸 Eslatma: \"Ko'zlar quloqdan yuqorida\" -\n• yuqori tepacha = ko'rish, pastki tepacha = eshitish.\n\n🔸 Qo'shnilari:\n• yuqorida - corpus pineale;\n• pastki tepachalar ostidan IV nerv chiqadi - bu dorsal chiqadigan yagona nerv.\n\n💡 Sath belgisi: III nerv yadrosi - yuqori tepacha sathida, IV nerv yadrosi - pastki tepacha sathida.\n\n🖼 Sxemada: o'rta miya orqadan - corpus pineale, colliculi superiores et inferiores, n. trochlearis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cranial nerve nuclei by level",
+          "bandlar": [
+            "Nuclei lie in the tegmentum (between dorsal and ventral parts)",
+            "Midbrain: III, IV; pons: V, VI, VII, VIII",
+            "Medulla: IX, X, XII",
+            "Spinal cord: nucleus of XI (C1-C5)"
+          ],
+          "izoh": "🗂 Bosh miya nervlari yadrolari qayerda?\n\n🔸 Barchasi tegmentumda - miya ustunining dorsal (tom) va ventral (asos) qismlari orasida.\n\n🔸 Sathlar bo'yicha:\n• mesencephalon - III, IV yadrolari;\n• pons - V, VI, VII, VIII yadrolari;\n• medulla oblongata - IX, X, XII yadrolari;\n• orqa miya (C1-C5) - XI yadrosi.\n\n🔸 E'tibor bering:\n• V nervning yadrolari uzun: mesensefalik (o'rta miya), asosiy sezuvchi va harakat (pons), spinal (uzunchoq miya -> yuqori bo'yin);\n• VIII yadrolari ko'prik va uzunchoq miya chegarasida;\n• X ning harakat yadrosi - nucleus ambiguus, parasimpatik - dorsal harakat yadrosi.\n\n💡 Chiqish joyi va yadro sathi deyarli bir xil - bu zararlanishni joylashtirishda yordam beradi.\n\n🖼 Sxemada: miya ustuni va har bir sathdagi yadrolar ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Sulcus limitans: sensory lateral, motor medial",
+          "bandlar": [
+            "Sulcus limitans divides alar from basal plate derivatives",
+            "Alar plate -> lateral nuclei = sensory",
+            "Basal plate -> medial nuclei = motor",
+            "Visible in the floor of the 4th ventricle"
+          ],
+          "izoh": "🧬 Sulcus limitans - IV qorincha tubidagi egat; u embrional plastinkalar chegarasi.\n\n🔸 Embriologiyasi:\n• alar (qanot) plastinka - dorsal-lateral -> SEZUVCHI yadrolar;\n• basal (asos) plastinka - ventral-medial -> HARAKAT yadrolari.\n\n🔸 Miya ustunida:\n• IV qorincha ochilganda alar plastinka yon tomonga \"yoyiladi\";\n• shu sababli sezuvchi yadrolar LATERAL, harakat yadrolari MEDIAL yotadi.\n\n🔸 Rombsimon chuqurcha (fossa rhomboidea) belgilari:\n• eminentia medialis va colliculus facialis - medial (VI yadrosi va VII tizzasi);\n• trigonum n. hypoglossi - medial (XII);\n• ala cinerea - lateralroq (X ning dorsal yadrosi);\n• area vestibularis - eng lateral (VIII).\n\n💡 Orqa miyada ham shunday: orqa shox - sezuvchi (alar), old shox - harakat (basal).\n\n🖼 Rasmda: rombsimon chuqurcha orqadan - colliculus facialis, trigonum n. hypoglossi, ala cinerea, area acustica.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_11.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Midbrain cross-section",
+          "bandlar": [
+            "Level of superior colliculus and CN III nucleus",
+            "Cerebral aqueduct surrounded by periaqueductal gray",
+            "Red nucleus, substantia nigra, cerebral peduncles",
+            "CN III fibers pass through red nucleus to exit ventrally"
+          ],
+          "izoh": "🔬 O'rta miya kesmasi (yuqori tepacha sathi).\n\n🔸 Dorsaldan ventralga:\n• tectum - colliculus superior;\n• aqueductus cerebri va uni o'rab turgan markaziy kulrang modda;\n• tegmentum - III nerv yadrosi (o'rtada, suv yo'li oldida), MLF, nucleus ruber, lemniscus medialis;\n• substantia nigra;\n• pedunculus cerebri (crus cerebri) - kortikospinal va kortikobulbar tolalar.\n\n🔸 III nerv tolalari qizil yadro orqali o'tib, oyoqchalar orasidan (fossa interpeduncularis) chiqadi.\n\n🔸 Klinik:\n• medial zararlanish (Weber): III falaji + qarama-qarshi gemiplegiya;\n• substantia nigra - Parkinson kasalligida zararlanadi.\n\n💡 IV nerv yadrosi pastroq - pastki tepacha sathida.\n\n🖼 Rasmda: o'rta miya kesmasi - nucleus n. oculomotorii, nucleus ruber, substantia nigra, pedunculus cerebri, fasciculus longitudinalis medialis, lemniscus medialis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_12.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Pons cross-section",
+          "bandlar": [
+            "Level of the facial colliculus",
+            "Abducens nucleus under the facial colliculus, near MLF",
+            "Facial nerve fibers loop around abducens nucleus (genu)",
+            "Basis pontis: corticospinal fibers and pontine nuclei"
+          ],
+          "izoh": "🔬 Ko'prik kesmasi (colliculus facialis sathi).\n\n🔸 Dorsal qism (tegmentum):\n• IV qorincha tubi - colliculus facialis;\n• uning ostida VI nerv yadrosi;\n• VII nerv tolalari VI yadrosini aylanib o'tadi - ichki tizza (genu n. facialis);\n• MLF - o'rta chiziq yonida;\n• lateralda: vestibulyar yadrolar, V ning spinal yo'li va yadrosi, VII nerv harakat yadrosi.\n\n🔸 Ventral qism (basis pontis):\n• kortikospinal tolalar to'plamlari;\n• ko'prik yadrolari va ko'ndalang tolalar (miyachaga).\n\n🔸 Klinik:\n• colliculus facialis zararlanishi: VI + VII falaji o'sha tomonda (MS, insult);\n• ventral ko'prik infarkti: \"locked-in\" sindromi (ko'z vertikal harakati saqlanadi).\n\n💡 VI yadrosi zararlansa - faqat abduktsiya emas, o'sha tomonga qarash butunlay yo'qoladi.\n\n🖼 Rasmda: ko'prik kesmasi - colliculus facialis, nucleus n. abducentis, genu radicis n. facialis, fasciculus longitudinalis medialis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_13.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Medulla cross-section (open medulla)",
+          "bandlar": [
+            "Hypoglossal nucleus medially in the floor of the 4th ventricle",
+            "Dorsal motor nucleus of X and solitary tract lateral to it",
+            "Nucleus ambiguus (IX, X motor) ventrolaterally",
+            "Pyramids ventrally, inferior olive laterally"
+          ],
+          "izoh": "🔬 Uzunchoq miya kesmasi (ochiq qism, XII va X ildizlari sathi).\n\n🔸 Medialdan lateralga (IV qorincha tubida):\n• nucleus n. hypoglossi - eng medial;\n• X ning dorsal harakat (parasimpatik) yadrosi;\n• nucleus tractus solitarii - ta'm va visseral sezgi (VII, IX, X);\n• vestibulyar yadrolar - eng lateral.\n\n🔸 Chuqurroqda:\n• MLF va lemniscus medialis - o'rta chiziq yonida;\n• nucleus ambiguus - ventrolateral, IX va X harakat yadrosi (yutish, ovoz);\n• V ning spinal yo'li va yadrosi - lateral;\n• oliva (nucleus olivaris inferior) - lateral-ventral;\n• pyramis - ventral, kortikospinal tolalar.\n\n🔸 Klinik:\n• medial zararlanish: XII + piramida + lemniscus medialis;\n• lateral zararlanish (PICA): nucleus ambiguus, V spinal yadro, spinotalamik yo'l, simpatik tolalar.\n\n🖼 Rasmda: uzunchoq miya kesmasi - nucleus n. hypoglossi, nucleus ambiguus, nucleus olivaris inferior, pyramis, tractus solitarius.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_14.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CN I - Olfactory nerve",
+          "bandlar": [
+            "Purely sensory: smell",
+            "Fibers pass through the cribriform plate",
+            "Only CN without a thalamic relay to cortex",
+            "Cribriform fracture: anosmia, CSF rhinorrhea"
+          ],
+          "izoh": "👃 I juft - n. olfactorius (hid bilish nervi).\n\n🔸 Turi: faqat sezuvchi.\n🔸 Yo'li:\n• burun bo'shlig'i yuqori qismidagi hid retseptorlari -> ingichka tolalar;\n• lamina cribrosa (g'alvirsimon suyak teshikchalari) orqali -> bulbus olfactorius -> tractus olfactorius;\n• hid bilish po'stlog'iga (piriform va entorinal) boradi.\n\n🔸 Muhim xususiyati:\n• talamusda \"stansiya\" qilmaydigan YAGONA sezgi yo'li - to'g'ridan-to'g'ri po'stloqqa.\n\n🔸 Klinik:\n• bosh jarohatida lamina cribrosa sinsa - anosmiya va burundan likvor oqishi (rinoreya);\n• anosmiya - Parkinson va Alzheimer kasalliklarining erta belgisi bo'lishi mumkin;\n• Kallmann sindromi: anosmiya + gipogonadotrop gipogonadizm.\n\n💡 Eslatma: \"Some\" - I nerv Sensory.\n\n🖼 Sxemada: n. olfactorius karta - turi, chiqish joyi va asosiy funksiyalari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN II - Optic nerve",
+          "bandlar": [
+            "Purely sensory: vision",
+            "Passes through the optic canal",
+            "Chiasm -> optic tract -> lateral geniculate body",
+            "Afferent limb of pupillary and accommodation reflexes"
+          ],
+          "izoh": "👁 II juft - n. opticus (ko'rish nervi).\n\n🔸 Turi: faqat sezuvchi - ko'rish.\n🔸 Yo'li:\n• retina ganglioz hujayralari aksonlari -> canalis opticus;\n• chiasma opticum - burun (medial) yarmi tolalari kesishadi;\n• tractus opticus -> corpus geniculatum laterale (talamus) -> ko'rish po'stlog'i.\n\n🔸 Reflekslardagi o'rni:\n• qorachiq yorug'lik refleksi va akkomodatsiyaning AFFERENT tarmog'i.\n\n🔸 Muhim:\n• II nerv aslida markaziy nerv sistemasining bir qismi - mielinni oligodendrotsitlar hosil qiladi;\n• shu sababli tarqoq skleroz optik nevrit beradi;\n• bosh suyagi ichi bosimi oshganda - ko'rish nervi diski shishi (papilledema).\n\n💡 Eslatma: \"Say\" - II nerv Sensory.\n\n🖼 Sxemada: n. opticus karta - turi, yo'li va reflekslardagi roli.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN III - Oculomotor nerve",
+          "bandlar": [
+            "Motor: SR, IR, MR, IO and levator palpebrae",
+            "Parasympathetic: sphincter pupillae (constriction)",
+            "Ciliary muscle: accommodation",
+            "Nucleus in midbrain; exits in the interpeduncular fossa"
+          ],
+          "izoh": "👁 III juft - n. oculomotorius (ko'zni harakatlantiruvchi nerv).\n\n🔸 Turi: harakat (+ parasimpatik).\n🔸 Harakat tolalari:\n• m. rectus superior, inferior, medialis;\n• m. obliquus inferior;\n• m. levator palpebrae superioris - qovoqni ko'tarish.\n🔸 Parasimpatik tolalar (Edinger-Westphal yadrosi -> ganglion ciliare):\n• m. sphincter pupillae - qorachiqni toraytirish;\n• m. ciliaris - akkomodatsiya (yaqinni ko'rish).\n\n🔸 Yo'li: o'rta miya -> oyoqchalar orasi -> PCA va SCA orasidan -> sinus cavernosus devori -> fissura orbitalis superior.\n\n🔸 To'liq falaj belgilari:\n• ptoz, ko'z \"pastga va tashqariga\" (IV va VI qarshiliksiz tortadi);\n• qorachiq kengaygan, akkomodatsiya yo'q.\n\n💡 Eslatma: \"Marry\" - III nerv Motor.\n\n🖼 Rasmda: ko'z kosasi nervlari - n. oculomotorius, ganglion ciliare, radix brevis, n. abducens, n. trochlearis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_17.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CN IV - Trochlear nerve",
+          "bandlar": [
+            "Motor: superior oblique only (SO4)",
+            "Only CN to exit the dorsal brainstem",
+            "Fibers decussate; longest intracranial course",
+            "Thin nerve - vulnerable to head trauma"
+          ],
+          "izoh": "👁 IV juft - n. trochlearis (g'altak nervi).\n\n🔸 Turi: faqat harakat.\n🔸 Innervatsiyasi: faqat m. obliquus superior (\"SO4\").\n\n🔸 O'ziga xosliklari:\n• yadrosi o'rta miyada, pastki tepacha sathida;\n• miya ustunining ORQA yuzasidan chiqadigan yagona nerv;\n• tolalari chiqishdan oldin kesishadi -> yadro qarama-qarshi tomondagi mushakni boshqaradi;\n• eng ingichka va bosh suyagi ichidagi yo'li eng uzun nerv.\n\n🔸 Yuqori qiya mushak harakati:\n• intorsiya (ko'zni ichkariga aylantirish);\n• pastga tushirish (ayniqsa ko'z adduktsiyada bo'lganda);\n• abduktsiya.\n\n🔸 Klinik: bosh jarohatida tez zararlanadi -> vertikal ikkilanib ko'rish, zinadan tushishda qiyinchilik.\n\n💡 Eslatma: \"Money\" - IV nerv Motor.\n\n🖼 Sxemada: n. trochlearis karta - o'rta miya, funksiyalar, yuqori qiya mushak harakatlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN V - Trigeminal nerve",
+          "bandlar": [
+            "Mixed: mastication and facial sensation",
+            "Three divisions: ophthalmic V1, maxillary V2, mandibular V3",
+            "Somatosensation from anterior 2/3 of tongue (V3)",
+            "Tensor tympani: dampens loud noises"
+          ],
+          "izoh": "😐 V juft - n. trigeminus (uch shoxli nerv).\n\n🔸 Turi: aralash (sezuvchi + harakat).\n🔸 Sezuvchi (ganglion trigeminale / semilunare):\n• V1 - n. ophthalmicus: peshona, yuqori qovoq, shox parda, burun;\n• V2 - n. maxillaris: yonoq, yuqori lab, yuqori jag';\n• V3 - n. mandibularis: pastki jag', pastki lab, tilning old 2/3 qismining umumiy sezgisi.\n🔸 Harakat (faqat V3):\n• chaynov mushaklari - masseter, temporalis, pterygoideus medialis et lateralis;\n• m. tensor tympani - baland tovushni so'ndirish;\n• m. tensor veli palatini, mylohyoideus, qorinchali mushakning old qorni.\n\n🔸 Chiqish teshiklari: V1 - fissura orbitalis superior, V2 - foramen rotundum, V3 - foramen ovale (\"Standing Room Only\").\n\n💡 Eslatma: \"But\" - V nerv Both. Til old 2/3: sezgi - V3, ta'm - VII.\n\n🖼 Rasmda: ganglion semilunare (Gasseri) - n. ophthalmicus, n. maxillaris, n. mandibularis, portio major et minor.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_19.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CN VI - Abducens nerve",
+          "bandlar": [
+            "Motor: lateral rectus only (LR6)",
+            "Nucleus in pons under the facial colliculus",
+            "Exits at the pontomedullary junction, long course along the clivus",
+            "Runs inside the cavernous sinus next to the ICA"
+          ],
+          "izoh": "👁 VI juft - n. abducens (uzoqlashtiruvchi nerv).\n\n🔸 Turi: faqat harakat.\n🔸 Innervatsiyasi: faqat m. rectus lateralis (\"LR6\") - ko'zni tashqariga burish (abduktsiya).\n\n🔸 Anatomiyasi:\n• yadrosi ko'prikda, colliculus facialis ostida (VII tolalari uni aylanib o'tadi);\n• ko'prik va uzunchoq miya chegarasidan, o'rta chiziqqa yaqin chiqadi;\n• clivus bo'ylab uzun yo'l bosadi;\n• sinus cavernosus ICHIDA, a. carotis interna yonida \"erkin\" yotadi.\n\n🔸 Klinik:\n• bosh suyagi ichi bosimi oshganda tez zararlanadi (\"yolg'on lokalizatsiya\" belgisi);\n• kavernoz sinus patologiyasida birinchilardan zararlanadi.\n\n💡 Eslatma: \"My\" - VI nerv Motor.\n\n🖼 Sxemada: n. abducens karta - ko'prik, chiqish joyi, uzun yo'li.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN VII - Facial nerve",
+          "bandlar": [
+            "Facial expression and eye closure (orbicularis oculi)",
+            "Stapedius: dampens sound volume",
+            "Taste from anterior 2/3 of tongue (chorda tympani)",
+            "Lacrimation; submandibular and sublingual salivation"
+          ],
+          "izoh": "😊 VII juft - n. facialis (yuz nervi).\n\n🔸 Turi: aralash.\n🔸 Harakat:\n• yuzning mimik mushaklari, ko'zni yumish (m. orbicularis oculi);\n• m. stapedius - tovush balandligini pasaytiradi;\n• m. stylohyoideus, qorinchali mushakning orqa qorni.\n🔸 Sezuvchi:\n• tilning old 2/3 qismidan TA'M - chorda tympani orqali.\n🔸 Parasimpatik:\n• ko'z yoshi bezi (n. petrosus major);\n• jag' osti va til osti so'lak bezlari (chorda tympani).\n\n🔸 Yo'li: ko'prik-miyacha burchagi -> meatus acusticus internus -> canalis facialis -> foramen stylomastoideum -> quloq oldi bezi ichida 5 ta shoxga bo'linadi.\n\n💡 Eslatma: \"Brother\" - VII nerv Both. Quloq oldi bezi ichidan o'tadi, lekin uni innervatsiya qilmaydi (bu IX).\n\n🖼 Rasmda: yuz nervlari - n. facialis, rami temporales, zygomatici, buccales, ramus marginalis mandibulae, ramus colli, plexus parotideus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_21.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CN VIII - Vestibulocochlear nerve",
+          "bandlar": [
+            "Purely sensory: hearing and balance",
+            "Cochlear part: hearing; vestibular part: equilibrium",
+            "Travels with CN VII through the internal acoustic meatus",
+            "Vestibular schwannoma at the cerebellopontine angle"
+          ],
+          "izoh": "👂 VIII juft - n. vestibulocochlearis (dahliz-chig'anoq nervi).\n\n🔸 Turi: faqat sezuvchi.\n🔸 Ikki qismi:\n• pars cochlearis - eshitish (chig'anoqdagi Korti a'zosidan);\n• pars vestibularis - muvozanat: yarim doira kanallar (aylanma tezlanish), utrikulus va sakkulus (chiziqli tezlanish, bosh holati).\n\n🔸 Anatomiyasi:\n• ko'prik-miyacha burchagidan chiqadi;\n• VII nerv bilan birga meatus acusticus internus orqali o'tadi;\n• yadrolari ko'prik va uzunchoq miyaning lateral qismida.\n\n🔸 Klinik:\n• vestibulyar shvannoma (akustik nevroma): bir tomonlama neyrosensor karlik, quloq shang'illashi, bosh aylanishi; kattalashsa V va VII ni bosadi;\n• ikki tomonlama shvannoma - neyrofibromatoz 2-tip.\n\n💡 Eslatma: \"Says\" - VIII nerv Sensory.\n\n🖼 Sxemada: n. vestibulocochlearis karta - qismlari va asosiy klinik holat.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN IX - Glossopharyngeal nerve",
+          "bandlar": [
+            "Taste and sensation from posterior 1/3 of tongue",
+            "Parotid salivation; stylopharyngeus (elevates pharynx)",
+            "Monitors carotid body and sinus chemo- and baroreceptors",
+            "Afferent limb of the gag reflex"
+          ],
+          "izoh": "👅 IX juft - n. glossopharyngeus (til-halqum nervi).\n\n🔸 Turi: aralash.\n🔸 Sezuvchi:\n• tilning orqa 1/3 qismidan ta'm va umumiy sezgi;\n• halqum, o'rta quloq;\n• sinus caroticus (baroretseptor) va glomus caroticum (xemoretseptor) - Hering nervi orqali.\n🔸 Harakat:\n• faqat m. stylopharyngeus - yutishda halqum va hiqildoqni ko'taradi.\n🔸 Parasimpatik:\n• quloq oldi bezi (ganglion oticum orqali) - so'lak ajralishi.\n\n🔸 Chiqishi: uzunchoq miya, olivaning orqasidan; foramen jugulare orqali (X va XI bilan).\n\n🔸 Klinik:\n• qusish (gag) refleksining afferent tarmog'i;\n• karotid sinus massaji - afferent IX, efferent X -> bradikardiya.\n\n💡 Eslatma: \"Big\" - IX nerv Both.\n\n🖼 Rasmda: til nervlari - n. glossopharyngeus, ramus stylopharyngeus, m. stylopharyngeus, ganglion nodosum, n. vagus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_23.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CN X - Vagus nerve",
+          "bandlar": [
+            "Swallowing, soft palate elevation, midline uvula, talking",
+            "Taste from the supraglottic region; cough reflex",
+            "Parasympathetics to thoracoabdominal viscera",
+            "Monitors aortic arch chemo- and baroreceptors"
+          ],
+          "izoh": "🫀 X juft - n. vagus (adashgan nerv).\n\n🔸 Turi: aralash.\n🔸 Harakat (nucleus ambiguus):\n• yutqin va yumshoq tanglay mushaklari - yutish, tanglayni ko'tarish, tilchani o'rtada ushlash;\n• hiqildoq mushaklari - gapirish, ovoz (n. laryngeus recurrens).\n🔸 Sezuvchi:\n• epiglottis sohasidan (supraglottik) ta'm;\n• hiqildoq, traxeya - yo'tal refleksi;\n• quloq suprasining bir qismi;\n• aorta ravog'i xemo- va baroretseptorlari.\n🔸 Parasimpatik (dorsal harakat yadrosi):\n• yurak, o'pka, oshqozon-ichak (taxminan qo'ndalang chambar ichakning 2/3 qismigacha).\n\n🔸 Chiqishi: uzunchoq miya, foramen jugulare.\n\n💡 Eslatma: \"Brains\" - X nerv Both. Yo'tal refleksi: afferent ham, efferent ham X.\n\n🖼 Sxemada: n. vagus karta - harakat, sezgi va parasimpatik funksiyalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN XI - Accessory nerve",
+          "bandlar": [
+            "Motor: sternocleidomastoid and trapezius",
+            "SCM turns head to the opposite side",
+            "Trapezius elevates the shoulder (shrug)",
+            "Spinal roots ascend through foramen magnum, exit via jugular foramen"
+          ],
+          "izoh": "💪 XI juft - n. accessorius (qo'shimcha nerv).\n\n🔸 Turi: faqat harakat.\n🔸 Innervatsiyasi:\n• m. sternocleidomastoideus (SCM) - boshni burish;\n• m. trapezius - yelkani ko'tarish (\"shrug\").\n\n🔸 Anatomiyasi:\n• yadrosi orqa miyaning C1-C5 segmentlarida;\n• ildizlari yuqoriga ko'tarilib, foramen magnum orqali bosh suyagiga kiradi;\n• foramen jugulare orqali chiqadi;\n• bo'yinning orqa uchburchagi bo'ylab trapetsiyasimon mushakka boradi (yuzaki yotadi!).\n\n🔸 SCM ishlashi:\n• o'ng SCM qisqarsa, bosh CHAP tomonga buriladi (yuz qarama-qarshi tomonga).\n\n💡 Eslatma: \"Matter\" - XI nerv Motor.\n\n🖼 Sxemada: n. accessorius karta - orqa miya yadrosi, mushaklar va SCM harakati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN XII - Hypoglossal nerve",
+          "bandlar": [
+            "Motor: intrinsic and most extrinsic tongue muscles",
+            "Genioglossus protrudes the tongue",
+            "Exits between pyramid and olive; hypoglossal canal",
+            "LMN lesion: tongue deviates toward the lesion"
+          ],
+          "izoh": "👅 XII juft - n. hypoglossus (til osti nervi).\n\n🔸 Turi: faqat harakat.\n🔸 Innervatsiyasi:\n• tilning ichki mushaklari;\n• tashqi mushaklari: genioglossus, hyoglossus, styloglossus (palatoglossus bundan mustasno - u X).\n\n🔸 Anatomiyasi:\n• yadrosi uzunchoq miyada, eng medial (trigonum n. hypoglossi ostida);\n• piramida va oliva orasidagi egatdan chiqadi;\n• canalis n. hypoglossi orqali bosh suyagidan chiqadi;\n• a. carotis externa va interna'ni tashqi tomondan kesib o'tib, tilga boradi.\n\n🔸 M. genioglossus - tilni oldinga chiqaradi; bir tomoni kuchsiz bo'lsa, sog' tomon tilni kuchsiz tomonga itaradi.\n\n💡 Eslatma: \"Most\" - XII nerv Motor.\n\n🖼 Rasmda: n. hypoglossus, ansa hypoglossi, m. genioglossus, m. hyoglossus, rami linguales n. hypoglossi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_26.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Cranial nerves: sensory, motor or both",
+          "bandlar": [
+            "Some Say Marry Money But My Brother Says Big Brains Matter Most",
+            "Sensory: I, II, VIII",
+            "Motor: III, IV, VI, XI, XII",
+            "Both: V, VII, IX, X"
+          ],
+          "izoh": "🧩 Bosh miya nervlarining turi - mashhur eslatma:\n\n\"Some Say Marry Money But My Brother Says Big Brains Matter Most\"\nI - Some (S), II - Say (S), III - Marry (M), IV - Money (M), V - But (B), VI - My (M), VII - Brother (B), VIII - Says (S), IX - Big (B), X - Brains (B), XI - Matter (M), XII - Most (M).\n\n🔸 Sezuvchi (S): I, II, VIII.\n🔸 Harakat (M): III, IV, VI, XI, XII.\n🔸 Aralash (B): V, VII, IX, X.\n\n🔸 E'tibor bering:\n• III \"motor\" bo'lsa ham, parasimpatik tolalar tashiydi;\n• parasimpatik tolali nervlar: III, VII, IX, X (\"1973\");\n• ta'm: VII (old 2/3), IX (orqa 1/3), X (epiglottis).\n\n💡 USMLE: nerv turi va uning funksiyasini birga eslang - savollar ko'pincha \"qaysi nerv bu funksiyani ham, buni ham bajaradi?\" shaklida.\n\n🖼 Sxemada: 12 juft nerv - lotincha nomi, eslatma so'zi va turi (S/M/B).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cranial nerves through the skull base",
+          "bandlar": [
+            "II: optic canal; III, IV, V1, VI: superior orbital fissure",
+            "V2: foramen rotundum; V3: foramen ovale",
+            "VII, VIII: internal acoustic meatus",
+            "IX, X, XI: jugular foramen; XII: hypoglossal canal"
+          ],
+          "izoh": "🦴 Nervlar bosh suyagi asosidan qayerdan chiqadi?\n\n🔸 Oldingi chuqurcha:\n• I - lamina cribrosa.\n🔸 O'rta chuqurcha:\n• II - canalis opticus (a. ophthalmica bilan);\n• III, IV, V1, VI - fissura orbitalis superior;\n• V2 - foramen rotundum;\n• V3 - foramen ovale.\n🔸 Orqa chuqurcha:\n• VII, VIII - meatus acusticus internus;\n• IX, X, XI - foramen jugulare (v. jugularis interna bilan);\n• XII - canalis n. hypoglossi;\n• XI ning spinal ildizlari - foramen magnum orqali kiradi.\n\n🔸 Klinik:\n• foramen jugulare o'smasi -> IX, X, XI birga zararlanadi (Vernet sindromi);\n• fissura orbitalis superior zararlanishi -> III, IV, V1, VI.\n\n💡 \"Standing Room Only\": Superior orbital fissure - V1, Rotundum - V2, Ovale - V3.\n\n🖼 Rasmda: qattiq parda orqali nervlar o'tishi - n. oculomotorius, trochlearis, abducens, ganglion semilunare, foramen jugulare, n. hypoglossus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_28.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Cranial nerves and arteries",
+          "bandlar": [
+            "CN III passes between the PCA and the SCA",
+            "PCom aneurysm can compress CN III",
+            "CN VI runs along the clivus near the basilar artery",
+            "AICA is closely related to CN VII and VIII"
+          ],
+          "izoh": "🩸 Bosh miya nervlari va arteriyalar munosabati - klinik jihatdan muhim.\n\n🔸 N. oculomotorius (III):\n• a. cerebri posterior (PCA) va a. cerebelli superior (SCA) orasidan o'tadi;\n• a. communicans posterior (PCom) bilan yonma-yon yotadi;\n• PCom anevrizmasi -> III nervni bosadi -> kengaygan qorachiq + ptoz + \"pastga-tashqariga\".\n\n🔸 N. abducens (VI):\n• ko'prik pastidan chiqib, a. basilaris yaqinida clivus bo'ylab yuqoriga ko'tariladi.\n\n🔸 N. facialis va vestibulocochlearis (VII, VIII):\n• a. cerebelli inferior anterior (AICA) bilan yaqin; AICA tarmog'i ichki quloqni ham ta'minlaydi.\n\n🔸 N. trigeminus (V):\n• SCA qovuzlog'i ildizni bossa -> uchlik nervi nevralgiyasi.\n\n💡 USMLE: \"to'satdan kuchli bosh og'rig'i + kengaygan qorachiq\" = PCom anevrizmasi, shoshilinch tasvirlash kerak.\n\n🖼 Sxemada: miya asosi arteriyalari - PCA, SCA, PCom, a. basilaris, AICA va III, VI nervlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN III: motor fibers central, parasympathetic peripheral",
+          "bandlar": [
+            "Motor fibers run in the center of the nerve",
+            "Parasympathetic pupillary fibers lie on the periphery",
+            "Blood supply (vasa nervorum) comes from the outside",
+            "Ischemia hits the center; compression hits the periphery"
+          ],
+          "izoh": "🎯 III nervning ko'ndalang kesimi - \"pupil sparing\" sirini tushuntiradi.\n\n🔸 Tolalar joylashuvi:\n• harakat tolalari - MARKAZDA (ko'z mushaklari va levator palpebrae);\n• parasimpatik tolalar - PERIFERIYADA (m. sphincter pupillae va m. ciliaris).\n\n🔸 Qon bilan ta'minlanish:\n• vasa nervorum nervning tashqi yuzasida;\n• kislorod va oziq moddalar ichkariga diffuziya orqali yetadi.\n\n🔸 Natija:\n• ISHEMIYA (qandli diabet, gipertoniya) -> markaz birinchi zarar ko'radi -> harakat falaji, qorachiq NORMAL;\n• KOMPRESSIYA (anevrizma, ungkal churra) -> tashqi qatlam birinchi bosiladi -> qorachiq KENGAYADI.\n\n💡 USMLE eng sevimli savol: \"III falaji, qorachiq normal, bemorda diabet\" -> mikrovaskulyar ishemiya; \"III falaji + kengaygan qorachiq\" -> kompressiya, anevrizmani istisno qiling.\n\n🖼 Sxemada: III nerv kesimi - markaziy harakat va periferik parasimpatik tolalar, tashqi tomirlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN III ischemic palsy (diabetic): pupil sparing",
+          "bandlar": [
+            "Due to microvascular ischemia (diabetes, hypertension)",
+            "Central motor fibers affected first",
+            "Ptosis and 'down and out' eye",
+            "Pupil is spared - normal light reflex"
+          ],
+          "izoh": "🩸 III nervning ishemik (diabetik) falaji.\n\n🔸 Mexanizm:\n• qandli diabetda glyukoza -> sorbitol, kichik tomirlar zararlanadi;\n• nervning tashqi qismidagi tomirlar shikastlanadi -> kislorod va oziq moddalarning ichki (markaziy) tolalarga diffuziyasi kamayadi;\n• markazdagi harakat tolalari zararlanadi, periferik parasimpatik tolalar saqlanadi.\n\n🔸 Belgilar:\n• ptoz (levator palpebrae);\n• ko'z \"pastga va tashqariga\" (faqat LR va SO ishlaydi);\n• ikkilanib ko'rish;\n• qorachiq normal, yorug'likka reaksiya saqlangan (\"pupil sparing\");\n• ko'pincha ko'z atrofida og'riq bilan.\n\n🔸 Kechishi: odatda 2-3 oyda o'zi tiklanadi; qon bosimi va qand nazorati.\n\n💡 USMLE: keksa diabetik, to'satdan ptoz va diplopiya, qorachiq normal -> ishemik mononevropatiya.\n\n🖼 Sxemada: markazi ishemik III nerv va bemor ko'zlari - o'ng ko'zda ptoz, \"pastga-tashqariga\", qorachiq normal.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN III compression: blown pupil",
+          "bandlar": [
+            "Peripheral parasympathetic fibers compressed first",
+            "Dilated, unreactive pupil ('blown pupil')",
+            "PCom aneurysm: sudden severe headache",
+            "Uncal herniation: blown pupil with coma"
+          ],
+          "izoh": "💥 III nervning kompressiyasi - \"blown pupil\".\n\n🔸 Mexanizm:\n• tashqaridan bosilganda periferiyadagi parasimpatik tolalar birinchi zararlanadi;\n• qorachiq kengayadi va yorug'likka javob bermaydi;\n• ko'pincha \"pastga va tashqariga\" ko'z va ptoz bilan birga.\n\n🔸 Sabablari:\n1️⃣ PCom anevrizmasi:\n• to'satdan, \"hayotdagi eng kuchli\" bosh og'rig'i;\n• yorilsa - subaraxnoidal qon quyilish.\n2️⃣ Ungkal (uncal) churra:\n• supratentorial massa (gematoma, o'sma) chakka bo'lagi uncus'ini tentorium chetidan suradi;\n• III nerv bosiladi -> o'sha tomonda kengaygan qorachiq;\n• miya ustuni bosilishi -> koma.\n\n💡 USMLE: travmadan keyin hushsiz bemor, bir tomonlama kengaygan qorachiq -> ungkal churra, shoshilinch neyroxirurgiya.\n\n🖼 Sxemada: tashqaridan bosilgan III nerv (anevrizma) va o'ng ko'zda kengaygan qorachiq.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN III palsy: other causes",
+          "bandlar": [
+            "Cavernous sinus thrombosis: proptosis + CN IV, V1/V2, VI",
+            "Midbrain stroke: CN III palsy + contralateral hemiplegia",
+            "Also ischemia, uncal herniation, PCom aneurysm",
+            "Associated signs point to the lesion site"
+          ],
+          "izoh": "📋 III nerv falajining boshqa sabablari.\n\n🔸 Kavernoz sinus trombozi:\n• proptoz (ko'z bo'rtib chiqishi), kon'yunktiva shishi;\n• III bilan birga IV, V1/V2 va VI ham zararlanadi -> ko'p nervli oftalmoplegiya;\n• manbai: yuz, burun yoki paranazal sinus infeksiyasi.\n\n🔸 O'rta miya insulti:\n• III nerv yadrosi yoki tolalari -> o'sha tomonda III falaji;\n• yaqindagi pedunculus cerebri (kortikospinal yo'l) -> QARAMA-QARSHI gemiplegiya;\n• bu Weber sindromi (PCA tarmoqlari).\n\n🔸 Umumiy ro'yxat (darsdagi tartibda):\n• ishemiya - qorachiq saqlangan;\n• ungkal churra - koma;\n• PCom anevrizmasi - to'satdan bosh og'rig'i;\n• kavernoz sinus trombozi - proptoz, IV, V1/V2, VI;\n• o'rta miya insulti - qarama-qarshi gemiplegiya.\n\n💡 Qo'shimcha belgilar zararlanish joyini aytib beradi.\n\n🖼 Sxemada: kavernoz sinus trombozi va o'rta miya infarkti belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN IV palsy",
+          "bandlar": [
+            "Affected eye is higher (hypertropia) and extorted",
+            "Vertical diplopia, worse looking down and in",
+            "Trouble going down stairs and reading",
+            "Head tilts away from the affected side"
+          ],
+          "izoh": "👁 IV nerv (trochlearis) falaji - yuqori qiya mushak kuchsiz.\n\n🔸 Belgilar:\n• zararlangan ko'z YUQORIROQ turadi (gipertropiya);\n• ko'z tashqariga aylangan (ekstorsiya) - intorsiya yo'q;\n• vertikal va torsion ikkilanib ko'rish;\n• pastga va ichkariga qaraganda kuchayadi.\n\n🔸 Kundalik shikoyatlar:\n• \"polni ko'rolmayman\" - zinadan tushish qiyin;\n• kitob o'qishda ikkilanish (ko'z pastga va ichkariga qaraydi).\n\n🔸 Kompensatsiya:\n• bemor boshini SOG' (qarama-qarshi) tomonga egadi - bu ko'zlarni tekislaydi (keyingi postda mexanizm).\n\n🔸 Sabablari:\n• bosh jarohati (eng ko'p) - ingichka, uzun, dorsal chiqadigan nerv;\n• diabetik mikroangiopatiya, tug'ma falaj.\n\n💡 USMLE: \"boshini bir tomonga egib yuradigan bola, zinadan tushishda qiyinchilik\" -> IV nerv falaji.\n\n🖼 Sxemada: o'ng ko'z yuqoriroq (gipertropiya) va zinapoya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_34.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Head tilt in CN IV palsy: mechanism",
+          "bandlar": [
+            "Head tilt causes compensatory ocular torsion",
+            "Tilting toward one side requires intorsion of that eye",
+            "Paralyzed SO cannot intort - diplopia worsens",
+            "Tilting to the healthy side aligns the eyes"
+          ],
+          "izoh": "🙇 Nega IV nerv falajida bosh sog' tomonga egiladi?\n\n🔸 Normal fiziologiya:\n• bosh yelkaga egilganda ko'zlar teskari tomonga aylanadi (ko'z-vestibulyar refleks);\n• bosh o'ngga egilsa: o'ng ko'z INTORSIYA, chap ko'z EKSTORSIYA qiladi.\n\n🔸 O'ng yuqori qiya mushak falajida:\n• o'ng ko'z intorsiya qila olmaydi va allaqachon ekstorziyada;\n• bosh o'ngga (zararlangan tomonga) egilsa - o'ng ko'zdan intorsiya talab qilinadi -> ikkilanish kuchayadi (Bielschowsky testi musbat);\n• bosh chapga (sog' tomonga) egilsa - o'ng ko'zdan ekstorsiya talab qilinadi; u o'zi ekstorziyada, chap ko'z esa intorsiya qiladi -> ko'zlar tekislanadi, ikkilanish yo'qoladi.\n\n💡 Demak: bosh SOG' tomonga egiladi. Bolalikdagi eski suratlardagi doimiy bosh egilishi tug'ma IV falajni ko'rsatishi mumkin.\n\n🖼 Sxemada: uch bosh holati - tik, zararlangan tomonga va sog' tomonga egilgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN VI palsy",
+          "bandlar": [
+            "Affected eye cannot abduct",
+            "Eye deviates medially in primary gaze (esotropia)",
+            "Horizontal diplopia, worse toward the affected side",
+            "False localizing sign of raised intracranial pressure"
+          ],
+          "izoh": "👁 VI nerv (abducens) falaji - m. rectus lateralis kuchsiz.\n\n🔸 Belgilar:\n• zararlangan ko'z tashqariga (abduktsiya) bura olmaydi;\n• to'g'ri qarashda ham ko'z ichkariga og'gan (esotropiya) - m. rectus medialis qarshiliksiz;\n• gorizontal ikkilanib ko'rish, zararlangan tomonga qaraganda kuchayadi;\n• bemor yuzini zararlangan tomonga buradi (kompensatsiya).\n\n🔸 Sabablari:\n• bosh suyagi ichi bosimining oshishi (o'sma, idiopatik intrakranial gipertenziya) - nerv clivus bo'ylab uzun yo'l bosgani uchun cho'ziladi -> \"yolg'on lokalizatsiya\" belgisi;\n• diabetik mikroangiopatiya;\n• kavernoz sinus patologiyasi (nerv sinus ichida erkin);\n• ko'prik zararlanishi (colliculus facialis - VII bilan birga).\n\n💡 USMLE: semiz yosh ayol, bosh og'rig'i, papilledema va ikki tomonlama VI falaji -> idiopatik intrakranial gipertenziya.\n\n🖼 Sxemada: o'ng ko'z to'g'ri qarashda ichkarida va o'ngga qaraganda abduktsiya yo'q.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ocular motility: LR6 SO4 R3",
+          "bandlar": [
+            "CN VI innervates the lateral rectus",
+            "CN IV innervates the superior oblique",
+            "CN III innervates the rest (SR, IR, MR, IO)",
+            "CN III also: levator palpebrae, sphincter pupillae, ciliary muscle"
+          ],
+          "izoh": "🧪 Ko'z mushaklari innervatsiyasining \"kimyoviy formulasi\": LR6 SO4 R3.\n\n🔸 LR6 - m. rectus lateralis -> VI nerv.\n🔸 SO4 - m. obliquus superior -> IV nerv.\n🔸 R3 - qolganlari (Rest) -> III nerv:\n• m. rectus superior - ko'tarish;\n• m. rectus inferior - tushirish;\n• m. rectus medialis - ichkariga burish;\n• m. obliquus inferior - ekstorsiya, ko'tarish.\n\n🔸 Mushak harakatlari qisqacha:\n• to'g'ri mushaklar (recti) - nomiga mos yo'nalishda;\n• qiya mushaklar (obliqui) - teskari: yuqori qiya pastga tushiradi va intorsiya qiladi, pastki qiya ko'taradi va ekstorsiya qiladi.\n\n🔸 III nerv ko'z tashqi mushaklaridan tashqari: levator palpebrae, sphincter pupillae, m. ciliaris.\n\n💡 Bitta mushak falaji -> ko'z qarama-qarshi yo'nalishga og'adi: LR falajida ichkariga, SO falajida yuqoriga.\n\n🖼 Sxemada: ko'z va to'g'ri mushaklar harakat yo'nalishlari, qiya mushaklar funksiyasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Testing extraocular muscles: obliques go opposite",
+          "bandlar": [
+            "Obliques are tested with the eye adducted",
+            "Left SO and IO are tested with the patient looking right",
+            "IOU: inferior oblique tested looking up (and in)",
+            "SO tested looking down and in"
+          ],
+          "izoh": "🔍 Ko'z mushaklarini klinik tekshirish - \"H\" chizig'i.\n\n🔸 Muammo: mushakning anatomik harakati va klinik test yo'nalishi har doim bir xil emas.\n\n🔸 To'g'ri mushaklar:\n• LR - tashqariga qarash; MR - ichkariga qarash;\n• SR - tashqariga va yuqoriga; IR - tashqariga va pastga.\n\n🔸 Qiya mushaklar - \"Obliques go Opposite\":\n• ular ADDUKTSIYADAGI ko'zda tekshiriladi;\n• chap SO va IO - bemor o'ngga qaraganda tekshiriladi (chap ko'z ichkarida);\n• SO - ichkariga va PASTGA qarash (o'qish, zinadan tushish);\n• \"IOU\" - Inferior Oblique - yUqoriga (va ichkariga) qarash.\n\n🔸 Nega shunday: ko'z ichkariga burilganda qiya mushaklar tortish chizig'i ko'zning ko'ndalang o'qiga to'g'ri keladi va asosan vertikal harakat qiladi.\n\n💡 USMLE: \"ichkariga va pastga qaray olmaydi\" -> SO / IV nerv.\n\n🖼 Sxemada: o'ng ko'z uchun 6 ta kardinal yo'nalish va tekshiriladigan mushaklar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Blowout fracture of the orbit",
+          "bandlar": [
+            "Orbital floor fracture from direct trauma to the eye or rim",
+            "Inferior rectus and/or orbital fat entrapment",
+            "Limited upward gaze and vertical diplopia",
+            "May injure the infraorbital nerve: cheek numbness"
+          ],
+          "izoh": "🥊 Blowout sinishi - ko'z kosasi tubining sinishi.\n\n🔸 Mexanizm:\n• ko'zga yoki ko'z kosasi chetiga to'g'ridan-to'g'ri zarba (musht, to'p);\n• ko'z kosasi ichidagi bosim keskin oshadi -> eng yupqa devor - pastki devor (yuqori jag' sinusining tomi) sinadi.\n\n🔸 Oqibatlari:\n• m. rectus inferior va/yoki ko'z kosasi yog'i sinish orqali sinus tomon qisilib qoladi;\n• yuqoriga qarash cheklanadi, vertikal ikkilanib ko'rish;\n• enoftalm (ko'z ichkariga botishi);\n• n. infraorbitalis zararlanishi -> yonoq, yuqori lab va burun yonida uvishish.\n\n🔸 Tasvirlash: KT da sinusda \"tomchi\" belgisi (teardrop sign) - qisilgan yumshoq to'qima.\n\n💡 USMLE: \"beysbol to'pi tekkan ko'z, yuqoriga qaray olmaydi, yonog'i uvishgan\" -> orbital tub sinishi.\n\n🖼 Sxemada: frontal kesma - sinish orqali qisilgan m. rectus inferior va yog', sinus maxillaris, n. infraorbitalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Medial longitudinal fasciculus (MLF)",
+          "bandlar": [
+            "Paired tract linking the CN VI nucleus with the contralateral CN III nucleus",
+            "Coordinates conjugate horizontal gaze",
+            "Heavily myelinated so both eyes move together",
+            "Looking left: left VI -> right MLF -> right III -> right MR"
+          ],
+          "izoh": "🔗 Fasciculus longitudinalis medialis (MLF) - ko'zlarning birga harakati \"simi\".\n\n🔸 Tuzilishi:\n• o'rta chiziq yonidagi juft yo'l;\n• VI nerv yadrosini qarama-qarshi tomondagi III nerv yadrosi (MR qismi) bilan bog'laydi;\n• juda yaxshi mielinlangan - signal tez o'tishi kerak, toki ikki ko'z bir vaqtda harakatlansin.\n\n🔸 Chapga qarash misoli:\n1️⃣ gorizontal qarash markazi chap VI yadrosini qo'zg'atadi;\n2️⃣ chap VI -> chap m. rectus lateralis (chap ko'z tashqariga);\n3️⃣ chap VI yadrosidagi interneyronlar o'rta chiziqni kesib, O'NG MLF bo'ylab ko'tariladi;\n4️⃣ o'ng III yadrosi -> o'ng m. rectus medialis (o'ng ko'z ichkariga).\n\n🔸 Natija: ikki ko'z bir tomonga, bir xil tezlikda harakatlanadi (konjugat qarash).\n\n💡 MLF zararlanishi - internuklear oftalmoplegiya (INO), keyingi postda.\n\n🖼 Sxemada: chapga qarash - VI yadrosi, o'ng MLF, III yadrosi, LR va MR mushaklari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Internuclear ophthalmoplegia (INO)",
+          "bandlar": [
+            "MLF lesion: conjugate horizontal gaze palsy",
+            "Ipsilateral eye fails to adduct on lateral gaze",
+            "Contralateral abducting eye shows nystagmus",
+            "Convergence normal; bilateral INO classic for MS"
+          ],
+          "izoh": "👀 Internuklear oftalmoplegiya (INO) - MLF zararlanishi.\n\n🔸 Nima bo'ladi:\n• VI yadrosi o'z LR ini qo'zg'atadi, lekin signal MLF orqali qarama-qarshi III yadrosiga yetmaydi;\n• MLF tomonidagi ko'z ichkariga bura olmaydi (adduktsiya yo'q);\n• qarama-qarshi (abduktsiya qilayotgan) ko'zda nistagm - VI \"ortiqcha\" ishlab, III ni qo'zg'atishga urinadi.\n\n🔸 Nomlash: o'ng INO = o'ng MLF zararlangan = o'ng ko'z adduktsiya qila olmaydi.\n• Chapga qarashda: o'ng ko'z o'rtada qoladi, chap ko'zda nistagm.\n\n🔸 Muhim: konvergensiya NORMAL - chunki u boshqa yo'l orqali (III yadrosi to'g'ridan-to'g'ri), demak MR va III nervning o'zi butun.\n\n🔸 Sabablari:\n• ikki tomonlama INO - yosh bemorda tarqoq skleroz (MLF juda mielinli);\n• bir tomonlama - keksalarda insult.\n\n💡 Eslatma: INO = Ipsilateral adduction failure, Nystagmus Opposite.\n\n🖼 Sxemada: o'ng MLF zararlanishi (X) - chapga qarashda o'ng ko'z adduktsiya qilmaydi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Bell palsy",
+          "bandlar": [
+            "Most common cause of peripheral (LMN) facial palsy",
+            "Usually follows HSV reactivation",
+            "Other causes: Lyme, zoster (Ramsay Hunt), sarcoidosis, parotid tumor, diabetes",
+            "Treatment: glucocorticoids +/- acyclovir"
+          ],
+          "izoh": "😐 Bell falaji - periferik (LMN) yuz nervi falajining eng ko'p sababi.\n\n🔸 Sababi: odatda HSV reaktivatsiyasidan keyin yuz nervining kanaldagi yallig'lanishi va shishi.\n\n🔸 Belgilar (yuzning bir tomoni to'liq):\n• peshona burishmaydi, qosh ko'tarilmaydi;\n• ko'z to'liq yumilmaydi (ko'z quruqligi, shox parda yarasi xavfi);\n• og'iz burchagi osilgan, burun-lab burmasi tekislangan;\n• giperakuziya (stapedius), til old 2/3 ta'mi yo'qolishi mumkin.\n\n🔸 Periferik yuz falajining boshqa sabablari:\n• Lyme kasalligi (ko'pincha ikki tomonlama);\n• herpes zoster - Ramsay Hunt sindromi (quloqda pufakchalar);\n• sarkoidoz, quloq oldi bezi o'smalari, qandli diabet.\n\n🔸 Davo: glyukokortikoidlar +/- atsiklovir; ko'zni himoya qilish (tomchi, bog'lam).\n🔸 Prognoz: ko'pchilik asta-sekin tiklanadi; noto'g'ri regeneratsiya bo'lishi mumkin (sinkineziya, \"timsoh ko'z yoshlari\").\n\n🖼 Sxemada: o'ng tomonlama periferik yuz falaji (peshona ham zararlangan) va sabablar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Facial lesions: UMN vs LMN",
+          "bandlar": [
+            "UMN lesion (cortex to facial nucleus): contralateral lower face only",
+            "Forehead spared - upper face has bilateral UMN input",
+            "LMN lesion (nucleus or CN VII): whole ipsilateral face",
+            "LMN extras: poor eye closure, hyperacusis, lost anterior taste"
+          ],
+          "izoh": "⚖️ Yuz falaji: markaziy (UMN) yoki periferik (LMN)?\n\n🔸 UMN zararlanishi (harakat po'stlog'i yoki undan ko'prikdagi VII yadrosigacha):\n• QARAMA-QARSHI tomonda;\n• faqat yuzning PASTKI qismi (og'iz burchagi osilgan);\n• PESHONA saqlanadi - yuz yadrosining yuqori qismi ikki yarim shardan ham tola oladi;\n• sabab: insult (ko'pincha qo'l-oyoq falaji bilan birga).\n\n🔸 LMN zararlanishi (VII yadrosi yoki nervning istalgan joyi):\n• O'SHA tomonda;\n• yuzning yuqori va pastki qismi - peshona ham ishlamaydi;\n• qo'shimcha: ko'zni yumolmaslik (quruqlik, shox parda yarasi), giperakuziya (stapedius), til old 2/3 ta'mi yo'qolishi - zararlanish qayerdaligiga va hajmiga bog'liq.\n\n💡 Asosiy test: \"qoshlaringizni ko'taring\" - peshona burishsa, markaziy; burishmasa, periferik.\n\n🖼 Sxemada: chapda UMN (peshona saqlangan), o'ngda LMN (yarim yuz to'liq) falaji.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN V motor lesion: jaw deviation",
+          "bandlar": [
+            "Jaw deviates toward the side of the lesion",
+            "Unopposed force of the opposite lateral pterygoid",
+            "Weak masseter and temporalis on the affected side",
+            "Test: ask the patient to open the mouth"
+          ],
+          "izoh": "🦷 V nervning harakat qismi zararlanishi (V3).\n\n🔸 Asosiy belgi: og'iz ochilganda pastki jag' ZARARLANGAN tomonga og'adi.\n\n🔸 Nega:\n• m. pterygoideus lateralis pastki jag' boshchasini oldinga tortadi va og'izni ochadi;\n• sog' tomondagi lateral qanotsimon mushak jag'ni oldinga va qarama-qarshi tomonga suradi;\n• zararlangan tomonda unga qarshilik yo'q -> jag' kuchsiz tomonga buriladi.\n\n🔸 Boshqa belgilar:\n• zararlangan tomonda m. masseter va m. temporalis atrofiyasi, tishlarni qisganda kuchsizlik;\n• chaynash qiyinlashadi.\n\n🔸 Sabablari: foramen ovale yoki chakka osti chuqurchasi o'smalari, jarohat, ko'prik zararlanishi.\n\n💡 Uchlik qoida: V (jag') va XII (til) - zararlangan tomonga; X (tilcha) - zararlanishdan uzoqqa.\n\n🖼 Sxemada: normal va o'ng tomonlama V3 zararlanishi - jag' o'ngga og'gan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN X lesion: uvula deviation",
+          "bandlar": [
+            "Uvula deviates away from the side of the lesion",
+            "Weak side of the palate collapses (sags)",
+            "Intact levator veli palatini pulls the uvula to the healthy side",
+            "Also dysphagia, hoarseness, impaired cough"
+          ],
+          "izoh": "🗣 X nerv zararlanishi - yumshoq tanglay va tilcha.\n\n🔸 Tekshirish: bemor \"Aaa\" deydi.\n🔸 Normal: ikki tomonlama tanglay ravoqlari teng ko'tariladi, tilcha (uvula) o'rtada.\n\n🔸 Bir tomonlama X zararlanishi:\n• zararlangan tomonda m. levator veli palatini ishlamaydi -> ravoq pastga osiladi;\n• sog' tomon mushaklari tanglayni o'z tomoniga tortadi;\n• tilcha zararlanishdan UZOQQA (sog' tomonga) og'adi - \"tilcha zararlanishdan qochadi\".\n\n🔸 Boshqa belgilar:\n• yutish qiyinlashadi (disfagiya), suyuqlik burundan qaytishi;\n• ovoz bo'g'iqligi (n. laryngeus recurrens - ovoz bog'lami falaji);\n• yo'tal refleksi susayadi;\n• gag refleksining efferent qismi yo'q.\n\n💡 Ko'p savollarda nucleus ambiguus zararlanishi (lateral medulla, PICA) - tilcha sog' tomonga og'adi.\n\n🖼 Sxemada: normal tanglay va o'ng X zararlanishi - o'ng ravoq osilgan, tilcha chapga og'gan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN XI lesion",
+          "bandlar": [
+            "Weakness turning the head to the side opposite the lesion (SCM)",
+            "Shoulder droop on the side of the lesion (trapezius)",
+            "Weak shoulder shrug on the affected side",
+            "Often iatrogenic in the posterior triangle of the neck"
+          ],
+          "izoh": "💪 XI nerv (accessorius) zararlanishi.\n\n🔸 SCM kuchsizligi:\n• SCM boshni qarama-qarshi tomonga buradi;\n• o'ng XI zararlansa -> boshni CHAPGA burish kuchsiz.\n\n🔸 Trapetsiyasimon mushak kuchsizligi:\n• zararlangan tomonda yelka pastga osiladi;\n• yelkani ko'tarish (\"shrug\") kuchsiz;\n• kurak suyagi biroz qanotsimon chiqishi mumkin, qo'lni 90° dan yuqori ko'tarish qiyinlashadi.\n\n🔸 Sabablari:\n• bo'yinning orqa uchburchagida limfa tugunini biopsiya qilish yoki operatsiya - nerv yuzaki yotgani uchun;\n• bo'yin jarohati;\n• foramen jugulare o'smasi (IX, X bilan birga).\n\n💡 Eslatma: SCM - qarama-qarshi tomonga burish kuchsiz; trapezius - o'sha tomonda yelka osilgan.\n\n🖼 Sxemada: o'ng XI zararlanishi - o'ng yelka pastroq, belgilar ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_46.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN XII lesion: tongue deviation (UMN vs LMN)",
+          "bandlar": [
+            "LMN lesion: tongue deviates toward the lesion ('lick your wounds')",
+            "LMN also: atrophy and fasciculations",
+            "Corticobulbar fibers project mainly to the contralateral XII nucleus",
+            "UMN lesion: tongue deviates away from the lesion"
+          ],
+          "izoh": "👅 XII nerv zararlanishi - til chiqarilganda qayerga og'adi?\n\n🔸 LMN zararlanishi (XII yadrosi yoki nervi):\n• zararlangan tomonda m. genioglossus kuchsiz;\n• sog' tomon tilni oldinga va kuchsiz tomonga itaradi;\n• til ZARARLANGAN tomonga og'adi - \"lick your wounds\" (yarangni yala);\n• atrofiya va fastsikulyatsiyalar.\n\n🔸 UMN zararlanishi (po'stloq, kapsula interna):\n• kortikonuklear tolalar asosan QARAMA-QARSHI XII yadrosiga boradi;\n• shuning uchun qarama-qarshi tomondagi til yarmi kuchsiz;\n• til zararlanishdan UZOQQA (kuchsiz, qarama-qarshi tomonga) og'adi;\n• atrofiya yo'q.\n\n🔸 Umumiy qoida: til doim KUCHSIZ tomonga og'adi - faqat UMN/LMN da kuchsiz tomon turlicha.\n\n💡 USMLE: medial medulla insulti (ASA) - XII LMN: til zararlanish tomoniga, qo'l-oyoq qarama-qarshi tomonda.\n\n🖼 Sxemada: normal til, o'ng LMN (o'ngga, atrofiya) va o'ng UMN (chapga) zararlanishi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_47.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cranial nerve reflexes: afferent and efferent limbs",
+          "bandlar": [
+            "Corneal: V1 in, bilateral VII out; lacrimation: V1 in, VII out",
+            "Pupillary and accommodation: II in, III out",
+            "Gag: IX in, X out; cough: X in, X (+ phrenic, spinal) out",
+            "Jaw jerk: V3 in, V3 out"
+          ],
+          "izoh": "🔁 Bosh miya nervlari reflekslari - afferent (kiruvchi) va efferent (chiquvchi) tarmoqlar.\n\n• Akkomodatsiya: II -> III.\n• Shox parda (corneal): V1 (n. nasociliaris) -> ikki tomonlama VII (chakka va yonoq shoxlari, m. orbicularis oculi).\n• Yo'tal: X -> X (+ n. phrenicus va orqa miya nervlari - nafas mushaklari).\n• Qusish (gag): IX -> X.\n• Pastki jag' (jaw jerk): V3 (masseter mushak urchug'i) -> V3 (masseter).\n• Ko'z yoshi (lacrimation): V1 -> VII. V1 refleksi yo'qolsa ham emotsional yig'i saqlanadi.\n• Qorachiq (pupillary): II -> III.\n\n🔸 Klinik qo'llanilishi:\n• miya o'limini tasdiqlashda shox parda, qorachiq, gag, yo'tal reflekslari tekshiriladi;\n• qaysi tarmoq zararlanganini aniqlash - zararlangan nervni topadi.\n\n💡 Ikkita \"faqat bitta nerv\" refleksi: yo'tal (X-X) va jaw jerk (V3-V3).\n\n🖼 Sxemada: 7 ta refleks - afferent va efferent nervlar jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_48.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Corneal reflex pathway",
+          "bandlar": [
+            "Afferent: V1 (nasociliary branch) from the cornea",
+            "Second-order neurons in the spinal trigeminal nucleus",
+            "Projects to facial nuclei on both sides",
+            "Efferent: bilateral CN VII -> orbicularis oculi (consensual blink)"
+          ],
+          "izoh": "👁 Shox parda (korneal) refleksi - uch neyronli yo'l.\n\n🔸 Yo'li:\n1️⃣ shox parda tegilganda -> V1 (n. nasociliaris) -> trigeminal tugun (1-neyron);\n2️⃣ 2-neyron - V nervning spinal yadrosi (og'riq uchun kaudal qismi, korneal refleks uchun rostralroq qismi);\n3️⃣ tolalar IKKI tomondagi VII yadrolariga boradi;\n4️⃣ VII (chakka va yonoq shoxlari) -> m. orbicularis oculi -> ikki ko'z ham yumiladi.\n\n🔸 Refleks konsensual - xuddi qorachiq refleksi kabi.\n\n🔸 Zararlanishni farqlash:\n• V1 zararlangan: zararlangan tomon shox pardasiga tegilsa, HECH QAYSI ko'z yumilmaydi; sog' tomonga tegilsa - ikkalasi yumiladi;\n• VII zararlangan: qaysi tomonga tegilmasin, zararlangan ko'z yumilmaydi, sog' ko'z yumiladi.\n\n💡 USMLE: akustik nevroma kattalashib V ni bossa - korneal refleks erta yo'qoladi.\n\n🖼 Sxemada: korneal refleks bosqichlari va V1/VII zararlanishini farqlash.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_49.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Jaw jerk (masseter) reflex",
+          "bandlar": [
+            "Afferent: V3 sensory fibers from masseter muscle spindles",
+            "First-order neuron in the mesencephalic nucleus of V, not the ganglion",
+            "Efferent: V3 motor nucleus -> masseter",
+            "Brisk jaw jerk suggests UMN lesion above the pons"
+          ],
+          "izoh": "🦷 Pastki jag' (masseter) refleksi - ikki neyronli yo'l.\n\n🔸 Tekshirish: og'iz biroz ochiq, iyakka bolg'acha bilan uriladi -> og'iz yopiladi.\n\n🔸 Yo'li:\n1️⃣ masseter mushak urchug'i cho'ziladi -> V3 sezuvchi tolalar;\n2️⃣ 1-neyron tanasi - V nervning MEZENSEFALIK yadrosida (o'rta miya va ko'prik), trigeminal tugunda EMAS;\n3️⃣ u to'g'ridan-to'g'ri ko'prikdagi V harakat yadrosiga sinaps beradi;\n4️⃣ V3 harakat tolalari -> m. masseter qisqaradi.\n\n🔸 Mezensefalik yadro - birlamchi sezuvchi neyron tanasi markaziy nerv sistemasi ICHIDA joylashgan yagona joy.\n\n🔸 Klinik:\n• refleks kuchaygan -> ko'prikdan yuqorida ikki tomonlama UMN zararlanishi (ALS, psevdobulbar falaj);\n• bu orqa miya refleksi emas - kuchli jaw jerk bo'yin mielopatiyasini psevdobulbar holatdan ajratadi.\n\n🖼 Sxemada: jaw jerk refleksi neyronlari va klinik ahamiyati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_50.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Pupillary light reflex and accommodation",
+          "bandlar": [
+            "Light reflex: II -> pretectal nuclei -> both Edinger-Westphal nuclei -> III",
+            "Direct and consensual constriction",
+            "Accommodation: convergence, miosis, lens thickening",
+            "Afferent II, efferent III for both"
+          ],
+          "izoh": "💡 Qorachiq yorug'lik refleksi va akkomodatsiya.\n\n🔸 Yorug'lik refleksi:\n1️⃣ retina -> II nerv -> tractus opticus;\n2️⃣ pretektal yadrolar (o'rta miya) - ikki tomonga signal beradi;\n3️⃣ ikki tomondagi Edinger-Westphal yadrolari;\n4️⃣ III nerv (parasimpatik) -> ganglion ciliare -> m. sphincter pupillae.\n• Natija: bir ko'zga yorug'lik tushsa, ikkala qorachiq torayadi - to'g'ri va konsensual javob.\n\n🔸 Akkomodatsiya (yaqindagi narsaga qarash):\n• konvergensiya - ikki MR qisqaradi;\n• mioz - qorachiq torayadi;\n• m. ciliaris qisqaradi -> linza yumaloqlashadi.\n• Afferent II, efferent III.\n\n🔸 Klinik:\n• II zararlanishi (afferent defekt): zararlangan ko'zga yorug'lik tushganda ikkala qorachiq yomon torayadi (Marcus Gunn);\n• III zararlanishi: zararlangan ko'z qorachig'i umuman torayamaydi.\n\n🖼 Sxemada: yorug'lik refleksi va akkomodatsiya bosqichlari, konsensual javob.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_51.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Gag, cough and lacrimation reflexes",
+          "bandlar": [
+            "Gag: afferent IX (posterior pharynx), efferent X",
+            "Cough: afferent X (larynx, trachea), efferent X + phrenic + spinal nerves",
+            "Lacrimation: afferent V1, efferent VII",
+            "Emotional tears persist even if the V1 reflex is lost"
+          ],
+          "izoh": "🔁 Uchta muhim refleks.\n\n🔸 Qusish (gag) refleksi:\n• afferent - IX (halqum orqa devori sezgisi);\n• efferent - X (halqum mushaklari qisqaradi);\n• bir tomonlama yo'q bo'lsa: IX (sezgi) yoki X (harakat) zararlanishi; tilcha og'ishi X ni ko'rsatadi.\n\n🔸 Yo'tal refleksi:\n• afferent - X (hiqildoq, traxeya, bronxlar retseptorlari);\n• efferent - X (hiqildoq yopilishi) + n. phrenicus va orqa miya nervlari (diafragma, qovurg'alararo va qorin mushaklari kuchli nafas chiqarishni ta'minlaydi).\n\n🔸 Ko'z yoshi (lakrimal) refleksi:\n• afferent - V1 (shox parda va kon'yunktiva ta'sirlanishi);\n• efferent - VII (n. petrosus major -> ganglion pterygopalatinum -> ko'z yoshi bezi);\n• V1 refleksi yo'qolsa ham emotsional (hissiy) ko'z yoshi saqlanadi - u boshqa (markaziy) yo'l bilan boshqariladi.\n\n💡 Aspiratsiya xavfi: gag va yo'tal reflekslari IX/X zararlanishida (lateral medulla insulti) susayadi.\n\n🖼 Sxemada: gag, yo'tal va lakrimal reflekslar - afferent va efferent nervlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_52.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cavernous sinus: anatomy",
+          "bandlar": [
+            "Paired venous sinuses on either side of the pituitary",
+            "Drains eye and superficial cortex -> petrosal sinuses -> IJV",
+            "Lateral wall: CN III, IV, V1, V2",
+            "Inside: ICA (with sympathetic plexus) and CN VI"
+          ],
+          "izoh": "🩸 Sinus cavernosus - g'orsimon sinus.\n\n🔸 Joylashuvi: turk egari ikki yonida, gipofiz yonida, sfenoid sinus ustida.\n\n🔸 Qon oqimi:\n• ko'z (v. ophthalmica) va miya po'stlog'i yuzaki venalari -> kavernoz sinus -> sinus petrosi -> v. jugularis interna.\n\n🔸 Ichidan o'tadigan tuzilmalar:\n• yon devorida (yuqoridan pastga): III, IV, V1, V2;\n• sinus ICHIDA: a. carotis interna (kavernoz qismi) va uning yonida VI nerv;\n• ICA atrofida postganglionar simpatik tolalar (ko'z qorachig'iga boradi).\n• V3 bu yerdan O'TMAYDI (foramen ovale orqali chiqadi).\n\n🔸 Klinik:\n• VI nerv sinus ichida erkin yotgani uchun eng birinchi zararlanadi;\n• dura sinuslarida klapanlar yo'q -> yuz infeksiyasi sinusga tarqalishi mumkin.\n\n💡 Eslatma: \"O TOM CAT\" - devorda O-T-O-M (Oculomotor, Trochlear, Ophthalmic, Maxillary), ichida C-A (Carotid, Abducens).\n\n🖼 Sxemada: frontal kesma - gipofiz, ikki kavernoz sinus, ICA, III, IV, V1, V2, VI va simpatik chigal.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_53.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cavernous sinus syndrome",
+          "bandlar": [
+            "Variable ophthalmoplegia (e.g. CN III and VI), decreased corneal sensation",
+            "Horner syndrome, occasionally decreased maxillary sensation",
+            "Causes: pituitary tumor, carotid-cavernous fistula, septic thrombosis",
+            "Dural venous sinuses lack valves -> infection spreads"
+          ],
+          "izoh": "⚠️ Kavernoz sinus sindromi.\n\n🔸 Belgilar:\n• turli darajadagi oftalmoplegiya (ko'pincha III va VI) - ikkilanib ko'rish;\n• shox parda sezgisi kamayishi (V1);\n• Horner sindromi (ICA atrofidagi simpatik tolalar);\n• ba'zan yuqori jag' sohasi sezgisi kamayishi (V2);\n• proptoz, kon'yunktiva shishi (venoz dimlanish).\n\n🔸 Sabablari:\n1️⃣ gipofiz o'smasi - yon tomonga o'sib bosadi;\n2️⃣ karotid-kavernoz fistula (ko'pincha jarohatdan): pulsatsiyalanuvchi ekzoftalm, ko'zda shovqin, qizarish;\n3️⃣ infeksiyadan kelib chiqqan kavernoz sinus trombozi - yuzning \"xavfli uchburchagi\" (burun-lab sohasi), sinusit, tish infeksiyasi.\n\n🔸 Nega infeksiya tarqaladi: dura sinuslari va yuz venalarida klapanlar yo'q -> qon (va mikroblar) teskari oqishi mumkin.\n\n💡 USMLE: burunda chipqon, isitma, ikki tomonlama proptoz va oftalmoplegiya -> septik kavernoz sinus trombozi (ko'pincha S. aureus).\n\n🖼 Sxemada: belgilar, sabablar va kavernoz sinusning venoz drenaji.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d16_54.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 62-year-old man with long-standing type 2 diabetes has sudden painful double vision. His left eyelid droops and the left eye rests down and out. The left pupil is 3 mm and reacts briskly to light.",
+          "savol": "What is the most likely mechanism?",
+          "javoblar": [
+            "Microvascular ischemia of central CN III fibers",
+            "Compression by a PCom aneurysm",
+            "Uncal herniation",
+            "Lesion of the left MLF",
+            "Left CN IV palsy"
+          ],
+          "togri": 0,
+          "izoh": "Diabetik ishemiya nervning markazidagi harakat tolalarini shikastlaydi; periferik parasimpatik tolalar saqlanadi - qorachiq normal.",
+          "vinyetka_uz": "62 yoshli, uzoq yillik 2-tip qandli diabeti bor erkakda to'satdan og'riqli ikkilanib ko'rish paydo bo'ldi. Chap qovog'i osilgan, chap ko'zi pastga va tashqariga qaragan. Chap qorachiq 3 mm, yorug'likka tez torayadi.",
+          "savol_uz": "Eng ehtimolli mexanizm qaysi?",
+          "javoblar_uz": [
+            "III markaziy tolalari ishemiyasi",
+            "PCom anevrizmasi bosishi",
+            "ungkal churra",
+            "chap MLF zararlanishi",
+            "chap IV falaji"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old woman develops the worst headache of her life. Exam shows right ptosis, the right eye down and out, and a dilated right pupil that does not react to light.",
+          "savol": "Which vessel is most likely involved?",
+          "javoblar": [
+            "Posterior communicating artery",
+            "Anterior communicating artery",
+            "Middle cerebral artery",
+            "Posterior inferior cerebellar artery",
+            "Anterior spinal artery"
+          ],
+          "togri": 0,
+          "izoh": "PCom anevrizmasi III nervni tashqaridan bosadi - avval periferik parasimpatik tolalar: kengaygan qorachiq + ptoz + pastga-tashqariga.",
+          "vinyetka_uz": "45 yoshli ayolda hayotidagi eng kuchli bosh og'rig'i boshlandi. Ko'rikda o'ng ptoz, o'ng ko'z pastga va tashqariga qaragan, o'ng qorachiq kengaygan va yorug'likka javob bermaydi.",
+          "savol_uz": "Qaysi tomir eng ehtimolli sababchi?",
+          "javoblar_uz": [
+            "a. communicans posterior",
+            "a. communicans anterior",
+            "a. cerebri media",
+            "PICA",
+            "a. spinalis anterior"
+          ]
+        },
+        {
+          "vinyetka": "A 9-year-old boy keeps his head tilted toward the left shoulder. He has vertical diplopia that worsens when he reads or walks down stairs. The right eye sits higher than the left.",
+          "savol": "Which nerve is most likely injured?",
+          "javoblar": [
+            "Right trochlear nerve",
+            "Left trochlear nerve",
+            "Right abducens nerve",
+            "Right oculomotor nerve",
+            "Left oculomotor nerve"
+          ],
+          "togri": 0,
+          "izoh": "IV falajida zararlangan ko'z yuqoriroq; bosh sog' (qarama-qarshi) tomonga egiladi. O'ng ko'z yuqori, bosh chapga - o'ng IV.",
+          "vinyetka_uz": "9 yoshli bola boshini doim chap yelkasiga egib yuradi. Kitob o'qiganda va zinadan tushganda vertikal ikkilanib ko'rish kuchayadi. O'ng ko'zi chap ko'zidan yuqoriroq turadi.",
+          "savol_uz": "Qaysi nerv eng ehtimolli zararlangan?",
+          "javoblar_uz": [
+            "o'ng n. trochlearis",
+            "chap n. trochlearis",
+            "o'ng n. abducens",
+            "o'ng n. oculomotorius",
+            "chap n. oculomotorius"
+          ]
+        },
+        {
+          "vinyetka": "A 28-year-old woman has episodes of blurred vision and leg numbness. On looking to the left, her right eye does not move past the midline and her left eye shows nystagmus. Convergence is normal.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Right medial longitudinal fasciculus",
+            "Left medial longitudinal fasciculus",
+            "Right abducens nucleus",
+            "Right oculomotor nerve",
+            "Left paramedian pontine reticular formation"
+          ],
+          "togri": 0,
+          "izoh": "INO: MLF tomonidagi ko'z adduktsiya qilmaydi, qarama-qarshi ko'zda nistagm; konvergensiya normal. O'ng ko'z - o'ng MLF (tarqoq skleroz).",
+          "vinyetka_uz": "28 yoshli ayolda vaqti-vaqti bilan ko'rish xiralashishi va oyoqlarda uvishish bo'ladi. Chapga qaraganda o'ng ko'zi o'rta chiziqdan o'tmaydi, chap ko'zida nistagm. Konvergensiya normal.",
+          "savol_uz": "Zararlanish qayerda?",
+          "javoblar_uz": [
+            "o'ng MLF",
+            "chap MLF",
+            "o'ng VI yadrosi",
+            "o'ng III nerv",
+            "chap PPRF"
+          ]
+        },
+        {
+          "vinyetka": "A 67-year-old man has a stroke. He has weakness of the left arm and leg. When he protrudes his tongue, it deviates to the right, and the right side of the tongue is atrophic.",
+          "savol": "Which part of the brainstem is affected?",
+          "javoblar": [
+            "Right medial medulla",
+            "Right lateral medulla",
+            "Left medial medulla",
+            "Right medial pons",
+            "Left cerebral cortex"
+          ],
+          "togri": 0,
+          "izoh": "Medial medulla: XII LMN (til zararlanish tomoniga, atrofiya) + piramida (qarama-qarshi gemiparez). Til o'ngga - o'ng medial medulla.",
+          "vinyetka_uz": "67 yoshli erkak insult o'tkazdi. Chap qo'l va oyog'ida kuchsizlik bor. Tilini chiqarganda u o'ngga og'adi, tilning o'ng yarmi atrofiyalangan.",
+          "savol_uz": "Miya ustunining qaysi qismi zararlangan?",
+          "javoblar_uz": [
+            "o'ng medial medulla",
+            "o'ng lateral medulla",
+            "chap medial medulla",
+            "o'ng medial pons",
+            "chap miya po'stlog'i"
+          ]
+        },
+        {
+          "vinyetka": "A 70-year-old woman has sudden vertigo, hoarseness and dysphagia. She has loss of pain and temperature on the right face and the left body, right-sided ataxia and a small right pupil with ptosis.",
+          "savol": "Which structure explains the facial sensory loss?",
+          "javoblar": [
+            "Right spinal trigeminal nucleus",
+            "Left spinal trigeminal nucleus",
+            "Right medial lemniscus",
+            "Right main sensory nucleus of V in the pons",
+            "Left ventral posteromedial thalamus"
+          ],
+          "togri": 0,
+          "izoh": "Lateral medulla: V spinal yadrosi hali kesishmagan yuz tolalarini oladi - yuzda o'sha (o'ng) tomonda og'riq-harorat yo'qoladi.",
+          "vinyetka_uz": "70 yoshli ayolda to'satdan bosh aylanishi, ovoz bo'g'iqligi va yutish qiyinligi paydo bo'ldi. Yuzning o'ng va tananing chap tomonida og'riq-harorat sezgisi yo'q, o'ngda ataksiya, o'ng qorachiq kichik va ptoz bor.",
+          "savol_uz": "Yuzdagi sezgi yo'qolishini qaysi tuzilma tushuntiradi?",
+          "javoblar_uz": [
+            "o'ng V spinal yadrosi",
+            "chap V spinal yadrosi",
+            "o'ng lemniscus medialis",
+            "o'ng V asosiy sezuvchi yadrosi",
+            "chap VPM talamus"
+          ]
+        },
+        {
+          "vinyetka": "A 35-year-old man woke up unable to close his right eye. He cannot wrinkle his right forehead, his right mouth corner droops, and loud sounds are uncomfortable in the right ear. He had a cold sore last week.",
+          "savol": "What is the most appropriate treatment?",
+          "javoblar": [
+            "Oral glucocorticoids, with or without acyclovir",
+            "Intravenous alteplase",
+            "Emergency carotid endarterectomy",
+            "Intravenous immunoglobulin",
+            "Surgical facial nerve decompression immediately"
+          ],
+          "togri": 0,
+          "izoh": "Bell falaji (HSV reaktivatsiyasi, butun yarim yuz - LMN): davo glyukokortikoidlar +/- atsiklovir, ko'zni himoya qilish.",
+          "vinyetka_uz": "35 yoshli erkak ertalab o'ng ko'zini yuma olmay uyg'ondi. O'ng peshonasini burishtirolmaydi, o'ng og'iz burchagi osilgan, o'ng qulog'ida baland tovushlar noxush. O'tgan hafta labida uchuq bo'lgan.",
+          "savol_uz": "Eng to'g'ri davo qaysi?",
+          "javoblar_uz": [
+            "og'iz orqali steroid +/- atsiklovir",
+            "v/i alteplaza",
+            "shoshilinch karotid endarterektomiya",
+            "v/i immunoglobulin",
+            "darhol nervni dekompressiya"
+          ]
+        },
+        {
+          "vinyetka": "A 74-year-old man has sudden weakness of the left arm and the left lower face. He can wrinkle both sides of his forehead normally and close both eyes tightly.",
+          "savol": "Where is the lesion most likely located?",
+          "javoblar": [
+            "Right motor cortex or internal capsule",
+            "Left facial nerve in the facial canal",
+            "Left facial nucleus in the pons",
+            "Right facial nerve at the stylomastoid foramen",
+            "Left parotid gland"
+          ],
+          "togri": 0,
+          "izoh": "Peshona saqlangan + faqat pastki yuz + qo'l kuchsizligi -> UMN, qarama-qarshi yarim sharda (o'ng po'stloq yoki kapsula interna).",
+          "vinyetka_uz": "74 yoshli erkakda to'satdan chap qo'li va yuzining chap pastki qismida kuchsizlik paydo bo'ldi. Peshonasining ikki tomonini normal burishtira oladi va ikki ko'zini qattiq yuma oladi.",
+          "savol_uz": "Zararlanish qayerda bo'lishi ehtimolli?",
+          "javoblar_uz": [
+            "o'ng po'stloq yoki kapsula interna",
+            "chap n. VII yuz kanalida",
+            "chap VII yadrosi (pons)",
+            "o'ng n. VII foramen stylomastoideumda",
+            "chap quloq oldi bezi"
+          ]
+        },
+        {
+          "vinyetka": "After a lymph node biopsy in the right posterior triangle of the neck, a patient has a drooping right shoulder and cannot shrug it well.",
+          "savol": "Which other finding is most likely?",
+          "javoblar": [
+            "Weak head turning to the left",
+            "Weak head turning to the right",
+            "Tongue deviation to the right",
+            "Uvula deviation to the left",
+            "Loss of the right corneal reflex"
+          ],
+          "togri": 0,
+          "izoh": "O'ng XI zararlangan: o'ng trapetsiya - yelka osiladi; o'ng SCM boshni CHAPGA buradi, shuning uchun chapga burish kuchsiz.",
+          "vinyetka_uz": "Bo'yinning o'ng orqa uchburchagidan limfa tugun biopsiyasidan keyin bemorning o'ng yelkasi osilib qolgan va uni yaxshi ko'tara olmaydi.",
+          "savol_uz": "Yana qaysi belgi eng ehtimolli?",
+          "javoblar_uz": [
+            "boshni chapga burish kuchsiz",
+            "boshni o'ngga burish kuchsiz",
+            "til o'ngga og'ishi",
+            "tilcha chapga og'ishi",
+            "o'ng korneal refleks yo'qolishi"
+          ]
+        },
+        {
+          "vinyetka": "A patient is asked to say 'Ah'. The left palatal arch sags and the uvula deviates to the right. He also has a hoarse voice.",
+          "savol": "Which nerve is injured?",
+          "javoblar": [
+            "Left vagus nerve",
+            "Right vagus nerve",
+            "Left glossopharyngeal nerve",
+            "Left hypoglossal nerve",
+            "Right trigeminal nerve"
+          ],
+          "togri": 0,
+          "izoh": "X zararlanishida tilcha zararlanishdan uzoqqa (sog' tomonga) og'adi va shu tomondagi ravoq osiladi. Chap ravoq osilgan, tilcha o'ngga - chap X.",
+          "vinyetka_uz": "Bemordan \"Aaa\" deyish so'raldi. Chap tanglay ravog'i osilgan, tilcha o'ngga og'gan. Ovozi ham bo'g'iq.",
+          "savol_uz": "Qaysi nerv zararlangan?",
+          "javoblar_uz": [
+            "chap n. vagus",
+            "o'ng n. vagus",
+            "chap n. glossopharyngeus",
+            "chap n. hypoglossus",
+            "o'ng n. trigeminus"
+          ]
+        },
+        {
+          "vinyetka": "A 30-year-old man is struck in the eye by a baseball. He has double vision on upward gaze, the eye cannot look up fully, and his cheek and upper lip are numb on that side.",
+          "savol": "Which structure is most likely entrapped?",
+          "javoblar": [
+            "Inferior rectus muscle",
+            "Superior oblique muscle",
+            "Lateral rectus muscle",
+            "Levator palpebrae superioris",
+            "Superior rectus muscle"
+          ],
+          "togri": 0,
+          "izoh": "Blowout sinishi - ko'z kosasi tubi sinadi, m. rectus inferior qisiladi (yuqoriga qarash cheklanadi); n. infraorbitalis - yonoq uvishishi.",
+          "vinyetka_uz": "30 yoshli erkakning ko'ziga beysbol to'pi tegdi. Yuqoriga qaraganda ikkilanib ko'radi, ko'zi to'liq yuqoriga ko'tarilmaydi, shu tomonda yonog'i va yuqori labi uvishgan.",
+          "savol_uz": "Qaysi tuzilma qisilib qolgan bo'lishi ehtimolli?",
+          "javoblar_uz": [
+            "m. rectus inferior",
+            "m. obliquus superior",
+            "m. rectus lateralis",
+            "m. levator palpebrae superioris",
+            "m. rectus superior"
+          ]
+        },
+        {
+          "vinyetka": "A 23-year-old man has a pustule on the side of his nose. Three days later he has fever, bilateral proptosis, chemosis, and cannot move either eye laterally. Corneal sensation is reduced.",
+          "savol": "Why did the infection spread to this site?",
+          "javoblar": [
+            "Facial veins and dural sinuses lack valves",
+            "Direct spread through the cribriform plate",
+            "Lymphatic drainage to the cavernous sinus",
+            "Arterial embolization via the ophthalmic artery",
+            "Spread along the optic nerve sheath"
+          ],
+          "togri": 0,
+          "izoh": "Yuz venalari va dura sinuslarida klapan yo'q - infeksiya \"xavfli uchburchak\"dan kavernoz sinusga teskari tarqaladi (septik tromboz).",
+          "vinyetka_uz": "23 yoshli yigitning burni yonida yiringli chipqon bor edi. Uch kundan keyin isitma, ikki tomonlama proptoz, kon'yunktiva shishi paydo bo'ldi va ikki ko'zini ham tashqariga bura olmaydi. Shox parda sezgisi kamaygan.",
+          "savol_uz": "Infeksiya nega bu joyga tarqaldi?",
+          "javoblar_uz": [
+            "yuz venalari va sinuslarda klapan yo'q",
+            "lamina cribrosa orqali to'g'ridan-to'g'ri",
+            "limfa orqali kavernoz sinusga",
+            "a. ophthalmica orqali emboliya",
+            "ko'rish nervi qobig'i bo'ylab"
+          ]
+        },
+        {
+          "vinyetka": "A 55-year-old woman with a large pituitary adenoma develops diplopia. The left eye cannot abduct, and she has a small left pupil with mild left ptosis.",
+          "savol": "Which structure lies free within the sinus and is often affected first here?",
+          "javoblar": [
+            "Abducens nerve",
+            "Oculomotor nerve",
+            "Trochlear nerve",
+            "Maxillary nerve",
+            "Mandibular nerve"
+          ],
+          "togri": 0,
+          "izoh": "VI nerv kavernoz sinus ICHIDA ICA yonida erkin yotadi - birinchi zararlanadi. ICA atrofidagi simpatik tolalar - Horner.",
+          "vinyetka_uz": "Katta gipofiz adenomasi bor 55 yoshli ayolda ikkilanib ko'rish boshlandi. Chap ko'zi tashqariga burilmaydi, chap qorachig'i kichik va chap qovog'i biroz osilgan.",
+          "savol_uz": "Sinus ichida erkin yotib, ko'pincha birinchi zararlanadigan tuzilma qaysi?",
+          "javoblar_uz": [
+            "n. abducens",
+            "n. oculomotorius",
+            "n. trochlearis",
+            "n. maxillaris",
+            "n. mandibularis"
+          ]
+        },
+        {
+          "vinyetka": "When the right cornea is touched with a cotton wisp, neither eye blinks. When the left cornea is touched, both eyes blink normally.",
+          "savol": "Which nerve is damaged?",
+          "javoblar": [
+            "Right ophthalmic nerve (V1)",
+            "Right facial nerve",
+            "Left facial nerve",
+            "Left ophthalmic nerve (V1)",
+            "Right oculomotor nerve"
+          ],
+          "togri": 0,
+          "izoh": "Afferent V1 o'ngda zararlangan: o'ng shox pardadan signal kirmaydi, hech qaysi ko'z yumilmaydi. Chapdan signal kirsa ikkala VII ishlaydi.",
+          "vinyetka_uz": "O'ng shox pardaga paxta tegizilganda hech qaysi ko'z yumilmaydi. Chap shox pardaga tegizilganda ikkala ko'z ham normal yumiladi.",
+          "savol_uz": "Qaysi nerv zararlangan?",
+          "javoblar_uz": [
+            "o'ng n. ophthalmicus (V1)",
+            "o'ng n. facialis",
+            "chap n. facialis",
+            "chap n. ophthalmicus (V1)",
+            "o'ng n. oculomotorius"
+          ]
+        },
+        {
+          "vinyetka": "After a head injury, a patient's jaw deviates to the left when he opens his mouth. The left masseter feels weak when he clenches his teeth.",
+          "savol": "Which nerve is injured?",
+          "javoblar": [
+            "Left mandibular nerve (V3) motor fibers",
+            "Right mandibular nerve (V3) motor fibers",
+            "Left facial nerve",
+            "Left hypoglossal nerve",
+            "Right maxillary nerve (V2)"
+          ],
+          "togri": 0,
+          "izoh": "V3 harakat qismi zararlanganda jag' zararlangan tomonga og'adi (sog' lateral qanotsimon mushak itaradi). Chapga og'ish - chap V3.",
+          "vinyetka_uz": "Bosh jarohatidan keyin bemor og'zini ochganda jag'i chapga og'adi. Tishlarini qisganda chap masseter kuchsiz seziladi.",
+          "savol_uz": "Qaysi nerv zararlangan?",
+          "javoblar_uz": [
+            "chap V3 harakat tolalari",
+            "o'ng V3 harakat tolalari",
+            "chap n. facialis",
+            "chap n. hypoglossus",
+            "o'ng n. maxillaris (V2)"
+          ]
+        },
+        {
+          "vinyetka": "A 40-year-old man has a 2-day history of headache and vomiting. Exam shows papilledema and inability to abduct either eye. MRI shows a large posterior fossa mass far from the pons.",
+          "savol": "Why are both abducens nerves affected?",
+          "javoblar": [
+            "Long course along the clivus stretched by raised ICP",
+            "Direct invasion of the abducens nuclei",
+            "Compression of both MLFs",
+            "Ischemia of the facial colliculus",
+            "Lesion of both trochlear nerves"
+          ],
+          "togri": 0,
+          "izoh": "VI nerv clivus bo'ylab uzun yo'l bosadi; intrakranial bosim oshsa cho'ziladi - \"yolg'on lokalizatsiya\" belgisi.",
+          "vinyetka_uz": "40 yoshli erkakda 2 kundan beri bosh og'rig'i va qusish. Ko'rikda ko'rish nervi diski shishgan, ikki ko'zini ham tashqariga bura olmaydi. MRTda ko'prikdan uzoqda, orqa chuqurchada katta o'sma.",
+          "savol_uz": "Nega ikkala VI nerv zararlangan?",
+          "javoblar_uz": [
+            "clivus bo'ylab uzun yo'l, bosim cho'zadi",
+            "VI yadrolariga o'sma o'sgan",
+            "ikkala MLF bosilgan",
+            "colliculus facialis ishemiyasi",
+            "ikkala IV nerv zararlanishi"
+          ]
+        },
+        {
+          "vinyetka": "A 60-year-old man has a midbrain infarct. He has right ptosis, the right eye is down and out with a dilated pupil, and he has weakness of the left arm and leg.",
+          "savol": "Which structures are injured?",
+          "javoblar": [
+            "Right CN III fascicles and right cerebral peduncle",
+            "Left CN III nucleus and left cerebral peduncle",
+            "Right MLF and right medial lemniscus",
+            "Right CN IV nucleus and left pyramid",
+            "Right superior colliculus only"
+          ],
+          "togri": 0,
+          "izoh": "O'rta miya medial insulti (Weber): o'ng III tolalari - o'sha tomonda falaj; o'ng pedunculus cerebri - qarama-qarshi (chap) gemiplegiya.",
+          "vinyetka_uz": "60 yoshli erkakda o'rta miya infarkti. O'ngda ptoz, o'ng ko'z pastga-tashqariga qaragan, qorachig'i kengaygan; chap qo'l va oyog'ida kuchsizlik.",
+          "savol_uz": "Qaysi tuzilmalar zararlangan?",
+          "javoblar_uz": [
+            "o'ng III tolalari va o'ng miya oyoqchasi",
+            "chap III yadrosi va chap oyoqcha",
+            "o'ng MLF va o'ng lemniscus medialis",
+            "o'ng IV yadrosi va chap piramida",
+            "faqat o'ng yuqori tepacha"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Qaysi bosh miya nervlari ko'prikdan yuqorida, ko'prikda va uzunchoq miyada?",
+          "javob": "I-IV supra pontem; V-VIII pons; IX-XII medulla"
+        },
+        {
+          "savol": "Harakat yadrolari o'rta chiziqda joylashgan 4 nerv?",
+          "javob": "III, IV, VI, XII - 12 ning bo'luvchilari"
+        },
+        {
+          "savol": "Lateral miya ustuni zararlanishining 4 ta \"S\"i?",
+          "javob": "Spinocerebellaris, spinothalamicus, nucleus sensorius n. V, sympathicus (Horner)"
+        },
+        {
+          "savol": "Yuqori va pastki tepachalar funksiyasi?",
+          "javob": "Colliculus superior - ko'z harakati (ko'rish); colliculus inferior - eshitish"
+        },
+        {
+          "savol": "Talamusda stansiya qilmaydigan yagona sezgi nervi?",
+          "javob": "N. olfactorius (I)"
+        },
+        {
+          "savol": "Ko'z mushaklari innervatsiyasi formulasi?",
+          "javob": "LR6 SO4 R3 - qolganlari n. oculomotorius"
+        },
+        {
+          "savol": "Diabetik III falajida qorachiq nega saqlanadi?",
+          "javob": "Ishemiya markaziy harakat tolalarini zararlaydi; parasimpatik tolalar periferiyada"
+        },
+        {
+          "savol": "IV nerv falajida bosh qaysi tomonga egiladi?",
+          "javob": "Sog' (qarama-qarshi) tomonga - intorsiya talab qilinmaydi"
+        },
+        {
+          "savol": "INO da qaysi ko'z adduktsiya qilmaydi?",
+          "javob": "MLF zararlangan tomondagi ko'z; qarama-qarshi ko'zda nistagm"
+        },
+        {
+          "savol": "XII LMN zararlanishida til qayerga og'adi?",
+          "javob": "Zararlangan tomonga (\"lick your wounds\"); X da tilcha - uzoqqa"
+        },
+        {
+          "savol": "Jaw jerk refleksi 1-neyroni qayerda?",
+          "javob": "Nucleus mesencephalicus n. trigemini (ganglionda emas)"
+        },
+        {
+          "savol": "Kavernoz sinus ichida (devorda emas) qaysi tuzilmalar?",
+          "javob": "A. carotis interna (simpatik chigal bilan) va n. abducens (VI)"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t16_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Rombsimon chuqurcha (IV qorincha tubi) orqadan. '?' bilan belgilangan, ostida VI nerv yadrosi yotadigan va VII tolalari aylanib o'tadigan do'nglik qaysi?",
+          "javoblar": [
+            "Colliculus facialis - yuz do'ngligi",
+            "Trigonum n. hypoglossi - til osti nervi uchburchagi",
+            "Ala cinerea - kulrang qanot",
+            "Locus caeruleus - ko'k dog'"
+          ],
+          "togri": 0,
+          "izoh": "Colliculus facialis: ostida n. abducens yadrosi, uni VII tolalari aylanib o'tadi (genu). Zararlanishi - VI + VII falaji o'sha tomonda."
+        },
+        {
+          "fayl": "usmle_rasmlar/t16_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miya asosi pastdan. '?' bilan belgilangan, ko'prik va uzunchoq miya chegarasidan o'rta chiziqqa yaqin chiqadigan nerv qaysi?",
+          "javoblar": [
+            "N. abducens - uzoqlashtiruvchi nerv (VI)",
+            "N. facialis - yuz nervi (VII)",
+            "N. hypoglossus - til osti nervi (XII)",
+            "N. trochlearis - g'altak nervi (IV)"
+          ],
+          "togri": 0,
+          "izoh": "N. abducens pons-medulla chegarasidan medial chiqadi va clivus bo'ylab uzun yo'l bosadi - intrakranial bosim oshsa tez zararlanadi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t16_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "N. trigeminus medial tomondan. '?' bilan belgilangan, uchta shox (V1, V2, V3) boshlanadigan yarim oysimon tugun qaysi?",
+          "javoblar": [
+            "Ganglion trigeminale (semilunare, Gasseri) - uchlik nerv tuguni",
+            "Ganglion ciliare - kiprik tuguni",
+            "Ganglion geniculi - tizza tuguni",
+            "Ganglion pterygopalatinum - qanot-tanglay tuguni"
+          ],
+          "togri": 0,
+          "izoh": "Ganglion trigeminale - V nervning sezuvchi neyronlari tanasi; undan n. ophthalmicus, maxillaris, mandibularis chiqadi. Jaw jerk 1-neyroni bu yerda emas."
+        }
+      ],
+      "xulosa": [
+        "Miya ustuni: o'rta miya (III, IV), ko'prik (V-VIII), uzunchoq miya (IX-XII); I va II ko'prikdan yuqorida, XI yadrosi orqa miyada.",
+        "12 ning bo'luvchilari - III, IV, VI, XII: harakat yadrolari o'rta chiziqda; V, VII, IX, XI - lateral.",
+        "4 M (medial): kortikospinal, lemniscus medialis, MLF, harakat yadrosi; 4 S (lateral): spinoserebellyar, spinotalamik, V sezuvchi yadro, simpatik.",
+        "Lokalizatsiya: uzun yo'llar - medial yoki lateral, bosh miya nervi - sath; nerv o'sha tomonda + tana qarama-qarshi = miya ustuni.",
+        "Sulcus limitans: sezuvchi yadrolar lateral (alar), harakat yadrolari medial (basal); yuqori tepacha - ko'rish, pastki - eshitish.",
+        "Turi: S - I, II, VIII; M - III, IV, VI, XI, XII; B - V, VII, IX, X. LR6 SO4 R3.",
+        "III: ishemiya (diabet) - qorachiq saqlanadi; kompressiya (PCom anevrizmasi, ungkal churra) - qorachiq kengayadi.",
+        "IV falaji - ko'z yuqoriroq, bosh sog' tomonga; VI falaji - abduktsiya yo'q; INO - MLF tomonida adduktsiya yo'q, konvergensiya normal.",
+        "Yuz: UMN - qarama-qarshi pastki yuz, peshona saqlangan; LMN (Bell) - butun yarim yuz, davo steroid +/- atsiklovir.",
+        "V va XII (LMN) - zararlangan tomonga, tilcha (X) - uzoqqa; kavernoz sinus: III, IV, V1, V2 devorda, ICA va VI ichida."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [
