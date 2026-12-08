@@ -462,6 +462,81 @@ async def post_extra(client: TelegramClient, channel, n: int, lesson: dict, k, t
     log.info("%d-dars qo'shimcha post: %s", n + 1, kind)
 
 
+# --- Mnemonik sahnalar (Sketchy uslubi) ----------------------------------------------------------------------
+MNEMO_FILE = BASE_DIR / "usmle_mnemonika.json"
+
+
+def mnemo_due(lessons: list[dict], now: datetime):
+    """Joriy qadam darslarining hali chiqmagan mnemonik sahnasi (mavzu yoki masala kuni, kun davomida tekis)."""
+    d = state.get("dars", {})
+    step = d.get("joriy")
+    items = step_items(lessons, step)
+    if not items or not MNEMO_FILE.exists():
+        return None
+    data = json.loads(MNEMO_FILE.read_text(encoding="utf-8"))
+    if eff_day(now) < data.get("boshlanish", ""):
+        return None
+    dense = d.get("oyna_bosh", DAY_START) != DAY_START or day_end(eff_day(now)) != DAY_END
+    last = d.get("oxirgi_vaqt", "")
+    if last and last > (now - timedelta(minutes=4 if dense else EXTRA_GAP_MIN)).isoformat(timespec="minutes"):
+        return None
+    done = set(state.get("mnemonika_chiqdi", []))
+    pos = d.get("pos", 0)
+    for n in step_lessons(step):
+        scenes = data.get(str(n), [])
+        for k, sc in enumerate(scenes):
+            if f"{n}:{k}" in done:
+                continue
+            if pos >= len(items) or pos >= (k * len(items)) // len(scenes) + 1:
+                return n - 1, lessons[n - 1], k, len(scenes), sc
+            return None
+    return None
+
+
+def mnemo_texts(sc: dict) -> list[str]:
+    """Raqamlar bo'yicha batafsil izoh - Telegram 4096 belgi chegarasiga bo'lingan xabarlar."""
+    e = html.escape
+    blocks = []
+    for i, r in enumerate(sc["raqamlar"], 1):
+        blocks.append(f"<b>{i}. {e(r['obraz'])}</b>\n"
+                      f"💡 <b>Nimani anglatadi:</b> {e(r['manosi'])}\n"
+                      f"⚙️ <b>Mexanizm:</b> {e(r['mexanizm'])}\n"
+                      f"🎯 <b>USMLE'da:</b> {e(r['usmle'])}\n"
+                      f"⚠️ <b>Adashtirmang:</b> {e(r['adashtirma'])}")
+    tail = (f"🧠 <b>Eslab qolish formulasi:</b>\n{e(sc['formula'])}\n\n"
+            "⭐ <b>Eng muhim 5 fakt:</b>\n" + "\n".join(f"{i}. {e(f)}" for i, f in enumerate(sc["faktlar"], 1)) +
+            "\n\n❌ <b>Ko'p uchraydigan xatolar:</b>\n" + "\n".join(f"• {e(x)}" for x in sc["xatolar"]))
+    msgs, cur = [], "🔢 <b>RASMDAGI RAQAMLAR IZOHI</b>"
+    for b in blocks + [tail]:
+        if len(cur) + len(b) + 2 > 3900:
+            msgs.append(cur)
+            cur = b
+        else:
+            cur += "\n\n" + b
+    msgs.append(cur)
+    return msgs
+
+
+def mnemo_caption(n: int, lesson: dict, k: int, total: int, sc: dict) -> str:
+    tag = f"#dars{n + 1} #{re.sub(r'\W', '', lesson['fan'])} #mnemonika"
+    head = f"🎨 <b>MNEMONIKA {k + 1}/{total} | {n + 1}-dars</b>\n<b>{html.escape(sc['sarlavha'])}</b>\n\n"
+    legend = "\n".join(f"{i}) {html.escape(r['obraz'])}" for i, r in enumerate(sc["raqamlar"], 1))
+    caption = (f"{head}Rasmga 1 daqiqa qarang - har bir obraz bitta faktni eslatadi:\n{legend}\n\n"
+               f"👇 Har bir raqamning batafsil izohi pastda\n\n{tag}{FOOTER}")
+    return caption if len(caption) <= 1024 else f"{head}👇 Raqamlar izohi pastda\n\n{tag}{FOOTER}"
+
+
+async def post_mnemo(client: TelegramClient, channel, n: int, lesson: dict, k: int, total: int, sc: dict) -> None:
+    photo = await client.send_file(channel, str(BASE_DIR / sc["fayl"]), caption=mnemo_caption(n, lesson, k, total, sc),
+                                   parse_mode="html")
+    reply = photo.id
+    for text in mnemo_texts(sc):
+        msg = await client.send_message(channel, text, parse_mode="html", link_preview=False, reply_to=reply)
+        reply = getattr(msg, "id", reply)
+    state.setdefault("mnemonika_chiqdi", []).append(f"{n + 1}:{k}")
+    log.info("%d-dars mnemonika %d/%d", n + 1, k + 1, total)
+
+
 # --- Yakshanba: takrorlash kuni ------------------------------------------------------------------------------
 REVIEW_DAY = 6  # datetime.weekday(): 6 = yakshanba
 MARATHON_START, MARATHON_END, MARATHON_N = 10 * 60, 19 * 60, 14
@@ -686,6 +761,9 @@ async def run_once(client: TelegramClient) -> None:
     elif item:
         channel = await client.get_entity(USERNAME)
         await attempt(lambda: post_lesson(client, channel, *item), now, "pos")
+    elif mnemo := mnemo_due(lessons["darslar"], now):
+        channel = await client.get_entity(USERNAME)
+        await attempt(lambda: post_mnemo(client, channel, *mnemo), now, "mnemonika")
     else:
         extra = extra_due(lessons["darslar"], now)
         if extra:

@@ -1,0 +1,2013 @@
+{
+ "boshlanish": "2026-12-09",
+ "15": [
+  {
+   "fayl": "usmle_rasmlar/m15_01.jpg",
+   "sarlavha": "Three highways of the spinal cord (DCML • Spinothalamic • Corticospinal)",
+   "sahna": {
+    "ufq": 0.24,
+    "yer": "#c8e6c9",
+    "shakllar": [
+     {
+      "rect": [
+       0.33,
+       0.24,
+       0.67,
+       1.0
+      ],
+      "rang": "#9e9e9e"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.24
+       ],
+       [
+        0.5,
+        1.0
+       ]
+      ],
+      "rang": "#ffeb3b",
+      "en": 6,
+      "uzuk": true
+     },
+     {
+      "poly": [
+       [
+        0.43,
+        0.44
+       ],
+       [
+        0.5,
+        0.32
+       ],
+       [
+        0.57,
+        0.44
+       ]
+      ],
+      "rang": "#ffb300",
+      "chet": "#e65100"
+     },
+     {
+      "matn": "Cortex cerebri",
+      "xy": [
+       0.5,
+       0.215
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "Thalamus (VPL)",
+      "xy": [
+       0.85,
+       0.215
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "Decussatio pyramidum",
+      "xy": [
+       0.17,
+       0.47
+      ],
+      "olcham": 22,
+      "rang": "#e65100",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "MEDULLA OBLONGATA",
+      "xy": [
+       0.16,
+       0.4
+      ],
+      "olcham": 24,
+      "rang": "#1a237e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "MEDULLA SPINALIS",
+      "xy": [
+       0.16,
+       0.8
+      ],
+      "olcham": 24,
+      "rang": "#1a237e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "same side",
+      "xy": [
+       0.415,
+       0.975
+      ],
+      "olcham": 22,
+      "rang": "#fff"
+     },
+     {
+      "matn": "other side",
+      "xy": [
+       0.585,
+       0.975
+      ],
+      "olcham": 22,
+      "rang": "#fff"
+     },
+     {
+      "chiziq": [
+       [
+        0.36,
+        0.95
+       ],
+       [
+        0.36,
+        0.4
+       ],
+       [
+        0.645,
+        0.33
+       ],
+       [
+        0.645,
+        0.12
+       ],
+       [
+        0.77,
+        0.12
+       ]
+      ],
+      "rang": "#1565c0",
+      "en": 9,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.36,
+        0.9
+       ],
+       [
+        0.4,
+        0.84
+       ],
+       [
+        0.625,
+        0.81
+       ],
+       [
+        0.625,
+        0.15
+       ],
+       [
+        0.77,
+        0.15
+       ]
+      ],
+      "rang": "#e53935",
+      "en": 9,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.44,
+        0.17
+       ],
+       [
+        0.44,
+        0.38
+       ],
+       [
+        0.56,
+        0.46
+       ],
+       [
+        0.56,
+        0.94
+       ]
+      ],
+      "rang": "#7b1fa2",
+      "en": 9,
+      "strelka": true
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🏰",
+      "xy": [
+       0.5,
+       0.1
+      ],
+      "s": 140,
+      "n": 1
+     },
+     {
+      "e": "🏨",
+      "xy": [
+       0.85,
+       0.1
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🤴",
+      "xy": [
+       0.27,
+       0.13
+      ],
+      "s": 125,
+      "n": 3
+     },
+     {
+      "e": "",
+      "xy": [
+       0.5,
+       0.395
+      ],
+      "n": 4
+     },
+     {
+      "e": "🚂",
+      "xy": [
+       0.2,
+       0.6
+      ],
+      "s": 150,
+      "n": 5,
+      "aks": true
+     },
+     {
+      "e": "🎻",
+      "xy": [
+       0.08,
+       0.7
+      ],
+      "s": 95
+     },
+     {
+      "e": "🔥",
+      "xy": [
+       0.8,
+       0.82
+      ],
+      "s": 120,
+      "n": 6
+     },
+     {
+      "e": "🌶️",
+      "xy": [
+       0.91,
+       0.7
+      ],
+      "s": 90
+     },
+     {
+      "e": "🦶",
+      "xy": [
+       0.2,
+       0.93
+      ],
+      "s": 105,
+      "n": 7
+     },
+     {
+      "e": "🐎",
+      "xy": [
+       0.8,
+       0.5
+      ],
+      "s": 130,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Qal'a",
+     "manosi": "Bosh miya po'stlog'i (cortex cerebri) - harakat buyrug'i shu yerdan chiqadi, sezgi shu yerda anglanadi",
+     "mexanizm": "Motor po'stloq (gyrus precentralis) -> kortikospinal yo'l; sezgi -> gyrus postcentralis",
+     "usmle": "Po'stloq lezyoni qarama-qarshi tomonda kuchsizlik va sezgi yo'qolishi beradi",
+     "adashtirma": "Ichki kapsula lezyoni ham qarama-qarshi, lekin yuz-qo'l-oyoq birga zararlanadi"
+    },
+    {
+     "obraz": "Mehmonxona 'H'",
+     "manosi": "Talamus VPL yadrosi - ikkala sezgi yo'li po'stloqqa chiqishdan oldin shu yerda 'tunab' o'tadi",
+     "mexanizm": "DCML (lemniscus medialis) va spinotalamik yo'l VPLda 3-neyronga sinaps qiladi",
+     "usmle": "VPL infarkti -> qarama-qarshi tanada barcha sezgilar yo'qoladi (keyin talamik og'riq - Dejerine-Roussy)",
+     "adashtirma": "VPM - yuz sezgisi (trigeminal), VPL - tana"
+    },
+    {
+     "obraz": "Shahzoda (toj kiygan)",
+     "manosi": "Kortikospinal (piramida) yo'l - ixtiyoriy harakat",
+     "mexanizm": "1-neyron po'stloqda (UMN), pastga tushadi, uzunchoq miyada kesishadi, old shoxdagi alfa-motoneyronda (LMN) tugaydi",
+     "usmle": "Pastki qismda yon ustunda (tractus corticospinalis lateralis) boradi",
+     "adashtirma": "Oldingi kortikospinal yo'l (~10%) kesishmaydi va asosan tana mushaklariga boradi"
+    },
+    {
+     "obraz": "Piramida (kesishma joyi)",
+     "manosi": "Decussatio pyramidum - uzunchoq miyaning pastki qismida harakat yo'lining kesishishi",
+     "mexanizm": "Kesishmadan YUQORIDA shikast -> qarama-qarshi tomonda falaj; PASTDA (orqa miyada) -> o'sha tomonda",
+     "usmle": "Orqa miya yarim kesilsa kuchsizlik IPSILATERAL bo'ladi",
+     "adashtirma": "DCML ham uzunchoq miyada kesishadi, lekin boshqa joyda (fibrae arcuatae internae)"
+    },
+    {
+     "obraz": "Orqa yo'ldagi poyezd + skripka",
+     "manosi": "DCML (orqa ustun - lemniscus medialis): nozik teginish, vibratsiya (skripka), proprioseptsiya",
+     "mexanizm": "Orqa miyaga kirib, O'SHA tomonda yuqoriga chiqadi; nucleus gracilis/cuneatusda sinaps, keyin uzunchoq miyada kesishadi",
+     "usmle": "Orqa ustun shikasti (B12, tabes) -> o'sha tomonda vibratsiya/proprioseptsiya yo'q, Romberg +",
+     "adashtirma": "Fasciculus gracilis - oyoq (medial), cuneatus - qo'l (lateral, T6 dan yuqori)"
+    },
+    {
+     "obraz": "Olov va achchiq qalampir",
+     "manosi": "Spinotalamik (anterolateral) yo'l: og'riq va harorat",
+     "mexanizm": "Kirgan joyidan 1-2 segment ko'tarilib (Lissauer), DARHOL commissura alba anteriorda kesishadi, qarama-qarshi tomonda yuqoriga chiqadi",
+     "usmle": "Orqa miya shikastida og'riq/harorat yo'qolishi QARAMA-QARSHI tomonda, lezyondan 1-2 segment pastda",
+     "adashtirma": "Siringomieliya aynan shu kesishuv tolalarini uzadi - ikki tomonlama 'pelerina'"
+    },
+    {
+     "obraz": "Oyoq (sezgi boshlanadigan joy)",
+     "manosi": "Periferik retseptorlar -> 1-neyron orqa ildiz gangliyida (DRG)",
+     "mexanizm": "Barcha sezgi yo'llarining 1-neyroni DRGda joylashgan psevdounipolyar hujayra",
+     "usmle": "DRG shikasti (masalan, tabes, gerpes zoster) dermatomal sezgi buzilishi beradi",
+     "adashtirma": "Harakat neyronining tanasi old shoxda, DRGda emas"
+    },
+    {
+     "obraz": "Pastga chopayotgan ot",
+     "manosi": "Harakat yo'li pastga tushadi va old shoxga yetib 'otdan tushadi' - LMN (alfa-motoneyron)",
+     "mexanizm": "UMN -> sinaps -> LMN -> mushak; oldingi ildiz orqali chiqadi",
+     "usmle": "Lezyon UMN yoki LMN ekanini aniqlash - imtihonning asosiy savoli",
+     "adashtirma": "Sezgi yo'llari tepaga, harakat yo'li pastga yo'naladi"
+    }
+   ],
+   "formula": "Poyezd (DCML) uzunchoq miyagacha o'z tomonida, olov (spinotalamik) darhol kesishadi, shahzoda (kortikospinal) piramidada kesishib pastga tushadi.",
+   "faktlar": [
+    "DCML: vibratsiya, proprioseptsiya, nozik teginish - medullada kesishadi",
+    "Spinotalamik: og'riq va harorat - orqa miyada darhol kesishadi",
+    "Kortikospinal: decussatio pyramidum da kesishadi",
+    "Ikkala sezgi yo'li talamus VPL orqali o'tadi",
+    "Orqa miya lezyonida harakat va DCML ipsilateral, og'riq/harorat kontralateral"
+   ],
+   "xatolar": [
+    "Og'riq yo'li ham medullada kesishadi deb o'ylash",
+    "Gracilis va cuneatusning joyini almashtirish",
+    "Piramida kesishmasidan pastdagi lezyonni kontralateral deb hisoblash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m15_02.jpg",
+   "sarlavha": "UMN goes UP  •  LMN is LOWERED",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#81d4fa",
+     "#e1f5fe"
+    ],
+    "shakllar": [
+     {
+      "rect": [
+       0.5,
+       0,
+       1,
+       1
+      ],
+      "rang": "#d7ccc8"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0
+       ],
+       [
+        0.5,
+        1
+       ]
+      ],
+      "rang": "#37474f",
+      "en": 6
+     },
+     {
+      "matn": "UMN lesion  (Tractus corticospinalis)",
+      "xy": [
+       0.25,
+       0.05
+      ],
+      "olcham": 26,
+      "rang": "#0d47a1",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "LMN lesion  (Cornu anterius, radix, nervus)",
+      "xy": [
+       0.75,
+       0.05
+      ],
+      "olcham": 24,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🎈",
+      "xy": [
+       0.12,
+       0.3
+      ],
+      "s": 150,
+      "n": 1
+     },
+     {
+      "e": "⬆️",
+      "xy": [
+       0.24,
+       0.2
+      ],
+      "s": 70
+     },
+     {
+      "e": "🦶",
+      "xy": [
+       0.37,
+       0.5
+      ],
+      "s": 130,
+      "n": 2
+     },
+     {
+      "e": "👆",
+      "xy": [
+       0.3,
+       0.38
+      ],
+      "s": 75
+     },
+     {
+      "e": "🤖",
+      "xy": [
+       0.13,
+       0.8
+      ],
+      "s": 150,
+      "n": 3
+     },
+     {
+      "e": "🔪",
+      "xy": [
+       0.36,
+       0.8
+      ],
+      "s": 120,
+      "n": 4
+     },
+     {
+      "e": "🪱",
+      "xy": [
+       0.63,
+       0.3
+      ],
+      "s": 140,
+      "n": 5
+     },
+     {
+      "e": "〰️",
+      "xy": [
+       0.86,
+       0.27
+      ],
+      "s": 100
+     },
+     {
+      "e": "🫠",
+      "xy": [
+       0.87,
+       0.52
+      ],
+      "s": 140,
+      "n": 6
+     },
+     {
+      "e": "📉",
+      "xy": [
+       0.64,
+       0.55
+      ],
+      "s": 130,
+      "n": 7
+     },
+     {
+      "e": "🥀",
+      "xy": [
+       0.75,
+       0.82
+      ],
+      "s": 150,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Osmonga ko'tarilayotgan shar",
+     "manosi": "UMN shikastida reflekslar KUCHAYADI (hyperreflexia), klonus paydo bo'ladi",
+     "mexanizm": "Kortikospinal yo'l alfa-motoneyronlarni doimo tormozlab turadi; tormoz yo'qolsa cho'zilish refleksi 'qo'yib yuboriladi'",
+     "usmle": "Insultdan keyin bir tomonda reflekslar 3+, klonus - UMN lezyonini tanlang",
+     "adashtirma": "O'tkir davrda (spinal shok) reflekslar avval yo'qolishi mumkin - keyin kuchayadi"
+    },
+    {
+     "obraz": "Yuqoriga qaragan oyoq barmog'i",
+     "manosi": "Babinski belgisi musbat - bosh barmoq yuqoriga ketadi (upgoing plantar)",
+     "mexanizm": "Kortikospinal nazorat yo'qolganda chaqaloqlikdagi primitiv ekstensor javob qaytadi",
+     "usmle": "1 yoshgacha bolada Babinski normal; kattada doim patologiya (UMN)",
+     "adashtirma": "LMN shikastida plantar refleks yo'q yoki pastga - Babinski bo'lmaydi"
+    },
+    {
+     "obraz": "Qotib qolgan robot",
+     "manosi": "Spastiklik - mushak tonusi oshgan, harakat qattiq",
+     "mexanizm": "Gamma-motoneyronlar tormozsiz qoladi -> mushak duki sezgir -> tonus oshadi",
+     "usmle": "Spastik gemiparez, qo'l bukilgan, oyoq yozilgan holat - UMN",
+     "adashtirma": "Rigidlik (Parkinson, 'qo'rg'oshin quvur') bazal gangliyalarga xos, tezlikka bog'liq emas"
+    },
+    {
+     "obraz": "Buklama pichoq",
+     "manosi": "'Clasp-knife' fenomeni - avval kuchli qarshilik, keyin birdan bo'shashish",
+     "mexanizm": "Golgi pay a'zosi (Ib) kuchlanish oshganda alfa-motoneyronni tormozlaydi",
+     "usmle": "Spastiklikning tezlikka bog'liq qarshiligi va 'pichoq' bo'shashishi - UMN belgisi",
+     "adashtirma": "Tishli g'ildirak (cogwheel) - Parkinsonga xos, UMN emas"
+    },
+    {
+     "obraz": "Tipirchilayotgan chuvalchanglar",
+     "manosi": "Fassikulyatsiyalar - teri ostida mayda mushak tolalari uchishi",
+     "mexanizm": "Denervatsiyalangan motor birliklar o'z-o'zidan razryad beradi",
+     "usmle": "Fassikulyatsiya + atrofiya = LMN (old shox, ALS, poliomielit)",
+     "adashtirma": "Fibrillyatsiyalar ko'zga ko'rinmaydi, faqat EMGda aniqlanadi"
+    },
+    {
+     "obraz": "Erib, shalvirab qolgan yuz",
+     "manosi": "Flaksid (sust) falaj va gipotoniya",
+     "mexanizm": "Yakuniy umumiy yo'l (alfa-motoneyron) yo'q - mushakka hech qanday impuls bormaydi",
+     "usmle": "Poliomielit, Guillain-Barre, nerv shikasti - sust falaj",
+     "adashtirma": "Spinal shokdagi sustlik vaqtinchalik va UMN sababli"
+    },
+    {
+     "obraz": "Pastga tushayotgan grafik",
+     "manosi": "Gipo-/arefleksiya - reflekslar pasayadi yoki yo'qoladi",
+     "mexanizm": "Refleks yoyining efferent qismi (alfa-motoneyron) uzilgan",
+     "usmle": "Pay reflekslari 0, Babinski yo'q - LMN",
+     "adashtirma": "Afferent shikast (tabes dorsalis) ham arefleksiya beradi, lekin kuch saqlanadi"
+    },
+    {
+     "obraz": "So'lib qolgan gul",
+     "manosi": "Mushak atrofiyasi - tez va yaqqol",
+     "mexanizm": "Nerv trofik ta'siri yo'qoladi -> denervatsion atrofiya",
+     "usmle": "Tez yaqqol atrofiya LMNga, sekin 'ishlatmaslik' atrofiyasi UMNga xos",
+     "adashtirma": "UMNda ham uzoq muddatda yengil atrofiya bo'ladi (disuse)"
+    }
+   ],
+   "formula": "UMN = UP (refleks ⬆, tonus ⬆, barmoq ⬆). LMN = LOWERED (refleks ⬇, tonus ⬇, mushak hajmi ⬇) + fassikulyatsiya.",
+   "faktlar": [
+    "UMN: spastiklik, giperrefleksiya, klonus, Babinski +",
+    "LMN: flaksid falaj, arefleksiya, atrofiya, fassikulyatsiya",
+    "Clasp-knife - Golgi pay a'zosi (Ib) orqali",
+    "Spinal shokda UMN shikasti dastlab sust ko'rinadi",
+    "ALS - UMN va LMN belgilari birga"
+   ],
+   "xatolar": [
+    "Rigidlik (Parkinson) bilan spastiklikni adashtirish",
+    "1 yoshgacha bolalarda Babinskini patologiya deb hisoblash",
+    "Fibrillyatsiyani ko'rinadigan belgi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m15_03.jpg",
+   "sarlavha": "Muscle spindle vs Golgi tendon organ: the stretch reflex",
+   "sahna": {
+    "ufq": 0.62,
+    "osmon": [
+     "#ffe0b2",
+     "#fff3e0"
+    ],
+    "yer": "#ffccbc",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.1,
+       0.38,
+       0.9,
+       0.72
+      ],
+      "rang": "#e57373",
+      "chet": "#b71c1c",
+      "en": 6
+     },
+     {
+      "rect": [
+       0.02,
+       0.5,
+       0.12,
+       0.6
+      ],
+      "rang": "#fafafa",
+      "chet": "#9e9e9e",
+      "en": 3
+     },
+     {
+      "rect": [
+       0.88,
+       0.5,
+       0.98,
+       0.6
+      ],
+      "rang": "#fafafa",
+      "chet": "#9e9e9e",
+      "en": 3
+     },
+     {
+      "matn": "Musculus (extrafusal fibres)",
+      "xy": [
+       0.5,
+       0.42
+      ],
+      "olcham": 24,
+      "rang": "#fff"
+     },
+     {
+      "matn": "Tendo",
+      "xy": [
+       0.93,
+       0.66
+      ],
+      "olcham": 24,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "Ia: stretch -> CONTRACT",
+      "xy": [
+       0.3,
+       0.92
+      ],
+      "olcham": 26,
+      "rang": "#1b5e20",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Ib: tension -> RELAX",
+      "xy": [
+       0.75,
+       0.92
+      ],
+      "olcham": 26,
+      "rang": "#b71c1c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Fusus neuromuscularis",
+      "xy": [
+       0.38,
+       0.66
+      ],
+      "olcham": 20,
+      "rang": "#0d47a1",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Organum tendineum (Golgi)",
+      "xy": [
+       0.84,
+       0.45
+      ],
+      "olcham": 20,
+      "rang": "#b71c1c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "chiziq": [
+       [
+        0.8,
+        0.74
+       ],
+       [
+        0.9,
+        0.6
+       ]
+      ],
+      "rang": "#b71c1c",
+      "en": 5,
+      "uzuk": true
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🧶",
+      "xy": [
+       0.38,
+       0.57
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "🎚️",
+      "xy": [
+       0.16,
+       0.18
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🦸",
+      "xy": [
+       0.42,
+       0.16
+      ],
+      "s": 140,
+      "n": 3
+     },
+     {
+      "e": "🔨",
+      "xy": [
+       0.68,
+       0.17
+      ],
+      "s": 120,
+      "n": 4
+     },
+     {
+      "e": "🦵",
+      "xy": [
+       0.88,
+       0.18
+      ],
+      "s": 130,
+      "n": 5
+     },
+     {
+      "e": "🏋️",
+      "xy": [
+       0.74,
+       0.8
+      ],
+      "s": 180,
+      "n": 6
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Mushak ichidagi ip o'rami (kalava)",
+     "manosi": "Mushak duki (fusus neuromuscularis) - intrafuzal tolalar, mushak UZUNLIGINI sezadi",
+     "mexanizm": "Ekstrafuzal tolalarga PARALLEL joylashgan; cho'zilganda Ia afferent tolalar qo'zg'aladi",
+     "usmle": "Duk cho'zilishni sezadi -> o'sha mushak qisqaradi (miotatik refleks)",
+     "adashtirma": "Golgi pay a'zosi ketma-ket (serial) joylashgan va KUCHLANISHNI sezadi"
+    },
+    {
+     "obraz": "Sozlash pulti",
+     "manosi": "Gamma-motoneyron - dukning sezgirligini sozlaydi",
+     "mexanizm": "Intrafuzal tolalarning uchlarini qisqartirib, mushak qisqargan paytda ham dukni 'tarang' ushlab turadi (alfa-gamma koaktivatsiya)",
+     "usmle": "UMN shikastida gamma faolligi oshadi -> giperrefleksiya va spastiklik",
+     "adashtirma": "Gamma ekstrafuzal tolalarni qisqartirmaydi - bu alfa ishi"
+    },
+    {
+     "obraz": "Super-qahramon",
+     "manosi": "Alfa-motoneyron va motor birlik - 'yakuniy umumiy yo'l'",
+     "mexanizm": "Bitta alfa-motoneyron + u innervatsiya qiladigan barcha ekstrafuzal tolalar = motor birlik",
+     "usmle": "Nozik harakatli mushaklarda (ko'z) motor birlik kichik, katta mushaklarda yirik",
+     "adashtirma": "Alfa-motoneyron old shoxda joylashgan - LMN"
+    },
+    {
+     "obraz": "Refleks bolg'achasi",
+     "manosi": "Payga urish -> mushak cho'ziladi -> duk qo'zg'aladi",
+     "mexanizm": "Ia afferent -> to'g'ridan-to'g'ri alfa-motoneyron (MONOSINAPTIK) -> qisqarish; antagonist tormozlanadi",
+     "usmle": "Tizza refleksi L3-L4, Axill S1, biceps C5-C6, triceps C7",
+     "adashtirma": "Refleks yoyi - yagona monosinaptik refleks; qolganlari polisinaptik"
+    },
+    {
+     "obraz": "Tepayotgan oyoq",
+     "manosi": "Miotatik (cho'zilish) refleksi natijasi - mushak qisqaradi",
+     "mexanizm": "Afferent yoki efferent uzilsa - arefleksiya; UMN tormozi yo'qolsa - giperrefleksiya",
+     "usmle": "Tizza refleksi yo'q + sezgi bor -> efferent (LMN) yoki ildiz muammosi",
+     "adashtirma": "Mushak tonusi ham shu refleksning doimiy past faolligi"
+    },
+    {
+     "obraz": "Og'ir yukni tashlab yuborgan sportchi",
+     "manosi": "Golgi pay a'zosi (organum tendineum) - KUCHLANISHNI sezadi, haddan oshsa mushakni bo'shashtiradi",
+     "mexanizm": "Ib afferent -> tormozlovchi interneyron -> o'sha mushak alfa-motoneyroni tormozlanadi (autogen tormozlanish)",
+     "usmle": "Spastik mushakda 'clasp-knife' bo'shashishi shu mexanizm bilan",
+     "adashtirma": "Duk = uzunlik, Ia, qisqartiradi; Golgi = kuchlanish, Ib, bo'shashtiradi"
+    }
+   ],
+   "formula": "Kalava (duk) cho'zilsa - QISQARTIRADI (Ia). Sportchi (Golgi) og'irlik oshsa - TASHLAYDI (Ib).",
+   "faktlar": [
+    "Mushak duki uzunlikni sezadi, Ia tolalari, parallel joylashgan",
+    "Golgi pay a'zosi kuchlanishni sezadi, Ib, ketma-ket joylashgan",
+    "Gamma-motoneyron duk sezgirligini sozlaydi",
+    "Cho'zilish refleksi monosinaptik",
+    "Clasp-knife - Golgi pay a'zosi orqali"
+   ],
+   "xatolar": [
+    "Duk va Golgi a'zosining afferent tolalarini (Ia/Ib) almashtirish",
+    "Gamma-motoneyron mushakni qisqartiradi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m15_04.jpg",
+   "sarlavha": "Brown-Séquard: the knife cuts HALF the cord",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#eceff1",
+     "#fafafa"
+    ],
+    "shakllar": [
+     {
+      "ellipse": [
+       0.22,
+       0.2,
+       0.78,
+       0.84
+      ],
+      "rang": "#fff8e1",
+      "chet": "#8d6e63",
+      "en": 6
+     },
+     {
+      "ellipse": [
+       0.22,
+       0.2,
+       0.78,
+       0.84
+      ],
+      "rang": "#fff8e1"
+     },
+     {
+      "poly": [
+       [
+        0.47,
+        0.471
+       ],
+       [
+        0.395,
+        0.266
+       ],
+       [
+        0.43,
+        0.257
+       ],
+       [
+        0.495,
+        0.446
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.53,
+        0.471
+       ],
+       [
+        0.605,
+        0.266
+       ],
+       [
+        0.57,
+        0.257
+       ],
+       [
+        0.505,
+        0.446
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.47,
+        0.512
+       ],
+       [
+        0.375,
+        0.594
+       ],
+       [
+        0.37,
+        0.709
+       ],
+       [
+        0.45,
+        0.709
+       ],
+       [
+        0.495,
+        0.577
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.53,
+        0.512
+       ],
+       [
+        0.625,
+        0.594
+       ],
+       [
+        0.63,
+        0.709
+       ],
+       [
+        0.55,
+        0.709
+       ],
+       [
+        0.505,
+        0.577
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "rect": [
+       0.46,
+       0.454,
+       0.54,
+       0.553
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "ellipse": [
+       0.493,
+       0.487,
+       0.507,
+       0.512
+      ],
+      "rang": "#5d4037"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.2
+       ],
+       [
+        0.5,
+        0.454
+       ]
+      ],
+      "rang": "#8d6e63",
+      "en": 3,
+      "uzuk": true
+     },
+     {
+      "matn": "POSTERIOR",
+      "xy": [
+       0.5,
+       0.17
+      ],
+      "olcham": 22,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "ANTERIOR",
+      "xy": [
+       0.5,
+       0.88
+      ],
+      "olcham": 22,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "yarim": [
+       0.22,
+       0.2,
+       0.78,
+       0.84
+      ],
+      "rang": "#37474f70"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.2
+       ],
+       [
+        0.5,
+        0.84
+       ]
+      ],
+      "rang": "#d50000",
+      "en": 7
+     },
+     {
+      "matn": "IPSILATERAL (same side)",
+      "xy": [
+       0.14,
+       0.05
+      ],
+      "olcham": 22,
+      "rang": "#d50000",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "CONTRALATERAL",
+      "xy": [
+       0.87,
+       0.05
+      ],
+      "olcham": 22,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hemisectio medullae spinalis",
+      "xy": [
+       0.5,
+       0.96
+      ],
+      "olcham": 24,
+      "rang": "#d50000",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🔪",
+      "xy": [
+       0.6,
+       0.07
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🤴",
+      "xy": [
+       0.13,
+       0.3
+      ],
+      "s": 130,
+      "n": 2
+     },
+     {
+      "e": "⬇️",
+      "xy": [
+       0.13,
+       0.47
+      ],
+      "s": 60
+     },
+     {
+      "e": "🚂",
+      "xy": [
+       0.36,
+       0.34
+      ],
+      "s": 110,
+      "n": 3,
+      "aks": true
+     },
+     {
+      "e": "🛑",
+      "xy": [
+       0.44,
+       0.27
+      ],
+      "s": 60
+     },
+     {
+      "e": "🔥",
+      "xy": [
+       0.87,
+       0.35
+      ],
+      "s": 130,
+      "n": 4
+     },
+     {
+      "e": "🚫",
+      "xy": [
+       0.87,
+       0.55
+      ],
+      "s": 80
+     },
+     {
+      "e": "🫠",
+      "xy": [
+       0.37,
+       0.68
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "😑",
+      "xy": [
+       0.13,
+       0.78
+      ],
+      "s": 130,
+      "n": 6
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Orqa miyani o'rtasidan kesgan pichoq",
+     "manosi": "Brown-Séquard sindromi - orqa miyaning bir yarmi shikastlanishi (hemisectio)",
+     "mexanizm": "Ko'pincha o'tkir jarohat (pichoq, o'q), o'sma yoki disk churrasi",
+     "usmle": "Pichoq jarohati + bir tomonda falaj, ikkinchi tomonda og'riq sezmaslik = Brown-Séquard",
+     "adashtirma": "To'liq kesilishda ikki tomonda hamma narsa yo'qoladi"
+    },
+    {
+     "obraz": "Yiqilayotgan shahzoda (o'sha tomonda)",
+     "manosi": "Lezyon darajasidan PASTDA, O'SHA tomonda spastik falaj (UMN belgilari, Babinski +)",
+     "mexanizm": "Lateral kortikospinal yo'l allaqachon piramidada kesishib bo'lgan",
+     "usmle": "Kuchsizlik ipsilateral - chunki shikast decussatio pyramidum dan pastda",
+     "adashtirma": "Insultda (miyada) kuchsizlik kontralateral bo'ladi"
+    },
+    {
+     "obraz": "To'xtab qolgan poyezd (o'sha tomonda)",
+     "manosi": "O'sha tomonda vibratsiya, proprioseptsiya va nozik teginish yo'qoladi",
+     "mexanizm": "DCML orqa miyada kesishmaydi - uzunchoq miyagacha o'z tomonida boradi",
+     "usmle": "Ipsilateral: harakat + vibratsiya; kontralateral: og'riq + harorat",
+     "adashtirma": "Bu belgi lezyon darajasidan boshlab pastga bo'ladi"
+    },
+    {
+     "obraz": "O'chirilgan olov (qarama-qarshi tomonda)",
+     "manosi": "QARAMA-QARSHI tomonda og'riq va harorat yo'qoladi, lezyondan 1-2 segment PASTDAN boshlab",
+     "mexanizm": "Spinotalamik tolalar kirgandan keyin 1-2 segmentda kesishib, qarama-qarshi tomonda ko'tariladi",
+     "usmle": "Chap T10 yarim kesilish -> o'ng tomonda ~T12 dan pastda og'riq/harorat yo'q",
+     "adashtirma": "Darajaning o'zida o'sha tomonda barcha sezgi yo'qolishi mumkin (ildiz va kiruvchi tolalar)"
+    },
+    {
+     "obraz": "Erib ketayotgan yuz (aynan lezyon darajasida)",
+     "manosi": "Lezyon DARAJASIDA, o'sha tomonda LMN belgilari (flaksid, atrofiya) va barcha sezgi yo'qolishi",
+     "mexanizm": "Shu segmentdagi old shox va kirib kelayotgan orqa ildiz shikastlanadi",
+     "usmle": "Darajada LMN, pastda UMN - orqa miya lezyonining klassik 'imzosi'",
+     "adashtirma": "Bu kichik segmentar belgi; asosiy so'raladigan belgi - pastdagi UMN"
+    },
+    {
+     "obraz": "Ko'zi yumilib qolgan yuz",
+     "manosi": "Lezyon T1 dan YUQORIDA bo'lsa - o'sha tomonda Horner sindromi: ptoz, mioz, angidroz",
+     "mexanizm": "Gipotalamusdan C8-T2 (siliospinal markaz)ga tushuvchi simpatik yo'l uziladi",
+     "usmle": "Bo'yin darajasidagi Brown-Séquard + ipsilateral Horner - klassik birikma",
+     "adashtirma": "Horner o'pka uchi o'smasi (Pancoast) va karotid diseksiyasida ham bo'ladi"
+    }
+   ],
+   "formula": "Pichoq yarmini kesdi: shahzoda va poyezd O'Z tomonida yiqildi, olov esa NARIGI tomonda o'chdi. Bo'yinda bo'lsa - ko'z ham yumildi (Horner).",
+   "faktlar": [
+    "Ipsilateral: spastik falaj + vibratsiya/proprioseptsiya yo'qoladi",
+    "Kontralateral: og'riq va harorat, 1-2 segment pastdan",
+    "Darajada: ipsilateral LMN belgilari va to'liq anesteziya",
+    "T1 dan yuqori bo'lsa ipsilateral Horner",
+    "Sabab: ko'pincha penetratsion jarohat"
+   ],
+   "xatolar": [
+    "Og'riq/harorat yo'qolishini o'sha tomonda deb belgilash",
+    "Kontralateral sezgi yo'qolishi aynan lezyon darajasidan boshlanadi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m15_05.jpg",
+   "sarlavha": "Lesion gallery 1: Polio • SMA • ALS • Tabes dorsalis",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#e8eaf6",
+     "#fafafa"
+    ],
+    "shakllar": [
+     {
+      "ellipse": [
+       0.22,
+       0.2,
+       0.78,
+       0.84
+      ],
+      "rang": "#fff8e1",
+      "chet": "#8d6e63",
+      "en": 6
+     },
+     {
+      "poly": [
+       [
+        0.44,
+        0.21
+       ],
+       [
+        0.5,
+        0.2
+       ],
+       [
+        0.56,
+        0.21
+       ],
+       [
+        0.5,
+        0.52
+       ]
+      ],
+      "rang": "#90caf9"
+     },
+     {
+      "ellipse": [
+       0.25,
+       0.42,
+       0.36,
+       0.62
+      ],
+      "rang": "#ce93d8"
+     },
+     {
+      "ellipse": [
+       0.64,
+       0.42,
+       0.75,
+       0.62
+      ],
+      "rang": "#ce93d8"
+     },
+     {
+      "ellipse": [
+       0.36,
+       0.6,
+       0.47,
+       0.76
+      ],
+      "rang": "#ef9a9a"
+     },
+     {
+      "ellipse": [
+       0.53,
+       0.6,
+       0.64,
+       0.76
+      ],
+      "rang": "#ef9a9a"
+     },
+     {
+      "poly": [
+       [
+        0.47,
+        0.471
+       ],
+       [
+        0.395,
+        0.266
+       ],
+       [
+        0.43,
+        0.257
+       ],
+       [
+        0.495,
+        0.446
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.53,
+        0.471
+       ],
+       [
+        0.605,
+        0.266
+       ],
+       [
+        0.57,
+        0.257
+       ],
+       [
+        0.505,
+        0.446
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.47,
+        0.512
+       ],
+       [
+        0.375,
+        0.594
+       ],
+       [
+        0.37,
+        0.709
+       ],
+       [
+        0.45,
+        0.709
+       ],
+       [
+        0.495,
+        0.577
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.53,
+        0.512
+       ],
+       [
+        0.625,
+        0.594
+       ],
+       [
+        0.63,
+        0.709
+       ],
+       [
+        0.55,
+        0.709
+       ],
+       [
+        0.505,
+        0.577
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "rect": [
+       0.46,
+       0.454,
+       0.54,
+       0.553
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "ellipse": [
+       0.493,
+       0.487,
+       0.507,
+       0.512
+      ],
+      "rang": "#5d4037"
+     },
+     {
+      "matn": "POSTERIOR",
+      "xy": [
+       0.5,
+       0.15
+      ],
+      "olcham": 22,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "ANTERIOR",
+      "xy": [
+       0.5,
+       0.89
+      ],
+      "olcham": 22,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "Funiculus posterior",
+      "xy": [
+       0.68,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#0d47a1",
+      "fon": "#ffffffdd"
+     },
+     {
+      "chiziq": [
+       [
+        0.6,
+        0.14
+       ],
+       [
+        0.53,
+        0.27
+       ]
+      ],
+      "rang": "#0d47a1",
+      "en": 3
+     },
+     {
+      "matn": "Tr. corticospinalis lateralis",
+      "xy": [
+       0.86,
+       0.66
+      ],
+      "olcham": 20,
+      "rang": "#6a1b9a",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Cornu anterius",
+      "xy": [
+       0.2,
+       0.88
+      ],
+      "olcham": 20,
+      "rang": "#b71c1c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "chiziq": [
+       [
+        0.27,
+        0.86
+       ],
+       [
+        0.38,
+        0.73
+       ]
+      ],
+      "rang": "#b71c1c",
+      "en": 3
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🦠",
+      "xy": [
+       0.42,
+       0.7
+      ],
+      "s": 80,
+      "n": 1
+     },
+     {
+      "e": "👶",
+      "xy": [
+       0.1,
+       0.7
+      ],
+      "s": 130,
+      "n": 2
+     },
+     {
+      "e": "🧊",
+      "xy": [
+       0.7,
+       0.52
+      ],
+      "s": 95,
+      "n": 3
+     },
+     {
+      "e": "🪣",
+      "xy": [
+       0.9,
+       0.45
+      ],
+      "s": 100
+     },
+     {
+      "e": "💊",
+      "xy": [
+       0.9,
+       0.84
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "⚓",
+      "xy": [
+       0.5,
+       0.3
+      ],
+      "s": 80,
+      "n": 5
+     },
+     {
+      "e": "👁️",
+      "xy": [
+       0.12,
+       0.2
+      ],
+      "s": 120,
+      "n": 6
+     },
+     {
+      "e": "🧍",
+      "xy": [
+       0.12,
+       0.45
+      ],
+      "s": 130,
+      "n": 7
+     },
+     {
+      "e": "〰️",
+      "xy": [
+       0.2,
+       0.43
+      ],
+      "s": 60
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Old shoxga o'rnashgan virus",
+     "manosi": "Poliomielit - poliovirus old shox alfa-motoneyronlarini o'ldiradi",
+     "mexanizm": "Fekal-oral yo'l -> qon -> old shox; faqat LMN, sezgi butun",
+     "usmle": "Emlanmagan bola, isitma, keyin ASIMMETRIK flaksid falaj; likvorda limfotsitoz, oqsil biroz oshgan, glyukoza normal",
+     "adashtirma": "Guillain-Barre - simmetrik, ko'tariluvchi, likvorda albuminositologik dissotsiatsiya"
+    },
+    {
+     "obraz": "Bo'shashgan chaqaloq",
+     "manosi": "Spinal mushak atrofiyasi (SMA, Werdnig-Hoffmann) - old shox degeneratsiyasi",
+     "mexanizm": "SMN1 geni mutatsiyasi (autosom-retsessiv) -> motoneyron apoptozi",
+     "usmle": "'Floppy baby': gipotoniya, tilda fassikulyatsiya, arefleksiya; davo - nusinersen, onasemnogen",
+     "adashtirma": "Infant botulizmi - asal, qabziyat, ptoz, ko'z qorachig'i kengayishi"
+    },
+    {
+     "obraz": "Muz chelagi (old shox + yon ustun)",
+     "manosi": "ALS (Lou Gehrig) - UMN (lateral kortikospinal) VA LMN (old shox) birga zararlanadi",
+     "mexanizm": "Motoneyron degeneratsiyasi; oilaviy shaklda SOD1 mutatsiyasi",
+     "usmle": "Bir qo'lda atrofiya+fassikulyatsiya VA giperrefleksiya+Babinski, sezgi va siydik normal",
+     "adashtirma": "B12 tanqisligida ham UMN bor, lekin sezgi (orqa ustun) buziladi"
+    },
+    {
+     "obraz": "Dori tabletkasi",
+     "manosi": "ALS davosi - riluzol (glutamat ajralishini kamaytiradi), edaravon",
+     "mexanizm": "Glutamat eksitotoksikligi motoneyronlarni o'ldiradi deb hisoblanadi",
+     "usmle": "'Riluzole - ALS' juftligini eslab qoling; umrni bir necha oy uzaytiradi",
+     "adashtirma": "Ko'z harakati va sfinkterlar odatda ALSda saqlanadi"
+    },
+    {
+     "obraz": "Orqa ustundagi langar (dengizchi)",
+     "manosi": "Tabes dorsalis - neyrosifilis: orqa ustun va orqa ildizlar degeneratsiyasi",
+     "mexanizm": "Treponema pallidum, kechki (3-davr) sifilis",
+     "usmle": "Sensor ataksiya, Romberg +, otilib chiquvchi (lancinating) og'riqlar, arefleksiya, Charcot bo'g'imi",
+     "adashtirma": "Harakat kuchi saqlanadi - kortikospinal yo'l tegilmaydi"
+    },
+    {
+     "obraz": "Ko'z",
+     "manosi": "Argyll Robertson qorachig'i: akkomodatsiyaga torayadi, yorug'likka JAVOB BERMAYDI",
+     "mexanizm": "Pretektal sohada yorug'lik refleksi yo'li shikastlanadi",
+     "usmle": "'Prostitute's pupil: accommodates but does not react' - neyrosifilis",
+     "adashtirma": "Adi qorachig'i - kengaygan, sekin torayadi, ayollarda, sifilis emas"
+    },
+    {
+     "obraz": "Chayqalib turgan odam",
+     "manosi": "Romberg belgisi - ko'z yumilganda muvozanat yo'qoladi",
+     "mexanizm": "Proprioseptsiya yo'q; ko'z ochiq bo'lsa ko'rish bilan kompensatsiya qilinadi",
+     "usmle": "Romberg + = sensor (orqa ustun) ataksiya: tabes, B12",
+     "adashtirma": "Mozaycha ataksiyasida ko'z ochiq bo'lsa ham muvozanat buzilgan (Romberg 'manfiy')"
+    }
+   ],
+   "formula": "Virus va chaqaloq - faqat OLD SHOX (LMN). Muz chelagi - old shox + YON ustun (UMN+LMN). Dengizchi langari - ORQA ustun (sezgi).",
+   "faktlar": [
+    "Polio: asimmetrik flaksid falaj, sezgi saqlanadi",
+    "SMA: SMN1, 'floppy baby', tilda fassikulyatsiya",
+    "ALS: UMN+LMN, sezgi butun, riluzol",
+    "Tabes dorsalis: orqa ustun, Romberg +, Argyll Robertson",
+    "Argyll Robertson: akkomodatsiya bor, yorug'lik refleksi yo'q"
+   ],
+   "xatolar": [
+    "ALSda sezgi buziladi deb o'ylash",
+    "Tabesda mushak kuchsizligi bor deb hisoblash",
+    "Polioni simmetrik deb eslab qolish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m15_06.jpg",
+   "sarlavha": "Lesion gallery 2: Syrinx • B12 • Anterior spinal artery • Cauda equina",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#e0f2f1",
+     "#fafafa"
+    ],
+    "shakllar": [
+     {
+      "ellipse": [
+       0.22,
+       0.2,
+       0.78,
+       0.84
+      ],
+      "rang": "#fff8e1",
+      "chet": "#8d6e63",
+      "en": 6
+     },
+     {
+      "poly": [
+       [
+        0.24,
+        0.5
+       ],
+       [
+        0.3,
+        0.38
+       ],
+       [
+        0.44,
+        0.42
+       ],
+       [
+        0.5,
+        0.53
+       ],
+       [
+        0.56,
+        0.42
+       ],
+       [
+        0.7,
+        0.38
+       ],
+       [
+        0.76,
+        0.5
+       ],
+       [
+        0.7,
+        0.73
+       ],
+       [
+        0.5,
+        0.84
+       ],
+       [
+        0.3,
+        0.73
+       ]
+      ],
+      "rang": "#ffcdd2"
+     },
+     {
+      "poly": [
+       [
+        0.44,
+        0.21
+       ],
+       [
+        0.5,
+        0.2
+       ],
+       [
+        0.56,
+        0.21
+       ],
+       [
+        0.5,
+        0.52
+       ]
+      ],
+      "rang": "#90caf9"
+     },
+     {
+      "ellipse": [
+       0.25,
+       0.42,
+       0.36,
+       0.62
+      ],
+      "rang": "#ce93d8"
+     },
+     {
+      "ellipse": [
+       0.64,
+       0.42,
+       0.75,
+       0.62
+      ],
+      "rang": "#ce93d8"
+     },
+     {
+      "ellipse": [
+       0.45,
+       0.47,
+       0.55,
+       0.6
+      ],
+      "rang": "#4fc3f7"
+     },
+     {
+      "poly": [
+       [
+        0.47,
+        0.471
+       ],
+       [
+        0.395,
+        0.266
+       ],
+       [
+        0.43,
+        0.257
+       ],
+       [
+        0.495,
+        0.446
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.53,
+        0.471
+       ],
+       [
+        0.605,
+        0.266
+       ],
+       [
+        0.57,
+        0.257
+       ],
+       [
+        0.505,
+        0.446
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.47,
+        0.512
+       ],
+       [
+        0.375,
+        0.594
+       ],
+       [
+        0.37,
+        0.709
+       ],
+       [
+        0.45,
+        0.709
+       ],
+       [
+        0.495,
+        0.577
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "poly": [
+       [
+        0.53,
+        0.512
+       ],
+       [
+        0.625,
+        0.594
+       ],
+       [
+        0.63,
+        0.709
+       ],
+       [
+        0.55,
+        0.709
+       ],
+       [
+        0.505,
+        0.577
+       ]
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "rect": [
+       0.46,
+       0.454,
+       0.54,
+       0.553
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "ellipse": [
+       0.493,
+       0.487,
+       0.507,
+       0.512
+      ],
+      "rang": "#5d4037"
+     },
+     {
+      "matn": "POSTERIOR",
+      "xy": [
+       0.5,
+       0.15
+      ],
+      "olcham": 22,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "ANTERIOR",
+      "xy": [
+       0.5,
+       0.89
+      ],
+      "olcham": 22,
+      "rang": "#4e342e",
+      "fon": "#ffffffcc"
+     },
+     {
+      "matn": "A. spinalis anterior territory",
+      "xy": [
+       0.5,
+       0.95
+      ],
+      "olcham": 20,
+      "rang": "#c62828",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Commissura alba anterior",
+      "xy": [
+       0.82,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#01579b",
+      "fon": "#ffffffdd"
+     },
+     {
+      "chiziq": [
+       [
+        0.74,
+        0.15
+       ],
+       [
+        0.53,
+        0.5
+       ]
+      ],
+      "rang": "#01579b",
+      "en": 3
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "💧",
+      "xy": [
+       0.5,
+       0.535
+      ],
+      "s": 60,
+      "n": 1
+     },
+     {
+      "e": "🧣",
+      "xy": [
+       0.12,
+       0.2
+      ],
+      "s": 130,
+      "n": 2
+     },
+     {
+      "e": "🥦",
+      "xy": [
+       0.29,
+       0.52
+      ],
+      "s": 80,
+      "n": 3
+     },
+     {
+      "e": "🥦",
+      "xy": [
+       0.5,
+       0.3
+      ],
+      "s": 60
+     },
+     {
+      "e": "🥦",
+      "xy": [
+       0.71,
+       0.52
+      ],
+      "s": 80
+     },
+     {
+      "e": "🚱",
+      "xy": [
+       0.88,
+       0.45
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🏇",
+      "xy": [
+       0.12,
+       0.8
+      ],
+      "s": 140,
+      "n": 5
+     },
+     {
+      "e": "🐎",
+      "xy": [
+       0.88,
+       0.82
+      ],
+      "s": 120,
+      "n": 6
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Markaziy kanaldagi tomchi",
+     "manosi": "Siringomieliya - orqa miya markazida suyuqlikli bo'shliq (syrinx)",
+     "mexanizm": "Bo'shliq kengayib, avval markazda kesishayotgan spinotalamik tolalarni (commissura alba anterior) uzadi",
+     "usmle": "Ko'pincha Chiari I malformatsiyasi bilan; MRT bilan tashxis",
+     "adashtirma": "Syrinx kengaysa old shox (LMN: qo'l mushaklari atrofiyasi) va yon ustun (UMN) ham zararlanadi"
+    },
+    {
+     "obraz": "Yelkadagi sharf (pelerina)",
+     "manosi": "'Cape-like' - ikki tomonlama yelka va qo'llarda og'riq/harorat sezgisining yo'qolishi, C8-T1",
+     "mexanizm": "Faqat kesishayotgan tolalar uziladi; DCML saqlanadi -> dissotsiatsiyalangan sezgi buzilishi",
+     "usmle": "Bemor qo'lini kuydirib olganini sezmagan, lekin vibratsiya normal - siringomieliya",
+     "adashtirma": "Markaziy kord sindromi (giperekstenziya) - qo'llarda kuchsizlik ustun"
+    },
+    {
+     "obraz": "Brokkoli (vegan) - orqa va yon ustunlarda",
+     "manosi": "B12 tanqisligi: subakut kombinatsiyalangan degeneratsiya (SCD) - orqa ustun + lateral kortikospinal + spinotserebellar",
+     "mexanizm": "Mielin sintezi buziladi (metilmalonil-KoA to'planadi), demielinizatsiya",
+     "usmle": "Vegan/pernitsioz anemiya, makrositoz, vibratsiya yo'q, Babinski +, ataksiya; MMA va gomotsistein oshgan",
+     "adashtirma": "Folat tanqisligida MMA normal va nevrologik belgilar yo'q"
+    },
+    {
+     "obraz": "Ichib bo'lmaydigan suv belgisi",
+     "manosi": "Arteria spinalis anterior okklyuziyasi - orqa miyaning old 2/3 qismi infarkti",
+     "mexanizm": "Old shox, kortikospinal va spinotalamik yo'llar zararlanadi; ORQA USTUN saqlanadi (a. spinalis posterior)",
+     "usmle": "Aorta operatsiyasi/diseksiyasidan keyin ikki tomonlama falaj + og'riq yo'q, vibratsiya saqlangan; Adamkiewicz arteriyasi (T8-L2)",
+     "adashtirma": "Watershed zona - o'rta ko'krak (T4-T8) segmentlari"
+    },
+    {
+     "obraz": "Egarda o'tirgan chavandoz",
+     "manosi": "Egar anesteziyasi (saddle anesthesia) - oraliq va son ichki yuzasida sezgi yo'q",
+     "mexanizm": "S2-S5 ildizlari siqiladi",
+     "usmle": "Siydik retensiyasi + egar anesteziyasi = shoshilinch MRT va jarrohlik dekompressiya",
+     "adashtirma": "Conus medullaris sindromi - simmetrik, erta sfinkter buzilishi, og'riq kam"
+    },
+    {
+     "obraz": "Ot dumi",
+     "manosi": "Cauda equina sindromi - L2 dan pastdagi ildizlar siqilishi (disk churrasi, o'sma)",
+     "mexanizm": "Ildizlar shikasti = LMN: asimmetrik flaksid kuchsizlik, arefleksiya, radikulyar og'riq",
+     "usmle": "Kuchli bel og'rig'i oyoqqa tarqaladi, asimmetrik, reflekslar yo'q",
+     "adashtirma": "Conus medullaris - L1-L2, UMN+LMN aralash bo'lishi mumkin"
+    }
+   ],
+   "formula": "Tomchi -> sharf (pelerina). Brokkoli -> orqa+yon ustun (B12). Suv yo'q -> old 2/3, orqa ustun omon. Chavandoz -> egar anesteziyasi (ot dumi).",
+   "faktlar": [
+    "Siringomieliya: pelerina tipidagi og'riq/harorat yo'qolishi, Chiari I",
+    "B12 SCD: orqa ustun + yon kortikospinal + spinotserebellar",
+    "ASA infarkti: vibratsiya/proprioseptsiya saqlanadi",
+    "Adamkiewicz arteriyasi T8-L2, aorta jarrohligida xavf",
+    "Cauda equina: LMN, asimmetrik, egar anesteziyasi"
+   ],
+   "xatolar": [
+    "ASA infarktida orqa ustun ham zararlanadi deb o'ylash",
+    "Folat va B12 tanqisligini MMA bilan farqlamaslik",
+    "Cauda equinani UMN belgilari bilan bog'lash"
+   ]
+  }
+ ]
+}

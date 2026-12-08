@@ -40,3 +40,5 @@
 !usmle_darslar.json
 !usmle_rasmlar/
 !usmle_rasmlar/*
+!usmle_mnemonika.json
+!usmle_sketch.py
