@@ -2009,5 +2009,1450 @@
     "Cauda equinani UMN belgilari bilan bog'lash"
    ]
   }
+ ],
+ "16": [
+  {
+   "fayl": "usmle_rasmlar/m16_01.jpg",
+   "sarlavha": "Rule of 4s: the 3-floor brainstem tower",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#e3f2fd",
+     "#fafafa"
+    ],
+    "shakllar": [
+     {
+      "rect": [
+       0.32,
+       0.06,
+       0.68,
+       0.33
+      ],
+      "rang": "#ffe0b2",
+      "chet": "#e65100",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.32,
+       0.35,
+       0.68,
+       0.62
+      ],
+      "rang": "#dcedc8",
+      "chet": "#33691e",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.32,
+       0.64,
+       0.68,
+       0.91
+      ],
+      "rang": "#b3e5fc",
+      "chet": "#01579b",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.44,
+       0.91,
+       0.56,
+       1.0
+      ],
+      "rang": "#ffe082"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.06
+       ],
+       [
+        0.5,
+        0.91
+       ]
+      ],
+      "rang": "#90a4ae",
+      "en": 3,
+      "uzuk": true
+     },
+     {
+      "matn": "MESENCEPHALON: III, IV",
+      "xy": [
+       0.5,
+       0.09
+      ],
+      "olcham": 22,
+      "rang": "#e65100",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "PONS: V, VI, VII, VIII",
+      "xy": [
+       0.5,
+       0.38
+      ],
+      "olcham": 22,
+      "rang": "#33691e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "MEDULLA OBLONGATA: IX, X, XI, XII",
+      "xy": [
+       0.5,
+       0.67
+      ],
+      "olcham": 22,
+      "rang": "#01579b",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "MEDIAL = 4 M",
+      "xy": [
+       0.15,
+       0.04
+      ],
+      "olcham": 26,
+      "rang": "#c62828",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "LATERAL = 4 S",
+      "xy": [
+       0.85,
+       0.04
+      ],
+      "olcham": 26,
+      "rang": "#2e7d32",
+      "fon": "#ffffffdd"
+     },
+     {
+      "rect": [
+       0.54,
+       0.17,
+       0.62,
+       0.31
+      ],
+      "rang": "#3949ab",
+      "r": 18
+     },
+     {
+      "matn": "4",
+      "xy": [
+       0.58,
+       0.24
+      ],
+      "olcham": 80,
+      "rang": "#ffffff"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "",
+      "xy": [
+       0.535,
+       0.17
+      ],
+      "n": 1
+     },
+     {
+      "e": "💪",
+      "xy": [
+       0.14,
+       0.22
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🕛",
+      "xy": [
+       0.14,
+       0.5
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "🐍",
+      "xy": [
+       0.86,
+       0.22
+      ],
+      "s": 130,
+      "n": 4
+     },
+     {
+      "e": "😑",
+      "xy": [
+       0.86,
+       0.5
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🥤",
+      "xy": [
+       0.6,
+       0.8
+      ],
+      "s": 90,
+      "n": 6
+     },
+     {
+      "e": "👅",
+      "xy": [
+       0.4,
+       0.8
+      ],
+      "s": 90,
+      "n": 7
+     },
+     {
+      "e": "👁️",
+      "xy": [
+       0.4,
+       0.24
+      ],
+      "s": 80,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Har qavatda 4 raqami",
+     "manosi": "4 qoidasi: miya ustunidan yuqorida 4 ta nerv (I-IV), ko'prikda 4 ta (V-VIII), uzunchoq miyada 4 ta (IX-XII)",
+     "mexanizm": "Aslida I va II miya ustunidan chiqmaydi; III-IV o'rta miyada",
+     "usmle": "Nerv belgisi bo'yicha lezyon darajasini aniqlash: VI -> ko'prik, XII -> uzunchoq miya",
+     "adashtirma": "XI ning yadrosi asosan orqa miyaning yuqori bo'yin segmentlarida"
+    },
+    {
+     "obraz": "Mushakli qo'l (o'rtada)",
+     "manosi": "4 M - medial tuzilmalar: Motor yo'l (kortikospinal), Medial lemniscus, MLF, Motor yadro",
+     "mexanizm": "Medial yo'llar paramedian arteriyalardan (bazilyar, ASA) qon oladi",
+     "usmle": "Medial lezyon: qarama-qarshi gemiparez + proprioseptsiya yo'qolishi + o'sha tomonda motor nerv",
+     "adashtirma": "Medial lemniscus - DCML davomi; spinotalamik emas"
+    },
+    {
+     "obraz": "12 ni ko'rsatgan soat",
+     "manosi": "Medial motor yadrolar - 12 ning bo'luvchilari: III, IV, VI, XII",
+     "mexanizm": "Shu nervlar o'rta chiziq yonidagi yadrolardan chiqadi",
+     "usmle": "Medial lezyon III, IV, VI yoki XII ni, lateral lezyon esa V, VII, IX, X ni beradi",
+     "adashtirma": "I va II ni hisobga olmang - ular 12 ga bo'linsa ham miya ustunida emas"
+    },
+    {
+     "obraz": "Ilon (S harfi, yon tomonda)",
+     "manosi": "4 S - lateral tuzilmalar: Spinotalamik, Spinoserebellar, Sensory nucleus of V, Sympathetic",
+     "mexanizm": "Lateral sohalar PICA, AICA kabi aylanuvchi arteriyalardan qon oladi",
+     "usmle": "Lateral lezyon: qarama-qarshi tanada va o'sha tomon yuzda og'riq/harorat yo'qoladi",
+     "adashtirma": "Trigeminal sezgi o'sha tomonda, tana - qarama-qarshi"
+    },
+    {
+     "obraz": "Ko'zi yarim yumuq yuz",
+     "manosi": "Simpatik yo'l lateral joylashgan -> lateral lezyonda o'sha tomonda Horner (ptoz, mioz, angidroz)",
+     "mexanizm": "Gipotalamusdan tushuvchi simpatik tolalar lateral tegmentumda",
+     "usmle": "Wallenberg sindromida Horner deyarli doim bor",
+     "adashtirma": "Medial lezyonda Horner bo'lmaydi"
+    },
+    {
+     "obraz": "Ichimlik (yutish qiyin)",
+     "manosi": "Lateral medullar (Wallenberg, PICA) sindromi: nucleus ambiguus -> disfagiya, xirillash, qusish refleksi pasayadi",
+     "mexanizm": "Nucleus ambiguus IX, X ning motor yadrosi - lateral uzunchoq miyada",
+     "usmle": "Disfagiya + xirillash + yuz va tanada qarama-qarshi sezgi + Horner + ataksiya = PICA",
+     "adashtirma": "Lateral pontin (AICA) sindromida yuz falaji va karlik bo'ladi"
+    },
+    {
+     "obraz": "Til (uzunchoq miyaning medial qismida)",
+     "manosi": "Medial medullar sindrom (ASA): XII nerv - til lezyon TOMONIGA og'adi",
+     "mexanizm": "Gipoglossal yadro va ildiz medial joylashgan",
+     "usmle": "Til o'sha tomonga + qarama-qarshi gemiparez + qarama-qarshi proprioseptsiya yo'q",
+     "adashtirma": "Lateral medullar sindromda til odatda tegilmaydi"
+    },
+    {
+     "obraz": "Ko'z (o'rta miya qavatida)",
+     "manosi": "Weber sindromi (o'rta miya, PCA tarmoqlari): o'sha tomonda III nerv falaji + qarama-qarshi gemiparez",
+     "mexanizm": "III nerv ildizi va pedunculus cerebri (kortikospinal) birga zararlanadi",
+     "usmle": "Ko'z 'pastga va tashqariga' + qarama-qarshi kuchsizlik = Weber",
+     "adashtirma": "Benedikt sindromida qizil yadro ham -> tremor/ataksiya"
+    }
+   ],
+   "formula": "Qavatlar 4-4-4. O'rtada 'M' (Motor, Medial lemniscus, MLF, Motor yadrolar III-IV-VI-XII), chetda 'S' (Spinotalamik, Spinoserebellar, V sezgi, Simpatik).",
+   "faktlar": [
+    "III-IV o'rta miya, V-VIII ko'prik, IX-XII uzunchoq miya",
+    "Medial motor yadrolar 12 ning bo'luvchilari: III, IV, VI, XII",
+    "Medial lezyon: qarama-qarshi gemiparez + o'sha tomonda motor nerv",
+    "Lateral lezyon: Horner, yuzda o'sha tomonda, tanada qarama-qarshi og'riq yo'qolishi",
+    "Wallenberg = PICA; medial medullar = ASA; Weber = o'rta miya"
+   ],
+   "xatolar": [
+    "Lateral lezyonda yuz va tana sezgisi tomonlarini almashtirish",
+    "Medial medullar sindromda tilni qarama-qarshi tomonga og'adi deb belgilash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m16_02.jpg",
+   "sarlavha": "CN III: the parasympathetic coat is on the OUTSIDE",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#f3e5f5",
+     "#fafafa"
+    ],
+    "shakllar": [
+     {
+      "rect": [
+       0.08,
+       0.36,
+       0.92,
+       0.62
+      ],
+      "rang": "#ffcc80",
+      "r": 60
+     },
+     {
+      "rect": [
+       0.12,
+       0.42,
+       0.88,
+       0.56
+      ],
+      "rang": "#fff3e0",
+      "r": 40
+     },
+     {
+      "matn": "N. oculomotorius (III)",
+      "xy": [
+       0.5,
+       0.31
+      ],
+      "olcham": 26,
+      "rang": "#e65100",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "outer: parasympathetic (pupil)",
+      "xy": [
+       0.3,
+       0.67
+      ],
+      "olcham": 20,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "inner: motor (vasa nervorum)",
+      "xy": [
+       0.72,
+       0.67
+      ],
+      "olcham": 20,
+      "rang": "#4e342e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🧥",
+      "xy": [
+       0.17,
+       0.49
+      ],
+      "s": 90,
+      "n": 1
+     },
+     {
+      "e": "🎈",
+      "xy": [
+       0.38,
+       0.17
+      ],
+      "s": 130,
+      "n": 2
+     },
+     {
+      "e": "🌑",
+      "xy": [
+       0.6,
+       0.15
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "🍬",
+      "xy": [
+       0.62,
+       0.49
+      ],
+      "s": 90,
+      "n": 4
+     },
+     {
+      "e": "↘️",
+      "xy": [
+       0.15,
+       0.85
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "😴",
+      "xy": [
+       0.4,
+       0.86
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "🧠",
+      "xy": [
+       0.85,
+       0.15
+      ],
+      "s": 120,
+      "n": 7
+     },
+     {
+      "e": "🍄",
+      "xy": [
+       0.95,
+       0.3
+      ],
+      "s": 70
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Tashqi kiyim (palto)",
+     "manosi": "III nerv ichida parasimpatik (qorachiqni toraytiruvchi) tolalar SIRTDA, harakat tolalari markazda joylashgan",
+     "mexanizm": "Sirtdagi tolalar tashqi bosimga birinchi uchraydi; markazdagilar ichki qon tomirlardan (vasa nervorum) oziqlanadi",
+     "usmle": "Kompressiya -> avval qorachiq; ishemiya -> qorachiq saqlanadi",
+     "adashtirma": "Tolalar joylashuvini teskari eslab qolmang"
+    },
+    {
+     "obraz": "Ko'kragiga bosayotgan shar",
+     "manosi": "Arteria communicans posterior anevrizmasi III nervni tashqaridan bosadi",
+     "mexanizm": "Bosim sirtdagi parasimpatik tolalarni birinchi zararlaydi",
+     "usmle": "To'satdan kuchli bosh og'rig'i + kengaygan qorachiq + III falaj = PCom anevrizmasi, shoshilinch KT/angiografiya",
+     "adashtirma": "Diabetik III falaj og'riqli bo'lishi mumkin, lekin qorachiq normal"
+    },
+    {
+     "obraz": "Qora katta doira",
+     "manosi": "'Blown pupil' - kengaygan, yorug'likka javob bermaydigan qorachiq (midriaz)",
+     "mexanizm": "Sfinkter pupillae parasimpatik innervatsiyasiz qoladi",
+     "usmle": "Bosh jarohati + bir tomonda kengaygan qorachiq = unkal churra/epidural gematoma",
+     "adashtirma": "Farmakologik midriaz (atropin) pilokarpinga javob bermaydi"
+    },
+    {
+     "obraz": "Konfet (qandli diabet)",
+     "manosi": "Diabetik (ishemik) III falaj - qorachiq SAQLANADI",
+     "mexanizm": "Mikroangiopatiya nervning markaziy (motor) qismini ishemiyaga uchratadi",
+     "usmle": "Qandli diabetli bemor, ptoz + ko'z pastga-tashqariga, qorachiq normal; 2-3 oyda tiklanadi",
+     "adashtirma": "Qorachiq zararlangan bo'lsa - diabet deb o'ylamang, anevrizmani istisno qiling"
+    },
+    {
+     "obraz": "Pastga-o'ngga strelka",
+     "manosi": "Ko'z 'pastga va tashqariga' (down and out)",
+     "mexanizm": "Faqat lateral to'g'ri mushak (VI) va yuqori qiyshiq (IV) ishlaydi",
+     "usmle": "Gorizontal va vertikal diplopiya, ko'z abduksiya va pastga qaragan",
+     "adashtirma": "IV falajda ko'z yuqoriga va ichkariga og'adi"
+    },
+    {
+     "obraz": "Uyquli yuz",
+     "manosi": "Ptoz - yuqori qovoq osilishi (m. levator palpebrae superioris)",
+     "mexanizm": "Levator III nerv bilan innervatsiyalanadi",
+     "usmle": "III falajda ptoz to'liq; Hornerda yengil (Müller mushagi)",
+     "adashtirma": "Horner ptozida qorachiq tor, III falajda keng"
+    },
+    {
+     "obraz": "Miya va qo'ziqorin",
+     "manosi": "Unkal (transtentorial) churra III nervni bosadi",
+     "mexanizm": "Chakka bo'lagi unkusi tentorium chetidan pastga siljiydi",
+     "usmle": "Bosh jarohati, hush pasayadi, o'sha tomonda kengaygan qorachiq",
+     "adashtirma": "Kernohan belgisi: o'sha tomonda gemiparez (qarama-qarshi oyoqcha siqiladi)"
+    }
+   ],
+   "formula": "Palto tashqarida: shar (anevrizma) bossa - qorachiq kengayadi. Konfet (diabet) ichkaridan yeydi - qorachiq omon qoladi.",
+   "faktlar": [
+    "Parasimpatik tolalar III nervning sirtida",
+    "Kompressiya (PCom anevrizma, unkal churra) -> qorachiq kengayadi",
+    "Diabetik ishemiya -> qorachiq saqlanadi",
+    "Ko'z 'pastga va tashqariga' + ptoz",
+    "Kengaygan qorachiq + III falaj = shoshilinch tasvir tekshiruvi"
+   ],
+   "xatolar": [
+    "Diabetik III falajda qorachiq kengayadi deb o'ylash",
+    "III falaj ptozini Horner bilan adashtirish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m16_03.jpg",
+   "sarlavha": "Eye movements: LR6 • SO4 • R3 and the MLF highway",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#e0f7fa",
+     "#fafafa"
+    ],
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.2,
+        0.86
+       ],
+       [
+        0.8,
+        0.86
+       ]
+      ],
+      "rang": "#455a64",
+      "en": 26
+     },
+     {
+      "chiziq": [
+       [
+        0.2,
+        0.86
+       ],
+       [
+        0.8,
+        0.86
+       ]
+      ],
+      "rang": "#ffeb3b",
+      "en": 4,
+      "uzuk": true
+     },
+     {
+      "matn": "Fasciculus longitudinalis medialis (MLF)",
+      "xy": [
+       0.5,
+       0.96
+      ],
+      "olcham": 22,
+      "rang": "#263238",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. VI nucleus",
+      "xy": [
+       0.12,
+       0.76
+      ],
+      "olcham": 20,
+      "rang": "#6a1b9a",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. III nucleus",
+      "xy": [
+       0.88,
+       0.76
+      ],
+      "olcham": 20,
+      "rang": "#6a1b9a",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "M. rectus lateralis",
+      "xy": [
+       0.84,
+       0.38
+      ],
+      "olcham": 20,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "M. obliquus superior",
+      "xy": [
+       0.76,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "rect": [
+       0.7799999999999999,
+       0.16999999999999998,
+       0.86,
+       0.31
+      ],
+      "rang": "#3949ab",
+      "r": 18
+     },
+     {
+      "matn": "6",
+      "xy": [
+       0.82,
+       0.24
+      ],
+      "olcham": 80,
+      "rang": "#ffffff"
+     },
+     {
+      "rect": [
+       0.46,
+       0.07,
+       0.54,
+       0.21000000000000002
+      ],
+      "rang": "#3949ab",
+      "r": 18
+     },
+     {
+      "matn": "4",
+      "xy": [
+       0.5,
+       0.14
+      ],
+      "olcham": 80,
+      "rang": "#ffffff"
+     },
+     {
+      "rect": [
+       0.13999999999999999,
+       0.41,
+       0.22,
+       0.55
+      ],
+      "rang": "#3949ab",
+      "r": 18
+     },
+     {
+      "matn": "3",
+      "xy": [
+       0.18,
+       0.48
+      ],
+      "olcham": 80,
+      "rang": "#ffffff"
+     },
+     {
+      "matn": "R3: all the rest (III)",
+      "xy": [
+       0.18,
+       0.68
+      ],
+      "olcham": 20,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "👁️",
+      "xy": [
+       0.5,
+       0.38
+      ],
+      "s": 260
+     },
+     {
+      "e": "",
+      "xy": [
+       0.7749999999999999,
+       0.15999999999999998
+      ],
+      "n": 1
+     },
+     {
+      "e": "",
+      "xy": [
+       0.455,
+       0.06000000000000001
+      ],
+      "n": 2
+     },
+     {
+      "e": "🪜",
+      "xy": [
+       0.18,
+       0.16
+      ],
+      "s": 120,
+      "n": 3
+     },
+     {
+      "e": "",
+      "xy": [
+       0.135,
+       0.39999999999999997
+      ],
+      "n": 4
+     },
+     {
+      "e": "🛣️",
+      "xy": [
+       0.5,
+       0.75
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "👩",
+      "xy": [
+       0.32,
+       0.67
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🥊",
+      "xy": [
+       0.82,
+       0.55
+      ],
+      "s": 100,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "6 raqami (tashqi tomonda)",
+     "manosi": "LR6: lateral to'g'ri mushak - VI nerv (abdusens), ko'zni tashqariga buradi",
+     "mexanizm": "VI nerv eng uzun intrakranial yo'lga ega -> intrakranial bosim oshganda birinchi zararlanadi",
+     "usmle": "Ko'z ichkariga og'gan (ezotropiya), gorizontal diplopiya, uzoqqa qaraganda kuchayadi",
+     "adashtirma": "VI yadrosi lezyonida ikkala ko'z ham o'sha tomonga qaray olmaydi (gaze palsy)"
+    },
+    {
+     "obraz": "4 raqami (tepada)",
+     "manosi": "SO4: yuqori qiyshiq mushak - IV nerv (troklear), ko'zni ichkariga burilganda pastga tushiradi",
+     "mexanizm": "Yagona dorsal chiqadigan va to'liq kesishadigan nerv",
+     "usmle": "IV yadro lezyoni -> qarama-qarshi ko'z; nerv lezyoni -> o'sha ko'z",
+     "adashtirma": "Qiyshiq mushaklar 'teskari': SO pastga, IO yuqoriga"
+    },
+    {
+     "obraz": "Zinapoya",
+     "manosi": "IV falajda zinapoyadan tushish va kitob o'qish qiyin; bosh sog'lom tomonga egiladi",
+     "mexanizm": "Bosh egilishi ekstorsiyani kompensatsiya qiladi",
+     "usmle": "Bemor boshini qiyshaytirib yuradi, pastga qaraganda vertikal diplopiya",
+     "adashtirma": "Bolada bosh egilishi tortikollis deb adashtiriladi"
+    },
+    {
+     "obraz": "3 raqami",
+     "manosi": "R3: qolgan barcha mushaklar (MR, SR, IR, IO) + levator - III nerv",
+     "mexanizm": "LR6 SO4 R3 formulasi: 'Rest are 3'",
+     "usmle": "Mushakni tekshirish: ko'z avval adduksiya qilib, keyin qiyshiq mushak tekshiriladi",
+     "adashtirma": "Qiyshiq mushak harakatini anatomik ta'sir bilan adashtirmang"
+    },
+    {
+     "obraz": "Avtomagistral",
+     "manosi": "MLF - VI yadrosini qarama-qarshi III yadrosi bilan bog'laydigan yo'l (gorizontal nigoh)",
+     "mexanizm": "Bir tomonga qaraganda LR va qarama-qarshi MR birga ishlashi kerak",
+     "usmle": "MLF lezyoni -> internuklear oftalmoplegiya (INO)",
+     "adashtirma": "Konvergensiya saqlanadi - demak III nerv butun"
+    },
+    {
+     "obraz": "Yosh ayol",
+     "manosi": "INO: o'sha tomonda adduksiya yo'q + qarama-qarshi ko'zda nistagm",
+     "mexanizm": "Yosh bemorda (ayniqsa ikki tomonlama) - tarqoq skleroz; keksada - insult",
+     "usmle": "Yosh ayol, ikki tomonlama INO = multiple sclerosis",
+     "adashtirma": "Konvergensiyada medial mushak ishlaydi - III falajdan farqi"
+    },
+    {
+     "obraz": "Boks qo'lqopi",
+     "manosi": "Ko'z kosasi tubining sinishi (blowout): pastki to'g'ri mushak qisilib qoladi",
+     "mexanizm": "Orbita tubi (sinus maxillaris tomi) eng zaif devor",
+     "usmle": "Mushtdan keyin yuqoriga qaraganda diplopiya, enoftalm, yonoq sezgisi (n. infraorbitalis) yo'q",
+     "adashtirma": "Bu nerv falaji emas, mexanik cheklanish"
+    }
+   ],
+   "formula": "LR6 SO4 R3: 6 tashqariga, 4 pastga-ichkarida, qolgani 3. Avtomagistral (MLF) buzilsa - yosh ayolda INO.",
+   "faktlar": [
+    "VI falaj - ko'z ichkariga, intrakranial bosimda birinchi",
+    "IV falaj - bosh sog'lom tomonga egiladi, zinadan tushish qiyin",
+    "IV - yagona orqadan chiqadigan nerv",
+    "INO: adduksiya yo'q + qarama-qarshi nistagm, konvergensiya bor",
+    "Blowout - pastki to'g'ri mushak qisiladi, yuqoriga qarash buziladi"
+   ],
+   "xatolar": [
+    "SO ko'zni yuqoriga ko'taradi deb o'ylash",
+    "INOni III nerv falaji bilan adashtirish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m16_04.jpg",
+   "sarlavha": "Facial nerve (VII): Bell palsy vs stroke",
+   "sahna": {
+    "ufq": 1.0,
+    "osmon": [
+     "#fff8e1",
+     "#fafafa"
+    ],
+    "shakllar": [
+     {
+      "rect": [
+       0.5,
+       0,
+       1,
+       1
+      ],
+      "rang": "#ede7f6"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0
+       ],
+       [
+        0.5,
+        1
+       ]
+      ],
+      "rang": "#5e35b1",
+      "en": 5
+     },
+     {
+      "matn": "LMN: Bell palsy (n. facialis)",
+      "xy": [
+       0.25,
+       0.05
+      ],
+      "olcham": 24,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "UMN: stroke (cortex / capsula interna)",
+      "xy": [
+       0.75,
+       0.05
+      ],
+      "olcham": 22,
+      "rang": "#4527a0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "whole half of face",
+      "xy": [
+       0.25,
+       0.5
+      ],
+      "olcham": 22,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "forehead SPARED",
+      "xy": [
+       0.75,
+       0.5
+      ],
+      "olcham": 22,
+      "rang": "#4527a0",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🔔",
+      "xy": [
+       0.14,
+       0.27
+      ],
+      "s": 130,
+      "n": 1
+     },
+     {
+      "e": "🫤",
+      "xy": [
+       0.36,
+       0.27
+      ],
+      "s": 140
+     },
+     {
+      "e": "🧠",
+      "xy": [
+       0.64,
+       0.27
+      ],
+      "s": 130,
+      "n": 2
+     },
+     {
+      "e": "🤨",
+      "xy": [
+       0.87,
+       0.27
+      ],
+      "s": 130,
+      "n": 3
+     },
+     {
+      "e": "👂",
+      "xy": [
+       0.1,
+       0.76
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "👅",
+      "xy": [
+       0.25,
+       0.76
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "😢",
+      "xy": [
+       0.4,
+       0.76
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "🦌",
+      "xy": [
+       0.66,
+       0.77
+      ],
+      "s": 130,
+      "n": 7
+     },
+     {
+      "e": "💊",
+      "xy": [
+       0.86,
+       0.77
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Qo'ng'iroq",
+     "manosi": "Bell falaji - VII nervning periferik (LMN) idiopatik falaji, ko'pincha HSV bilan bog'liq",
+     "mexanizm": "Nerv yuz kanalida shishadi va siqiladi",
+     "usmle": "Yuzning butun yarmi, PESHONA HAM harakatsiz; ko'z yumilmaydi",
+     "adashtirma": "Insultda peshona saqlanadi"
+    },
+    {
+     "obraz": "Miya",
+     "manosi": "UMN (insult) lezyonida yuzning faqat PASTKI qismi qarama-qarshi tomonda zaiflashadi",
+     "mexanizm": "Yuz yadrosining yuqori qismi ikki tomonlama kortikal innervatsiya oladi",
+     "usmle": "Qarama-qarshi og'iz burchagi tushgan, peshona burishadi = markaziy falaj",
+     "adashtirma": "Bell falajida lezyon o'sha tomonda va peshona ham zararlangan"
+    },
+    {
+     "obraz": "Qoshini ko'targan yuz",
+     "manosi": "Peshonani burishtira olish - UMN lezyonini ko'rsatadi",
+     "mexanizm": "Ikki tomonlama innervatsiya tufayli bir tomonlama kortikal lezyon peshonaga ta'sir qilmaydi",
+     "usmle": "'Forehead sparing' - markaziy (UMN) falajning eng muhim belgisi",
+     "adashtirma": "Peshona harakatsiz bo'lsa - periferik (LMN)"
+    },
+    {
+     "obraz": "Quloq",
+     "manosi": "Giperakuziya - tovushlar baland eshitiladi (m. stapedius falaji)",
+     "mexanizm": "VII nervning stapedial tarmog'i shikastlanadi",
+     "usmle": "Bell falaji + giperakuziya = lezyon stapedial tarmoqdan proksimal",
+     "adashtirma": "VIII nerv lezyonida eshitish pasayadi, kuchaymaydi"
+    },
+    {
+     "obraz": "Til",
+     "manosi": "Tilning old 2/3 qismida ta'm sezgisi yo'qoladi (chorda tympani)",
+     "mexanizm": "Ta'm tolalari chorda tympani orqali VII ga qo'shiladi",
+     "usmle": "Lezyon darajasini aniqlash: ta'm yo'q -> chorda tympanidan yuqorida",
+     "adashtirma": "Tilning orqa 1/3 ta'mi - IX nerv"
+    },
+    {
+     "obraz": "Yig'layotgan yuz",
+     "manosi": "Ko'z yoshi va so'lak ajralishi kamayadi (n. petrosus major, submandibular/sublingual bezlar)",
+     "mexanizm": "VII nervning parasimpatik tolalari",
+     "usmle": "Ko'z quruq, korneal yara xavfi -> ko'zni himoya qilish (tomchi, yopish)",
+     "adashtirma": "Quloq oldi bezi (parotid) - IX nerv parasimpatigi"
+    },
+    {
+     "obraz": "Kiyik (Kana)",
+     "manosi": "Ikki tomonlama yuz falaji sabablari: Lyme kasalligi, sarkoidoz, Guillain-Barre, OIV",
+     "mexanizm": "Kana chaqishi orqali Borrelia burgdorferi",
+     "usmle": "Ikki tomonlama Bell falaji + migratsiyalanuvchi qizil dog' = Lyme",
+     "adashtirma": "Ramsay Hunt - VZV, quloqda pufakchalar"
+    },
+    {
+     "obraz": "Dori",
+     "manosi": "Bell falaji davosi - kortikosteroidlar (birinchi 72 soatda), ba'zan + asiklovir",
+     "mexanizm": "Shish va yallig'lanishni kamaytiradi",
+     "usmle": "Ko'pchilik bemorlar bir necha haftada tiklanadi",
+     "adashtirma": "Ko'zni himoya qilishni unutmang"
+    }
+   ],
+   "formula": "Qo'ng'iroq (Bell) butun yarim yuzni chaladi; miya (insult) peshonani qoldiradi - qosh ko'tariladi.",
+   "faktlar": [
+    "LMN (Bell) - butun yarim yuz, peshona ham",
+    "UMN (insult) - qarama-qarshi pastki yuz, peshona saqlanadi",
+    "VII: ta'm old 2/3, giperakuziya, ko'z yoshi, so'lak",
+    "Ikki tomonlama falaj - Lyme, sarkoidoz, GBS",
+    "Davo - steroidlar + ko'zni himoya qilish"
+   ],
+   "xatolar": [
+    "Peshona saqlangan falajni Bell falaji deb belgilash",
+    "Tilning orqa 1/3 ta'mini VII ga berish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m16_05.jpg",
+   "sarlavha": "Who points where? Jaw • Uvula • Tongue • Shoulder",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#bbdefb",
+     "#e3f2fd"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "matn": "TOWARD the lesion",
+      "xy": [
+       0.25,
+       0.05
+      ],
+      "olcham": 26,
+      "rang": "#c62828",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "AWAY from the lesion",
+      "xy": [
+       0.75,
+       0.05
+      ],
+      "olcham": 26,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.5,
+        1.0
+       ]
+      ],
+      "rang": "#ffffff",
+      "en": 6,
+      "uzuk": true
+     },
+     {
+      "matn": "N. trigeminus V3 (mm. pterygoidei)",
+      "xy": [
+       0.25,
+       0.42
+      ],
+      "olcham": 18,
+      "rang": "#4e342e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. hypoglossus XII (m. genioglossus)",
+      "xy": [
+       0.25,
+       0.92
+      ],
+      "olcham": 18,
+      "rang": "#4e342e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. vagus X (m. levator veli palatini)",
+      "xy": [
+       0.75,
+       0.42
+      ],
+      "olcham": 18,
+      "rang": "#4e342e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. accessorius XI (SCM, trapezius)",
+      "xy": [
+       0.75,
+       0.92
+      ],
+      "olcham": 18,
+      "rang": "#4e342e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🐊",
+      "xy": [
+       0.25,
+       0.24
+      ],
+      "s": 160,
+      "n": 1
+     },
+     {
+      "e": "👅",
+      "xy": [
+       0.25,
+       0.72
+      ],
+      "s": 140,
+      "n": 2
+     },
+     {
+      "e": "🍐",
+      "xy": [
+       0.64,
+       0.24
+      ],
+      "s": 120,
+      "n": 3
+     },
+     {
+      "e": "🗣️",
+      "xy": [
+       0.87,
+       0.24
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🤷",
+      "xy": [
+       0.64,
+       0.72
+      ],
+      "s": 140,
+      "n": 5
+     },
+     {
+      "e": "🔄",
+      "xy": [
+       0.87,
+       0.72
+      ],
+      "s": 100,
+      "n": 6
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Og'zini ochgan timsoh",
+     "manosi": "V3 motor lezyoni: jag' ochilganda lezyon TOMONIGA og'adi",
+     "mexanizm": "Sog'lom tomondagi lateral pterigoid jag'ni oldinga va zaif tomonga suradi",
+     "usmle": "Jag' o'ngga og'sa - o'ng V3 shikastlangan",
+     "adashtirma": "Jag' mushaklari falaji yuz falaji (VII) emas"
+    },
+    {
+     "obraz": "Til",
+     "manosi": "XII nerv LMN lezyoni: til chiqarilganda lezyon TOMONIGA og'adi ('lick your wounds')",
+     "mexanizm": "Sog'lom genioglossus tilni oldinga va zaif tomonga itaradi; o'sha tomonda atrofiya va fassikulyatsiya",
+     "usmle": "Medial medullar sindrom, bo'yin jarrohligidan keyin",
+     "adashtirma": "UMN (kortikal) lezyonida til qarama-qarshi tomonga og'adi"
+    },
+    {
+     "obraz": "Nok (tilcha shakli)",
+     "manosi": "X nerv lezyoni: tilcha (uvula) lezyondan UZOQQA, sog'lom tomonga og'adi",
+     "mexanizm": "Sog'lom tomondagi levator veli palatini tanglayni o'z tomoniga tortadi",
+     "usmle": "'Aaa' deganda tilcha chapga og'sa - o'ng X nerv shikastlangan",
+     "adashtirma": "Tildagi og'ish bilan teskari - adashtirmang"
+    },
+    {
+     "obraz": "Gapirayotgan bosh",
+     "manosi": "X nerv: xirillash, disfagiya, nazal tovush (nucleus ambiguus, n. laryngeus recurrens)",
+     "mexanizm": "Hiqildoq va tomoq mushaklari X orqali",
+     "usmle": "Qalqonsimon bez operatsiyasidan keyin xirillash - n. laryngeus recurrens",
+     "adashtirma": "IX - qusish refleksining afferent qismi, X - efferent"
+    },
+    {
+     "obraz": "Yelka qisayotgan odam",
+     "manosi": "XI nerv: trapetsiya mushagi - o'sha tomonda yelka qisish zaif, yelka tushgan",
+     "mexanizm": "Trapetsiya o'sha tomonda innervatsiya qilinadi",
+     "usmle": "Bo'yin limfa tugunlari biopsiyasidan keyin yelka tushishi - XI shikasti",
+     "adashtirma": "Kurak 'qanoti' (n. thoracicus longus) boshqa nerv"
+    },
+    {
+     "obraz": "Aylanish strelkasi",
+     "manosi": "XI nerv: SCM boshni QARAMA-QARSHI tomonga buradi -> lezyonda boshni sog'lom tomonga burish zaif",
+     "mexanizm": "O'ng SCM boshni chapga buradi",
+     "usmle": "O'ng XI shikasti -> boshni chapga burish qiyin",
+     "adashtirma": "Yelka (trapetsiya) - o'sha tomonda; SCM - qarama-qarshi harakat"
+    }
+   ],
+   "formula": "Timsoh jag'i va til - yaraga qarab (TOWARD). Nok-tilcha - yaradan qochadi (AWAY). Yelka o'sha tomonda tushadi.",
+   "faktlar": [
+    "Jag' (V3) lezyon tomoniga og'adi",
+    "Til (XII LMN) lezyon tomoniga og'adi",
+    "Tilcha (X) lezyondan uzoqqa og'adi",
+    "XI: o'sha tomonda yelka tushgan, boshni qarama-qarshi tomonga burish zaif",
+    "X: xirillash, disfagiya, n. laryngeus recurrens"
+   ],
+   "xatolar": [
+    "Tilcha va til og'ish tomonlarini almashtirish",
+    "UMN lezyonida ham til lezyon tomoniga og'adi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m16_06.jpg",
+   "sarlavha": "Cranial nerve reflexes & the cavernous sinus pool",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#fff3e0",
+     "#fffde7"
+    ],
+    "yer": "#e1f5fe",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.25,
+       0.58,
+       0.75,
+       0.95
+      ],
+      "rang": "#4fc3f7",
+      "chet": "#0277bd",
+      "en": 5
+     },
+     {
+      "matn": "Sinus cavernosus: III, IV, V1, V2, VI + a. carotis interna",
+      "xy": [
+       0.5,
+       0.54
+      ],
+      "olcham": 22,
+      "rang": "#01579b",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "afferent -> efferent",
+      "xy": [
+       0.5,
+       0.05
+      ],
+      "olcham": 24,
+      "rang": "#e65100",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "V1 -> VII",
+      "xy": [
+       0.1,
+       0.37
+      ],
+      "olcham": 26,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "II -> III",
+      "xy": [
+       0.3,
+       0.37
+      ],
+      "olcham": 26,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "V3 -> V3",
+      "xy": [
+       0.5,
+       0.37
+      ],
+      "olcham": 26,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "IX -> X",
+      "xy": [
+       0.7,
+       0.37
+      ],
+      "olcham": 26,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "V1 -> VII",
+      "xy": [
+       0.9,
+       0.37
+      ],
+      "olcham": 26,
+      "rang": "#bf360c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "proptosis + ophthalmoplegia",
+      "xy": [
+       0.12,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#01579b",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🪶",
+      "xy": [
+       0.1,
+       0.22
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🔦",
+      "xy": [
+       0.3,
+       0.22
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "🔨",
+      "xy": [
+       0.5,
+       0.22
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "🤢",
+      "xy": [
+       0.7,
+       0.22
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🧅",
+      "xy": [
+       0.9,
+       0.22
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🏊",
+      "xy": [
+       0.42,
+       0.76
+      ],
+      "s": 130,
+      "n": 6
+     },
+     {
+      "e": "🩸",
+      "xy": [
+       0.62,
+       0.76
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "👀",
+      "xy": [
+       0.12,
+       0.78
+      ],
+      "s": 110
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Pat (shox pardaga tegish)",
+     "manosi": "Korneal refleks: afferent V1 (n. nasociliaris), efferent VII - ikkala ko'z yumiladi",
+     "mexanizm": "Sensor trigeminal yadro -> ikki tomonlama yuz yadrolari",
+     "usmle": "Bir ko'zga tekkanda faqat qarama-qarshi ko'z yumilsa - shu tomonda VII; hech biri yumilmasa - V1",
+     "adashtirma": "Efferent VII, III emas (qovoqni yopadi - m. orbicularis oculi)"
+    },
+    {
+     "obraz": "Chiroq",
+     "manosi": "Qorachiq yorug'lik refleksi: afferent II, efferent III (parasimpatik) - to'g'ri va konsensual",
+     "mexanizm": "Pretektal yadro -> ikki tomonlama Edinger-Westphal",
+     "usmle": "Marcus Gunn (RAPD): chiroq sog'lomdan kasal ko'zga o'tkazilganda ikkala qorachiq kengayadi - II nerv",
+     "adashtirma": "Akkomodatsiya refleksi pretektal sohaga bog'liq emas (Argyll Robertson)"
+    },
+    {
+     "obraz": "Bolg'acha (jag'ga)",
+     "manosi": "Jag' refleksi (masseter): afferent ham, efferent ham V3",
+     "mexanizm": "Mezensefalik yadro (proprioseptsiya) -> motor V yadro",
+     "usmle": "Jag' refleksi kuchaygan = ko'prikdan yuqorida UMN (ALS, psevdobulbar)",
+     "adashtirma": "Ko'pchilik sog'lom odamda kuchsiz yoki yo'q"
+    },
+    {
+     "obraz": "Ko'ngil aynigan yuz",
+     "manosi": "Qusish (gag) refleksi: afferent IX, efferent X; yo'tal refleksi: afferent X, efferent X",
+     "mexanizm": "Nucleus solitarius -> nucleus ambiguus",
+     "usmle": "Gag yo'q + tilcha og'ishi -> X; tomoq orqasi sezgisi yo'q -> IX",
+     "adashtirma": "IX va X rollarini almashtirmang"
+    },
+    {
+     "obraz": "Piyoz (ko'z yoshi)",
+     "manosi": "Ko'z yoshi (lakrimal) refleksi: afferent V1, efferent VII",
+     "mexanizm": "Superior salivatory yadro -> n. petrosus major -> pterigopalatin gangliy",
+     "usmle": "Bell falajida ko'z yoshi kamayishi lezyon darajasini ko'rsatadi",
+     "adashtirma": "Afferent V1, efferent VII - korneal refleks bilan bir xil juftlik"
+    },
+    {
+     "obraz": "Hovuzda suzayotgan odam",
+     "manosi": "Kavernoz sinus: III, IV, V1, V2, VI nervlar va ichki uyqu arteriyasi o'tadi",
+     "mexanizm": "VI nerv sinus ichida, ICA yonida erkin suzadi -> birinchi zararlanadi; boshqalari devorda",
+     "usmle": "Bir nechta ko'z harakati nervlari + V1/V2 sezgi buzilishi = kavernoz sinus sindromi",
+     "adashtirma": "V3 kavernoz sinusdan o'tmaydi (foramen ovale)"
+    },
+    {
+     "obraz": "Qon tomchisi",
+     "manosi": "Kavernoz sinus trombozi yoki karotid-kavernoz fistula",
+     "mexanizm": "Yuz o'rta qismi infeksiyasi (xavfli uchburchak) venalar orqali sinusga o'tadi",
+     "usmle": "Ekzoftalm, oftalmoplegiya, peshona/yonoq sezgisi yo'q, isitma; fistulada pulsatsiyalanuvchi ekzoftalm",
+     "adashtirma": "Orbital tsellyulit odatda V1/V2 sezgisi va ikki tomonlama belgilar bermaydi"
+    }
+   ],
+   "formula": "Pat (V1->VII), chiroq (II->III), bolg'a (V3->V3), qusish (IX->X), piyoz (V1->VII). Hovuzda VI eng o'rtada suzadi - birinchi cho'kadi.",
+   "faktlar": [
+    "Korneal: V1 -> VII",
+    "Qorachiq: II -> III",
+    "Jag': V3 -> V3, kuchaysa UMN",
+    "Gag: IX -> X",
+    "Kavernoz sinusda VI birinchi zararlanadi"
+   ],
+   "xatolar": [
+    "V3 ni kavernoz sinus ichida deb o'ylash",
+    "Gag refleksida afferent va efferentni almashtirish"
+   ]
+  }
  ]
 }
