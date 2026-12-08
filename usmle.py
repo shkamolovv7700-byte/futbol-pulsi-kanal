@@ -272,6 +272,15 @@ def due_count(total: int, now: datetime, start_min: int = None, end_min: int = N
     return min(total, int((minutes - start_min) / (span / total)) + 1)
 
 
+def parity_ok(data: dict, step: str | None, day: str) -> bool:
+    """'toq_dars' yoqilgan bo'lsa: dars mavzulari faqat TOQ sanalarda, vaziyatli masalalar faqat JUFT sanalarda
+    boshlanadi (egasining talabi). Mos kelmasa - shu kuni yangi qadam boshlanmaydi, ertasi kuni boshlanadi."""
+    if not step or not data.get("toq_dars"):
+        return True
+    is_lesson = step.endswith(":postlar") or step.startswith("postlar:")
+    return is_lesson == (int(day[-2:]) % 2 == 1)
+
+
 def lesson_item(data: dict, now: datetime):
     """Har kuni bitta qadam. Kun tugaguncha chiqmay qolgan postlar ertasi kuni davom etadi (ma'lumot
     to'liq chiqishi uchun). Darsi hali qo'shilmagan qadam o'tkazib yuboriladi va dars qo'shilganda
@@ -288,8 +297,9 @@ def lesson_item(data: dict, now: datetime):
         if cur is None or d["pos"] >= len(cur):  # joriy qadam tugagan - keyingisini tanlaymiz
             if cur is not None:
                 d["bajarildi"].append(d["joriy"])
-            d["joriy"] = next((s for s in plan_steps(data) if s not in d["bajarildi"] and step_items(lessons, s)), None)
-            if d["joriy"] is None:
+            nxt = next((s for s in plan_steps(data) if s not in d["bajarildi"] and step_items(lessons, s)), None)
+            d["joriy"] = nxt if parity_ok(data, nxt, today) else None
+            if nxt is None and parity_ok(data, "1:savollar", today):
                 # zaxira: yangi dars fayli kechiksa kanal bo'sh qolmasin - o'tilgan, lekin masalasi hali
                 # chiqmagan darsning vaziyatli masalalari (keyingi 'aralash' kunida ular takrorlanmaydi)
                 done_mixed = {n for s in d["bajarildi"] if s.startswith("aralash:") for n in step_lessons(s)}

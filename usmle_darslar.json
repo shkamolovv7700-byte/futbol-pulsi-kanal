@@ -22,7 +22,10 @@
     "13:postlar",
     "13:savollar",
     "14:postlar",
-    "14:savollar"
+    "14:savollar",
+    "15:postlar",
+    "postlar:15",
+    "15:savollar"
   ],
   "darslar": [
     {
@@ -15572,5 +15575,6 @@
   ],
   "kech_oyna": {
     "2026-12-05": "08:00"
-  }
+  },
+  "toq_dars": true
 }
