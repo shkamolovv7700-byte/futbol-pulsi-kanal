@@ -15568,6 +15568,1206 @@
         "Yuz: UMN - qarama-qarshi pastki yuz, peshona saqlangan; LMN (Bell) - butun yarim yuz, davo steroid +/- atsiklovir.",
         "V va XII (LMN) - zararlangan tomonga, tilcha (X) - uzoqqa; kavernoz sinus: III, IV, V1, V2 devorda, ICA va VI ichida."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 5-dars: miyacha (cerebellum) va meningit sabablari",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/5-lesson._CEREBELLUM.pdf",
+      "postlar": [
+        {
+          "sarlavha": "CSF in meningitis: quick review",
+          "bandlar": [
+            "Bacterial: high pressure, PMNs, high protein, LOW glucose",
+            "Fungal/TB: high pressure, lymphocytes, high protein, low glucose",
+            "Viral: normal/high pressure, lymphocytes, NORMAL glucose",
+            "Glucose is the fastest discriminator"
+          ],
+          "izoh": "🧫 Dars meningit bilan boshlanadi - avval likvor (LCR) jadvalini qisqa takrorlaymiz (13-darsda batafsil ko'rgan edik).\n\n🔸 To'rt ko'rsatkich: bosim, hujayra turi, oqsil, glyukoza.\n\n🔸 BAKTERIAL: bosim ↑, neytrofillar (PMN) ↑, oqsil ↑, glyukoza ↓ - bakteriyalar va neytrofillar glyukozani \"yeb qo'yadi\".\n🔸 ZAMBURUG'/SIL: bosim ↑, limfotsitlar ↑, oqsil ↑, glyukoza ↓.\n🔸 VIRUSLI: bosim normal yoki biroz ↑, limfotsitlar ↑, oqsil normal/biroz ↑, glyukoza NORMAL.\n\n➡️ Algoritm:\n• glyukoza normal - virus;\n• glyukoza past + PMN - bakteriya;\n• glyukoza past + limfotsit - sil yoki zamburug'.\n\n💡 USMLE: oqsil juda baland, glyukoza juda past, limfotsitlar va bazal meningit (bosh miya nervlari) - sil meningiti.\n\n🖼 Sxemada: Pressio, Cellulae, Proteinum, Glucosum jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_01.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Aseptic (viral) meningitis",
+          "bandlar": [
+            "Aseptic = routine bacterial culture is negative",
+            "Mostly viral: lymphocytes, normal glucose",
+            "Usually benign, supportive care",
+            "HSV is the exception that needs acyclovir"
+          ],
+          "izoh": "🦠 \"Aseptik meningit\" - likvorda yallig'lanish bor, lekin oddiy bakterial ekma (kultura) manfiy.\n\n🔸 Sababi ko'pincha VIRUS - shuning uchun bu ibora deyarli \"virusli meningit\" ma'nosida ishlatiladi.\n\n🔸 Likvor:\n• bosim normal yoki biroz oshgan;\n• limfotsitlar ko'p (juda erta bosqichda qisqa vaqt neytrofil bo'lishi mumkin);\n• oqsil normal yoki biroz oshgan;\n• glyukoza NORMAL;\n• Gram bo'yoq va ekma - manfiy.\n\n🔸 Klinika: isitma, bosh og'rig'i, fotofobiya, ensa mushaklari rigidligi - lekin ong odatda saqlangan (ensefalitdan farqi).\n\n🔸 Davolash: asosan simptomatik; HSV gumon qilinsa - atsiklovir.\n\n💡 USMLE: \"glyukoza normal, limfotsitoz, yoz oyi, bola yoki yosh odam\" - enterovirus.\n\n🖼 Sxemada: Liquor ko'rsatkichlari va Causae (Enterovirus, HSV-2, HIV, West Nile, VZV).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_02.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Causes of meningitis by age",
+          "bandlar": [
+            "Newborn 0-6 mo: GBS, E coli, Listeria",
+            "6 mo-6 y: S pneumoniae, N meningitidis, Hib, GBS, enterovirus",
+            "6-60 y: S pneumoniae, N meningitidis, enterovirus, HSV",
+            "60+: S pneumoniae, N meningitidis, Hib, GBS, Listeria"
+          ],
+          "izoh": "📊 Meningit qo'zg'atuvchisi YOSHGA qarab o'zgaradi - USMLE savollarining kaliti aynan shu jadval.\n\n🔸 Chaqaloqlar (0-6 oy): B guruh streptokokk (GBS), E. coli, Listeria - hammasi onaning tug'ruq yo'llaridan yoki yo'ldoshdan.\n\n🔸 Bolalar (6 oy - 6 yosh): S. pneumoniae, N. meningitidis, H. influenzae b, GBS, enteroviruslar.\n\n🔸 6-60 yosh: S. pneumoniae, N. meningitidis, enteroviruslar, HSV.\n\n🔸 60 yoshdan katta: S. pneumoniae, N. meningitidis, H. influenzae b, GBS, Listeria.\n\n➡️ Qonuniyat:\n• 6 oydan keyin hamma yoshda 1-o'rinda pnevmokokk;\n• Listeria - \"yoshning ikki chekkasi\": chaqaloq va keksa (hamda immunitet pasayganlar);\n• meningokokk - o'smirlar va yoshlar.\n\n💡 USMLE: avval bemorning yoshini toping, keyin likvor turini (bakterial/virusli) - javob shu ikkisining kesishmasida.\n\n🖼 Sxemada: to'rt yosh guruhi ustunlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_03.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neonatal meningitis (0-6 months)",
+          "bandlar": [
+            "GBS (Streptococcus agalactiae) - most common",
+            "E coli (K1 capsule) - second",
+            "Listeria monocytogenes - third",
+            "Nonspecific signs: fever, irritability, bulging fontanelle"
+          ],
+          "izoh": "👶 Chaqaloqlar meningiti (0-6 oy) - uchta asosiy qo'zg'atuvchi.\n\n1️⃣ Streptococcus agalactiae (B guruh, GBS) - grammusbat kokklar zanjiri; onaning qin-to'g'ri ichak florasidan tug'ruq paytida o'tadi.\n2️⃣ Escherichia coli - grammanfiy tayoqcha; K1 kapsulasi uni neytrofil va komplementdan himoya qiladi.\n3️⃣ Listeria monocytogenes - grammusbat tayoqcha, yo'ldosh orqali ham o'tadi.\n\n🔸 Klinika noaniq: isitma yoki gipotermiya, to'xtovsiz yig'i, letargiya, emishdan bosh tortish, liqildoq taranglashishi. Ensa rigidligi ko'pincha BO'LMAYDI.\n\n🔸 Davolash: ampitsillin + sefotaksim (yoki gentamitsin). Seftriakson chaqaloqlarda odatda ishlatilmaydi (bilirubinni siqib chiqaradi).\n\n💡 USMLE: \"3 haftalik chaqaloq, likvorda zanjir hosil qilgan grammusbat kokklar\" - GBS.\n\n🖼 Sxemada: uch qo'zg'atuvchi va Notae.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_04.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meningitis in children (6 months - 6 years)",
+          "bandlar": [
+            "S pneumoniae - most common",
+            "N meningitidis: petechial or purpuric rash",
+            "Hib now rare thanks to conjugate vaccine",
+            "Enteroviruses - summer and fall"
+          ],
+          "izoh": "🧒 6 oydan 6 yoshgacha bolalarda meningit.\n\n🔸 Qo'zg'atuvchilar:\n• S. pneumoniae - eng ko'p;\n• N. meningitidis - teridagi petexiya va purpura bilan;\n• H. influenzae b - emlash tufayli kam, emlanmaganlarda uchraydi;\n• GBS - shu davrning boshida (6 oyga yaqin);\n• enteroviruslar - yoz va kuz oylarida aseptik meningit.\n\n🔸 Klinika katta bolalarda \"klassik\"ga yaqinlashadi: isitma, bosh og'rig'i, qusish, ensa rigidligi, Kernig va Brudzinski belgilari, tutqanoq, letargiya.\n\n🔸 Uchala bakteriya ham polisaxarid KAPSULALI - shuning uchun vaksinalar kapsulaga qarshi qilingan (Hib, PCV, MenACWY).\n\n💡 USMLE: \"emlanmagan 2 yoshli bola, likvorda grammanfiy kokkobatsillalar\" - H. influenzae b.\n\n🖼 Sxemada: Causae va Signa ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meningitis aged 6-60 years",
+          "bandlar": [
+            "S pneumoniae - most common in adults",
+            "N meningitidis - teens in dorms and barracks",
+            "Enteroviruses and HSV - viral causes",
+            "Classic triad: fever, neck stiffness, altered mental status"
+          ],
+          "izoh": "🧑 6-60 yosh: o'smirlar va kattalar.\n\n🔸 Qo'zg'atuvchilar:\n• S. pneumoniae - kattalarda eng ko'p;\n• N. meningitidis - yotoqxona, kazarma kabi zich yashaydigan yoshlarda;\n• enteroviruslar va HSV - virusli sabablar.\n\n🔸 Meningokokk belgilari:\n• grammanfiy diplokokk;\n• tez tarqaluvchi petexial toshma;\n• og'ir holatda shok + buyrak usti bezlariga qon quyilishi (Waterhouse-Friderichsen);\n• yaqin kontaktlarga profilaktika - rifampitsin yoki siprofloksatsin.\n\n🔸 Klassik triada: isitma + ensa rigidligi + ong o'zgarishi.\n\n💡 USMLE: \"talaba, yotoqxona, petexial toshma, gipotenziya\" - N. meningitidis; xonadoshlarga profilaktika so'raladi.\n\n🖼 Sxemada: Causae va N. meningitidis belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meningitis over 60 years",
+          "bandlar": [
+            "S pneumoniae, N meningitidis, Hib, GBS, Listeria",
+            "Listeria returns with aging immunity",
+            "Cephalosporins do NOT cover Listeria",
+            "Add ampicillin when Listeria is possible"
+          ],
+          "izoh": "👴 60 yoshdan katta odamlarda immunitet susayadi - ro'yxatga yana Listeria qaytadi.\n\n🔸 Qo'zg'atuvchilar: S. pneumoniae, N. meningitidis, H. influenzae b, GBS, Listeria monocytogenes.\n\n🔸 Listeria haqida:\n• xavf guruhi: keksalar, chaqaloqlar, homiladorlar, immunosupressiyadagilar;\n• manbai: pasterizatsiya qilinmagan sut, yumshoq pishloq, sovuq go'sht mahsulotlari;\n• hujayra ichida yashaydi, sovuqda ham ko'payadi.\n\n🔸 MUHIM: sefalosporinlar Listeriani qamramaydi - shuning uchun empirik davoga AMPITSILLIN qo'shiladi.\n\n💡 USMLE: \"70 yoshli bemor, likvorda grammusbat tayoqchalar\" - Listeria; to'g'ri javob ampitsillin qo'shish.\n\n🖼 Sxemada: Causae, Listeria va keksalar uchun davolash sxemasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Empiric treatment of bacterial meningitis",
+          "bandlar": [
+            "Ceftriaxone + vancomycin empirically",
+            "Add ampicillin if Listeria is suspected",
+            "Never delay antibiotics for imaging or LP",
+            "Vancomycin covers resistant pneumococci"
+          ],
+          "izoh": "💉 Bakterial meningit - shoshilinch holat: antibiotik kechiksa o'lim va asoratlar keskin oshadi.\n\n🔸 Ketma-ketlik:\n1️⃣ gumon paydo bo'ldi;\n2️⃣ qon ekmasi olinadi;\n3️⃣ antibiotik DARHOL (lyumbal punksiya kechiksa - kutmaymiz);\n4️⃣ punksiya imkon bo'lishi bilan.\n\n🔸 Empirik sxema:\n• SEFTRIAKSON - meningokokk, H. influenzae va ko'p pnevmokokklar;\n• VANKOMITSIN - penitsillinga chidamli pnevmokokklar;\n• + AMPITSILLIN - Listeria gumon qilinsa (chaqaloq, keksa, immunosupressiya, homiladorlik).\n\n🔸 Chaqaloqlarda boshqacha: ampitsillin + sefotaksim yoki gentamitsin.\n\n💡 USMLE: \"KT kutilmoqda, bemor isitmada va ongi xira\" - birinchi qadam antibiotik (KT/punksiyani kutmasdan).\n\n🖼 Sxemada: empirik davolash bosqichlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_08.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Viral causes of meningitis",
+          "bandlar": [
+            "Enteroviruses (especially coxsackievirus) - most common",
+            "HSV-2 causes meningitis; HSV-1 causes encephalitis",
+            "HIV and West Nile virus (also encephalitis)",
+            "VZV can cause meningitis too"
+          ],
+          "izoh": "🦠 Virusli meningit qo'zg'atuvchilari:\n\n🔸 Enteroviruslar (ayniqsa Coxsackie) - eng ko'p; fekal-oral yo'l bilan, yoz-kuz oylarida.\n🔸 HSV-2 - meningit (ko'pincha qaytalanuvchi, genital infeksiya bilan bog'liq).\n🔸 HSV-1 - meningit emas, ENSEFALIT: chakka bo'lagi zararlanadi, likvorda eritrotsitlar, MRTda chakka o'zgarishi, tutqanoqlar.\n🔸 HIV - o'tkir infeksiya davrida aseptik meningit.\n🔸 West Nile virusi - chivinlar orqali (qushlar - tabiiy rezervuar); meningit va ensefalit, ba'zan flaktsid falaj.\n🔸 VZV - suvchechak/o'rab oluvchi temiratki bilan.\n\n➡️ Yodlash: \"2 - pastda (genital, meningit), 1 - yuqorida (og'iz, ensefalit)\".\n\n💡 USMLE: HSV ensefaliti gumon qilinsa, natijani kutmasdan atsiklovir boshlanadi.\n\n🖼 Sxemada: virus ro'yxati, HSV-2 va HSV-1 farqi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meningitis in HIV: Cryptococcus",
+          "bandlar": [
+            "Cryptococcus neoformans when CD4 < 100",
+            "Thick polysaccharide capsule: India ink, antigen test",
+            "Very high opening pressure",
+            "Amphotericin B + flucytosine, then fluconazole"
+          ],
+          "izoh": "🍄 OIV bilan yashovchi bemorda meningit - avvalo Cryptococcus neoformans haqida o'ylang.\n\n🔸 Kim: CD4 < 100/mm³.\n🔸 Manba: kaptar axlati bilan ifloslangan tuproq; nafas yo'li orqali o'pkaga, keyin MNSga.\n\n🔸 Klinika: sekin rivojlanuvchi bosh og'rig'i, isitma, ko'rish buzilishi; ensa rigidligi kuchsiz bo'lishi mumkin.\n\n🔸 Tashxis:\n• likvor bosimi JUDA yuqori;\n• tush (India ink) bo'yog'ida qalin kapsula - achitqi atrofida oq \"gardish\";\n• likvorda kriptokokk kapsula antigeni - eng sezgir test;\n• mutsikarmin bilan qizil kapsula.\n\n🔸 Davolash: amfoteritsin B + flutsitozin (induksiya), so'ng flukonazol; yuqori bosimda takroriy punksiya.\n\n💡 USMLE: \"OIV, CD4 = 40, bosh og'rig'i, tush bo'yog'ida kapsulali achitqi\" - Cryptococcus.\n\n🖼 Sxemada: kapsulali achitqilar (atramentum Indicum) va eslatmalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Changing epidemiology: GBS screening and Hib vaccine",
+          "bandlar": [
+            "Prenatal GBS screening + intrapartum penicillin",
+            "Neonatal GBS meningitis has dropped greatly",
+            "Conjugate Hib vaccine made Hib meningitis rare",
+            "Hib today: mostly unimmunized children"
+          ],
+          "izoh": "📉 Ikki profilaktika chorasi meningit manzarasini o'zgartirdi.\n\n🔸 GBS (chaqaloqlar):\n• homiladorlikning 36-37-haftasida qin-to'g'ri ichakdan GBS skriningi;\n• musbat bo'lsa - tug'ruq paytida venaga penitsillin (yoki ampitsillin);\n• natija: chaqaloqlarda ERTA GBS infeksiyasi keskin kamaydi.\n\n🔸 H. influenzae b:\n• kapsulasi (PRP) oqsil bilan konyugatsiya qilingan vaksina;\n• konyugatsiya T-hujayra javobini chaqiradi - 2 yoshgacha bolalarda ham immunitet hosil bo'ladi;\n• natija: Hib meningiti juda kam, asosan emlanmagan bolalarda.\n\n💡 USMLE: vinyetkada \"bola emlanmagan\" deyilsa - Hib, pnevmokokk yoki meningokokk; \"ona skrining o'tmagan\" - GBS.\n\n🖼 Sxemada: GBS skriningi va Hib vaksinasi zanjiri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Case approach: febrile infant with meningitis",
+          "bandlar": [
+            "Step 1: CSF pattern - PMNs, high protein, low glucose = bacterial",
+            "Step 2: age - 0-6 months group",
+            "Step 3: pick the organism from that age group",
+            "Enterovirus, CMV, Cryptococcus do not fit"
+          ],
+          "izoh": "🧩 Darsdagi klinik vaziyat mantig'ini o'zimizcha tahlil qilamiz.\n\n🔸 Vaziyat: 5 oylik chaqaloq, avval tinch bo'lgan, endi to'xtovsiz yig'laydi, letargik, isitma 39,4°C, ensa rigidligi.\n\n🔸 Likvor: bosim ↑, oqsil ↑, glyukoza ↓, ko'p polimorf-yadroli hujayralar (neytrofillar).\n\n➡️ 1-qadam: likvor turi - BAKTERIAL.\n➡️ 2-qadam: yoshi - 0-6 oy guruhi (GBS, E. coli, Listeria).\n➡️ 3-qadam: variantlardan shu guruhga kiruvchisini tanlaymiz - E. coli.\n\n🔸 Nega boshqalari emas:\n• enterovirus, CMV - virus, glyukoza normal bo'lardi;\n• Cryptococcus - OIV va immunodefitsitda;\n• N. meningitidis, H. influenzae - kattaroq bolalarga xos (6 oydan keyin).\n\n💡 USMLE: yosh + likvor = javob. Avval likvorni, keyin yoshni o'qing.\n\n🖼 Sxemada: tahlil zanjiri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cerebellum: position and job",
+          "bandlar": [
+            "Sits in the posterior cranial fossa behind pons and medulla",
+            "Modulates movement: coordination and balance",
+            "Does not start movement - it corrects it",
+            "Gets unconscious proprioception from the same side"
+          ],
+          "izoh": "🧠 Endi darsning asosiy mavzusi - MIYACHA (cerebellum).\n\n🔸 Joyi: orqa kalla chuqurchasida, ko'prik va uzunchoq miyaning orqasida; yuqoridan tentorium cerebelli bilan yopilgan. Ular orasida IV qorincha.\n\n🔸 Vazifasi:\n• harakatni boshlamaydi - uni MODULYATSIYA qiladi;\n• harakatlar koordinatsiyasi, muvozanat, mushak tonusi, ko'z harakatlari;\n• rejalashtirilgan harakatni amaldagisi bilan solishtirib, xatoni tuzatadi.\n\n🔸 Kirish: orqa miyadan o'sha tomon ONGSIZ proprioseptsiya (pastki oyoqcha orqali).\n\n🔸 Miyacha zararlansa falaj BO'LMAYDI - kuch saqlanadi, lekin harakat noaniq, beqaror bo'ladi (ataksiya).\n\n💡 USMLE: \"kuch 5/5, sezgi normal, lekin barmoq-burun sinamasi xato\" - miyacha.\n\n🖼 Rasmda: miya o'rta sagittal kesimi - vermis bo'laklari, arbor vitae (Laminae medullares), nodulus, IV qorincha.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_13.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Cerebellar surface: vermis and hemispheres",
+          "bandlar": [
+            "Midline vermis between two hemispheres",
+            "Surface folded into thin folia (gyri cerebelli)",
+            "Vermis lobules: culmen, declive, folium, tuber",
+            "Medial = trunk, lateral = limbs"
+          ],
+          "izoh": "🔍 Miyachaning yuqori yuzasi.\n\n🔸 O'rtada - VERMIS (\"chuvalchang\"): o'rta chiziq bo'ylab tor, bo'g'imli tuzilma.\n🔸 Ikki yonida - HEMISPHAERIA cerebelli (yarim sharlar).\n\n🔸 Yuzasi ko'plab ingichka burmalar (folia, gyri cerebelli) va egatlardan iborat - bu kichik hajmda ulkan po'stloq maydonini beradi.\n\n🔸 Rasmda ko'rinadigan vermis qismlari (oldindan orqaga): lobulus centralis, culmen, declive, folium vermis; yarim sharda - lobulus quadrangularis, lobulus semilunaris superior.\n\n🔸 Klinik ma'nosi:\n• o'rta chiziq (vermis) - tana va qo'l-oyoqlarning proksimal mushaklari;\n• yarim sharlar - qo'l-oyoqlarning distal qismlari, o'sha tomonda.\n\n💡 USMLE: bo'lak nomlari kam so'raladi; \"medial yoki lateral\" ekanini bilish muhim.\n\n🖼 Rasmda: miyacha yuqori va orqadan - vermis, lobuli, incisurae cerebelli.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_14.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Three lobes and two fissures",
+          "bandlar": [
+            "Primary fissure: anterior vs posterior lobe",
+            "Posterolateral fissure separates the flocculonodular lobe",
+            "Anterior + posterior lobes: trunk and limb movement",
+            "Flocculonodular lobe: balance and eye movements"
+          ],
+          "izoh": "🗺 Ko'ndalang bo'linish - uchta bo'lak.\n\n🔸 Fissura prima (birlamchi egat) - LOBUS ANTERIOR (oldingi bo'lak) ni LOBUS POSTERIOR (orqa bo'lak) dan ajratadi.\n🔸 Fissura posterolateralis - orqa bo'lakni pastdagi kichik LOBUS FLOCCULONODULARIS dan ajratadi.\n\n🔸 Bo'laklar:\n• oldingi bo'lak - tana va oyoqlarning harakati; alkogol degeneratsiyasining asosiy nishoni;\n• orqa bo'lak - eng katta; qo'l-oyoqlarning nozik koordinatsiyasi;\n• flokkulonodulyar bo'lak - muvozanat va ko'z harakatlari, vestibulyar yadrolar bilan bog'langan.\n\n🔸 Rivojlanishda flokkulonodulyar bo'lak eng QADIMIY qism (archicerebellum).\n\n💡 USMLE: \"muvozanat buzilishi, nistagm, yurish beqaror, lekin qo'l sinamalari normal\" - flokkulonodulyar bo'lak / vermis.\n\n🖼 Sxemada: lobus anterior, fissura prima, lobus posterior, fissura posterolateralis, lobus flocculonodularis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Longitudinal zones: vermis, paravermis, hemisphere",
+          "bandlar": [
+            "Vermis: midline, axial muscles, both sides",
+            "Paravermal (intermediate) zone: limbs, proximal",
+            "Lateral hemisphere: distal limbs, same side",
+            "Each zone has its own deep nucleus"
+          ],
+          "izoh": "📐 Uzunasiga (medialdan lateralga) bo'linish - klinik jihatdan eng foydalisi.\n\n🔸 VERMIS (medial):\n• tana (aksial) va proksimal mushaklar;\n• IKKALA tomonga ta'sir qiladi.\n\n🔸 PARS PARAVERMALIS (oraliq zona):\n• qo'l-oyoqlarning harakatini amalga oshirish paytida tuzatadi.\n\n🔸 HEMISPHAERIUM (lateral):\n• qo'l-oyoqlarning distal mushaklari (barmoqlar, qo'l);\n• harakatni rejalashtirish;\n• O'SHA tomonga ta'sir qiladi.\n\n➡️ Qoida: medial tuzilma - medial mushaklar (tana); lateral tuzilma - lateral mushaklar (qo'l-oyoq uchlari).\n\n💡 USMLE: o'ng qo'lda intensional titroq - O'NG yarim shar; yurish/tananing chayqalishi - vermis.\n\n🖼 Sxemada: vermis, pars paravermalis, hemisphaerium va lobus flocculonodularis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Flocculonodular lobe (vestibulocerebellum)",
+          "bandlar": [
+            "Flocculus (lateral) + nodulus (part of vermis)",
+            "Two-way link with the vestibular nuclei",
+            "Controls balance and eye movements",
+            "Lesion: truncal ataxia, nystagmus, wide-based gait"
+          ],
+          "izoh": "⚖️ Lobus flocculonodularis - vestibulyar miyacha.\n\n🔸 Tuzilishi: ikki yon tomonda FLOCCULUS (\"paxta parchasi\") va o'rtada NODULUS (vermisning pastki qismi), ular pedunculus flocculi bilan bog'langan.\n\n🔸 Aloqalari:\n• kirish: ichki quloq -> vestibulyar yadrolar -> flokkulonodulyar bo'lak (va bevosita vestibulyar tolalar);\n• chiqish: to'g'ridan-to'g'ri vestibulyar yadrolarga qaytadi - bu miyacha po'stlog'i chuqur yadroni chetlab o'tadigan istisno.\n\n🔸 Vazifasi: muvozanat, tana holati, ko'z harakatlarini bosh harakatiga moslash (vestibulo-okulyar refleks).\n\n🔸 Zararlanishi: tana ataksiyasi, keng oyoq bilan yurish, nistagm, bosh aylanishi; qo'l sinamalari ko'pincha normal.\n\n💡 USMLE: bolalarda IV qorincha tomidagi o'sma (medulloblastoma) shu sohani bosadi - tana ataksiyasi.\n\n🖼 Rasmda: miyacha pastdan - Flocculus, Pedunculus flocculi, Nodulus, Tonsilla cerebelli, Brachium pontis va Brachium conjunctivum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_17.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Functional divisions of the cerebellum",
+          "bandlar": [
+            "Vestibulocerebellum: flocculonodular lobe - balance, eyes",
+            "Spinocerebellum: vermis + paravermis - tone, trunk, limbs",
+            "Cerebrocerebellum: lateral hemisphere - motor planning",
+            "Each division uses its own deep nucleus"
+          ],
+          "izoh": "🧭 Miyachani kirish manbaiga qarab uchga bo'lish:\n\n1️⃣ VESTIBULOCEREBELLUM\n• qism: flokkulonodulyar bo'lak;\n• kirish: vestibulyar yadrolar;\n• chiqish: vestibulyar yadrolar (va fastigial yadro);\n• vazifa: muvozanat, ko'z harakatlari.\n\n2️⃣ SPINOCEREBELLUM\n• qism: vermis + paravermal zona;\n• kirish: orqa miyadan proprioseptsiya (spinoserebellyar yo'llar);\n• yadrolar: fastigial va interpozit;\n• vazifa: tonus, tana, proksimal mushaklar, harakatni bajarish paytida tuzatish.\n\n3️⃣ CEREBROCEREBELLUM\n• qism: lateral yarim sharlar;\n• kirish: qarama-qarshi bosh miya po'stlog'i -> ko'prik yadrolari -> o'rta oyoqcha;\n• yadro: dentat;\n• vazifa: harakatni rejalashtirish, distal nozik harakatlar.\n\n💡 USMLE: \"kirish qayerdan bo'lsa, nomi shunday\" - vestibulo-, spino-, cerebro-.\n\n🖼 Sxemada: uch bo'linma jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Deep cerebellar nuclei in section",
+          "bandlar": [
+            "Lateral to medial: dentate, emboliform, globose, fastigial",
+            "Embedded in the white matter (corpus medullare)",
+            "Dentate is the largest, wavy, bag-shaped",
+            "All cerebellar output leaves via these nuclei"
+          ],
+          "izoh": "🔬 Miyachaning oq moddasi (corpus medullare) ichida kulrang modda to'plamlari - CHUQUR YADROLAR - joylashgan.\n\n🔸 Lateraldan medialga:\n1️⃣ nucleus dentatus - eng katta, to'lqinsimon devorli \"xalta\"; teshigi (hilus) medialga qaragan;\n2️⃣ nucleus emboliformis - dentatning hilusi oldida, \"tiqin\"ga o'xshaydi;\n3️⃣ nucleus globosus - bir nechta kichik yumaloq yadrolar;\n4️⃣ nucleus fastigii - eng medial, IV qorincha tomi (fastigium) ustida.\n\n🔸 Emboliform + globoz = NUCLEI INTERPOSITI (oraliq yadrolar).\n\n🔸 Miyacha po'stlog'idan chiqadigan yagona yo'l - Purkinje hujayralari aksonlari, ular shu yadrolarga boradi; miyachadan chiqish deyarli faqat shu yadrolar orqali.\n\n💡 Yodlash: \"Don't Eat Greasy Foods\" - Dentate, Emboliform, Globose, Fastigial (lateraldan medialga).\n\n🖼 Rasmda: miyacha kesimi - Nucleus dentatus (Hilus, Capsula), N. emboliformis, N. globosus, N. fastigii, Vermis, Corpus medullare cerebelli.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_19.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Which nucleus serves which zone",
+          "bandlar": [
+            "Dentate -> lateral hemisphere (planning, distal limbs)",
+            "Interposed (emboliform + globose) -> paravermis",
+            "Fastigial -> vermis and vestibulocerebellum",
+            "Mnemonic: Don't Eat Greasy Foods (lateral -> medial)"
+          ],
+          "izoh": "🔗 Har bir zona \"o'z\" yadrosiga ega - joylashuvi ham mos keladi.\n\n🔸 Lateral yarim shar -> NUCLEUS DENTATUS -> yuqori oyoqcha -> qarama-qarshi talamus (VL) va qizil yadro -> motor po'stloq. Vazifa: harakatni rejalashtirish, distal mushaklar.\n\n🔸 Paravermal zona -> NUCLEI INTERPOSITI (emboliform + globoz) -> qizil yadro va talamus. Vazifa: qo'l-oyoq harakatini bajarish paytida tuzatish.\n\n🔸 Vermis (+ flokkulonodulyar bo'lak) -> NUCLEUS FASTIGII -> vestibulyar yadrolar va retikulyar formatsiya. Vazifa: tana, muvozanat, ikki tomonlama.\n\n➡️ Topografiya qoidasi: lateral zona - lateral yadro, medial zona - medial yadro.\n\n💡 USMLE: dentat yadro yoki yuqori oyoqcha zararlansa - o'sha tomonda qo'l dismetriyasi va intensional titroq.\n\n🖼 Sxemada: zonalar va to'rt yadro (nucleus dentatus, emboliformis, globosus, fastigii).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Medial cerebellum (vermis): axial, bilateral",
+          "bandlar": [
+            "Vermis + fastigial nucleus",
+            "Axial and proximal limb muscles",
+            "Acts BILATERALLY",
+            "Lesion: truncal and gait ataxia"
+          ],
+          "izoh": "🐛 Medial miyacha - VERMIS.\n\n🔸 Nimani boshqaradi: tana, bo'yin va qo'l-oyoqlarning PROKSIMAL mushaklari - tik turish, yurish, muvozanat.\n\n🔸 Qanday:\n• vermis -> fastigial yadro -> vestibulyar yadrolar va retikulyar formatsiya;\n• ulardan vestibulospinal va retikulospinal yo'llar - ular orqa miyaning medial qismida, ikki tomondagi aksial mushaklarga boradi.\n\n🔸 Shuning uchun ta'sir IKKI TOMONLAMA - vermis zararlansa simptomlar bir tomonda emas, tanada.\n\n🔸 Zararlanish belgilari:\n• tana ataksiyasi (o'tirganda ham chayqalish);\n• keng oyoqli, beqaror yurish;\n• to'shakda yotganda qo'l-oyoq sinamalari ko'pincha normal.\n\n💡 USMLE: \"bola o'tira olmaydi, chayqaladi, lekin barmoq-burun sinamasi yaxshi\" - vermis (medulloblastoma).\n\n🖼 Sxemada: vermis (qizil) va nucleus fastigii.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Lateral cerebellum (hemisphere): distal limbs, ipsilateral",
+          "bandlar": [
+            "Lateral hemisphere + dentate nucleus",
+            "Distal limb muscles: hands, fingers",
+            "Controls the SAME side of the body",
+            "Lesion: dysmetria, intention tremor, falls to lesion side"
+          ],
+          "izoh": "🦋 Lateral miyacha - YARIM SHARLAR.\n\n🔸 Nimani boshqaradi: qo'l-oyoqlarning DISTAL mushaklari (qo'l panjasi, barmoqlar) - nozik, tez va aniq harakatlar; harakatni oldindan rejalashtirish va vaqtini belgilash.\n\n🔸 Ta'sir O'SHA (ipsilateral) tomonga.\n\n🔸 Zararlanish belgilari (o'sha tomonda):\n• dismetriya - nishonni o'tib ketish yoki yetmay qolish;\n• intensional titroq;\n• disdiadoxokinez;\n• bemor lezyon TOMONIGA og'adi va yiqiladi;\n• gipotoniya.\n\n🔸 Tekshiruv: barmoq-burun, tovon-tizza, tez almashinuvchi harakatlar (pronatsiya-supinatsiya).\n\n💡 USMLE: \"chap qo'lda dismetriya, chapga og'ib yuradi\" - CHAP yarim shar.\n\n🖼 Rasmda: rombsimon miya o'ngdan - Hemisphaerium, Lobulus quadrangularis, Lobulus semilunaris superior, Sulcus horizontalis, Flocculus, Brachium pontis va bosh miya nervlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_22.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "The three cerebellar peduncles",
+          "bandlar": [
+            "Inferior (corpus restiforme): mostly input from cord, olive",
+            "Middle (brachium pontis): input from pons - largest",
+            "Superior (brachium conjunctivum): main output",
+            "Peduncles link cerebellum to medulla, pons, midbrain"
+          ],
+          "izoh": "🌉 Miyacha miya ustuniga uch juft OYOQCHA (pedunculus) bilan bog'lanadi.\n\n🔸 PASTKI oyoqcha (PCI, corpus restiforme) - uzunchoq miya bilan:\n• kiradi: orqa spinoserebellyar yo'l, olivoserebellyar (chirmashuvchi) tolalar, vestibulyar tolalar;\n• chiqadi: fastigial yadrodan vestibulyar yadrolarga.\n\n🔸 O'RTA oyoqcha (PCM, brachium pontis) - ko'prik bilan:\n• eng katta; faqat KIRISH: qarama-qarshi ko'prik yadrolaridan (kortiko-ponto-serebellyar yo'l).\n\n🔸 YUQORI oyoqcha (PCS, brachium conjunctivum) - o'rta miya bilan:\n• asosiy CHIQISH: dentat va interpozit yadrolardan qizil yadro va talamusga;\n• kiradi: oldingi spinoserebellyar yo'l.\n\n💡 Yodlash: \"pastki - pastdan kirish (orqa miya), o'rta - ko'prikdan kirish, yuqori - yuqoriga chiqish\".\n\n🖼 Rasmda: rombsimon chuqurcha - kesilgan Brachium conjunctivum, Brachium pontis, Corpus restiforme.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_23.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Inferior cerebellar peduncle",
+          "bandlar": [
+            "Corpus restiforme connects medulla and cerebellum",
+            "Ipsilateral unconscious proprioception from the cord",
+            "Olivocerebellar climbing fibers (crossed)",
+            "Vestibular input and fastigial output"
+          ],
+          "izoh": "🪢 Pastki miyacha oyoqchasi - corpus restiforme (\"arqonsimon tana\").\n\n🔸 Joylashuvi: uzunchoq miyaning dorsolateral qismida, IV qorincha devorida.\n\n🔸 Kiruvchi tolalar:\n• orqa (dorsal) spinoserebellyar yo'l - pastki oyoqdan o'sha tomon ONGSIZ proprioseptsiya;\n• kuneoserebellyar yo'l - qo'ldan proprioseptsiya;\n• olivoserebellyar tolalar - qarama-qarshi pastki olivadan (chirmashuvchi tolalar);\n• vestibuloserebellyar tolalar.\n\n🔸 Chiquvchi tolalar: fastigial yadro va flokkulonodulyar bo'lakdan vestibulyar yadrolarga.\n\n🔸 Klinika: lateral medullar (Wallenberg, PICA) sindromida pastki oyoqcha zararlanadi - o'sha tomonda ataksiya.\n\n💡 USMLE: proprioseptsiya miyachaga KESISHMASDAN keladi - o'ng tana -> o'ng miyacha.\n\n🖼 Rasmda: miyacha va uzunchoq miya kesimi - Corpus restiforme, Brachium pontis, Nucleus dentatus, Nuclei fastigii, N. emboliformis, Nucleus olivaris inferior.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_24.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Middle cerebellar peduncle",
+          "bandlar": [
+            "Brachium pontis - the largest peduncle",
+            "Input only: pontocerebellar fibers",
+            "Cortex -> ipsilateral pontine nuclei -> cross -> MCP",
+            "Carries the motor plan to the opposite hemisphere"
+          ],
+          "izoh": "🌉 O'rta miyacha oyoqchasi - brachium pontis.\n\n🔸 Eng katta oyoqcha va faqat KIRUVCHI.\n\n🔸 Yo'l:\n1️⃣ bosh miya po'stlog'i (ayniqsa motor va premotor sohalar) -> kortikopontin tolalar;\n2️⃣ o'sha tomondagi ko'prik yadrolari (nuclei pontis);\n3️⃣ tolalar o'rta chiziqni KESIB O'TADI (fibrae pontis transversae);\n4️⃣ qarama-qarshi o'rta oyoqcha orqali qarama-qarshi yarim sharga - mox tolalar shaklida.\n\n🔸 Ma'nosi: chap motor po'stloq harakat \"nusxasi\"ni o'ng miyachaga yuboradi - o'ng miyacha esa o'ng tanani boshqaradi (chap po'stloq ham o'ng tanani boshqaradi). Ikkalasi bir tomon uchun ishlaydi.\n\n💡 USMLE: o'rta oyoqcha = ko'prikdan kirish, kesishgan; chiqish YO'Q.\n\n🖼 Rasmda: miya asosi pastdan - Pons, Brachium pontis, Flocculus, Oliva va bosh miya nervlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_25.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Superior cerebellar peduncle: main output",
+          "bandlar": [
+            "Brachium conjunctivum carries dentate/interposed output",
+            "Decussates in the caudal midbrain",
+            "Ends in contralateral red nucleus and VL thalamus",
+            "Also brings in the anterior spinocerebellar tract"
+          ],
+          "izoh": "🚪 Yuqori miyacha oyoqchasi - brachium conjunctivum - miyachaning asosiy CHIQISH yo'li.\n\n🔸 Yo'l:\n1️⃣ dentat va interpozit yadrolar;\n2️⃣ yuqori oyoqcha IV qorinchaning yuqori qismi yonida yuqoriga ko'tariladi;\n3️⃣ o'rta miyaning pastki qismida (pastki do'mboqchalar sathida) KESISHADI (decussatio pedunculorum cerebellarium superiorum);\n4️⃣ qarama-qarshi QIZIL YADRO va TALAMUS (VL) ga boradi;\n5️⃣ talamusdan motor po'stloqqa.\n\n🔸 Kiruvchi istisno: oldingi (ventral) spinoserebellyar yo'l shu oyoqcha orqali kiradi.\n\n🔸 Klinika: yuqori oyoqcha kesishmasidan oldin zararlansa - o'sha tomon ataksiya; o'rta miyada kesishmadan keyin - qarama-qarshi tomon ataksiya (masalan, Benedikt sindromida).\n\n💡 USMLE: \"miyachadan chiqish\" so'ralsa - yuqori oyoqcha.\n\n🖼 Sxemada: dentat yadrodan motor po'stloqqacha zanjir.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cerebellar input and output map",
+          "bandlar": [
+            "Cortex -> pontine nuclei -> MCP -> cerebellum",
+            "Spinal cord (same side) -> ICP; inferior olive -> ICP",
+            "Inner ear -> vestibular nuclei -> flocculonodular lobe",
+            "Out: deep nuclei -> SCP -> contralateral thalamus/red nucleus"
+          ],
+          "izoh": "🗺 Miyachaning kirish-chiqish xaritasi.\n\n🔸 KIRISH:\n• qarama-qarshi bosh miya po'stlog'i -> ko'prik yadrolari -> O'RTA oyoqcha;\n• orqa miya (o'sha tomon proprioseptsiya) -> PASTKI oyoqcha;\n• qarama-qarshi pastki oliva -> PASTKI oyoqcha (chirmashuvchi tolalar);\n• ichki quloq -> vestibulyar yadrolar -> flokkulonodulyar bo'lak.\n\n🔸 ICHKI ISHLOV: po'stloq -> Purkinje hujayralari -> chuqur yadrolar.\n\n🔸 CHIQISH:\n• chuqur yadrolar -> YUQORI oyoqcha -> qarama-qarshi talamus va qizil yadro -> po'stloq;\n• flokkulonodulyar bo'lak (va fastigial yadro) -> vestibulyar yadrolar.\n\n➡️ Qisqa qoida: kirish asosan pastki va o'rta oyoqcha, chiqish - yuqori oyoqcha.\n\n💡 USMLE: ko'p savollar oyoqcha nomini so'raydi - xaritani bir marta chizib oling.\n\n🖼 Sxemada: Afferentia va efferentia (PCI, PCM, PCS).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cerebellar cortex circuit",
+          "bandlar": [
+            "Three layers: molecular, Purkinje, granular",
+            "Purkinje cells: only cortical output, inhibitory (GABA)",
+            "Granule cells: excitatory (glutamate), parallel fibers",
+            "Deep nuclei get Purkinje inhibition + fiber collaterals"
+          ],
+          "izoh": "🔬 Miyacha po'stlog'i va uning \"sxemasi\".\n\n🔸 Uch qavat (tashqaridan ichkariga):\n• stratum moleculare - Purkinje dendritlari va parallel tolalar;\n• stratum Purkinje - bir qator yirik Purkinje hujayralari;\n• stratum granulosum - mayda donador hujayralar (glutamat, qo'zg'atuvchi).\n\n🔸 Zanjir:\n• mox tolalar -> donador hujayralar -> parallel tolalar -> Purkinje dendritlari;\n• chirmashuvchi tolalar -> to'g'ridan-to'g'ri Purkinje dendritlariga;\n• Purkinje aksoni -> chuqur yadro (GABA - TORMOZLOVCHI);\n• ikkala tola turi chuqur yadrolarga kollaterallar ham beradi (qo'zg'atuvchi).\n\n🔸 Natija: po'stloqdan chiqadigan yagona signal - tormozlovchi Purkinje; chuqur yadro chiqishi = qo'zg'atuvchi kirish minus Purkinje tormozi.\n\n💡 USMLE: \"miyacha po'stlog'ining yagona chiqish neyroni\" - Purkinje hujayrasi (GABA).\n\n🖼 Sxemada: qavatlar, cellula Purkinje, cellula granulosa, fibrae parallelae, fibra muscoidea, fibra scandens, nucleus profundus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_28.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Climbing vs mossy fibers",
+          "bandlar": [
+            "Two excitatory inputs to the cerebellum",
+            "Climbing: only from inferior olive, direct on Purkinje",
+            "Mossy: all other inputs, via granule cells",
+            "Both send collaterals to deep nuclei"
+          ],
+          "izoh": "🧗 Miyachaga kiruvchi ikki xil qo'zg'atuvchi akson.\n\n🔸 CHIRMASHUVCHI tolalar (fibrae scandentes):\n• FAQAT qarama-qarshi pastki olivadan;\n• pastki oyoqcha orqali, kesishib kiradi;\n• Purkinje dendritlariga \"chirmashib\", to'g'ridan-to'g'ri, monosinaptik va juda kuchli qo'zg'atadi (1 tola - 1 Purkinje).\n\n🔸 MOX tolalar (fibrae muscoideae):\n• boshqa BARCHA manbalardan: ko'prik, orqa miya, vestibulyar yadrolar;\n• donador hujayralarda tugaydi (glutamat), so'ng parallel tolalar orqali ko'plab Purkinje hujayralariga - bilvosita, tarqoq ta'sir.\n\n🔸 Umumiy: ikkalasi ham qo'zg'atuvchi va ikkalasi ham chuqur yadrolarga kollateral beradi.\n\n💡 Yodlash: \"Zaytun (oliva) daraxtiga CHIRMASHADI; qolgan hammasi - MOX\".\n\n🖼 Sxemada: ikki tola turi taqqoslash jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Climbing fibers and the inferior olive",
+          "bandlar": [
+            "Inferior olivary nucleus in the ventral medulla",
+            "Olivocerebellar fibers cross and enter via ICP",
+            "Each Purkinje cell gets one climbing fiber",
+            "Thought to signal motor errors for learning"
+          ],
+          "izoh": "🫒 Pastki oliva yadrosi (nucleus olivaris inferior) - chirmashuvchi tolalarning yagona manbai.\n\n🔸 Joyi: uzunchoq miyaning ventral qismida, piramida yonida - tashqaridan \"oliva\" bo'rtig'i sifatida ko'rinadi. Kesimda tishli, burmali xalta shaklida.\n\n🔸 Yo'l: oliva -> tolalar o'rta chiziqni kesib o'tadi -> qarama-qarshi PASTKI oyoqcha -> qarama-qarshi miyacha po'stlog'i.\n\n🔸 Xususiyati:\n• har bir Purkinje hujayrasi faqat BITTA chirmashuvchi tola oladi, lekin u juda kuchli;\n• u harakat xatosi haqida \"o'qituvchi\" signal beradi - harakat o'rganish (motor learning) uchun muhim deb hisoblanadi.\n\n🔸 Olivaga kirish: qizil yadro va orqa miyadan.\n\n💡 USMLE: chirmashuvchi tola = oliva; savolda \"monosynaptic, powerful input to Purkinje\" bo'lsa - shu.\n\n🖼 Rasmda: uzunchoq miya kesimi - Nucleus olivaris inferior, Nucleus olivaris accessorius, Corpus restiforme, Fibrae arcuatae internae.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_30.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Mossy fibers",
+          "bandlar": [
+            "All cerebellar inputs except the olive",
+            "End on granule cells (glutamate)",
+            "Granule cells -> parallel fibers -> many Purkinje cells",
+            "Pontocerebellar mossy fibers cross in the pons"
+          ],
+          "izoh": "🌿 Mox tolalar - miyachaga kiruvchi tolalarning aksariyati.\n\n🔸 Manbalar:\n• vestibuloserebellyar yo'l - pastki oyoqcha orqali;\n• spinoserebellyar yo'llar - orqasi pastki, oldingisi yuqori oyoqcha orqali;\n• pontoserebellyar yo'l - o'rta oyoqcha orqali, ko'prikda KESISHIB.\n\n🔸 Tugashi: donador qavatda donador hujayralar dendritlarida murakkab \"rozetka\" sinapslar hosil qiladi; mediator - glutamat.\n\n🔸 Keyin: donador hujayra aksoni molekulyar qavatga ko'tarilib, T shaklida ikkiga bo'linadi - PARALLEL tola; u yuzlab Purkinje hujayralari dendritlarini kesib o'tadi.\n\n🔸 Ta'sir: bilvosita, tarqoq, ko'plab hujayralarga; shu bilan birga chuqur yadrolarga kollateral beradi.\n\n💡 USMLE: \"donador hujayrada tugaydigan tola\" - mox tola; \"Purkinjeda bevosita\" - chirmashuvchi.\n\n🖼 Sxemada: mox tola manbalari -> cellulae granulosae -> fibrae parallelae -> Purkinje.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Main afferent tracts to the cerebellum",
+          "bandlar": [
+            "Vestibulocerebellar: mossy, ICP",
+            "Spinocerebellar: mossy, ICP (dorsal) and SCP (ventral)",
+            "Pontocerebellar: mossy, MCP, crossed",
+            "Olivocerebellar: climbing, ICP, crossed, onto Purkinje"
+          ],
+          "izoh": "📋 Asosiy kiruvchi yo'llar jadvali.\n\n🔸 Vestibuloserebellyar: mox tola; pastki oyoqcha; donador hujayralarga (glutamat).\n🔸 Spinoserebellyar: mox tola; orqa yo'l - pastki oyoqcha, oldingi yo'l - yuqori oyoqcha; donador hujayralarga.\n🔸 Pontoserebellyar (kortiko-ponto-serebellyar): mox tola; o'rta oyoqcha; ko'prikda kesishadi; donador hujayralarga.\n🔸 Olivoserebellyar: CHIRMASHUVCHI tola; pastki oyoqcha; kesishadi; Purkinje hujayralariga BEVOSITA.\n\n➡️ Kesishadiganlar: pontoserebellyar va olivoserebellyar. Kesishmaydigan: spinoserebellyar va vestibuloserebellyar (o'sha tomon).\n\n🔸 Hamma kiruvchi tolalar QO'ZG'ATUVCHI.\n\n💡 USMLE: \"qaysi oyoqcha faqat kirish uchun?\" - o'rta (brachium pontis).\n\n🖼 Sxemada: Fibra - Pedunculus - Terminatio jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Why the cerebellum controls the same side",
+          "bandlar": [
+            "Cerebellar output crosses once (SCP decussation)",
+            "Corticospinal tract crosses back (pyramidal decussation)",
+            "Double crossing = ipsilateral control",
+            "Right proprioception also goes to right cerebellum"
+          ],
+          "izoh": "🔁 Nima uchun miyacha O'SHA tomonni boshqaradi? - IKKI MARTA kesishish.\n\n🔸 1-kesishish: o'ng miyacha (dentat yadro) -> yuqori oyoqcha -> o'rta miyada kesishib -> CHAP talamus -> CHAP motor po'stloq.\n🔸 2-kesishish: chap motor po'stloq -> kortikospinal yo'l -> uzunchoq miyadagi piramidalar kesishmasi -> O'NG orqa miya -> O'NG qo'l-oyoq.\n\n🔸 Kirish ham mos: o'ng tanadan proprioseptsiya o'ng miyachaga kesishmasdan keladi.\n\n➡️ Natija:\n• chap miyacha lezyoni -> CHAP tomonda simptomlar;\n• o'ng miyacha lezyoni -> O'NG tomonda simptomlar.\n\n🔸 Istisno: lezyon yuqori oyoqcha kesishmasidan KEYIN (o'rta miyada, qizil yadro yonida) bo'lsa - qarama-qarshi tomonda ataksiya.\n\n💡 USMLE: bosh miya yarim shari lezyoni - qarama-qarshi; miyacha lezyoni - o'sha tomon.\n\n🖼 Sxemada: Decussatio 1 (PCS) va Decussatio 2 (pyramides).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cerebellar output pathway to cortex and red nucleus",
+          "bandlar": [
+            "Purkinje -> deep nuclei -> SCP -> decussation",
+            "Contralateral VL/VA thalamus -> precentral gyrus",
+            "Contralateral red nucleus -> rubrospinal tract",
+            "Net effect: right cerebellum controls the right body"
+          ],
+          "izoh": "🛤 Miyacha chiqishining to'liq yo'li.\n\n1️⃣ Miyacha po'stlog'i - Purkinje hujayralari (yagona chiqish, GABA).\n2️⃣ Chuqur yadrolar - dentat va interpozit.\n3️⃣ Yuqori oyoqcha -> o'rta miyada kesishish.\n4️⃣ Ikki tarmoq:\n• qarama-qarshi TALAMUSNING VL/VA yadrolari -> gyrus precentralis (yuqori motoneyronlar) -> kortikospinal yo'l (yana kesishadi) -> qo'l-oyoq;\n• qarama-qarshi QIZIL YADRO -> rubrospinal yo'l (kesishadi) -> asosan qo'lning bukuvchi mushaklari.\n\n🔸 Istisno: flokkulonodulyar bo'lak to'g'ridan-to'g'ri vestibulyar yadrolarga chiqadi.\n\n🔸 Natija: o'ng miyacha -> o'ng tana muskulaturasi.\n\n💡 USMLE: talamusning VL yadrosi miyacha (va bazal gangliyalar) signalini motor po'stloqqa uzatadi; VPL esa sezgi yadrosi - adashtirmang.\n\n🖼 Sxemada: Via efferens - Purkinje, nuclei profundi, PCS, nucleus ruber, VL thalami, gyrus praecentralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_34.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Bedside cerebellar tests",
+          "bandlar": [
+            "Rapid alternating movements (pronation-supination)",
+            "Finger-to-nose and heel-to-shin",
+            "Gait, including tandem walking",
+            "Watch for intention tremor near the target"
+          ],
+          "izoh": "🩺 Miyachani tekshirish sinamalari.\n\n1️⃣ Tez almashinuvchi harakatlar - qo'l kaftini tez-tez aylantirish (pronatsiya-supinatsiya) yoki tizzaga navbat bilan kaft-orqa bilan urish. Buzilishi - disdiadoxokinez.\n2️⃣ Barmoq-burun - bemor barmog'ini o'z burniga, so'ng shifokor barmog'iga tekkizadi. Dismetriya va intensional titroq ko'rinadi.\n3️⃣ Tovon-tizza (tovon-boldir) - tovonni qarama-qarshi tizzaga qo'yib, boldir bo'ylab pastga sirpantirish - oyoq koordinatsiyasi.\n4️⃣ Yurish - keng oyoqli, chayqaluvchi yurish; tandem (tovon-barmoq) yurish eng sezgir.\n5️⃣ Intensional titroq - nishonga yaqinlashganda kuchayadi.\n\n🔸 Yarim shar lezyoni - o'sha tomondagi qo'l-oyoq sinamalari buziladi; vermis lezyoni - asosan yurish va tana, qo'l sinamalari normal bo'lishi mumkin.\n\n💡 USMLE: \"qaysi sinama miyachani tekshiradi?\" - Romberg EMAS (u proprioseptsiya uchun).\n\n🖼 Sxemada: beshta sinama.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cerebellar syndrome: overview of signs",
+          "bandlar": [
+            "Ataxia, hypotonia, scanning speech",
+            "Dyssynergia: dysmetria, intention tremor, dysdiadochokinesia",
+            "Nystagmus, vertigo, nausea and vomiting",
+            "Signs are ipsilateral; no paralysis, sensation intact"
+          ],
+          "izoh": "📌 Miyacha sindromi belgilari - umumiy ro'yxat (keyingi postlarda har birini alohida ko'ramiz).\n\n🔸 Ataksiya - harakatlarning muvofiqlashmaganligi; yurish va tana chayqalishi.\n🔸 Gipotoniya - passiv harakatga qarshilik kamaygan.\n🔸 Skandirlangan nutq - bo'g'inlarga bo'lingan, notekis nutq.\n🔸 Dissinergiya - mushaklar hamkorligi buzilishi:\n• dismetriya;\n• intensional titroq;\n• disdiadoxokinez.\n🔸 Nistagm, bosh aylanishi (vertigo), ko'ngil aynishi va qusish.\n\n🔸 Muhim:\n• belgilar lezyon bilan O'SHA tomonda;\n• falaj YO'Q, kuch saqlangan;\n• sezgi buzilmaydi.\n\n💡 Ingliz tilidagi yodlash usuli: DANISH - Dysdiadochokinesia, Ataxia, Nystagmus, Intention tremor, Scanning speech, Hypotonia.\n\n🖼 Sxemada: Syndroma cerebellare - olti guruh belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypotonia",
+          "bandlar": [
+            "Reduced resistance to passive movement",
+            "Loose, floppy joints",
+            "Pendular knee reflex",
+            "Strength is normal - unlike LMN lesions"
+          ],
+          "izoh": "🍝 Gipotoniya - miyacha belgisi.\n\n🔸 Ta'rif: shifokor bemorning qo'l yoki oyog'ini passiv harakatlantirganda qarshilik odatdagidan KAM.\n\n🔸 Ko'rinishi:\n• bo'g'imlar \"bo'sh\", ortiqcha harakatchan;\n• qo'l silkitilsa, panja erkin chayqaladi;\n• tizza refleksi \"mayatniksimon\" - boldir bir necha marta oldinga-orqaga tebranadi, tez to'xtamaydi.\n\n🔸 Mexanizm: miyacha odatda gamma-motoneyronlar va tushuvchi yo'llar orqali mushak tonusini qo'llab-quvvatlaydi; u zararlansa - tonus pasayadi (ayniqsa o'tkir, yarim shar lezyonlarida).\n\n🔸 Farq qilish: pastki motoneyron (LMN) lezyonida ham gipotoniya bor, lekin u yerda kuchsizlik, atrofiya va fassikulyatsiya bo'ladi; miyachada kuch normal.\n\n💡 USMLE: \"mayatniksimon tizza refleksi\" - miyacha.\n\n🖼 Sxemada: tizzada tebranuvchi boldir (reflexus pendularis).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Scanning speech",
+          "bandlar": [
+            "Words broken into separate syllables",
+            "Irregular rhythm and loudness (explosive)",
+            "A dysarthria (motor), not an aphasia",
+            "Classic in multiple sclerosis with cerebellar plaques"
+          ],
+          "izoh": "🗣 Skandirlangan nutq (scanning speech) - miyacha dizartriyasi.\n\n🔸 Ko'rinishi: bemor so'zlarni bo'g'inlarga bo'lib, notekis pauzalar bilan gapiradi; ba'zi bo'g'inlar baland, ba'zilari past - \"portlovchi\" nutq.\nMasalan: \"Qa...lay...siz...ah...vol...lar\".\n\n🔸 Mexanizm: til, lab, hiqildoq va nafas mushaklari harakatining vaqti va kuchi muvofiqlashmaydi - bu ham dissinergiya.\n\n🔸 Bu DIZARTRIYA - so'z tanlash, tushunish, grammatika saqlangan. AFAZIYA (Broca, Wernicke) emas.\n\n🔸 Sabablar: miyacha yarim sharlari yoki ikki tomonlama zararlanish; tarqoq skleroz (Charcot triadasi: nistagm, intensional titroq, skandirlangan nutq), alkogol intoksikatsiyasi.\n\n💡 USMLE: \"yosh ayol, nistagm, intensional titroq, skandirlangan nutq\" - tarqoq skleroz.\n\n🖼 Sxemada: oddiy va skandirlangan nutq (bo'g'inlar notekis).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dyssynergia and dysmetria",
+          "bandlar": [
+            "Dyssynergia: loss of coordinated muscle activity",
+            "Dysmetria: cannot judge distance - over or undershoot",
+            "Seen on finger-to-nose and heel-to-shin",
+            "Components: dysmetria, intention tremor, dysdiadochokinesia"
+          ],
+          "izoh": "🎯 Dissinergiya - bir harakatda qatnashadigan mushaklarning hamkorligi buzilishi. Murakkab harakat bo'laklarga \"parchalanadi\".\n\n🔸 Uchta komponenti:\n• dismetriya;\n• intensional titroq;\n• disdiadoxokinez.\n\n🔸 DISMETRIYA - harakat masofasi va kuchini to'g'ri o'lchay olmaslik:\n• gipermetriya - qo'l nishondan o'tib ketadi (ko'proq uchraydi);\n• gipometriya - nishonga yetmay to'xtaydi;\n• bemor qo'lini nishonga to'g'ri olib bora olmaydi.\n\n🔸 Sinamalar: barmoq-burun, tovon-tizza, ko'zlarda - sakkadalar dismetriyasi.\n\n🔸 Joylashuv: yarim shar va dentat yadro - o'sha tomondagi qo'l-oyoqda.\n\n💡 USMLE: \"barmoq-burun sinamasida barmoq burunni o'tib ketadi, ko'z ochiq yoki yumuqligiga bog'liq emas\" - miyacha dismetriyasi.\n\n🖼 Sxemada: normalis, hypermetria, hypometria yo'nalishlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Intention tremor vs resting tremor",
+          "bandlar": [
+            "Intention tremor: absent at rest, worst near the target",
+            "Cerebellar, same side as the lesion",
+            "Resting tremor: worst at rest, fades with movement",
+            "Resting tremor = Parkinson disease (substantia nigra)"
+          ],
+          "izoh": "📳 Titroqlarni farqlash - USMLE sevimli mavzusi.\n\n🔸 INTENSIONAL titroq (miyacha):\n• tinch holatda YO'Q;\n• harakat boshlanganda paydo bo'ladi va nishonga YAQINLASHGAN sari kuchayadi;\n• qo'l nishonga yeta olmaydi;\n• o'sha tomondagi yarim shar / dentat yadro / yuqori oyoqcha zararlanishi.\n\n🔸 TINCH HOLAT titrog'i (Parkinson):\n• qo'l tizzada dam olayotganda MAKSIMAL, \"tangalar sanash\" (pill-rolling);\n• ixtiyoriy harakatda kamayadi yoki to'xtaydi;\n• qora modda (substantia nigra) dofaminergik neyronlari yo'qolishi.\n\n🔸 Uchinchisi - essensial (postural) titroq: qo'l oldinga cho'zilganda, oilaviy, alkogol kamaytiradi, beta-bloker bilan davolanadi.\n\n💡 USMLE: \"stakan og'ziga yaqinlashganda qo'l kuchli qaltiraydi\" - miyacha.\n\n🖼 Sxemada: intensional va tinch holat titrog'i to'lqinlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dysdiadochokinesia",
+          "bandlar": [
+            "Cannot perform rapid alternating movements",
+            "Slow, irregular pronation-supination",
+            "Over- or undershoots each hand position",
+            "Ipsilateral to a cerebellar hemisphere lesion"
+          ],
+          "izoh": "🔄 Disdiadoxokinez - tez almashinuvchi harakatlarni bajara olmaslik.\n\n🔸 Sinama: bemor kaftini sonida yoki boshqa kaftida tez-tez ag'daradi (kaft - kaft orqasi), ya'ni pronatsiya-supinatsiya.\n\n🔸 Normal: bir xil tezlik, bir xil amplituda, ritmik.\n🔸 Miyacha lezyonida:\n• harakat sekin va notekis;\n• qo'l har safar kerakli holatdan o'tib ketadi yoki yetmay qoladi;\n• ritm buziladi, ovozi (shapatilash) notekis.\n\n🔸 Mexanizm: agonist va antagonist mushaklar navbat bilan tez yoqilib-o'chishi kerak; miyacha bu vaqtni boshqara olmaydi - aslida harakat yo'nalishi o'zgargandagi dismetriya.\n\n🔸 Joylashuv: o'sha tomondagi yarim shar.\n\n💡 USMLE: \"chap qo'li bilan kaftini tez aylantira olmaydi\" - CHAP miyacha yarim shari.\n\n🖼 Sxemada: normal va buzilgan pronatsiya-supinatsiya ritmi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Other cerebellar signs: nystagmus, vertigo, vomiting",
+          "bandlar": [
+            "Gaze-evoked nystagmus",
+            "Vertical nystagmus: upbeat or downbeat",
+            "Vertigo, nausea and vomiting",
+            "Mostly flocculonodular lobe and vestibular links"
+          ],
+          "izoh": "👀 Miyachaning boshqa belgilari.\n\n🔸 NISTAGM:\n• \"qarash bilan chaqiriladigan\" (gaze-evoked) - bemor yon tomonga qaraganda ko'z sekin o'rtaga qaytadi va tez sakrab qaytadi; ko'zni chetda ushlay olmaydi;\n• vertikal nistagm - yuqoriga (upbeat) yoki pastga (downbeat) urilish;\n• downbeat nistagm - bo'yin-uzunchoq miya chegarasi zararlanishi (masalan, Chiari malformatsiyasi).\n\n🔸 VERTIGO (bosh aylanishi), KO'NGIL AYNISHI, QUSISH - flokkulonodulyar bo'lak va vestibulyar yadrolar aloqasi buzilganda.\n\n🔸 Ogohlantirish: to'satdan bosh aylanishi + ataksiya + bosh og'rig'i + qusish - miyacha infarkti yoki qon quyilishi bo'lishi mumkin; shish miya ustunini bosib, gidrotsefaliya va o'limga olib kelishi mumkin.\n\n💡 USMLE: \"bosh aylanishi va yura olmaslik, lekin kuch normal\" - miyacha insultini istisno qiling.\n\n🖼 Sxemada: gorizontal va vertikal nistagm, Notae.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Romberg test: sensory, not cerebellar, ataxia",
+          "bandlar": [
+            "Feet together, eyes closed",
+            "Positive: falls only when eyes are closed",
+            "Means proprioception loss (sensory ataxia)",
+            "Cerebellar ataxia is unsteady even with eyes open"
+          ],
+          "izoh": "🙈 Romberg sinamasi - nomiga qaramay, miyachani emas, PROPRIOSEPTSIYANI tekshiradi.\n\n🔸 Bajarish: oyoqlar jips, avval ko'z ochiq, so'ng yumuq.\n\n🔸 Musbat Romberg: ko'z ochiqda barqaror, ko'z yumilganda chayqaladi yoki yiqiladi.\n➡️ Ma'nosi: bemor proprioseptsiya yo'qligini KO'RISH bilan qoplab turgan edi - SENSOR ataksiya.\n\n🔸 Sabablar: orqa ustunlar zararlanishi (tabes dorsalis, B12 yetishmasligi), og'ir periferik sezgi neyropatiyasi.\n\n🔸 Miyacha ataksiyasida: bemor ko'z OCHIQ holatda ham beqaror - ko'rish yordam bermaydi. Shuning uchun Romberg \"musbat\" deb hisoblanmaydi.\n\n🔸 Friedreich ataksiyasida ikkalasi ham bor (orqa ustun + spinoserebellyar yo'l).\n\n💡 USMLE: \"qorong'ida, yuzini yuvayotganda yiqiladi\" - sensor ataksiya; \"doim chayqaladi\" - miyacha.\n\n🖼 Sxemada: ko'z ochiq - barqaror; ko'z yumuq - chayqaladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Lateral vs midline cerebellar lesions",
+          "bandlar": [
+            "Lateral: hemisphere, dentate - limbs on the same side",
+            "Lateral: dysmetria, intention tremor, fall toward lesion",
+            "Midline: vermis, other deep nuclei, flocculonodular lobe",
+            "Midline: truncal ataxia, wide gait, nystagmus"
+          ],
+          "izoh": "↔️ Lezyonni joylashtirish: lateral yoki o'rta chiziq?\n\n🔸 LATERAL lezyon:\n• miyacha yarim shari va dentat yadro;\n• o'sha tomondagi QO'L-OYOQLAR (ekstremitetlar) zararlanadi;\n• dismetriya, intensional titroq, disdiadoxokinez;\n• bemor lezyon tomoniga og'adi va yiqiladi.\n\n🔸 O'RTA CHIZIQ lezyoni:\n• vermis, emboliform, globoz va fastigial yadrolar, flokkulonodulyar bo'lak;\n• TANA zararlanadi - tana ataksiyasi, keng oyoqli yurish, tik tura olmaslik;\n• nistagm, bosh aylanishi;\n• qo'l sinamalari nisbatan normal.\n\n➡️ Qoida: lateral - limbs (qo'l-oyoq), medial - trunk (tana).\n\n💡 USMLE: \"bola tik turganda chayqaladi, lekin barmoq-burun yaxshi\" - o'rta chiziq (vermis); \"o'ng qo'l dismetriyasi\" - o'ng yarim shar.\n\n🖼 Sxemada: lateral (hemisphaerium) va medial (vermis) lezyon taqqoslash.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Anterior vermis lesion: alcohol and gait ataxia",
+          "bandlar": [
+            "Chronic alcohol use degenerates the anterior superior vermis",
+            "Represents the legs: wide-based gait ataxia",
+            "Arms and speech often relatively spared",
+            "Poor nutrition (thiamine) contributes"
+          ],
+          "izoh": "🍸 Oldingi vermis lezyoni - ko'pincha surunkali ALKOGOLIZM natijasi.\n\n🔸 Nima bo'ladi: vermisning oldingi-yuqori qismida (oldingi bo'lakda) Purkinje hujayralari degeneratsiyasi va atrofiyasi; ovqatlanish yetishmasligi (tiamin) ham hissa qo'shadi.\n\n🔸 Bu soha asosan OYOQLAR va tana uchun javob beradi, shuning uchun:\n• yurish ATAKSIYASI - keng oyoqli, chayqaluvchi yurish;\n• tovon-tizza sinamasi buzilgan;\n• qo'llar va nutq ko'pincha nisbatan saqlangan.\n\n🔸 O'tkir alkogol mastligi esa butun miyachaga vaqtincha ta'sir qiladi: nistagm, dizartriya, ataksiya - politsiya \"to'g'ri chiziqda yurish\" sinamasining asosi.\n\n🔸 Farqlash: Wernicke ensefalopatiyasi (tiamin) - ataksiya + oftalmoplegiya + chalkashlik; mamillyar tanachalar zararlanadi.\n\n💡 USMLE: \"uzoq yillik alkogol, keng oyoqli yurish, qo'llar normal\" - oldingi vermis.\n\n🖼 Sxemada: vermis, lobus anterior (qizil) va fissura prima.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Posterior vermis lesion: midline tumors in children",
+          "bandlar": [
+            "Medulloblastoma or ependymoma of the 4th ventricle region",
+            "Truncal ataxia: cannot sit or stand steadily",
+            "Obstructive hydrocephalus: morning headache, vomiting",
+            "Flocculonodular involvement adds nystagmus"
+          ],
+          "izoh": "🧒 Orqa vermis lezyoni - ko'pincha bolalarning o'rta chiziq o'smalari.\n\n🔸 Sabablar:\n• MEDULLOBLASTOMA - vermisdan o'sadigan yuqori xavfli embrional o'sma; bolalarda eng ko'p uchraydigan yomon sifatli miya o'smalaridan; likvor orqali tarqaladi (\"drop\" metastazlar);\n• EPENDIMOMA - IV qorincha devoridan; mikroskopda perivaskulyar psevdorozetkalar.\n\n🔸 Klinika:\n• TANA ataksiyasi - o'tirganda ham chayqaladi, tik tura olmaydi;\n• IV qorinchani bosib, obstruktiv gidrotsefaliya: ertalabki bosh og'rig'i, qusish, papilla shishi;\n• flokkulonodulyar bo'lak ham zararlansa - nistagm.\n\n💡 USMLE: \"6 yoshli bola, ertalabki qusish, tana ataksiyasi, orqa kalla chuqurchasining o'rta chizig'ida o'sma\" - medulloblastoma; Homer-Wright rozetkalari.\n\n🖼 Rasmda: IV qorincha orqadan - vermis (Uvula, Pyramis, Tuber, Nodulus), Flocculus, Apertura medialis (Magendie) va Apertura lateralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_46.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Ataxia telangiectasia: clinical picture",
+          "bandlar": [
+            "Autosomal recessive",
+            "Ataxia in the first year(s) of life, cerebellar atrophy",
+            "Telangiectasias of ears, nose, face, neck, conjunctiva",
+            "Recurrent sinopulmonary infections, cancer risk"
+          ],
+          "izoh": "🕷 Ataksiya-telangiektaziya (Louis-Bar sindromi) - irsiy miyacha ataksiyasi + immunodefitsit.\n\n🔸 Irsiylanish: autosom-RETSESSIV.\n\n🔸 Klinika:\n• ataksiya hayotning ilk yilida (yurishni boshlaganda) - miyacha atrofiyasi tufayli, asta zo'rayadi;\n• TELANGIEKTAZIYALAR - kapillyarlarning kengayishi: quloq, burun, yuz, bo'yin terisida va ko'z kon'yunktivasida (keyinroq paydo bo'ladi);\n• takroriy sinus va o'pka infeksiyalari;\n• og'ir immunodefitsit;\n• o'sma xavfi yuqori.\n\n🔸 Triada (3 A): Ataxia (miyacha), Angiomalar (telangiektaziya), IgA yetishmasligi.\n\n💡 USMLE: \"yurishni boshlagandan beri chayqaladi, ko'zida qizil tomirchalar, tez-tez sinusit\" - ataksiya-telangiektaziya.\n\n🖼 Sxemada: triada va asosiy belgilar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_47.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ataxia telangiectasia: ATM gene and labs",
+          "bandlar": [
+            "ATM defect: DNA double-strand breaks not detected",
+            "Cell cycle not halted -> mutations accumulate",
+            "High AFP; low IgA, IgG, IgE; lymphopenia",
+            "Radiation sensitivity; lymphoma and leukemia risk"
+          ],
+          "izoh": "🧬 Ataksiya-telangiektaziya mexanizmi.\n\n🔸 ATM geni (11-xromosoma) - DNKdagi ikki zanjirli uzilishlarni \"sezuvchi\" kinaza.\n\n🔸 Zanjir:\n1️⃣ ATM nuqsoni;\n2️⃣ DNK shikastlanishi aniqlanmaydi;\n3️⃣ hujayra sikli to'xtatilmaydi (p53 orqali nazorat ishlamaydi);\n4️⃣ mutatsiyalar to'planadi -> o'smalar va hujayralar o'limi (ayniqsa miyacha Purkinje hujayralari).\n\n🔸 Laboratoriya:\n• ALFA-FETOPROTEIN oshgan (diagnostik belgi);\n• IgA, IgG, IgE kamaygan;\n• limfopeniya;\n• MRTda miyacha atrofiyasi.\n\n🔸 Ionlashtiruvchi nurlanishga juda SEZGIR - rentgen tekshiruvlari cheklanadi; limfoma va leykemiya xavfi yuqori.\n\n💡 USMLE: \"ataksiya + telangiektaziya + yuqori AFP\" - ATM; nurlanishdan saqlaning.\n\n🖼 Sxemada: mexanizm zanjiri va laboratoriya topilmalari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_48.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Friedreich ataxia: genetics",
+          "bandlar": [
+            "Autosomal recessive GAA trinucleotide repeat",
+            "Frataxin gene on chromosome 9",
+            "Frataxin: mitochondrial iron-binding protein",
+            "More repeats -> earlier, more severe disease"
+          ],
+          "izoh": "🧬 Friedreich ataksiyasi - eng ko'p uchraydigan irsiy ataksiya.\n\n🔸 Irsiylanish: autosom-RETSESSIV; TRINUKLEOTID takrorlanish kasalligi - (GAA)n.\n\n🔸 Gen: 9-xromosomadagi FRATAKSIN geni.\n\n🔸 Mexanizm:\n• GAA takrorlanishlari ko'payadi -> gen transkripsiyasi pasayadi -> frataksin KAMAYADI;\n• frataksin - mitoxondriyadagi temir bog'lovchi oqsil (temir-oltingugurt klasterlari uchun kerak);\n• u yetishmasa temir mitoxondriyada to'planadi, oksidlovchi stress -> mitoxondriya disfunksiyasi -> hujayra o'limi.\n\n🔸 Ko'proq zararlanadigan to'qimalar - energiyaga \"och\": miya va orqa miya, yurak, oshqozon osti bezi.\n\n🔸 Takrorlanishlar qancha ko'p bo'lsa, kasallik shuncha erta boshlanadi va og'ir kechadi.\n\n💡 USMLE: trinukleotidlar - GAA = Friedreich (\"Ataxic GAAit\"), CAG = Huntington, CGG = mo'rt X, CTG = miotonik distrofiya.\n\n🖼 Sxemada: genetikadan degeneratsiyagacha zanjir.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_49.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Friedreich ataxia: which tracts degenerate",
+          "bandlar": [
+            "Lateral corticospinal tract -> spastic weakness, Babinski",
+            "Spinocerebellar tracts -> ataxia",
+            "Dorsal columns -> lost vibration and proprioception",
+            "Dorsal root ganglia -> absent deep tendon reflexes"
+          ],
+          "izoh": "🧵 Friedreich ataksiyasida orqa miyaning qaysi qismlari zararlanadi?\n\n🔸 Lateral kortikospinal yo'l -> spastik kuchsizlik, Babinski belgisi musbat (yuqori motoneyron).\n🔸 Spinoserebellyar yo'llar -> ATAKSIYA.\n🔸 Orqa ustunlar (funiculus posterior) -> vibratsiya va proprioseptsiya yo'qoladi; Romberg musbat.\n🔸 Orqa ildiz gangliyalari -> refleks yoyining sezuvchi qismi uziladi -> chuqur pay reflekslari YO'Q.\n\n➡️ G'alati, lekin tipik kombinatsiya: Babinski musbat, ammo tizza va to'piq reflekslari yo'q.\n\n🔸 Bu manzara B12 yetishmasligi (subakut kombinatsiyalangan degeneratsiya) bilan o'xshash - ikkalasida orqa va lateral ustunlar; Friedreichda qo'shimcha ravishda spinoserebellyar yo'llar, gangliyalar va yosh bemor.\n\n💡 USMLE: \"o'smir, ataksiya, reflekslar yo'q, Babinski musbat\" - Friedreich.\n\n🖼 Sxemada: orqa miya kesimi - funiculus posterior, tr. corticospinalis lateralis, tr. spinocerebellaris (pushti).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_50.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Friedreich ataxia: clinical features and cause of death",
+          "bandlar": [
+            "Childhood onset: staggering gait, frequent falls",
+            "Nystagmus, dysarthria; pes cavus, hammer toes, kyphoscoliosis",
+            "Diabetes mellitus",
+            "Hypertrophic cardiomyopathy - most common cause of death"
+          ],
+          "izoh": "❤️ Friedreich ataksiyasi klinikasi.\n\n🔸 Boshlanishi: bolalik yoki o'smirlik.\n\n🔸 Nevrologik:\n• chayqaluvchi yurish, tez-tez yiqilish;\n• nistagm, dizartriya;\n• reflekslar yo'q, Babinski musbat, vibratsiya sezgisi yo'q.\n\n🔸 Suyak-skelet:\n• pes cavus (baland gumbazli oyoq), bolg'asimon barmoqlar;\n• kifoskolioz.\n\n🔸 Endokrin: qandli diabet (oshqozon osti bezi zararlanishi).\n\n🔸 Yurak: GIPERTROFIK KARDIOMIOPATIYA - eng ko'p o'lim sababi (yurak yetishmovchiligi, aritmiyalar).\n\n🔸 Yodlash: Friedreich - \"fratastic\" frat-akang: doim chayqalib yiqiladi, lekin yuragi KATTA (gipertrofik); \"Ataxic GAAit\".\n\n💡 USMLE: \"Friedreich bemorida eng ko'p o'lim sababi?\" - gipertrofik kardiomiopatiya. Har bemorga EKG va exokardiografiya.\n\n🖼 Sxemada: nevrologik, suyak va yurak belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d17_51.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 3-week-old boy has fever, poor feeding and lethargy. His fontanelle is bulging. His mother had no prenatal screening. CSF shows many neutrophils, high protein and low glucose; Gram stain shows gram-positive cocci in chains.",
+          "savol": "Which organism is most likely?",
+          "javoblar": [
+            "Streptococcus agalactiae",
+            "Streptococcus pneumoniae",
+            "Neisseria meningitidis",
+            "Haemophilus influenzae type b",
+            "Enterovirus"
+          ],
+          "togri": 0,
+          "izoh": "Chaqaloq (0-6 oy) + zanjirli grammusbat kokklar = B guruh streptokokk (GBS). Onada skrining o'tkazilmagan.",
+          "vinyetka_uz": "3 haftalik o'g'il bolada isitma, yomon emish va letargiya. Liqildog'i bo'rtib chiqqan. Onasi homiladorlikda skriningdan o'tmagan. Likvorda ko'p neytrofillar, oqsil yuqori, glyukoza past; Gram bo'yog'ida zanjir hosil qilgan grammusbat kokklar.",
+          "savol_uz": "Eng ehtimolli qo'zg'atuvchi qaysi?",
+          "javoblar_uz": [
+            "B guruh streptokokk",
+            "pnevmokokk",
+            "meningokokk",
+            "Hib",
+            "enterovirus"
+          ]
+        },
+        {
+          "vinyetka": "A 74-year-old man has fever, headache and confusion. CSF shows neutrophils, high protein and low glucose. Gram stain shows small gram-positive rods.",
+          "savol": "Which drug must be added to ceftriaxone and vancomycin?",
+          "javoblar": [
+            "Ampicillin",
+            "Acyclovir",
+            "Fluconazole",
+            "Metronidazole",
+            "Rifampin"
+          ],
+          "togri": 0,
+          "izoh": "Keksa + grammusbat tayoqcha = Listeria. Sefalosporinlar uni qamramaydi - ampitsillin qo'shiladi.",
+          "vinyetka_uz": "74 yoshli erkakda isitma, bosh og'rig'i va ong chalkashligi. Likvorda neytrofillar, oqsil yuqori, glyukoza past. Gram bo'yog'ida mayda grammusbat tayoqchalar.",
+          "savol_uz": "Seftriakson va vankomitsinga qaysi dori qo'shilishi shart?",
+          "javoblar_uz": [
+            "ampitsillin",
+            "atsiklovir",
+            "flukonazol",
+            "metronidazol",
+            "rifampitsin"
+          ]
+        },
+        {
+          "vinyetka": "An 18-year-old college student living in a dormitory develops fever, severe headache and neck stiffness over 12 hours. She has a spreading petechial rash and blood pressure of 82/50 mm Hg.",
+          "savol": "What is the most likely organism?",
+          "javoblar": [
+            "Gram-negative diplococcus",
+            "Gram-positive cocci in chains",
+            "Gram-positive rod",
+            "Encapsulated yeast",
+            "Gram-negative coccobacillus"
+          ],
+          "togri": 0,
+          "izoh": "Yotoqxona + petexial toshma + shok = N. meningitidis (grammanfiy diplokokk). Xonadoshlarga rifampitsin/siprofloksatsin.",
+          "vinyetka_uz": "Yotoqxonada yashovchi 18 yoshli talaba qizda 12 soat ichida isitma, kuchli bosh og'rig'i va ensa rigidligi paydo bo'ldi. Terida tarqalayotgan petexial toshma, qon bosimi 82/50 mm sim. ust.",
+          "savol_uz": "Eng ehtimolli qo'zg'atuvchi qaysi?",
+          "javoblar_uz": [
+            "grammanfiy diplokokk",
+            "zanjirli grammusbat kokk",
+            "grammusbat tayoqcha",
+            "kapsulali achitqi",
+            "grammanfiy kokkobatsilla"
+          ]
+        },
+        {
+          "vinyetka": "In August, a 22-year-old man has fever, headache and photophobia. He is alert and oriented. CSF: opening pressure normal, 150 lymphocytes/mm3, protein slightly high, glucose normal, Gram stain negative.",
+          "savol": "What is the most likely cause?",
+          "javoblar": [
+            "Enterovirus",
+            "Streptococcus pneumoniae",
+            "Mycobacterium tuberculosis",
+            "Cryptococcus neoformans",
+            "Listeria monocytogenes"
+          ],
+          "togri": 0,
+          "izoh": "Yoz, limfotsitoz, glyukoza normal, ong saqlangan - aseptik (virusli) meningit; eng ko'p sababi enterovirus (Coxsackie).",
+          "vinyetka_uz": "Avgust oyida 22 yoshli erkakda isitma, bosh og'rig'i va yorug'likdan qo'rqish. Ongi aniq. Likvor: bosim normal, 150 limfotsit/mm³, oqsil biroz yuqori, glyukoza normal, Gram manfiy.",
+          "savol_uz": "Eng ehtimolli sabab qaysi?",
+          "javoblar_uz": [
+            "enterovirus",
+            "pnevmokokk",
+            "sil mikobakteriyasi",
+            "kriptokokk",
+            "Listeria"
+          ]
+        },
+        {
+          "vinyetka": "A 38-year-old man with untreated HIV has had worsening headache and fever for 3 weeks. CD4 count is 45/mm3. Opening pressure is very high, and India ink stain of CSF shows budding yeasts with wide clear halos.",
+          "savol": "What is the best initial treatment?",
+          "javoblar": [
+            "Amphotericin B plus flucytosine",
+            "Fluconazole alone",
+            "Ceftriaxone plus vancomycin",
+            "Acyclovir",
+            "Pyrimethamine plus sulfadiazine"
+          ],
+          "togri": 0,
+          "izoh": "OIV, CD4<100, tushda kapsulali achitqi - Cryptococcus. Induksiya: amfoteritsin B + flutsitozin, keyin flukonazol.",
+          "vinyetka_uz": "Davolanmagan OIV bilan yashovchi 38 yoshli erkakda 3 hafta davomida kuchayib borayotgan bosh og'rig'i va isitma. CD4 = 45/mm³. Likvor bosimi juda yuqori, tush (India ink) bo'yog'ida keng oq gardishli kurtaklanuvchi achitqilar.",
+          "savol_uz": "Eng to'g'ri boshlang'ich davo qaysi?",
+          "javoblar_uz": [
+            "amfoteritsin B + flutsitozin",
+            "faqat flukonazol",
+            "seftriakson + vankomitsin",
+            "atsiklovir",
+            "pirimetamin + sulfadiazin"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old recent immigrant has 4 weeks of fever, weight loss and headache, now with a right CN VI palsy. CSF: lymphocytes, protein 250 mg/dL, glucose 20 mg/dL. Gram stain is negative.",
+          "savol": "What is the most likely cause?",
+          "javoblar": [
+            "Mycobacterium tuberculosis",
+            "Enterovirus",
+            "Neisseria meningitidis",
+            "HSV-2",
+            "Streptococcus agalactiae"
+          ],
+          "togri": 0,
+          "izoh": "Sekin boshlanish, limfotsitlar, oqsil juda yuqori, glyukoza past, bosh miya nervi falaji (bazal meningit) - sil meningiti.",
+          "vinyetka_uz": "Yaqinda ko'chib kelgan 45 yoshli bemorda 4 hafta davomida isitma, ozish va bosh og'rig'i, endi o'ng VI nerv falaji. Likvor: limfotsitlar, oqsil 250 mg/dl, glyukoza 20 mg/dl. Gram manfiy.",
+          "savol_uz": "Eng ehtimolli sabab qaysi?",
+          "javoblar_uz": [
+            "sil mikobakteriyasi",
+            "enterovirus",
+            "meningokokk",
+            "HSV-2",
+            "B guruh streptokokk"
+          ]
+        },
+        {
+          "vinyetka": "A 2-year-old boy whose parents refused all vaccines has fever, vomiting and neck stiffness. CSF shows neutrophils and low glucose; Gram stain shows small gram-negative coccobacilli.",
+          "savol": "Which organism is most likely?",
+          "javoblar": [
+            "Haemophilus influenzae type b",
+            "Neisseria meningitidis",
+            "Escherichia coli",
+            "Listeria monocytogenes",
+            "Streptococcus pneumoniae"
+          ],
+          "togri": 0,
+          "izoh": "Emlanmagan bola + grammanfiy kokkobatsilla = Hib. Konyugat vaksina tufayli bugun asosan emlanmaganlarda.",
+          "vinyetka_uz": "Ota-onasi barcha emlashlardan bosh tortgan 2 yoshli o'g'il bolada isitma, qusish va ensa rigidligi. Likvorda neytrofillar, glyukoza past; Gram bo'yog'ida mayda grammanfiy kokkobatsillalar.",
+          "savol_uz": "Eng ehtimolli qo'zg'atuvchi qaysi?",
+          "javoblar_uz": [
+            "H. influenzae b",
+            "meningokokk",
+            "E. coli",
+            "Listeria",
+            "pnevmokokk"
+          ]
+        },
+        {
+          "vinyetka": "A 56-year-old man with 30 years of heavy drinking has a progressive unsteady, wide-based gait. Finger-to-nose testing and speech are nearly normal. Heel-to-shin testing is impaired bilaterally.",
+          "savol": "Which structure is most likely degenerated?",
+          "javoblar": [
+            "Anterior superior vermis",
+            "Lateral cerebellar hemispheres",
+            "Dentate nuclei",
+            "Dorsal columns",
+            "Substantia nigra"
+          ],
+          "togri": 0,
+          "izoh": "Alkogol oldingi-yuqori vermisni (oyoqlar) zararlaydi - keng oyoqli yurish ataksiyasi, qo'llar va nutq saqlanadi.",
+          "vinyetka_uz": "30 yil ko'p ichgan 56 yoshli erkakda asta kuchayuvchi beqaror, keng oyoqli yurish. Barmoq-burun sinamasi va nutqi deyarli normal. Tovon-tizza sinamasi ikki tomonda buzilgan.",
+          "savol_uz": "Qaysi tuzilma degeneratsiyaga uchragan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "oldingi-yuqori vermis",
+            "lateral yarim sharlar",
+            "dentat yadrolar",
+            "orqa ustunlar",
+            "qora modda"
+          ]
+        },
+        {
+          "vinyetka": "A 6-year-old boy has 6 weeks of morning headaches and vomiting. He sways when sitting and cannot stand without support, but finger-to-nose testing is accurate. MRI shows a midline mass in the posterior fossa filling the 4th ventricle.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Medulloblastoma",
+            "Pilocytic astrocytoma of a hemisphere",
+            "Craniopharyngioma",
+            "Vestibular schwannoma",
+            "Glioblastoma"
+          ],
+          "togri": 0,
+          "izoh": "Bola, o'rta chiziq (vermis), IV qorincha, tana ataksiyasi, gidrotsefaliya belgilari - medulloblastoma.",
+          "vinyetka_uz": "6 yoshli o'g'il bolada 6 haftadan beri ertalabki bosh og'rig'i va qusish. O'tirganda chayqaladi, yordamsiz tura olmaydi, lekin barmoq-burun sinamasi aniq. MRTda orqa kalla chuqurchasida IV qorinchani to'ldirgan o'rta chiziq o'smasi.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "medulloblastoma",
+            "yarim shar pilotsitar astrotsitomasi",
+            "kraniofaringioma",
+            "vestibulyar shvannoma",
+            "glioblastoma"
+          ]
+        },
+        {
+          "vinyetka": "A 63-year-old woman has a tremor of the right hand that is absent at rest and becomes coarser as her finger approaches the examiner's finger. She overshoots the target and falls to the right. Strength and sensation are normal.",
+          "savol": "Where is the lesion most likely located?",
+          "javoblar": [
+            "Right cerebellar hemisphere",
+            "Left cerebellar hemisphere",
+            "Cerebellar vermis",
+            "Left substantia nigra",
+            "Right dorsal columns"
+          ],
+          "togri": 0,
+          "izoh": "Intensional titroq + dismetriya o'ng qo'lda, o'ngga yiqilish - miyacha o'sha tomonni boshqaradi: O'NG yarim shar.",
+          "vinyetka_uz": "63 yoshli ayolda o'ng qo'l titrog'i: tinch holatda yo'q, barmog'i shifokor barmog'iga yaqinlashgan sari kuchayadi. Nishondan o'tib ketadi va o'ngga yiqiladi. Kuch va sezgi normal.",
+          "savol_uz": "Lezyon qayerda bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "o'ng yarim shar",
+            "chap yarim shar",
+            "vermis",
+            "chap qora modda",
+            "o'ng orqa ustunlar"
+          ]
+        },
+        {
+          "vinyetka": "A small infarct in the dorsal midbrain-pontine junction destroys the main bundle carrying fibers from the dentate and interposed nuclei toward the red nucleus and thalamus.",
+          "savol": "Which structure was damaged?",
+          "javoblar": [
+            "Superior cerebellar peduncle",
+            "Middle cerebellar peduncle",
+            "Inferior cerebellar peduncle",
+            "Medial lemniscus",
+            "Corticospinal tract"
+          ],
+          "togri": 0,
+          "izoh": "Dentat/interpozit yadrolar chiqishi yuqori oyoqcha (brachium conjunctivum) orqali, o'rta miyada kesishib, qizil yadro va talamusga.",
+          "vinyetka_uz": "O'rta miya va ko'prik chegarasining dorsal qismidagi kichik infarkt dentat va interpozit yadrolardan qizil yadro va talamusga boruvchi asosiy tolalar dastasini yemirdi.",
+          "savol_uz": "Qaysi tuzilma zararlangan?",
+          "javoblar_uz": [
+            "yuqori oyoqcha",
+            "o'rta oyoqcha",
+            "pastki oyoqcha",
+            "medial lemnisk",
+            "kortikospinal yo'l"
+          ]
+        },
+        {
+          "vinyetka": "A researcher records a powerful, direct, one-to-one excitatory input onto a single Purkinje cell in the left cerebellar cortex.",
+          "savol": "Where do the cell bodies of these fibers lie?",
+          "javoblar": [
+            "Right inferior olivary nucleus",
+            "Left pontine nuclei",
+            "Left Clarke nucleus",
+            "Right vestibular nuclei",
+            "Left granule cell layer"
+          ],
+          "togri": 0,
+          "izoh": "Purkinjega bevosita kuchli kirish - chirmashuvchi tola; manbai faqat QARAMA-QARSHI pastki oliva yadrosi.",
+          "vinyetka_uz": "Tadqiqotchi chap miyacha po'stlog'idagi bitta Purkinje hujayrasiga kuchli, bevosita, \"birga-bir\" qo'zg'atuvchi kirishni qayd etdi.",
+          "savol_uz": "Bu tolalarning hujayra tanalari qayerda?",
+          "javoblar_uz": [
+            "o'ng pastki oliva",
+            "chap ko'prik yadrolari",
+            "chap Clarke yadrosi",
+            "o'ng vestibulyar yadrolar",
+            "chap donador qavat"
+          ]
+        },
+        {
+          "vinyetka": "A 60-year-old man is stable when standing with feet together and eyes open but sways and nearly falls when he closes his eyes. Vibration sense is absent at the toes. Finger-to-nose testing is normal.",
+          "savol": "Which structure is most likely affected?",
+          "javoblar": [
+            "Dorsal columns",
+            "Cerebellar vermis",
+            "Cerebellar hemisphere",
+            "Vestibular nuclei",
+            "Lateral corticospinal tract"
+          ],
+          "togri": 0,
+          "izoh": "Romberg musbat + vibratsiya yo'q - sensor ataksiya (orqa ustunlar). Miyachada ko'z ochiqda ham beqaror bo'lardi.",
+          "vinyetka_uz": "60 yoshli erkak oyoqlari jips, ko'zi ochiq holatda barqaror turadi, lekin ko'zini yumsa chayqaladi va yiqilishiga oz qoladi. Oyoq barmoqlarida vibratsiya sezgisi yo'q. Barmoq-burun sinamasi normal.",
+          "savol_uz": "Qaysi tuzilma zararlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "orqa ustunlar",
+            "vermis",
+            "miyacha yarim shari",
+            "vestibulyar yadrolar",
+            "lateral kortikospinal yo'l"
+          ]
+        },
+        {
+          "vinyetka": "A 4-year-old girl has had an unsteady gait since she began walking and now has red, dilated vessels on her conjunctivae and ears. She has frequent sinusitis and pneumonia. Serum IgA is low.",
+          "savol": "Which additional lab finding is expected?",
+          "javoblar": [
+            "Elevated alpha-fetoprotein",
+            "Elevated IgE",
+            "Low serum calcium",
+            "Low CD18 expression",
+            "Elevated serum copper"
+          ],
+          "togri": 0,
+          "izoh": "Ataksiya + telangiektaziya + infeksiyalar + IgA past = ataksiya-telangiektaziya; AFP oshgan bo'ladi.",
+          "vinyetka_uz": "4 yoshli qiz yura boshlaganidan beri beqaror yuradi, endi ko'z kon'yunktivasi va quloqlarida qizil, kengaygan tomirchalar bor. Tez-tez sinusit va pnevmoniya bilan og'riydi. Zardobda IgA past.",
+          "savol_uz": "Yana qaysi laboratoriya topilmasi kutiladi?",
+          "javoblar_uz": [
+            "AFP oshgan",
+            "IgE oshgan",
+            "kalsiy past",
+            "CD18 kam",
+            "mis oshgan"
+          ]
+        },
+        {
+          "vinyetka": "The girl in the previous case is found to have a mutation in a kinase that senses DNA damage. Her physician recommends minimizing x-ray and CT exposure.",
+          "savol": "What is the underlying cellular defect?",
+          "javoblar": [
+            "Failure to detect DNA double-strand breaks",
+            "Defective nucleotide excision repair",
+            "Defective DNA mismatch repair",
+            "Trinucleotide repeat expansion",
+            "Defective lysosomal trafficking"
+          ],
+          "togri": 0,
+          "izoh": "ATM nuqsoni: DNK ikki zanjirli uzilishi sezilmaydi, sikl to'xtamaydi - nurlanishga sezgirlik, limfoma/leykemiya xavfi.",
+          "vinyetka_uz": "Oldingi vaziyatdagi qizda DNK shikastini sezuvchi kinazada mutatsiya aniqlandi. Shifokor rentgen va KT tekshiruvlarini kamaytirishni tavsiya qildi.",
+          "savol_uz": "Asosiy hujayra nuqsoni qaysi?",
+          "javoblar_uz": [
+            "ikki zanjirli uzilishni sezmaslik",
+            "nukleotid eksizion reparatsiyasi",
+            "mismatch reparatsiyasi",
+            "trinukleotid kengayishi",
+            "lizosoma transporti"
+          ]
+        },
+        {
+          "vinyetka": "A 15-year-old boy has progressive staggering gait, frequent falls and slurred speech. He has pes cavus, kyphoscoliosis, absent ankle reflexes, extensor plantar responses and lost vibration sense.",
+          "savol": "What is the most likely cause of death in this disease?",
+          "javoblar": [
+            "Hypertrophic cardiomyopathy",
+            "Respiratory failure from diaphragm palsy",
+            "Lymphoma",
+            "Diabetic ketoacidosis",
+            "Aspiration pneumonia"
+          ],
+          "togri": 0,
+          "izoh": "Friedreich ataksiyasi: o'smir, ataksiya, reflekslar yo'q + Babinski, pes cavus. Eng ko'p o'lim sababi - gipertrofik kardiomiopatiya.",
+          "vinyetka_uz": "15 yoshli o'smirda asta kuchayuvchi chayqaluvchi yurish, tez-tez yiqilish va noaniq nutq. Pes cavus, kifoskolioz, to'piq reflekslari yo'q, Babinski musbat, vibratsiya sezgisi yo'q.",
+          "savol_uz": "Bu kasallikda eng ko'p o'lim sababi qaysi?",
+          "javoblar_uz": [
+            "gipertrofik kardiomiopatiya",
+            "diafragma falaji",
+            "limfoma",
+            "diabetik ketoatsidoz",
+            "aspiratsion pnevmoniya"
+          ]
+        },
+        {
+          "vinyetka": "Genetic testing of the boy in the previous case shows biallelic expansion of a trinucleotide repeat in an intron of a gene on chromosome 9.",
+          "savol": "Which repeat and protein are involved?",
+          "javoblar": [
+            "GAA; frataxin",
+            "CAG; huntingtin",
+            "CGG; FMR1 protein",
+            "CTG; DMPK",
+            "GAA; ATM kinase"
+          ],
+          "togri": 0,
+          "izoh": "Friedreich: 9-xromosomada GAA takrorlanishi, frataksin (mitoxondriyada temir bog'lovchi oqsil) kamayadi.",
+          "vinyetka_uz": "Oldingi vaziyatdagi o'smirning genetik tahlilida 9-xromosomadagi gen introni ichida ikki allelda trinukleotid takrorlanishining kengayishi topildi.",
+          "savol_uz": "Qaysi takrorlanish va qaysi oqsil?",
+          "javoblar_uz": [
+            "GAA; frataksin",
+            "CAG; xantingtin",
+            "CGG; FMR1 oqsili",
+            "CTG; DMPK",
+            "GAA; ATM kinaza"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Chaqaloqlar (0-6 oy) meningitining 3 asosiy qo'zg'atuvchisi?",
+          "javob": "GBS, Escherichia coli, Listeria monocytogenes"
+        },
+        {
+          "savol": "6 oydan keyin hamma yoshda eng ko'p bakterial meningit qo'zg'atuvchisi?",
+          "javob": "Streptococcus pneumoniae - pnevmokokk"
+        },
+        {
+          "savol": "Bakterial meningitning empirik davosi?",
+          "javob": "Ceftriaxonum + vancomycinum (+ ampicillinum, agar Listeria)"
+        },
+        {
+          "savol": "HSV-2 va HSV-1 MNSda nima chaqiradi?",
+          "javob": "HSV-2 - meningitis; HSV-1 - encephalitis (lobus temporalis)"
+        },
+        {
+          "savol": "Chuqur yadrolar lateraldan medialga?",
+          "javob": "Dentatus, emboliformis, globosus, fastigii - \"Don't Eat Greasy Foods\""
+        },
+        {
+          "savol": "Vermis qaysi mushaklarni va qaysi tomonda boshqaradi?",
+          "javob": "Aksial va proksimal mushaklar, IKKI tomonlama"
+        },
+        {
+          "savol": "Miyachaning asosiy chiqish oyoqchasi?",
+          "javob": "Pedunculus cerebellaris superior (brachium conjunctivum)"
+        },
+        {
+          "savol": "Chirmashuvchi tolalarning yagona manbai?",
+          "javob": "Nucleus olivaris inferior (qarama-qarshi tomon)"
+        },
+        {
+          "savol": "Miyacha po'stlog'ining yagona chiqish neyroni va mediatori?",
+          "javob": "Cellula Purkinje - GABA (tormozlovchi)"
+        },
+        {
+          "savol": "Romberg sinamasi musbat bo'lsa, bu qanday ataksiya?",
+          "javob": "Sensor ataksiya - proprioseptsiya (orqa ustunlar)"
+        },
+        {
+          "savol": "Ataksiya-telangiektaziya triadasi va geni?",
+          "javob": "Ataksiya, telangiektaziya, IgA yetishmasligi; ATM geni"
+        },
+        {
+          "savol": "Friedreich ataksiyasida eng ko'p o'lim sababi?",
+          "javob": "Cardiomyopathia hypertrophica - gipertrofik kardiomiopatiya"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t17_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miyacha orqali o'tgan frontal kesim. '?' bilan belgilangan, oq moddada yotgan eng katta, to'lqinsimon devorli chuqur yadro qaysi?",
+          "javoblar": [
+            "Nucleus dentatus - tishsimon yadro",
+            "Nucleus olivaris inferior - pastki oliva yadrosi",
+            "Nucleus vestibularis lateralis - lateral vestibulyar yadro",
+            "Nuclei pontis - ko'prik yadrolari"
+          ],
+          "togri": 0,
+          "izoh": "Nucleus dentatus - eng lateral va eng katta chuqur yadro; yarim shardan signal olib, yuqori oyoqcha orqali talamus va qizil yadroga yuboradi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t17_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miyacha pastdan va oldindan. '?' bilan belgilangan, o'rta oyoqcha yonidagi kichik bo'lakcha qaysi (nodulus bilan birga muvozanatni boshqaradi)?",
+          "javoblar": [
+            "Flocculus - parcha",
+            "Lobulus quadrangularis - to'rtburchak bo'lakcha",
+            "Lobulus gracilis - ingichka bo'lakcha",
+            "Oliva - oliva"
+          ],
+          "togri": 0,
+          "izoh": "Flocculus + nodulus = lobus flocculonodularis (vestibulyar miyacha): muvozanat va ko'z harakatlari; vestibulyar yadrolar bilan bog'langan."
+        },
+        {
+          "fayl": "usmle_rasmlar/t17_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "IV qorincha orqadan, miyachaning o'ng yarmi olib tashlangan. '?' bilan belgilangan, IV qorincha tomidagi vermisning pastki qismi qaysi?",
+          "javoblar": [
+            "Nodulus - tugunchak",
+            "Tonsilla cerebelli - miyacha bodomchasi",
+            "Lingula cerebelli - miyacha tilchasi",
+            "Velum medullare anterius - oldingi miya pardasi"
+          ],
+          "togri": 0,
+          "izoh": "Nodulus - vermisning eng pastki-oldingi qismi, flocculus bilan flokkulonodulyar bo'lakni hosil qiladi; bu soha o'smasi tana ataksiyasi beradi."
+        }
+      ],
+      "xulosa": [
+        "Likvor: glyukoza normal - virus; glyukoza past + neytrofil - bakteriya; glyukoza past + limfotsit - sil/zamburug'.",
+        "Meningit 0-6 oy: GBS, E. coli, Listeria; 6 oydan keyin hamma yoshda birinchi - S. pneumoniae.",
+        "Listeria - chaqaloq va keksalarda; empirik davo seftriakson + vankomitsin, Listeriaga ampitsillin qo'shiladi.",
+        "HSV-2 - meningit, HSV-1 - ensefalit; OIVda (CD4<100) - Cryptococcus, tush bo'yog'ida kapsula.",
+        "Miyacha harakatni boshlamaydi, uni modulyatsiya qiladi: koordinatsiya, muvozanat, tonus.",
+        "Vermis - aksial mushaklar, ikki tomonlama; yarim sharlar - distal qo'l-oyoq, O'SHA tomon.",
+        "Chuqur yadrolar lateraldan medialga: dentat, emboliform, globoz, fastigial - \"Don't Eat Greasy Foods\".",
+        "Kirish: pastki (orqa miya, oliva) va o'rta (ko'prik) oyoqcha; chiqish - yuqori oyoqcha, ikki marta kesishish.",
+        "Chirmashuvchi tolalar - faqat pastki olivadan, Purkinjega bevosita; mox tolalar - qolgan hammasi, donador hujayralar orqali.",
+        "Ataksiya-telangiektaziya: ATM, AFP oshgan, IgA past; Friedreich: GAA, frataksin, gipertrofik kardiomiopatiya."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [

@@ -3454,5 +3454,1462 @@
     "Gag refleksida afferent va efferentni almashtirish"
    ]
   }
+ ],
+ "17": [
+  {
+   "fayl": "usmle_rasmlar/m17_01.jpg",
+   "sarlavha": "Meningitis age parade: who attacks at each age",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#bbdefb",
+     "#e3f2fd"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "rect": [
+       0.03,
+       0.12,
+       0.27,
+       0.95
+      ],
+      "rang": "#fce4ec",
+      "r": 20,
+      "chet": "#c2185b",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.27,
+       0.12,
+       0.51,
+       0.95
+      ],
+      "rang": "#e0f2f1",
+      "r": 20,
+      "chet": "#00796b",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.51,
+       0.12,
+       0.75,
+       0.95
+      ],
+      "rang": "#e3f2fd",
+      "r": 20,
+      "chet": "#1565c0",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.75,
+       0.12,
+       0.97,
+       0.95
+      ],
+      "rang": "#f3e5f5",
+      "r": 20,
+      "chet": "#6a1b9a",
+      "en": 4
+     },
+     {
+      "matn": "0-6 menses",
+      "xy": [
+       0.15,
+       0.08
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "6 m - 6 anni",
+      "xy": [
+       0.39,
+       0.08
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "6 - 60 anni",
+      "xy": [
+       0.63,
+       0.08
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "> 60 anni",
+      "xy": [
+       0.86,
+       0.08
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Meningitis neonatorum",
+      "xy": [
+       0.15,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#c2185b",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Streptococcus pneumoniae",
+      "xy": [
+       0.39,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#00796b",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "👶",
+      "xy": [
+       0.15,
+       0.27
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "⛓️",
+      "xy": [
+       0.08,
+       0.5
+      ],
+      "s": 85,
+      "n": 2
+     },
+     {
+      "e": "🚽",
+      "xy": [
+       0.15,
+       0.68
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🧀",
+      "xy": [
+       0.22,
+       0.5
+      ],
+      "s": 85,
+      "n": 4
+     },
+     {
+      "e": "🫁",
+      "xy": [
+       0.39,
+       0.3
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "💉",
+      "xy": [
+       0.39,
+       0.65
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🏫",
+      "xy": [
+       0.63,
+       0.4
+      ],
+      "s": 120,
+      "n": 7
+     },
+     {
+      "e": "👴",
+      "xy": [
+       0.86,
+       0.45
+      ],
+      "s": 120,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Beshikdagi chaqaloq",
+     "manosi": "0-6 oylik chaqaloqlar - alohida guruh: qo'zg'atuvchilar onadan o'tadi",
+     "mexanizm": "Tug'ruq yo'llari va yo'ldosh orqali yuqadi",
+     "usmle": "Klinika noaniq: isitma, letargiya, liqildoq bo'rtishi",
+     "adashtirma": "Ensa rigidligi chaqaloqda ko'pincha bo'lmaydi"
+    },
+    {
+     "obraz": "Zanjir",
+     "manosi": "B guruh streptokokk (GBS) - zanjir hosil qiluvchi grammusbat kokk; chaqaloqlarda 1-o'rin",
+     "mexanizm": "Onaning qin florasidan tug'ruqda o'tadi",
+     "usmle": "36-37-haftada skrining + tug'ruqda penitsillin",
+     "adashtirma": "Pnevmokokk ham grammusbat, lekin juft (diplokokk)"
+    },
+    {
+     "obraz": "Unitaz (ichak)",
+     "manosi": "E. coli - ichak bakteriyasi, chaqaloqlarda 2-o'rin",
+     "mexanizm": "K1 kapsulasi fagotsitozdan himoya qiladi",
+     "usmle": "Grammanfiy tayoqcha + chaqaloq = E. coli",
+     "adashtirma": "Grammanfiy diplokokk - meningokokk"
+    },
+    {
+     "obraz": "Pishloq",
+     "manosi": "Listeria - yumshoq pishloq, xom sut; chaqaloq va keksalarda",
+     "mexanizm": "Hujayra ichida yashaydi, yo'ldoshdan o'tadi",
+     "usmle": "Grammusbat tayoqcha - ampitsillin qo'shiladi",
+     "adashtirma": "Sefalosporinlar Listeriani qamramaydi"
+    },
+    {
+     "obraz": "O'pka",
+     "manosi": "Streptococcus pneumoniae - 6 oydan keyin hamma yoshda 1-o'rin",
+     "mexanizm": "Kapsulali; pnevmoniya, otit, meningit",
+     "usmle": "Vankomitsin - chidamli shtammlar uchun",
+     "adashtirma": "Chaqaloqlarda 1-o'rin emas (u yerda GBS)"
+    },
+    {
+     "obraz": "Shprits",
+     "manosi": "Hib meningiti konyugat vaksina tufayli kamaydi",
+     "mexanizm": "Kapsula + oqsil = T-hujayra javobi",
+     "usmle": "Bugun Hib - asosan emlanmagan bolalarda",
+     "adashtirma": "Hib - 'influenza' virusi emas, bakteriya"
+    },
+    {
+     "obraz": "Yotoqxona binosi",
+     "manosi": "N. meningitidis - yotoqxona, kazarmadagi yoshlar",
+     "mexanizm": "Grammanfiy diplokokk, petexial toshma",
+     "usmle": "Kontaktlarga rifampitsin/siprofloksatsin",
+     "adashtirma": "Shok + buyrak usti qon quyilishi = Waterhouse-Friderichsen"
+    },
+    {
+     "obraz": "Bobo",
+     "manosi": "60 yoshdan keyin ro'yxatga Listeria qaytadi",
+     "mexanizm": "Immunitet susayadi",
+     "usmle": "Keksaga empirik davo + ampitsillin",
+     "adashtirma": "Listeria 6-60 yosh guruhida asosiy emas"
+    }
+   ],
+   "formula": "Beshikdagi chaqaloq zanjir, unitaz va pishloq bilan o'ynaydi; keyin hamma o'pka bilan kasal; shprits Hibni haydaydi; yotoqxonada meningokokk; bobo yana pishloq yeydi.",
+   "faktlar": [
+    "0-6 oy: GBS, E. coli, Listeria",
+    "6 oydan keyin 1-o'rin: S. pneumoniae",
+    "N. meningitidis - yotoqxonadagi yoshlar",
+    "Hib - emlanmaganlarda",
+    "Listeria - chaqaloq va keksalar (ampitsillin)"
+   ],
+   "xatolar": [
+    "Chaqaloqda pnevmokokkni birinchi deb tanlash",
+    "Listeriaga sefalosporin yetarli deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m17_02.jpg",
+   "sarlavha": "CSF candy shop: glucose, cells and the right drug",
+   "sahna": {
+    "ufq": 0.6,
+    "osmon": [
+     "#fff3e0",
+     "#fffde7"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "rect": [
+       0.04,
+       0.15,
+       0.46,
+       0.62
+      ],
+      "rang": "#ffffff",
+      "r": 24,
+      "chet": "#6d4c41",
+      "en": 5
+     },
+     {
+      "rect": [
+       0.54,
+       0.15,
+       0.96,
+       0.62
+      ],
+      "rang": "#ffffff",
+      "r": 24,
+      "chet": "#6d4c41",
+      "en": 5
+     },
+     {
+      "matn": "Liquor cerebrospinalis",
+      "xy": [
+       0.25,
+       0.1
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Therapia",
+      "xy": [
+       0.75,
+       0.1
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Glucosum diminutum",
+      "xy": [
+       0.25,
+       0.58
+      ],
+      "olcham": 18,
+      "rang": "#c62828",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Ceftriaxonum + Vancomycinum",
+      "xy": [
+       0.75,
+       0.58
+      ],
+      "olcham": 18,
+      "rang": "#2e7d32",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "HIV: CD4 < 100",
+      "xy": [
+       0.25,
+       0.94
+      ],
+      "olcham": 18,
+      "rang": "#4527a0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "HSV-2 -> meningitis",
+      "xy": [
+       0.75,
+       0.94
+      ],
+      "olcham": 18,
+      "rang": "#4527a0",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "💂",
+      "xy": [
+       0.12,
+       0.33
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🍬",
+      "xy": [
+       0.25,
+       0.42
+      ],
+      "s": 80,
+      "n": 2
+     },
+     {
+      "e": "🍭",
+      "xy": [
+       0.38,
+       0.33
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "💊",
+      "xy": [
+       0.66,
+       0.35
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🅰️",
+      "xy": [
+       0.85,
+       0.35
+      ],
+      "s": 95,
+      "n": 5
+     },
+     {
+      "e": "🕊️",
+      "xy": [
+       0.14,
+       0.78
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "🖋️",
+      "xy": [
+       0.34,
+       0.78
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "✌️",
+      "xy": [
+       0.75,
+       0.77
+      ],
+      "s": 95,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Soqchi askar",
+     "manosi": "Neytrofillar (PMN) - bakterial meningit belgisi",
+     "mexanizm": "Bakteriyaga qarshi birinchi qo'shin",
+     "usmle": "PMN + past glyukoza = bakteriya",
+     "adashtirma": "Limfotsitlar - virus, sil, zamburug'"
+    },
+    {
+     "obraz": "Yeb qo'yilgan konfet",
+     "manosi": "Past glyukoza - bakteriya, sil yoki zamburug'",
+     "mexanizm": "Mikroblar va hujayralar glyukozani iste'mol qiladi",
+     "usmle": "Glyukoza past + limfotsit = sil/zamburug'",
+     "adashtirma": "Virusli meningitda glyukoza past emas"
+    },
+    {
+     "obraz": "Butun lolipop",
+     "manosi": "Glyukoza NORMAL - virusli (aseptik) meningit",
+     "mexanizm": "Virus glyukozani yemaydi",
+     "usmle": "Yoz + limfotsitoz + normal glyukoza = enterovirus",
+     "adashtirma": "Oqsil biroz oshishi mumkin - bu virusni inkor etmaydi"
+    },
+    {
+     "obraz": "Ikki tabletka",
+     "manosi": "Empirik davo: seftriakson + vankomitsin",
+     "mexanizm": "Seftriakson - meningokokk, Hib; vankomitsin - chidamli pnevmokokk",
+     "usmle": "Antibiotikni KT/punksiya uchun kechiktirmang",
+     "adashtirma": "Chaqaloqlarda seftriakson o'rniga sefotaksim"
+    },
+    {
+     "obraz": "A harfi",
+     "manosi": "Listeria gumon qilinsa AMPITSILLIN qo'shiladi",
+     "mexanizm": "Listeria sefalosporinlarga tabiiy chidamli",
+     "usmle": "Chaqaloq, keksa, homilador, immunosupressiya",
+     "adashtirma": "Ampitsillin pnevmokokk chidamliligini hal qilmaydi"
+    },
+    {
+     "obraz": "Kaptar",
+     "manosi": "Cryptococcus neoformans - kaptar axlati; OIVda (CD4<100)",
+     "mexanizm": "Nafas yo'li -> o'pka -> MNS",
+     "usmle": "Likvor bosimi juda yuqori",
+     "adashtirma": "Toksoplazma - halqasimon o'choqlar, meningit emas"
+    },
+    {
+     "obraz": "Siyoh ruchkasi",
+     "manosi": "Tush (India ink) bo'yog'ida qalin kapsula - oq gardish",
+     "mexanizm": "Polisaxarid kapsula bo'yoqni o'tkazmaydi",
+     "usmle": "Kapsula antigeni - eng sezgir test; davo amfoteritsin B + flutsitozin",
+     "adashtirma": "Mutsikarmin ham kapsulani qizilga bo'yaydi"
+    },
+    {
+     "obraz": "Ikki barmoq (V belgisi)",
+     "manosi": "HSV-2 - meningit; HSV-1 - ensefalit (chakka bo'lagi)",
+     "mexanizm": "HSV-2 genital, HSV-1 og'iz infeksiyasi",
+     "usmle": "HSV ensefalitida darhol atsiklovir",
+     "adashtirma": "HSV-1 ni meningitning asosiy sababi deb o'ylash"
+    }
+   ],
+   "formula": "Soqchi konfetni yeb qo'ydi - bakteriya; lolipop butun - virus. Ikki tabletka hammaga, A harfi Listeriaga. Kaptar siyohga botgan - Cryptococcus. 2 - meningit.",
+   "faktlar": [
+    "Bakterial: PMN, glyukoza past",
+    "Virusli: limfotsit, glyukoza normal",
+    "Seftriakson + vankomitsin (+ ampitsillin)",
+    "OIV, CD4<100: Cryptococcus, tush bo'yog'i",
+    "HSV-2 meningit, HSV-1 ensefalit"
+   ],
+   "xatolar": [
+    "Antibiotikni KT natijasigacha kechiktirish",
+    "Sil meningitini glyukoza normal deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m17_03.jpg",
+   "sarlavha": "The cerebellum restaurant: Don't Eat Greasy Foods",
+   "sahna": {
+    "ufq": 0.62,
+    "osmon": [
+     "#e8eaf6",
+     "#f5f5f5"
+    ],
+    "yer": "#bcaaa4",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.06,
+       0.16,
+       0.94,
+       0.86
+      ],
+      "rang": "#c8e6c9",
+      "chet": "#2e7d32",
+      "en": 5
+     },
+     {
+      "rect": [
+       0.46,
+       0.17,
+       0.54,
+       0.85
+      ],
+      "rang": "#ffccbc"
+     },
+     {
+      "ellipse": [
+       0.36,
+       0.84,
+       0.64,
+       0.97
+      ],
+      "rang": "#dce775",
+      "chet": "#827717",
+      "en": 3
+     },
+     {
+      "matn": "Hemisphaerium (lateralis)",
+      "xy": [
+       0.2,
+       0.14
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Vermis",
+      "xy": [
+       0.5,
+       0.1
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hemisphaerium",
+      "xy": [
+       0.8,
+       0.14
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Lobus flocculonodularis",
+      "xy": [
+       0.5,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#33691e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "lateralis",
+      "xy": [
+       0.14,
+       0.78
+      ],
+      "olcham": 18,
+      "rang": "#555",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "medialis",
+      "xy": [
+       0.5,
+       0.78
+      ],
+      "olcham": 18,
+      "rang": "#555",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🦷",
+      "xy": [
+       0.17,
+       0.48
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🔌",
+      "xy": [
+       0.31,
+       0.38
+      ],
+      "s": 85,
+      "n": 2
+     },
+     {
+      "e": "🌐",
+      "xy": [
+       0.4,
+       0.58
+      ],
+      "s": 80,
+      "n": 3
+     },
+     {
+      "e": "🏠",
+      "xy": [
+       0.5,
+       0.42
+      ],
+      "s": 85,
+      "n": 4
+     },
+     {
+      "e": "🐛",
+      "xy": [
+       0.5,
+       0.66
+      ],
+      "s": 90,
+      "n": 5
+     },
+     {
+      "e": "🦋",
+      "xy": [
+       0.8,
+       0.48
+      ],
+      "s": 120,
+      "n": 6
+     },
+     {
+      "e": "🧶",
+      "xy": [
+       0.27,
+       0.92
+      ],
+      "s": 80,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Tish",
+     "manosi": "Nucleus dentatus - eng lateral va eng katta chuqur yadro",
+     "mexanizm": "Lateral yarim shardan signal oladi, yuqori oyoqcha orqali chiqaradi",
+     "usmle": "Zararlansa: o'sha tomonda dismetriya, intensional titroq",
+     "adashtirma": "Dentat - 'D', ro'yxatda birinchi (lateral)"
+    },
+    {
+     "obraz": "Vilka-tiqin",
+     "manosi": "Nucleus emboliformis - 'tiqin' (embolus), dentatning hilusi yonida",
+     "mexanizm": "Globoz bilan birga interpozit yadrolar",
+     "usmle": "Paravermal zona -> qizil yadro va talamus",
+     "adashtirma": "Embolus - tomir tiqini emas, bu yerda shakl nomi"
+    },
+    {
+     "obraz": "Globus",
+     "manosi": "Nucleus globosus - kichik yumaloq yadrolar",
+     "mexanizm": "Emboliform + globoz = nuclei interpositi",
+     "usmle": "Qo'l-oyoq harakatini bajarish paytida tuzatadi",
+     "adashtirma": "Globoz - 'globus pallidus' emas (bazal gangliya)"
+    },
+    {
+     "obraz": "Uy tomi",
+     "manosi": "Nucleus fastigii - eng medial, IV qorincha tomi (fastigium) ustida",
+     "mexanizm": "Vermis va flokkulonodulyar bo'lakdan signal oladi",
+     "usmle": "Vestibulyar yadrolar va retikulyar formatsiyaga chiqadi",
+     "adashtirma": "Fastigial yadro yarim shar uchun emas"
+    },
+    {
+     "obraz": "Chuvalchang",
+     "manosi": "Vermis - medial; aksial va proksimal mushaklar, IKKI tomonlama",
+     "mexanizm": "Fastigial yadro orqali tushuvchi medial yo'llar",
+     "usmle": "Vermis lezyoni: tana va yurish ataksiyasi",
+     "adashtirma": "Vermis lezyonida qo'l sinamalari ko'pincha normal"
+    },
+    {
+     "obraz": "Kapalak qanotlari",
+     "manosi": "Yarim sharlar - distal qo'l-oyoq, O'SHA tomon",
+     "mexanizm": "Po'stloq -> ko'prik -> o'rta oyoqcha -> yarim shar -> dentat",
+     "usmle": "O'ng yarim shar lezyoni - o'ng qo'lda dismetriya",
+     "adashtirma": "Bosh miya yarim shari esa qarama-qarshi tomonni boshqaradi"
+    },
+    {
+     "obraz": "Ip koptogi (paxta)",
+     "manosi": "Flocculus ('paxta parchasi') + nodulus - muvozanat va ko'z harakatlari",
+     "mexanizm": "Vestibulyar yadrolar bilan ikki tomonlama aloqa",
+     "usmle": "Lezyon: nistagm, tana ataksiyasi",
+     "adashtirma": "Flokkulonodulyar bo'lak chuqur yadroni chetlab o'tishi mumkin"
+    }
+   ],
+   "formula": "Restoranda lateraldan medialga: Tish, Tiqin, Globus, Tom - Don't Eat Greasy Foods. O'rtada chuvalchang (tana), qanotlarda kapalak (qo'l-oyoq), pastda paxta (muvozanat).",
+   "faktlar": [
+    "Dentat - emboliform - globoz - fastigial (lateral -> medial)",
+    "Interpozit = emboliform + globoz",
+    "Vermis - aksial, ikki tomonlama",
+    "Yarim shar - distal, o'sha tomon",
+    "Flokkulonodulyar - muvozanat, ko'z"
+   ],
+   "xatolar": [
+    "Yadrolar tartibini teskari yodlash",
+    "Miyacha qarama-qarshi tomonni boshqaradi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m17_04.jpg",
+   "sarlavha": "Three bridges into the cerebellar castle: climbers and moss",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#b3e5fc",
+     "#e1f5fe"
+    ],
+    "yer": "#a5d6a7",
+    "shakllar": [
+     {
+      "rect": [
+       0.3,
+       0.14,
+       0.7,
+       0.56
+      ],
+      "rang": "#d7ccc8",
+      "chet": "#4e342e",
+      "en": 5,
+      "r": 12
+     },
+     {
+      "matn": "CEREBELLUM",
+      "xy": [
+       0.5,
+       0.18
+      ],
+      "olcham": 24,
+      "rang": "#4e342e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.56
+       ],
+       [
+        0.5,
+        0.95
+       ]
+      ],
+      "rang": "#ef5350",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.04,
+        0.4
+       ],
+       [
+        0.3,
+        0.4
+       ]
+      ],
+      "rang": "#1e88e5",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.96,
+        0.4
+       ],
+       [
+        0.7,
+        0.4
+       ]
+      ],
+      "rang": "#1e88e5",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "matn": "PCS (output)",
+      "xy": [
+       0.6,
+       0.9
+      ],
+      "olcham": 20,
+      "rang": "#c62828",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "PCM",
+      "xy": [
+       0.17,
+       0.35
+      ],
+      "olcham": 20,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "PCI",
+      "xy": [
+       0.83,
+       0.35
+      ],
+      "olcham": 20,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus olivaris inferior",
+      "xy": [
+       0.83,
+       0.94
+      ],
+      "olcham": 18,
+      "rang": "#33691e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Pons",
+      "xy": [
+       0.13,
+       0.94
+      ],
+      "olcham": 18,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🧗",
+      "xy": [
+       0.62,
+       0.36
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🫒",
+      "xy": [
+       0.84,
+       0.78
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🌿",
+      "xy": [
+       0.38,
+       0.36
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🌉",
+      "xy": [
+       0.14,
+       0.65
+      ],
+      "s": 120,
+      "n": 4
+     },
+     {
+      "e": "🪢",
+      "xy": [
+       0.88,
+       0.55
+      ],
+      "s": 85,
+      "n": 5
+     },
+     {
+      "e": "🚪",
+      "xy": [
+       0.4,
+       0.78
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🛑",
+      "xy": [
+       0.5,
+       0.42
+      ],
+      "s": 70,
+      "n": 7
+     },
+     {
+      "e": "🔁",
+      "xy": [
+       0.66,
+       0.72
+      ],
+      "s": 80,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Alpinist",
+     "manosi": "Chirmashuvchi tolalar - Purkinje dendritlariga to'g'ridan-to'g'ri chirmashadi",
+     "mexanizm": "1 tola - 1 Purkinje, monosinaptik, juda kuchli",
+     "usmle": "Harakat xatosini o'rgatuvchi signal",
+     "adashtirma": "Mox tolalar Purkinjega bevosita bormaydi"
+    },
+    {
+     "obraz": "Zaytun",
+     "manosi": "Chirmashuvchi tolalarning YAGONA manbai - qarama-qarshi pastki oliva",
+     "mexanizm": "Olivoserebellyar tolalar kesishib pastki oyoqchaga kiradi",
+     "usmle": "Chap Purkinje -> o'ng oliva",
+     "adashtirma": "Oliva - mox tola manbai emas"
+    },
+    {
+     "obraz": "Mox",
+     "manosi": "Mox tolalar - qolgan barcha kirishlar (ko'prik, orqa miya, vestibulyar)",
+     "mexanizm": "Donador hujayralarda tugaydi (glutamat) -> parallel tolalar",
+     "usmle": "Tarqoq, bilvosita ta'sir",
+     "adashtirma": "Ikkala tola turi ham qo'zg'atuvchi"
+    },
+    {
+     "obraz": "Ko'prik",
+     "manosi": "O'rta oyoqcha (brachium pontis) - eng katta, faqat kirish",
+     "mexanizm": "Po'stloq -> ko'prik yadrolari -> kesishib -> qarama-qarshi miyacha",
+     "usmle": "Pontoserebellyar mox tolalar",
+     "adashtirma": "O'rta oyoqchadan chiqish yo'q"
+    },
+    {
+     "obraz": "Arqon",
+     "manosi": "Pastki oyoqcha - corpus restiforme ('arqonsimon')",
+     "mexanizm": "Orqa miya proprioseptsiyasi (o'sha tomon), oliva, vestibulyar tolalar",
+     "usmle": "Wallenberg sindromida zararlanadi - ataksiya",
+     "adashtirma": "Oldingi spinoserebellyar yo'l yuqori oyoqchadan kiradi"
+    },
+    {
+     "obraz": "Chiqish eshigi",
+     "manosi": "Yuqori oyoqcha - asosiy CHIQISH",
+     "mexanizm": "Dentat/interpozit -> o'rta miyada kesishish -> qizil yadro, VL talamus",
+     "usmle": "Miyachadan chiqish so'ralsa - brachium conjunctivum",
+     "adashtirma": "Flokkulonodulyar bo'lak vestibulyar yadrolarga bevosita chiqadi"
+    },
+    {
+     "obraz": "STOP belgisi",
+     "manosi": "Purkinje hujayrasi - po'stloqning yagona chiqishi, TORMOZLOVCHI (GABA)",
+     "mexanizm": "Chuqur yadrolarni tormozlaydi",
+     "usmle": "Chuqur yadro = qo'zg'atuvchi kirish - Purkinje tormozi",
+     "adashtirma": "Donador hujayralar qo'zg'atuvchi (glutamat)"
+    },
+    {
+     "obraz": "Aylanma strelka",
+     "manosi": "Ikki marta kesishish - miyacha O'SHA tomonni boshqaradi",
+     "mexanizm": "1) yuqori oyoqcha kesishmasi, 2) piramidalar kesishmasi",
+     "usmle": "O'ng miyacha lezyoni -> o'ng tomonda belgilar",
+     "adashtirma": "Kesishmadan keyingi o'rta miya lezyoni - qarama-qarshi ataksiya"
+    }
+   ],
+   "formula": "Alpinist faqat zaytun daraxtidan keladi; qolganlar moxdek o'sadi. Ko'prikdan va arqondan kirasan, eshikdan chiqasan, Purkinje STOP deydi, yo'l ikki marta aylanadi.",
+   "faktlar": [
+    "Chirmashuvchi - pastki oliva, Purkinjega bevosita",
+    "Mox - qolganlari, donador hujayralar orqali",
+    "PCM - faqat kirish, eng katta",
+    "PCS - asosiy chiqish",
+    "Purkinje - GABA, yagona chiqish neyroni"
+   ],
+   "xatolar": [
+    "Chirmashuvchi tolalarni ko'prikdan deb o'ylash",
+    "Yuqori oyoqchani faqat kirish deb bilish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m17_05.jpg",
+   "sarlavha": "The wobbly party: signs of cerebellar damage",
+   "sahna": {
+    "ufq": 0.58,
+    "osmon": [
+     "#311b92",
+     "#7e57c2"
+    ],
+    "yer": "#8d6e63",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.62,
+       0.95,
+       0.68
+      ],
+      "rang": "#ffe082"
+     },
+     {
+      "matn": "Ataxia",
+      "xy": [
+       0.15,
+       0.16
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Dysmetria",
+      "xy": [
+       0.5,
+       0.16
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Tremor intentionalis",
+      "xy": [
+       0.84,
+       0.16
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Dysarthria scandens",
+      "xy": [
+       0.2,
+       0.93
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Romberg: proprioceptio",
+      "xy": [
+       0.8,
+       0.93
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🍸",
+      "xy": [
+       0.14,
+       0.38
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "🎯",
+      "xy": [
+       0.5,
+       0.38
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "📳",
+      "xy": [
+       0.84,
+       0.38
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🔄",
+      "xy": [
+       0.32,
+       0.6
+      ],
+      "s": 90,
+      "n": 4
+     },
+     {
+      "e": "🗣️",
+      "xy": [
+       0.2,
+       0.8
+      ],
+      "s": 105,
+      "n": 5
+     },
+     {
+      "e": "🍝",
+      "xy": [
+       0.5,
+       0.8
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "👀",
+      "xy": [
+       0.66,
+       0.6
+      ],
+      "s": 90,
+      "n": 7
+     },
+     {
+      "e": "🙈",
+      "xy": [
+       0.82,
+       0.78
+      ],
+      "s": 105,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Mast odamning kokteyli",
+     "manosi": "Alkogol - oldingi vermis degeneratsiyasi, keng oyoqli yurish ataksiyasi",
+     "mexanizm": "Oldingi-yuqori vermis oyoqlarni boshqaradi",
+     "usmle": "Qo'llar va nutq ko'pincha saqlangan",
+     "adashtirma": "Orqa vermis/IV qorincha o'smasi - tana ataksiyasi (bolalar)"
+    },
+    {
+     "obraz": "Nishon (dart)",
+     "manosi": "Dismetriya - nishondan o'tib ketish yoki yetmaslik",
+     "mexanizm": "Harakat masofasi va kuchini o'lchay olmaslik",
+     "usmle": "Barmoq-burun, tovon-tizza sinamalari",
+     "adashtirma": "Ko'z yumilganda kuchaymaydi (sensor ataksiyadan farqi)"
+    },
+    {
+     "obraz": "Tebranuvchi telefon",
+     "manosi": "Intensional titroq - nishonga yaqinlashganda kuchayadi",
+     "mexanizm": "O'sha tomon yarim shar, dentat, yuqori oyoqcha",
+     "usmle": "Tinch holatda yo'q",
+     "adashtirma": "Parkinson titrog'i tinch holatda, harakatda kamayadi"
+    },
+    {
+     "obraz": "Aylanuvchi strelkalar",
+     "manosi": "Disdiadoxokinez - tez almashinuvchi harakatlar buzilgan",
+     "mexanizm": "Agonist-antagonist navbatlashuvi boshqarilmaydi",
+     "usmle": "Kaftni tez aylantira olmaydi - o'sha tomon",
+     "adashtirma": "Bu kuchsizlik emas - kuch normal"
+    },
+    {
+     "obraz": "Gapirayotgan bosh",
+     "manosi": "Skandirlangan nutq - bo'g'inlarga bo'lingan, portlovchi",
+     "mexanizm": "Nutq mushaklari dissinergiyasi (dizartriya)",
+     "usmle": "Tarqoq sklerozda Charcot triadasi",
+     "adashtirma": "Afaziya emas - til va tushunish saqlangan"
+    },
+    {
+     "obraz": "Spagetti",
+     "manosi": "Gipotoniya - passiv qarshilik kam, bo'g'imlar bo'sh",
+     "mexanizm": "Miyacha tonusni qo'llab-quvvatlay olmaydi",
+     "usmle": "Mayatniksimon tizza refleksi",
+     "adashtirma": "LMN lezyonida atrofiya va kuchsizlik bor, bu yerda yo'q"
+    },
+    {
+     "obraz": "Ko'zlar",
+     "manosi": "Nistagm (gaze-evoked, vertikal), bosh aylanishi, qusish",
+     "mexanizm": "Flokkulonodulyar bo'lak va vestibulyar aloqalar",
+     "usmle": "To'satdan vertigo + ataksiya - miyacha insulti",
+     "adashtirma": "Downbeat nistagm - bo'yin-uzunchoq miya chegarasi (Chiari)"
+    },
+    {
+     "obraz": "Ko'zini yopgan maymun",
+     "manosi": "Romberg - ko'z yumilganda yiqilish = SENSOR ataksiya",
+     "mexanizm": "Proprioseptsiya yo'q, ko'rish bilan qoplanadi",
+     "usmle": "Tabes dorsalis, B12 yetishmasligi",
+     "adashtirma": "Miyacha ataksiyasida ko'z ochiq ham beqaror"
+    }
+   ],
+   "formula": "Kokteyldan keyin yurish chayqaladi, dart nishondan o'tadi, telefon nishonga yaqin titraydi, qo'l aylana olmaydi, gap bo'linadi, tana spagettidek, ko'z sakraydi - maymun esa ko'zini yumib faqat proprioseptsiyani tekshiradi.",
+   "faktlar": [
+    "Belgilar o'sha tomonda, kuch va sezgi normal",
+    "Intensional titroq - nishonga yaqin kuchayadi",
+    "Lateral lezyon - qo'l-oyoq; medial - tana",
+    "Skandirlangan nutq - dizartriya",
+    "Romberg musbat - sensor ataksiya"
+   ],
+   "xatolar": [
+    "Rombergni miyacha sinamasi deb bilish",
+    "Intensional va tinch holat titrog'ini adashtirish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m17_06.jpg",
+   "sarlavha": "Two inherited ataxias: the spider kid and the big-hearted frat brother",
+   "sahna": {
+    "ufq": 0.62,
+    "osmon": [
+     "#e0f7fa",
+     "#fffde7"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "rect": [
+       0.03,
+       0.12,
+       0.49,
+       0.95
+      ],
+      "rang": "#ede7f6",
+      "r": 22,
+      "chet": "#5e35b1",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.51,
+       0.12,
+       0.97,
+       0.95
+      ],
+      "rang": "#fff3e0",
+      "r": 22,
+      "chet": "#ef6c00",
+      "en": 4
+     },
+     {
+      "matn": "Ataxia telangiectasia (ATM)",
+      "xy": [
+       0.26,
+       0.08
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Ataxia Friedreich (GAA)",
+      "xy": [
+       0.74,
+       0.08
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "AR",
+      "xy": [
+       0.08,
+       0.9
+      ],
+      "olcham": 20,
+      "rang": "#5e35b1",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "AR, chromosoma 9",
+      "xy": [
+       0.85,
+       0.9
+      ],
+      "olcham": 20,
+      "rang": "#ef6c00",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🕷️",
+      "xy": [
+       0.14,
+       0.3
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🧬",
+      "xy": [
+       0.36,
+       0.3
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "☢️",
+      "xy": [
+       0.14,
+       0.66
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🛡️",
+      "xy": [
+       0.36,
+       0.66
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🍼",
+      "xy": [
+       0.25,
+       0.48
+      ],
+      "s": 80,
+      "n": 5
+     },
+     {
+      "e": "🍻",
+      "xy": [
+       0.63,
+       0.32
+      ],
+      "s": 115,
+      "n": 6
+     },
+     {
+      "e": "❤️",
+      "xy": [
+       0.85,
+       0.32
+      ],
+      "s": 110,
+      "n": 7
+     },
+     {
+      "e": "🦶",
+      "xy": [
+       0.74,
+       0.68
+      ],
+      "s": 105,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "O'rgimchak",
+     "manosi": "Telangiektaziyalar - kon'yunktiva, quloq, yuzdagi o'rgimchaksimon tomirchalar",
+     "mexanizm": "Kapillyarlar kengayishi",
+     "usmle": "Triada: ataksiya + telangiektaziya + IgA yetishmasligi",
+     "adashtirma": "Telangiektaziyalar ataksiyadan keyinroq chiqadi"
+    },
+    {
+     "obraz": "Uzilgan DNK",
+     "manosi": "ATM geni - DNK ikki zanjirli uzilishini sezuvchi kinaza",
+     "mexanizm": "Sikl to'xtamaydi -> mutatsiyalar to'planadi",
+     "usmle": "Autosom-retsessiv, 11-xromosoma",
+     "adashtirma": "Nukleotid eksizion nuqsoni - xeroderma pigmentosum"
+    },
+    {
+     "obraz": "Radiatsiya belgisi",
+     "manosi": "Nurlanishga o'ta sezgirlik",
+     "mexanizm": "Shikastlangan DNK tuzatilmaydi",
+     "usmle": "Rentgen va KTni cheklash; limfoma, leykemiya xavfi",
+     "adashtirma": "Radiatsiya bilan 'davolash' xavfli"
+    },
+    {
+     "obraz": "Singan qalqon",
+     "manosi": "IgA (IgG, IgE) kam, limfopeniya - takroriy sinus/o'pka infeksiyalari",
+     "mexanizm": "Immunodefitsit",
+     "usmle": "Takroriy sinusit + ataksiya bola",
+     "adashtirma": "Izolyatsiyalangan IgA yetishmasligida ataksiya yo'q"
+    },
+    {
+     "obraz": "Bolalar shishasi",
+     "manosi": "Alfa-FETO-protein oshgan",
+     "mexanizm": "AT dagi diagnostik laboratoriya belgisi",
+     "usmle": "Ataksiya + AFP yuqori = AT",
+     "adashtirma": "AFP bu yerda o'sma markeri sifatida emas"
+    },
+    {
+     "obraz": "Pivo krujkalari (frat)",
+     "manosi": "Friedreich - 'fratastic' frat-aka: doim chayqaladi va yiqiladi",
+     "mexanizm": "(GAA)n takrorlanishi -> frataksin kam -> mitoxondriyada temir",
+     "usmle": "Orqa ustun, spinoserebellyar, kortikospinal yo'llar, gangliyalar",
+     "adashtirma": "CAG - Huntington, CGG - mo'rt X"
+    },
+    {
+     "obraz": "Katta yurak",
+     "manosi": "Gipertrofik kardiomiopatiya - eng ko'p o'lim sababi",
+     "mexanizm": "Mitoxondriyaga boy yurak mushagi zararlanadi",
+     "usmle": "Har bemorga EKG va exokardiografiya",
+     "adashtirma": "Dilatatsion emas - GIPERTROFIK"
+    },
+    {
+     "obraz": "Baland gumbazli oyoq",
+     "manosi": "Pes cavus, bolg'asimon barmoqlar, kifoskolioz; yana qandli diabet",
+     "mexanizm": "Nerv-mushak muvozanati buzilishi",
+     "usmle": "Reflekslar yo'q + Babinski musbat",
+     "adashtirma": "Pes cavus Charcot-Marie-Tooth da ham bor"
+    }
+   ],
+   "formula": "O'rgimchakli bola DNKsi uzilgan, radiatsiyadan qo'rqadi, qalqoni singan, shishasida AFP. Frat-aka pivo bilan chayqaladi, yuragi katta, oyog'i baland gumbazli.",
+   "faktlar": [
+    "AT: ATM, AFP oshgan, IgA past, nurlanishga sezgir",
+    "AT: limfoma va leykemiya xavfi",
+    "Friedreich: GAA, 9-xromosoma, frataksin",
+    "Friedreich: reflekslar yo'q + Babinski, pes cavus, diabet",
+    "Friedreich: o'lim - gipertrofik kardiomiopatiya"
+   ],
+   "xatolar": [
+    "Friedreichni autosom-dominant deb o'ylash",
+    "AT da AFP pasayadi deb yodlash"
+   ]
+  }
  ]
 }
