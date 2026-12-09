@@ -386,7 +386,8 @@
     "yt:N2gHQtiNtsU",
     "yt:znUn4DYtdWA",
     "yt:efAzN43iVMs",
-    "yt:wjgj4-Zi3cs"
+    "yt:wjgj4-Zi3cs",
+    "https://sports.uz/oz/news/view/reshford-barselona-ga-qaytadi"
   ],
   "used_quiz": [
     23,
@@ -431,7 +432,6 @@
   ],
   "feed_initialized": true,
   "recent_titles": [
-    "\"Barsa\" chempionatda madridliklarni ketma-ket beshinchi bor mag‘lub etdi",
     "Fahrlanaman! Simeone \"Barsa\"ga yutqazganidan keyin bor gapni aytdi",
     "«Barselona» La Liga tarixidagi ikkinchi eng yaxshi natijani ko‘rsatdi",
     "\"Barsa\" futbolchisini Manchesterda kutishyapti",
@@ -490,9 +490,10 @@
     "YCHL. Rahmonaliyev to‘liq o‘ynagan bahsda “Sabah” “Barselona”ga yirik hisobda yutqazdi, “PSJ” esa durang o‘ynadi",
     "“Manchester Yunayted” ketma-ket 7 o‘yindan beri Chempionlar Ligasi safar o‘yinida g‘alaba qozona olmayapti",
     "Trent Aleksandr-Arnold «Real»dagi kelajagi bo‘yicha qarorini ma’lum qildi.",
-    "Goli inobatga olinmagan Shomurodovga kutilmagan baho berishdi"
+    "Goli inobatga olinmagan Shomurodovga kutilmagan baho berishdi",
+    "Reshford \"Barselona\"ga qaytadi"
   ],
-  "last_slot": "2026-12-08 19:00",
+  "last_slot": "2026-12-09 21:00",
   "scorers_idx": 1,
   "last_video_source": "Serie A",
   "table_idx": 2,
@@ -1567,7 +1568,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 968,
+    "last_id": 969,
     "strikes": {},
     "reset_day": "2026-12-07"
   },
