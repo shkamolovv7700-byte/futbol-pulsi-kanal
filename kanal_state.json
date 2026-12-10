@@ -499,68 +499,6 @@
   "last_video_source": "LaLiga",
   "table_idx": 2,
   "live": {
-    "401879240": {
-      "goals": [
-        "360-2620.0",
-        "360-5400.0",
-        "360-909.0",
-        "362-220.0",
-        "362-222.0",
-        "362-2855.0",
-        "362-3135.0",
-        "362-3136.0",
-        "362-3140.0",
-        "362-59.0"
-      ],
-      "ft": true,
-      "score": [
-        4,
-        4
-      ],
-      "lag": 0
-    },
-    "401874808": {
-      "goals": [
-        "110-1115.0",
-        "110-693.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        0
-      ],
-      "lag": 0
-    },
-    "401882816": {
-      "goals": [
-        "1068-541.0",
-        "1068-543.0",
-        "83-2659.0",
-        "83-2660.0",
-        "83-3945.0",
-        "83-3947.0"
-      ],
-      "ft": true,
-      "score": [
-        1,
-        2
-      ],
-      "lag": 0
-    },
-    "401875003": {
-      "goals": [
-        "109-212.0",
-        "109-3182.0",
-        "111-1876.0",
-        "111-3949.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        2
-      ],
-      "lag": 0
-    },
     "401876404": {
       "goals": [
         "175-1153.0",
@@ -1564,6 +1502,61 @@
         1
       ],
       "lag": 0
+    },
+    "401915499": {
+      "goals": [
+        "111-1890.0",
+        "111-3128.0",
+        "111-366.0",
+        "111-4763.0",
+        "111-57.0",
+        "13083-5171.0"
+      ],
+      "ft": true,
+      "score": [
+        1,
+        5
+      ],
+      "lag": 0
+    },
+    "401915495": {
+      "goals": [
+        "176-4422.0",
+        "85-4165.0"
+      ],
+      "ft": true,
+      "score": [
+        1,
+        1
+      ],
+      "lag": 0
+    },
+    "401915493": {
+      "goals": [
+        "103-2035.0",
+        "103-2229.0",
+        "103-665.0"
+      ],
+      "ft": true,
+      "score": [
+        3,
+        0
+      ],
+      "lag": 0
+    },
+    "401915492": {
+      "goals": [
+        "131-1024.0",
+        "131-3266.0",
+        "131-5124.0",
+        "131-5400.0"
+      ],
+      "ft": true,
+      "score": [
+        4,
+        0
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1571,7 +1564,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 970,
+    "last_id": 972,
     "strikes": {},
     "reset_day": "2026-12-07"
   },
@@ -2529,6 +2522,11 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jack_Rudoni.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "author": "MilesaMFC",
       "license": "CC0"
+    },
+    "Jarell Quansah": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jarell_Quansah_England_v_Panama_27_June_26-046.jpg/1280px-Jarell_Quansah_England_v_Panama_27_June_26-046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0"
     }
   },
   "matchday": {
