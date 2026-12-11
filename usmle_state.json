@@ -38,11 +38,11 @@
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 9,
-    "oxirgi_vaqt": "2026-12-11T15:00",
+    "oxirgi_vaqt": "2026-12-11T15:10",
     "takrorlash_ok": 87,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')",
     "oyna_bosh": 480,
-    "mnemonika": 9
+    "mnemonika": 10
   },
   "group_id": 3875410361,
   "moderator": {
@@ -1763,6 +1763,7 @@
     "15:5",
     "16:0",
     "16:1",
-    "16:2"
+    "16:2",
+    "16:3"
   ]
 }
