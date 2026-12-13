@@ -31,11 +31,12 @@
       "15:postlar",
       "postlar:15",
       "15:savollar",
-      "16:postlar"
+      "16:postlar",
+      "16:savollar"
     ],
-    "pos": 17,
-    "joriy": "16:savollar",
-    "kun": "2026-12-12",
+    "pos": 0,
+    "joriy": null,
+    "kun": "2026-12-14",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
@@ -50,7 +51,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 2232,
+    "last_id": 2287,
     "strikes": {},
     "reset_day": "2026-12-08"
   },
