@@ -16768,6 +16768,1024 @@
         "Chirmashuvchi tolalar - faqat pastki olivadan, Purkinjega bevosita; mox tolalar - qolgan hammasi, donador hujayralar orqali.",
         "Ataksiya-telangiektaziya: ATM, AFP oshgan, IgA past; Friedreich: GAA, frataksin, gipertrofik kardiomiopatiya."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 6-dars: bazal yadrolar (basal ganglia) va harakat buzilishlari",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/6-lesson._Basal_Ganglia_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Basal ganglia: the five nuclei",
+          "bandlar": [
+            "Deep gray masses that modulate voluntary movement",
+            "Caudate, putamen, globus pallidus (GPe + GPi)",
+            "Subthalamic nucleus and substantia nigra are included",
+            "They never project to the spinal cord directly"
+          ],
+          "izoh": "🧠 Bazal yadrolar (nuclei basales, basal ganglia) - katta yarimsharlar chuqurida va o'rta miyada yotgan kulrang modda to'plamlari. Ular harakatni o'zi boshlamaydi, balki po'stloq rejalashtirgan harakatni \"sozlaydi\".\n\n🔸 Darsdagi 5 ta tarkibiy qism:\n• Nucleus caudatus - dumli yadro;\n• Putamen - po'choq;\n• Globus pallidus - oqish shar (tashqi GPe va ichki GPi);\n• Nucleus subthalamicus - talamus osti yadrosi (Luys tanasi);\n• Substantia nigra - qora modda (pars compacta va pars reticulata).\n\n🔸 Ular po'stloqdan signal oladi va talamus orqali yana po'stloqqa qaytaradi. Orqa miyaga to'g'ridan-to'g'ri tola yubormaydi - ta'siri kortikospinal yo'l orqali amalga oshadi.\n\n💡 USMLE: bazal yadrolar shikastida parez bo'lmaydi - harakat MIQDORI va SIFATI buziladi (tremor, rigidlik, xoreya, ballizm).\n\n🖼 Atlasda (frontal kesim): Putamen, Globus pallidus, Caput nuclei caudati, Nucleus hypothalamicus [Corpus Luysi], Substantia nigra.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_01.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Striatum = caudate + putamen",
+          "bandlar": [
+            "Striatum = caudate nucleus + putamen",
+            "Putamen: motor loop; caudate: cognitive loop",
+            "Both are the INPUT station of the basal ganglia",
+            "Gray bridges across the internal capsule give the striped look"
+          ],
+          "izoh": "🦓 Striatum (corpus striatum, \"yo'l-yo'l tana\") - bazal yadrolarning KIRISH eshigi. Po'stloqdan keladigan deyarli barcha signal avval shu yerga tushadi.\n\n🔸 Tarkibi: nucleus caudatus + putamen. Ikkalasi bir xil hujayralardan tuzilgan va oldingi qismda bir-biri bilan qo'shilib ketgan.\n\n🔸 Nima uchun \"yo'l-yo'l\"? Ichki kapsula (capsula interna) tolalari ularni ajratib o'tadi, lekin orasida kulrang \"ko'prikchalar\" qoladi - kesimda chiziqli ko'rinadi.\n\n🔸 Vazifa bo'linishi:\n• Putamen - MOTOR qism (harakat halqasi);\n• Nucleus caudatus - KOGNITIV qism (fikrlash, xulq, rejalash).\n\n🔸 Striatum neyronlari GABAergik: ular keyingi bosqichni (GPe yoki GPi) tormozlaydi.\n\n💡 USMLE: Huntington kasalligida aynan striatum (ayniqsa caudatus) yemiriladi - shuning uchun harakat bilan birga kognitiv va psixik buzilishlar ham bo'ladi.\n\n🖼 Atlasda: Caput nuclei caudati, Putamen, Capsula interna, Globus pallidus, Claustrum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_02.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Caudate nucleus: head, body, tail",
+          "bandlar": [
+            "C-shaped nucleus that follows the lateral ventricle",
+            "Head bulges into the anterior horn (lateral wall)",
+            "Tail ends near the amygdala in the temporal lobe",
+            "Atrophy of the head widens the frontal horns"
+          ],
+          "izoh": "🦎 Nucleus caudatus - \"dumli yadro\": C harfi shaklida egilgan, boshi (caput), tanasi (corpus) va dumi (cauda) bor.\n\n🔸 Joylashuvi: yon qorincha (ventriculus lateralis) bilan yonma-yon yuradi.\n• Caput - oldingi shoxning (cornu anterius) lateral devorini hosil qiladi;\n• Corpus - markaziy qism tubida, talamus ustida;\n• Cauda - pastki shox tomiga o'tib, chakka bo'lagida amigdala yonida tugaydi.\n\n🔸 Vazifa: kognitiv halqa - xulq, motivatsiya, rejalash; putamen bilan birga striatumni tashkil qiladi.\n\n🔸 Klinik ahamiyati: caudatus boshi qorincha devori bo'lgani uchun, u kichrayganda oldingi shoxlar kengayadi - Huntington kasalligining KT/MRT belgisi (\"boxcar\" shoxlar).\n\n💡 USMLE: \"qorinchalar kengaygan, lekin bosim normal, caudatus yassilangan\" - bu gidrosefaliya emas, ex vacuo kengayish (Huntington).\n\n🖼 Atlasda: Corpus striatum yon qorincha tubida, Stria terminalis, Vena terminalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Putamen: the motor striatum",
+          "bandlar": [
+            "Lateral part of the lentiform nucleus",
+            "Receives motor and premotor cortex input",
+            "Separated from caudate by the internal capsule",
+            "Copper deposits here in Wilson disease"
+          ],
+          "izoh": "🐚 Putamen (lotincha \"po'choq\") - striatumning lateral, MOTOR qismi.\n\n🔸 Joylashuvi:\n• lateral tomonda - capsula externa, claustrum va insula;\n• medial tomonda - globus pallidus (ikkalasi birga nucleus lentiformis);\n• caudatusdan capsula interna bilan ajralgan, oldinda esa qo'shilib ketgan.\n\n🔸 Vazifa: motor va premotor po'stloqdan glutamat orqali signal oladi va to'g'ri hamda bilvosita yo'llarni boshlaydi. Substantia nigra pars compacta dopamini aynan shu yerga keladi (nigrostriatal yo'l).\n\n🔸 Klinik:\n• Parkinsonda dopamin yetishmovchiligi eng ko'p putamenda seziladi;\n• Wilson kasalligida mis bazal yadrolarga, ayniqsa putamenga yig'iladi (\"hepato-LENTIKULYAR\" degeneratsiya).\n\n💡 USMLE: putamen - gipertenziv intraserebral qon quyilishining eng ko'p joyi ham (keyingi darslarda).\n\n🖼 Atlasda: Nucleus lentiformis (putamen), Caput nuclei caudati, Capsula interna, Claustrum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_04.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Lentiform nucleus and internal capsule",
+          "bandlar": [
+            "Lentiform nucleus = putamen + globus pallidus",
+            "Lens-shaped in horizontal section",
+            "Internal capsule lies medial to it",
+            "Caudate and thalamus lie medial to the capsule"
+          ],
+          "izoh": "🔍 Nucleus lentiformis - \"yasmiqsimon yadro\": gorizontal kesimda linza (yasmiq) shaklida ko'rinadi.\n\n🔸 Tarkibi: Putamen (lateral) + Globus pallidus (medial). Formula:\n• Striatum = putamen + caudatus;\n• Lentiform = putamen + globus pallidus.\nPutamen ikkala guruhga ham kiradi!\n\n🔸 Gorizontal kesimdagi tartib (lateraldan medialga): insula - claustrum - putamen - globus pallidus - capsula interna - talamus/caudatus.\n\n🔸 Capsula interna V shaklida: oldingi oyoqcha (caudatus va lentiform orasida), tizza (genu) va orqa oyoqcha (talamus va lentiform orasida) - kortikospinal tolalar orqa oyoqchadan o'tadi.\n\n💡 USMLE: \"Wilson = hepatolentikulyar degeneratsiya\" - nomning o'zi jigar + nucleus lentiformis zararlanishini aytib turibdi.\n\n🖼 Atlasda: Putamen va Globus pallidus = nuclei lentiformis, Pars frontalis/Genu/Pars occipitalis capsulae internae.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_05.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Globus pallidus: external vs internal",
+          "bandlar": [
+            "Medullary lamina divides GPe (lateral) and GPi (medial)",
+            "Both use GABA (inhibitory)",
+            "GPe belongs to the indirect pathway",
+            "GPi + SN reticulata = OUTPUT to thalamus"
+          ],
+          "izoh": "⚪ Globus pallidus - \"oqish shar\": tolalari ko'p bo'lgani uchun putamenga qaraganda och rangda.\n\n🔸 Ichki tola plastinkasi (lamina medullaris) uni ikkiga bo'ladi:\n• GPe (externus, tashqi) - lateral, putamenga yaqin;\n• GPi (internus, ichki) - medial.\n\n🔸 Ikkalasi ham GABAergik - ya'ni nishonini TORMOZLAYDI.\n\n🔸 GPe - bilvosita (indirect) yo'lning bir bekati: tinch holatda talamus osti yadrosini (STN) tormozlab turadi.\n\n🔸 GPi (substantia nigra pars reticulata bilan birga) - bazal yadrolarning CHIQISH eshigi: talamusni (VA/VL yadrolari) doimiy (tonik) tormozlab turadi. Harakat uchun aynan shu tormozni bo'shatish kerak.\n\n💡 USMLE: \"GPi - tormoz pedali\". To'g'ri yo'l bu tormozni bo'shatadi, bilvosita yo'l esa uni kuchaytiradi.\n\n🖼 Sxemada: Putamen, Globus pallidus externus (GPe), Globus pallidus internus (GPi), Lamina medullaris medialis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Subthalamic nucleus",
+          "bandlar": [
+            "Small lens-shaped nucleus below the thalamus",
+            "The only EXCITATORY (glutamate) nucleus of the loop",
+            "Indirect pathway: STN excites GPi",
+            "Lesion -> contralateral hemiballismus"
+          ],
+          "izoh": "⚡ Nucleus subthalamicus (STN, Luys tanasi, eski atlaslarda \"Nucleus hypothalamicus [Corpus Luysi]\") - talamus ostida, miya oyoqchasi ustida yotgan kichik linzasimon yadro.\n\n🔸 Muhim xususiyati: bazal yadrolar ichidagi YAGONA qo'zg'atuvchi (glutamatergik) yadro.\n\n🔸 Bilvosita yo'ldagi o'rni:\n• tinch holatda GPe uni tormozlab turadi;\n• striatum GPe ni tormozlasa - STN bo'shaydi;\n• STN glutamat bilan GPi ni qo'zg'atadi;\n• GPi talamusni yanada kuchliroq tormozlaydi - harakat kamayadi.\n\n🔸 Demak STN - \"tormozni bosib turuvchi qo'l\". U shikastlansa tormoz bo'shaydi va qarama-qarshi tomonda keskin, otilib chiquvchi harakatlar paydo bo'ladi - HEMIBALLIZM.\n\n💡 USMLE: \"keksa gipertoniya bemorda to'satdan bir tomondagi qo'l-oyoq irg'itilishi\" - qarama-qarshi STN dagi lakunar infarkt.\n\n🖼 Atlasda: Nucleus hypothalamicus [Corpus Luysi], Substantia nigra, Nucleus ruber, Globus pallidus, Putamen.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_07.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Substantia nigra: compacta vs reticulata",
+          "bandlar": [
+            "Midbrain, between tegmentum and crus cerebri",
+            "Pars compacta: dopamine neurons (neuromelanin, black)",
+            "Pars reticulata: GABA output, works like GPi",
+            "Compacta loss = Parkinson disease"
+          ],
+          "izoh": "🖤 Substantia nigra - \"qora modda\": o'rta miyada, tegmentum va miya oyoqchasi asosi (crus/basis pedunculi) orasida yotadi. Neyronlarida neyromelanin bor - shuning uchun qora.\n\n🔸 Ikki qismi bor:\n• Pars compacta (SNc) - DOPAMINERGIK neyronlar. Aksonlari striatumga boradi (nigrostriatal yo'l) va to'g'ri hamda bilvosita yo'llarni boshqaradi;\n• Pars reticulata (SNr) - GABAergik; vazifasi GPi bilan bir xil: talamusni tormozlovchi CHIQISH yadrosi.\n\n🔸 Shuning uchun sxemalarda \"GPi/SNr\" bitta quti bo'lib yoziladi.\n\n🔸 Klinik: SNc neyronlari nobud bo'lsa - qora modda oqarib qoladi (depigmentatsiya) va Parkinson kasalligi rivojlanadi.\n\n💡 USMLE: \"pars COMPACTA - dopamin\" (C - Chiqaradi dopamin), \"pars Reticulata - GPi ning egizagi\".\n\n🖼 Atlasda (okulomotor nerv chiqish sathi): Substantia nigra, Pedunculus cerebri, Nucleus ruber, Nucleus n. oculomotorii, Aquaeductus cerebri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_08.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "What do the basal ganglia do?",
+          "bandlar": [
+            "Modify voluntary movement and adjust posture",
+            "Input from cortex, feedback to cortex via thalamus",
+            "Option 1: stimulate motor activity",
+            "Option 2: inhibit unwanted motor activity"
+          ],
+          "izoh": "🎛 Bazal yadrolarning vazifasi - ixtiyoriy harakatni MODULYATSIYA qilish va qaddi-qomatni (posturani) sozlash.\n\n🔸 Ishlash tartibi:\n• po'stloq harakat rejasini yuboradi (kirish);\n• bazal yadrolar uni \"saralaydi\";\n• natijani talamus orqali yana po'stloqqa qaytaradi (qayta aloqa).\n\n🔸 Qayta aloqa ikki xil bo'ladi:\n• #1 - harakatni RAG'BATLANTIRISH (kerakli harakatni yoqish);\n• #2 - harakatni TORMOZLASH (keraksiz harakatni o'chirish).\n\n🔸 Ikkisining uyg'unligi tufayli murakkab harakat silliq chiqadi: masalan, qo'l bilan stakan olishda kerakli mushaklar ishlaydi, qolgan harakatlar bostiriladi.\n\n💡 USMLE: rag'batlantirish buzilsa - harakat kam (gipokineziya: Parkinson); tormozlash buzilsa - ortiqcha harakat (giperkineziya: Huntington, hemiballizm).\n\n🖼 Sxemada: Cortex -> Nuclei basales -> Thalamus -> Cortex motorius -> tractus corticospinalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "The motor loop: cortex - BG - thalamus - cortex",
+          "bandlar": [
+            "Cortex -> striatum (glutamate) = input",
+            "GPi/SNr -> thalamus VA/VL (GABA) = output",
+            "Thalamus -> cortex (glutamate) closes the loop",
+            "Effect reaches muscles via the corticospinal tract"
+          ],
+          "izoh": "🔁 Bazal yadrolar yopiq halqa ichida ishlaydi:\n\n🔸 1) Cortex cerebri -> Striatum: glutamat (qo'zg'atuvchi) - KIRISH.\n🔸 2) Striatum ichida ikki yo'l ajraladi: to'g'ri (directa) va bilvosita (indirecta).\n🔸 3) GPi + SN pars reticulata -> Thalamus (VA/VL yadrolari): GABA - CHIQISH.\n🔸 4) Thalamus -> Cortex: glutamat - halqa yopiladi.\n\n🔸 Substantia nigra pars compacta striatumga dopamin yuborib, butun halqani \"sozlab\" turadi (D1 / D2).\n\n🔸 Sxemadagi ranglar: yashil - qo'zg'atish (glutamat), qizil - tormozlash (GABA), binafsha - dopamin. Shu xaritani yodlab olsangiz, barcha kasalliklarni mantiq bilan topasiz.\n\n💡 USMLE: bazal yadrolar o'zi pastga (orqa miyaga) signal yubormaydi - shuning uchun bu kasalliklarda Babinski yoki giperrefleksiya kutilmaydi.\n\n🖼 Sxemada: to'liq halqa - Cortex, Striatum, GPe, Nucleus subthalamicus, GPi + SNr, Thalamus (VA/VL).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Movement execution: two pathways",
+          "bandlar": [
+            "Premotor cortex decides to execute a movement",
+            "Basal ganglia are activated",
+            "Direct pathway ACTIVATES primary motor cortex",
+            "Indirect pathway INHIBITS primary motor cortex"
+          ],
+          "izoh": "🚗 Harakat qanday bajariladi?\n\n🔸 1) Premotor po'stloq harakatni bajarishga QAROR qiladi.\n🔸 2) Bazal yadrolar faollashadi va ikki yo'lni bir vaqtda ishga tushiradi:\n• To'g'ri yo'l (direct) - birlamchi motor po'stloqni FAOLLASHTIRADI: tanlangan harakat \"yoqiladi\";\n• Bilvosita yo'l (indirect) - birlamchi motor po'stloqni TORMOZLAYDI: raqobatchi, keraksiz harakatlar \"o'chiriladi\".\n\n🔸 Natija - murakkab harakat yoki xatti-harakat. Mashina misoli: to'g'ri yo'l - gaz pedali, bilvosita yo'l - tormoz. Yaxshi haydovchi ikkalasini ham ishlatadi.\n\n🔸 Yo'llardan biri susaysa muvozanat buziladi:\n• gaz susaysa - harakat sekin va kam;\n• tormoz susaysa - harakat ortiqcha va nazoratsiz.\n\n💡 USMLE: savolda \"qaysi yo'l ustun\" deb so'ralsa - gipokineziyada bilvosita, giperkineziyada to'g'ri yo'l nisbatan ustun.\n\n🖼 Sxemada: Cortex praemotorius -> Nuclei basales -> Via directa / Via indirecta.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neurotransmitters of the circuit",
+          "bandlar": [
+            "Glutamate (+): cortex, STN, thalamus",
+            "GABA (-): striatum, GPe, GPi, SN reticulata",
+            "Dopamine: SN compacta -> striatum (D1 +, D2 -)",
+            "Inside the loop only the STN excites"
+          ],
+          "izoh": "🧪 Halqa neyromediatorlarini bilsangiz, har bir yo'lni o'zingiz chiqarib olasiz.\n\n🔸 Glutamat (qo'zg'atuvchi):\n• po'stloq -> striatum;\n• talamus osti yadrosi (STN) -> GPi;\n• talamus -> po'stloq.\n\n🔸 GABA (tormozlovchi):\n• striatum -> GPe va GPi;\n• GPe -> STN;\n• GPi / SN pars reticulata -> talamus.\n\n🔸 Dopamin: SN pars compacta -> striatum. D1 retseptor orqali qo'zg'atadi, D2 orqali tormozlaydi.\n\n🔸 Qoida: bazal yadrolarning o'zida faqat STN qo'zg'atuvchi; qolgan barcha yadrolar GABA ishlatadi.\n\n💡 USMLE: Huntingtonda striatumning GABA va asetilxolin neyronlari yo'qoladi - shuning uchun miyada GABA va ACh kamayadi, dopamin nisbatan ko'payadi.\n\n🖼 Sxemada: Neurotransmissor - Effectus - Ubi jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Disinhibition: two negatives make a positive",
+          "bandlar": [
+            "At rest GPi tonically inhibits the thalamus",
+            "Striatum inhibits GPi -> brake is released",
+            "Released thalamus excites cortex",
+            "Inhibiting an inhibitor = activation"
+          ],
+          "izoh": "➖➖ Bazal yadrolarni tushunishning kaliti - DISINGIBITSIYA (tormozni tormozlash).\n\n🔸 Tinch holatda GPi doimiy (tonik) ravishda talamusni tormozlab turadi - talamus po'stloqni qo'zg'ata olmaydi, ortiqcha harakat yo'q.\n\n🔸 Harakat kerak bo'lganda:\n• po'stloq striatumni qo'zg'atadi;\n• striatum (GABA) GPi ni tormozlaydi;\n• GPi talamusni tormozlashni to'xtatadi;\n• bo'shagan talamus po'stloqni qo'zg'atadi - harakat chiqadi.\n\n🔸 Matematika kabi: (-) x (-) = (+). Ikki tormozlovchi bo'g'in ketma-ket kelsa, natija - faollashtirish.\n\n🔸 Bilvosita yo'lda esa uchta bo'g'in: (-) GPe, (-) STN ni bo'shatadi, (+) STN GPi ni qo'zg'atadi - natija talamusni ko'proq tormozlash.\n\n💡 USMLE: har bir savolda o'qlarni ketma-ket ko'paytiring: minuslar soni juft bo'lsa - harakat ko'payadi, toq bo'lsa - kamayadi.\n\n🖼 Sxemada: Striatum -| GPi / SNr -| Thalamus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Direct pathway step by step",
+          "bandlar": [
+            "Goal: create movement",
+            "Striatum inhibits (GABA) GPi and SN reticulata",
+            "GPi/SNr stop inhibiting the thalamus",
+            "Thalamus free to activate cortex; SNc boosts via D1"
+          ],
+          "izoh": "🟢 To'g'ri yo'l (via directa) - maqsadi HARAKATNI YARATISH.\n\n🔸 Bosqichlar:\n1️⃣ Po'stloq glutamat bilan striatumni qo'zg'atadi;\n2️⃣ Striatum GABA chiqarib GPi va SN pars reticulatani tormozlaydi;\n3️⃣ GPi/SNr talamusni tormozlashni to'xtatadi;\n4️⃣ Talamus (VA/VL) bo'shab, motor po'stloqni qo'zg'atadi - harakat ↑.\n\n🔸 Modulyator: SN pars compacta dopamini D1 retseptor orqali striatumning to'g'ri yo'l neyronlarini kuchaytiradi.\n\n🔸 Qisqa zanjir: Cortex (+) -> Striatum (-) -> GPi (-) -> Thalamus (+) -> Cortex. Ikki minus - natija plus.\n\n🔸 Sxemadagi qalin o'qlar - faol bo'g'inlar, ingichka o'q - susaygan GPi tormozi.\n\n💡 USMLE: Parkinsonda dopamin yo'q - D1 kuchaytirishi yo'qoladi - to'g'ri yo'l susayadi - bradikineziya.\n\n🖼 Sxemada: Cortex cerebri, Striatum, GPi + SN pars reticulata, Thalamus (VA/VL) - via directa.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Indirect pathway step by step",
+          "bandlar": [
+            "Goal: inhibit (unwanted) movement",
+            "Striatum inhibits GPe (GABA)",
+            "GPe stops inhibiting STN; STN excites GPi",
+            "GPi further inhibits thalamus; SNc dampens via D2"
+          ],
+          "izoh": "🔴 Bilvosita yo'l (via indirecta) - maqsadi HARAKATNI TORMOZLASH.\n\n🔸 Bosqichlar:\n1️⃣ Po'stloq striatumni qo'zg'atadi;\n2️⃣ Striatum (GABA) GPe ni tormozlaydi;\n3️⃣ GPe talamus osti yadrosini (STN) tormozlashni to'xtatadi;\n4️⃣ Bo'shagan STN glutamat bilan GPi ni qo'zg'atadi;\n5️⃣ GPi talamusni yanada kuchliroq tormozlaydi - po'stloq kamroq qo'zg'aladi, harakat ↓.\n\n🔸 Modulyator: SN pars compacta dopamini D2 retseptor orqali bu yo'lni TORMOZLAYDI.\n\n🔸 Zanjir: Cortex (+) -> Striatum (-) -> GPe (-) -> STN (+) -> GPi (-) -> Thalamus. Uchta minus (toq) - natija minus.\n\n💡 USMLE:\n• STN shikastlansa bu yo'l uziladi - hemiballizm;\n• Huntingtonda bilvosita yo'l neyronlari birinchi bo'lib yo'qoladi - xoreya.\n\n🖼 Sxemada: Striatum -> GPe -> Nucleus subthalamicus -> GPi -> Thalamus - via indirecta.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dopamine: the nigrostriatal pathway",
+          "bandlar": [
+            "SN pars compacta sends dopamine to the striatum",
+            "D1: excites the DIRECT pathway",
+            "D2: inhibits the INDIRECT pathway",
+            "Mnemonic: D1 = 'D1-Rect'"
+          ],
+          "izoh": "💜 Dopamin bazal yadrolar halqasining \"sozlovchi\" mediatori.\n\n🔸 Manba: substantia nigra pars compacta. Yo'l: nigrostriatal - SNc dan striatumga (asosan putamenga).\n\n🔸 Striatumda ikki xil neyron bor va ularda turli retseptorlar:\n• D1 retseptorli neyronlar - to'g'ri yo'l. Dopamin ularni QO'ZG'ATADI;\n• D2 retseptorli neyronlar - bilvosita yo'l. Dopamin ularni TORMOZLAYDI.\n\n🔸 Mnemonika:\n• \"D1 = D1-RECT\" - D1 direct (to'g'ri) yo'l;\n• \"Indirect (D2) = Inhibitory\" - D2 da dopamin tormozlaydi.\n\n🔸 Bir mediator ikki xil ta'sir qiladi, lekin yakuni bir xil: ikkala ta'sir ham harakatni ko'paytiradi.\n\n💡 USMLE: dopamin D2 blokatorlari (antipsixotiklar) bilvosita yo'ldagi tormozni bo'shatadi - natijada dori-darmon parkinsonizmi kelib chiqishi mumkin.\n\n🖼 Sxemada: Substantia nigra pars compacta -> Striatum; D1 receptor - via directa, D2 receptor - via indirecta.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Net effect of dopamine: more movement",
+          "bandlar": [
+            "D1 strengthens the 'gas pedal' (direct)",
+            "D2 weakens the 'brake' (indirect)",
+            "Thalamus is less inhibited -> cortex more active",
+            "Loss of dopamine -> hypokinesia"
+          ],
+          "izoh": "📈 Dopaminning yakuniy ta'siri - HARAKAT ↑.\n\n🔸 Nega? Ikki tomondan bir natija:\n• D1 orqali to'g'ri yo'l kuchayadi - GPi ko'proq tormozlanadi;\n• D2 orqali bilvosita yo'l susayadi - STN GPi ni kamroq qo'zg'atadi.\nIkkala holatda ham GPi zaiflashadi - talamus bo'shaydi - po'stloq faollashadi.\n\n🔸 Mashina misoli: dopamin bir vaqtda gaz pedalini bosadi va tormozni qo'yib yuboradi.\n\n🔸 Teskari mantiq (kasalliklar):\n• dopamin kam (Parkinson) - gaz susaygan, tormoz kuchaygan - harakat kam;\n• dopamin nisbatan ko'p (Huntingtonda GABA/ACh yo'qolishi fonida) - harakat ortiqcha.\n\n💡 USMLE: \"Dopamin SNc dan (nigrostriatal yo'l) D1 orqali to'g'ri yo'lni rag'batlantiradi va D2 orqali bilvosita yo'lni tormozlaydi - natija harakat ↑\" - bu jumlani yodlang.\n\n🖼 Sxemada: qalin binafsha va yashil o'qlar - kuchaygan to'g'ri yo'l, ingichka qizil o'qlar - susaygan tormoz.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Direct vs indirect: summary table",
+          "bandlar": [
+            "Direct: striatum -| GPi -> less thalamic inhibition",
+            "Indirect: striatum -| GPe -| STN -> GPi -> more inhibition",
+            "Direct uses D1, indirect uses D2",
+            "Without dopamine: direct weaker, indirect stronger"
+          ],
+          "izoh": "📋 Ikki yo'lni yonma-yon solishtiramiz:\n\n🔸 Maqsad: to'g'ri - harakatni yengillashtiradi; bilvosita - harakatni tormozlaydi.\n\n🔸 Striatum kimni tormozlaydi: to'g'ri - GPi/SNr ni; bilvosita - GPe ni.\n\n🔸 Oraliq bekat: to'g'ri yo'lda yo'q; bilvosita yo'lda - talamus osti yadrosi (GPi ni qo'zg'atadi).\n\n🔸 GPi ning talamusga tormozi: to'g'ri yo'lda KAMAYADI; bilvosita yo'lda KUCHAYADI.\n\n🔸 Dopamin retseptori: to'g'ri - D1 (qo'zg'atadi); bilvosita - D2 (tormozlaydi).\n\n🔸 Dopamin yo'q bo'lsa: to'g'ri yo'l susayadi, bilvosita yo'l kuchayadi - ikkalasi ham Parkinsonda harakatni kamaytiradi.\n\n💡 USMLE: jadvaldagi har bir qatordan savol chiqishi mumkin; ayniqsa \"STN qaysi yo'lda\" va \"D1/D2 qaysi yo'lda\".\n\n🖼 Sxemada: Via directa vs via indirecta jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Movement disorders of the basal ganglia",
+          "bandlar": [
+            "All result from damage to part of the basal ganglia",
+            "Hypokinetic: Parkinson disease",
+            "Hyperkinetic: Huntington disease, hemiballismus",
+            "Wilson disease: mixed (tremor, dystonia, parkinsonism)"
+          ],
+          "izoh": "🩺 Darsdagi 4 ta harakat buzilishi - hammasi bazal yadrolarning qaysidir qismi shikastidan:\n\n🔸 GIPOkinetik (harakat kam):\n• Parkinson kasalligi - substantia nigra pars compacta (dopamin yo'q).\n\n🔸 GIPERkinetik (harakat ortiqcha):\n• Huntington kasalligi - striatum (ayniqsa caudatus) GABA neyronlari yo'qoladi - xoreya;\n• Hemiballizm - talamus osti yadrosi shikasti - bir tomonlama keskin harakatlar.\n\n🔸 Aralash:\n• Wilson kasalligi - mis bazal yadrolarga yig'iladi: tremor, distoniya, dizartriya, parkinsonizm.\n\n🔸 Umumiy mantiq:\n• to'g'ri yo'l susaysa yoki bilvosita kuchaysa - gipokineziya;\n• bilvosita yo'l susaysa - giperkineziya.\n\n💡 USMLE: savolda avval harakat \"kam\"mi yoki \"ortiqcha\"mi ekanini aniqlang, keyin yoshi va genetikasiga qarab kasallikni tanlang.\n\n🖼 Sxemada: HYPOkinetici va HYPERkinetici morbi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_19.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Parkinson disease: loss of nigral neurons",
+          "bandlar": [
+            "Loss of dopaminergic neurons in SN pars compacta",
+            "Gross: pale (depigmented) substantia nigra",
+            "Symptoms usually after age 60",
+            "Signs appear after most nigral neurons are lost"
+          ],
+          "izoh": "🤍 Parkinson kasalligi - neyrodegenerativ harakat buzilishi.\n\n🔸 Patogenez: substantia nigra PARS COMPACTA dagi dopaminergik neyronlar nobud bo'ladi.\n\n🔸 Makroskopik: o'rta miya kesimida normal holatda qop-qora ko'rinadigan substantia nigra OQARIB qoladi (depigmentatsiya) - neyromelanin saqlovchi neyronlar yo'q.\n\n🔸 Mikroskopik: qolgan neyronlarda Lewy tanachalari (alfa-sinuklein).\n\n🔸 Natija: striatumga dopamin kelmaydi - to'g'ri yo'l susayadi, bilvosita yo'l kuchayadi - harakat kamayadi.\n\n🔸 Simptomlar odatda 60 yoshdan keyin boshlanadi; klinika neyronlarning katta qismi yo'qolgandan keyingina namoyon bo'ladi.\n\n💡 USMLE: \"autopsiyada o'rta miyada qora modda oqargan\" - Parkinson. \"Caudatus atrofiyasi\" esa - Huntington. Ikkalasini adashtirmang.\n\n🖼 Atlasda (miya asosi): Substantia nigra, Pedunculus cerebri, Basis pedunculi, Tegmentum, Aquaeductus cerebri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_20.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Parkinson disease: why movement decreases",
+          "bandlar": [
+            "No dopamine -> D1 drive lost -> direct pathway weak",
+            "No D2 inhibition -> indirect pathway overactive",
+            "GPi over-inhibits the thalamus",
+            "Cortex under-activated -> bradykinesia, rigidity"
+          ],
+          "izoh": "🔧 Parkinsonda nima uchun harakat kamayadi - halqa orqali tushuntiramiz.\n\n🔸 1) SN pars compacta yo'q - dopamin yo'q.\n🔸 2) D1 orqali kuchaytirish yo'qoladi - TO'G'RI yo'l susayadi: striatum GPi ni kam tormozlaydi.\n🔸 3) D2 orqali tormozlash yo'qoladi - BILVOSITA yo'l kuchayadi: GPe ko'proq tormozlanadi, STN bo'shaydi, GPi ni kuchli qo'zg'atadi.\n🔸 4) Ikkala tomondan GPi haddan tashqari faol - talamusni qattiq tormozlaydi.\n🔸 5) Talamus po'stloqni qo'zg'ata olmaydi - harakat boshlanishi qiyin, sekin, kam (bradikineziya), mushak tonusi oshgan.\n\n🔸 Sxemada: SNc ustida qizil X; qalin qizil o'qlar - kuchaygan tormoz; ingichka yashil o'q - talamus->po'stloq signali kuchsiz.\n\n💡 USMLE: davolash mantig'i ham shundan kelib chiqadi - dopaminni tiklash (levodopa) yoki haddan tashqari faol STN/GPi ni bostirish.\n\n🖼 Sxemada: Morbus Parkinson - circuitus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "TRAP 1: resting (pill-rolling) tremor",
+          "bandlar": [
+            "Tremor at REST, decreases with voluntary movement",
+            "Pill-rolling: thumb rubs index finger, 4-6 Hz",
+            "Often starts on one side",
+            "Contrast: cerebellar tremor is an INTENTION tremor"
+          ],
+          "izoh": "💊 Parkinson belgilari - \"body TRAP\": Tremor, Rigidity, Akinesia, Postural instability.\n\n🔸 T - TREMOR: TINCH HOLATDAGI titroq.\n• bosh barmoq ko'rsatkich barmoq ustida xuddi tabletka (pilyula) yumalatayotgandek harakat qiladi - \"pill-rolling\";\n• chastotasi past (taxminan 4-6 Hz);\n• qo'l tinch turganda (masalan, tizzada) kuchli, ixtiyoriy harakat paytida kamayadi;\n• ko'pincha BIR tomondan boshlanadi.\n\n🔸 Taqqoslash:\n• miyacha shikasti - INTENSION tremor: maqsadga yaqinlashganda kuchayadi (barmoq-burun sinovi);\n• esansial tremor - postural, qo'l cho'zilganda; spirtdan keyin kamayadi.\n\n💡 USMLE: \"qo'l tizzada turganda titraydi, stakan olishda tinchlanadi\" - Parkinson; \"stakanga yaqinlashganda titroq kuchayadi\" - miyacha.\n\n🖼 Sxemada: In quiete / Motus voluntarius / Tremor intentionis (cerebellum) to'lqinlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "TRAP 2: rigidity (cogwheel, lead-pipe)",
+          "bandlar": [
+            "Increased tone through the whole passive range",
+            "Cogwheel: ratchety catches (rigidity + tremor)",
+            "Lead-pipe: smooth, uniform resistance",
+            "Velocity-independent (unlike UMN spasticity)"
+          ],
+          "izoh": "⚙️ R - RIGIDLIK: bo'g'imni passiv harakatlantirganda butun harakat davomida qarshilik.\n\n🔸 Ikki turi:\n• \"Tishli g'ildirak\" (cogwheel) - qarshilik bo'lak-bo'lak, \"chiq-chiq\" uziladi: rigidlik ustiga tremor qo'shilgan;\n• \"Qo'rg'oshin quvur\" (lead-pipe) - qarshilik bir tekis, harakat boshidan oxirigacha bir xil.\n\n🔸 Muhim farq - spastiklik (yuqori motor neyron, UMN shikasti):\n• spastiklik TEZLIKka bog'liq - tez bukilganda kuchli, keyin to'satdan bo'shaydi (\"pichoq-buklagich\");\n• spastiklikda giperrefleksiya va Babinski bor;\n• Parkinson rigidligi tezlikka bog'liq EMAS, reflekslar normal, Babinski yo'q.\n\n💡 USMLE: \"bilakni aylantirganda tishli g'ildirak kabi qarshilik + tinch tremor\" - Parkinson.\n\n🖼 Sxemada: Rota dentata (cogwheel) va Tubus plumbeus (lead-pipe).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "TRAP 3: akinesia / bradykinesia",
+          "bandlar": [
+            "Difficulty initiating movement; slow, small movements",
+            "Shuffling gait with short steps",
+            "Micrographia: handwriting gets smaller",
+            "Masked face, soft voice"
+          ],
+          "izoh": "🐢 A - AKINEZIYA / BRADIKINEZIYA: harakatni boshlash qiyin, harakatlar sekin va kichik.\n\n🔸 Belgilari:\n• \"sudraluvchi\" yurish (shuffling gait) - qadamlar kalta, oyoq yerdan kam ko'tariladi, qo'llar silkinmaydi;\n• MIKROGRAFIYA - yozganda harflar tobora kichrayib boradi;\n• yuz ifodasi kambag'al, \"niqobsimon\" (gipomimiya), kam ko'z qisish;\n• ovoz past va monoton;\n• o'rnidan turish, burilish, harakatni boshlash qiyin (\"muzlab qolish\").\n\n🔸 Sababi: to'g'ri yo'l susaygan, talamus po'stloqni yetarli qo'zg'atmaydi - harakat \"gaz pedali\"siz.\n\n💡 USMLE: \"yozuvi kichrayib qolgan, yuzi ifodasiz, sekin yuradigan 68 yoshli bemor\" - Parkinson. Bradikineziya - Parkinsonizm tashxisi uchun MAJBURIY belgi.\n\n🖼 Sxemada: Incessus 'tractus' (shuffling), Micrographia, Facies 'larvata'.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "TRAP 4: postural instability and late dementia",
+          "bandlar": [
+            "Impaired postural reflexes -> tendency to fall",
+            "Pull test: patient cannot recover balance",
+            "Usually a later sign",
+            "Dementia is usually a LATE finding"
+          ],
+          "izoh": "🎳 P - POSTURAL BEQARORLIK: muvozanatni tiklovchi reflekslar buziladi - bemor oson yiqiladi.\n\n🔸 \"Pull test\": shifokor bemorni yelkasidan orqaga tortadi - sog' odam bir-ikki qadam bilan muvozanatni tiklaydi, Parkinsonli bemor esa bir necha qadam orqaga ketadi yoki yiqiladi.\n\n🔸 Odatda kasallikning keyingi bosqichida paydo bo'ladi; yiqilish va sinishlar - muhim asorat.\n\n🔸 DEMENSIYA: Parkinsonda odatda KECH belgi.\n• agar demensiya va ko'ruv gallyutsinatsiyalari harakat belgilaridan oldin yoki ular bilan bir vaqtda boshlansa - Lewy tanachali demensiya haqida o'ylang.\n\n🔸 TRAP xulosa: Tremor (tinch), Rigidity (tishli g'ildirak), Akinesia (mikrografiya, sudraluvchi yurish), Postural instability.\n\n💡 USMLE: simptomlar odatda 60 yoshdan keyin; \"yosh bemorda parkinsonizm + jigar kasalligi\" bo'lsa - Wilson.\n\n🖼 Sxemada: Probatio 'pull test', TRAP ro'yxati, Dementia sero.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Lewy bodies: alpha-synuclein",
+          "bandlar": [
+            "Intracellular eosinophilic inclusions",
+            "Made of aggregated alpha-synuclein",
+            "Found in surviving nigral neurons",
+            "Mnemonic: 'Parkinsynuclein'"
+          ],
+          "izoh": "🎈 Lewy tanachalari - Parkinson kasalligining gistologik belgisi.\n\n🔸 Tavsifi:\n• hujayra ICHIDAGI (sitoplazmadagi) yumaloq EOZINOFIL kiritmalar;\n• markazi zich, atrofida och \"halqa\" (halo);\n• tarkibi - noto'g'ri buklangan va to'plangan ALFA-SINUKLEIN oqsili.\n\n🔸 Joyi: substantia nigra pars compacta ning tirik qolgan dopaminergik neyronlarida.\n\n🔸 Mnemonika: \"PARKINSYNUCLEIN\" - Parkinson + sinuklein.\n\n🔸 Farqlash:\n• tau oqsili - Alzheimer (neyrofibrillyar chigallar), Pick tanachalari (frontotemporal demensiya);\n• alfa-sinuklein - Parkinson va Lewy tanachali demensiya.\n\n💡 USMLE: \"neyronlarda eozinofil yumaloq kiritmalar, alfa-sinukleinga musbat\" - Lewy tanachalari (Parkinson). Ular po'stloqda ham ko'p bo'lsa - Lewy tanachali demensiya.\n\n🖼 Sxemada: Corpus Lewy (nucleus densus + halo pallidus) dopaminergik neyron ichida.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Huntington disease: genetics",
+          "bandlar": [
+            "Autosomal dominant, HTT gene on chromosome 4",
+            "Trinucleotide (CAG)n repeat expansion",
+            "CAG = glutamine -> polyglutamine huntingtin",
+            "Toxic gain of function; 'Hunt' has 4 letters"
+          ],
+          "izoh": "🧬 Huntington kasalligi - irsiy neyrodegenerativ kasallik.\n\n🔸 Irsiylanish: AUTOSOM-DOMINANT - kasal ota-onaning har bir farzandi uchun xavf 50%.\n\n🔸 Gen: HTT (huntingtin), 4-xromosomada.\nMnemonika: \"HUNT\" - 4 ta harf - 4-xromosoma.\n\n🔸 Mutatsiya: TRINUKLEOTID (CAG)n takrorlanishining kengayishi.\n• CAG - glutamin aminokislotasini kodlaydi - oqsilda uzun poliglutamin zanjiri hosil bo'ladi;\n• taxminan 36 dan kam takror - normal; 40 va undan ko'p - kasallik aniq rivojlanadi.\n\n🔸 Mexanizm: TOKSIK FUNKSIYA ORTISHI (gain of function) - o'zgargan huntingtin neyronlarda to'planib ularni zaharlaydi.\n\n💡 USMLE: trinukleotid kasalliklar juftligi - Huntington (CAG), Fragile X (CGG), Friedreich ataksiyasi (GAA), miotonik distrofiya (CTG). Huntington - \"Caudate loses ACh and GABA\" = CAG.\n\n🖼 Sxemada: Chromosoma 4, Gen HTT, (CAG)n takrorlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Huntington disease: anticipation",
+          "bandlar": [
+            "CAG repeats expand from generation to generation",
+            "Earlier onset and more severe disease in children",
+            "Expansion is greater in paternal transmission",
+            "More repeats = earlier onset"
+          ],
+          "izoh": "⏩ ANTITSIPATSIYA - har bir keyingi avlodda kasallik ERTAROQ va OG'IRROQ boshlanishi.\n\n🔸 Sababi: CAG takrorlari beqaror - avloddan avlodga o'tganda ko'payib boradi. Takror qancha ko'p bo'lsa, kasallik shuncha erta boshlanadi.\n\n🔸 Misol (sxemada):\n• bobo: ~40 takror - 50 yoshda boshlanadi;\n• ota: ~48 takror - 38 yoshda;\n• nevara: ~65 takror - o'smirlik yoshida (yuvenil shakli, ko'pincha rigid-akinetik ko'rinishda).\n\n🔸 Huntingtonda takror kengayishi asosan OTA orqali o'tganda (spermatogenezda) kuchliroq bo'ladi.\n\n🔸 Antitsipatsiya trinukleotid takrorli boshqa kasalliklarda ham bor (masalan, miotonik distrofiya, Fragile X).\n\n💡 USMLE: \"otasida 45 yoshda xoreya boshlangan, o'g'lida esa 25 yoshda\" - antitsipatsiya, CAG takrorlari kengaygan.\n\n🖼 Sxemada: I, II, III avlod - CAG 40 / 48 / 65 va boshlanish yoshi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_28.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Huntington disease: caudate atrophy",
+          "bandlar": [
+            "Loss of GABAergic neurons in the striatum",
+            "Atrophy of caudate and putamen",
+            "Ex vacuo dilation of the lateral ventricles",
+            "'Boxcar' frontal horns on CT/MRI"
+          ],
+          "izoh": "🕳 Huntingtonning patologiyasi - STRIATUM yemirilishi.\n\n🔸 Qaysi hujayralar: striatumning GABAergik neyronlari (o'rta tikanli neyronlar) - ayniqsa bilvosita yo'ldagilari birinchi bo'lib yo'qoladi; atrofida glioz.\n\n🔸 Makroskopik / KT-MRT:\n• nucleus caudatus (ayniqsa boshi) va putamen ATROFIYASI;\n• caudatus boshi odatda yon qorincha oldingi shoxining lateral devorini bo'rttirib turadi - u yo'qolganda devor yassilanadi;\n• yon qorinchalar EX VACUO kengayadi (\"boxcar\" shoxlar);\n• keyinchalik po'stloq atrofiyasi ham qo'shiladi.\n\n🔸 Ex vacuo kengayishda intrakranial bosim NORMAL - shunt yordam bermaydi (gidrosefaliyadan farqi).\n\n💡 USMLE: rasmda \"qorinchalar katta + caudatus yo'q\" - Huntington. \"Qora modda oqargan\" - Parkinson.\n\n🖼 Sxemada: Caput nuclei caudati atrophicum, Ventriculi laterales dilatati (ex vacuo).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Huntington disease: excitotoxicity",
+          "bandlar": [
+            "Neuronal death via NMDA receptor overactivation",
+            "Glutamate excitotoxicity -> Ca2+ influx",
+            "Brain: dopamine up, GABA down, ACh down",
+            "Caudate loses ACh and GABA neurons"
+          ],
+          "izoh": "🌋 Huntingtonda neyronlar qanday o'ladi?\n\n🔸 Mexanizm - GLUTAMAT EKSITOTOKSIKLIGI:\n• mutant huntingtin neyronlarni zaiflashtiradi;\n• glutamat NMDA retseptorlarini haddan tashqari faollashtiradi;\n• hujayraga Ca2+ ko'p kiradi - fermentlar faollashadi - neyron halok bo'ladi.\n\n🔸 Miyadagi mediatorlar o'zgarishi:\n• GABA ↓ - striatumning GABA neyronlari yo'q;\n• asetilxolin (ACh) ↓ - caudatusning xolinergik interneyronlari yo'q;\n• dopamin ↑ (nisbatan) - SNc saqlangan, unga qarshi turuvchi tizim yo'qolgan.\n\n🔸 Halqa bo'yicha: bilvosita yo'l (tormoz) yo'qoladi - talamus bo'shaydi - ortiqcha harakat (xoreya).\n\n💡 USMLE: \"Huntington: ↑DA, ↓GABA, ↓ACh\". Shuning uchun xoreyani dopaminni kamaytiruvchi dorilar (masalan, tetrabenazin) yengillashtiradi - bu Parkinsonning teskarisi.\n\n🖼 Sxemada: Huntingtin -> NMDA -> Ca2+ -> mors neuronorum; Dopaminum auctum, GABA et ACh diminutum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Huntington disease: clinical picture",
+          "bandlar": [
+            "Onset typically between 30 and 50 years",
+            "Chorea and athetosis",
+            "Aggression, depression, dementia",
+            "Sometimes first mistaken for substance use"
+          ],
+          "izoh": "💃 Huntington klinikasi - uchlik: harakat + psixika + kognitiv buzilish.\n\n🔸 Boshlanish: odatda 30-50 yosh oralig'ida (ko'pincha farzandlari bo'lgandan keyin - shuning uchun gen avlodga o'tib ketadi).\n\n🔸 Harakat:\n• XOREYA - tez, tartibsiz, \"raqsga o'xshash\" ixtiyorsiz harakatlar;\n• ATETOZ - sekin, ilonsimon buraluvchi harakatlar (ko'proq qo'l barmoqlarida);\n• dizartriya, yurish buzilishi.\n\n🔸 Psixik: AGRESSIYA, DEPRESSIYA (o'z joniga qasd xavfi yuqori), xulq o'zgarishi.\n\n🔸 Kognitiv: DEMENSIYA (subkortikal tip).\n\n🔸 Erta bosqichda xulq o'zgarishi va harakat noqulayligi ba'zan alkogol yoki giyohvandlik deb noto'g'ri baholanadi.\n\n💡 USMLE: \"40 yoshli erkak, xulqi o'zgargan, tushkun, ixtiyorsiz raqssimon harakatlar, otasi ham shunday kasal bo'lgan\" - Huntington, 4-xromosoma, CAG.\n\n🖼 Sxemada: Motoria (chorea, athetosis), Psychiatrica, Cognitiva.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hemiballismus: subthalamic nucleus lesion",
+          "bandlar": [
+            "Sudden, wild flailing of one side of the body",
+            "Lesion of the CONTRALATERAL subthalamic nucleus",
+            "Typical cause: lacunar stroke",
+            "'Half of body going ballistic'"
+          ],
+          "izoh": "🥏 HEMIBALLIZM - tananing BIR tomonida to'satdan boshlangan keskin, katta amplitudali, otilib chiquvchi (\"irg'ituvchi\") harakatlar.\n\n🔸 Harakatlar asosan proksimal mushaklarda (yelka, son) - qo'l yoki oyoq xuddi nimanidir uloqtirayotgandek siltanadi.\n\n🔸 Joy: QARAMA-QARSHI tomondagi talamus osti yadrosi (nucleus subthalamicus). Chap STN shikastlansa - o'ng tomonda ballizm.\n\n🔸 Sabab: ko'pincha LAKUNAR INSULT - kichik penetratsiyalovchi arteriyalarning tiqilishi (xavf omillari: gipertenziya, qandli diabet).\n\n🔸 Mnemonika: \"Hemiballism - half of body is going ballistic\" (tananing yarmi \"ballistik\" bo'lib qoladi).\n\n💡 USMLE: \"keksa gipertenziv bemorda to'satdan o'ng qo'l va oyoqning nazoratsiz siltanishi\" - chap talamus osti yadrosidagi lakunar infarkt. Kuch va sezgi saqlangan.\n\n🖼 Sxemada: Nucleus subthalamicus sinister (infarctus lacunaris) va o'ng tomonda ballizm.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hemiballismus: why movement explodes",
+          "bandlar": [
+            "STN normally excites GPi (indirect pathway)",
+            "STN lost -> GPi under-driven",
+            "Thalamus released -> cortex overactive",
+            "Large proximal flailing on the opposite side"
+          ],
+          "izoh": "💥 Hemiballizmni halqa orqali tushuntiramiz.\n\n🔸 Normal holatda talamus osti yadrosi (STN) glutamat bilan GPi ni qo'zg'atadi - GPi talamusni tormozlab, keraksiz harakatlarni bostiradi.\n\n🔸 STN shikastlanganda:\n• GPi qo'zg'atuvchi signalni yo'qotadi va susayadi;\n• talamusga tormoz kamayadi;\n• talamus po'stloqni ortiqcha qo'zg'atadi;\n• natija - nazoratsiz, katta, keskin harakatlar.\n\n🔸 Nega qarama-qarshi tomonda? Bazal yadrolar o'z tomonidagi motor po'stloqqa ta'sir qiladi, kortikospinal yo'l esa piramidalar kesishmasida qarama-qarshi tomonga o'tadi.\n\n🔸 Mantiq: STN - bilvosita yo'l (tormoz) qismi. Tormoz uzilsa - giperkineziya. Parkinsonda esa aksincha, STN haddan tashqari faol.\n\n💡 USMLE: \"qaysi struktura bilvosita yo'lda GPi ni qo'zg'atadi va uning shikasti hemiballizm beradi?\" - Nucleus subthalamicus.\n\n🖼 Sxemada: Nucleus subthalamicus ustida X, GPi -> Thalamus o'qi ingichka, Thalamus -> Cortex o'qi qalin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wilson disease: genetics and copper handling",
+          "bandlar": [
+            "Autosomal recessive, ATP7B gene on chromosome 13",
+            "Hepatocyte copper-transporting ATPase is defective",
+            "Less Cu into ceruloplasmin and into bile",
+            "Low serum ceruloplasmin, high urine copper"
+          ],
+          "izoh": "🪙 Wilson kasalligi (hepatolentikulyar degeneratsiya) - mis almashinuvining irsiy buzilishi.\n\n🔸 Irsiylanish: AUTOSOM-RETSESSIV.\n\n🔸 Gen: ATP7B - 13-xromosomada. U gepatotsitdagi mis tashuvchi ATFazani kodlaydi.\n\n🔸 Normal holatda jigar misni ikki yo'l bilan boshqaradi:\n• misni apotseruloplazminga qo'shib, qonga SERULOPLAZMIN sifatida chiqaradi;\n• ortiqcha misni O'T (bilis) orqali chiqarib yuboradi.\n\n🔸 ATP7B buzilsa ikkala yo'l ham ishlamaydi:\n• seruloplazminga mis kam qo'shiladi - qonda seruloplazmin ↓;\n• o'tga mis chiqmaydi - mis avval jigarda, keyin qonga chiqib boshqa a'zolarda to'planadi.\n\n🔸 Laborator: zardob seruloplazmini ↓, siydikdagi mis ↑, jigar biopsiyasida mis ↑.\n\n💡 USMLE: \"seruloplazmin past + siydikda mis yuqori + yosh bemorda jigar va nevrologik belgilar\" - Wilson.\n\n🖼 Sxemada: Mutatio ATP7B (chromosoma 13) -> Cuprum accumulatur; Laboratorium.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_34.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wilson disease: where copper deposits",
+          "bandlar": [
+            "Liver, brain (basal ganglia), cornea, kidneys",
+            "Kayser-Fleischer ring: Cu in Descemet membrane",
+            "Hepatolenticular = liver + lentiform nucleus",
+            "Copper also damages RBCs and renal tubules"
+          ],
+          "izoh": "👁 Wilsonda mis qayerga yig'iladi?\n\n🔸 JIGAR - birinchi a'zo: gepatit, sirroz.\n\n🔸 MIYA - ayniqsa bazal yadrolar (putamen, ya'ni nucleus lentiformis). Nomi shundan: HEPATO (jigar) + LENTICULAR (yasmiqsimon yadro) degeneratsiya.\n\n🔸 KO'Z - KAYSER-FLEISCHER halqasi: shox pardaning chetida, DESCEMET membranasida mis cho'kmasi - jigarrang-yashil halqa. Ko'pincha tirqishli chiroq (slit-lamp) bilan ko'rinadi. Nevrologik belgilari bor bemorlarning deyarli barchasida uchraydi.\n\n🔸 BUYRAK - proksimal kanalchalar shikasti (Fanconi sindromi).\n\n🔸 Qonda erkin mis eritrotsitlarni shikastlaydi - gemolitik anemiya.\n\n💡 USMLE: \"ko'zning rangdor pardasi atrofida jigarrang halqa + tremor + jigar fermentlari yuqori\" - Wilson. Kayser-Fleischer - shox pardada (Descemet), rangdor pardada emas!\n\n🖼 Sxemada: Anulus Kayser-Fleischer (cuprum in membrana Descemet) va Organa ro'yxati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wilson disease: clinical presentation",
+          "bandlar": [
+            "Symptoms usually before age 40",
+            "Liver: hepatitis, acute liver failure, cirrhosis",
+            "Neuro: dysarthria, dystonia, tremor, parkinsonism",
+            "Psychiatric, hemolytic anemia, Fanconi syndrome"
+          ],
+          "izoh": "🩺 Wilson klinikasi - YOSH bemorda (odatda 40 yoshgacha) ko'p a'zo zararlanishi.\n\n🔸 Jigar: o'tkir yoki surunkali gepatit, o'tkir jigar yetishmovchiligi, sirroz.\n\n🔸 Nevrologik (bazal yadrolar):\n• DIZARTRIYA - nutq buzilishi;\n• DISTONIYA - noto'g'ri holatlar, tirjaygan yuz;\n• TREMOR - ayniqsa yelkadan \"qanot qoqish\" (wing-beating) tremori;\n• PARKINSONIZM - bradikineziya, rigidlik.\n\n🔸 Psixik: xulq o'zgarishi, depressiya, psixoz - ba'zan birinchi belgi.\n\n🔸 Boshqa: Kayser-Fleischer halqasi, Kumbs-manfiy gemolitik anemiya, buyrak (Fanconi sindromi).\n\n💡 USMLE: \"20 yoshli talaba, qo'li titraydi, nutqi buzilgan, jigar fermentlari oshgan\" - avval Wilsonni istisno qiling (seruloplazmin, siydikdagi mis, ko'z tekshiruvi). Yosh bemordagi parkinsonizm - Parkinson emas!\n\n🖼 Sxemada: Hepar - Neurologica - Alia ustunlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wilson disease: treatment",
+          "bandlar": [
+            "Chelation: penicillamine or trientine",
+            "Oral zinc blocks intestinal copper absorption",
+            "Liver transplant for Wilson acute liver failure",
+            "Treatment is lifelong"
+          ],
+          "izoh": "💊 Wilson davolanadigan kasallik - erta tashxis hayotni saqlaydi.\n\n🔸 1) XELATSIYA - misni bog'lab siydik bilan chiqarish:\n• D-penitsillamin;\n• trientin (penitsillaminni ko'tara olmaganlarga).\n\n🔸 2) RUX (sink) ichish uchun - ichak hujayralarida metallotionein hosil qildirib, ovqatdagi misning SO'RILISHINI kamaytiradi. Ko'pincha saqlovchi davo sifatida.\n\n🔸 3) JIGAR TRANSPLANTATSIYASI - Wilson sababli o'tkir jigar yetishmovchiligida. Yangi jigar ATP7B ni normal ishlatgani uchun kasallik amalda tuzaladi.\n\n🔸 Davo umr bo'yi davom etadi; to'xtatilsa mis yana to'planadi.\n\n💡 USMLE: \"penitsillamin\" so'zi - Wilson (shuningdek sistinuriya, qo'rg'oshin bilan zaharlanish). Rux - so'rilishni kamaytiradi, xelator emas.\n\n🖼 Sxemada: Chelatio (D-penicillaminum, trientinum), Zincum per os, Transplantatio hepatis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Basal ganglia connections: the big map",
+          "bandlar": [
+            "Parkinson: SN pars compacta -> hypokinesia",
+            "Huntington: striatum (indirect neurons) -> chorea",
+            "Hemiballismus: subthalamic nucleus -> ballism",
+            "Wilson: copper in the putamen (lentiform)"
+          ],
+          "izoh": "🗺 Darsni bitta xaritada jamlaymiz.\n\n🔸 Halqa: Cortex -> Striatum -> (to'g'ri: GPi/SNr) yoki (bilvosita: GPe -> STN -> GPi) -> Thalamus -> Cortex. Dopamin SNc dan: D1 to'g'ri yo'lni, D2 bilvosita yo'lni boshqaradi.\n\n🔸 Har bir kasallik - xaritaning bitta nuqtasi:\n• SN pars compacta - PARKINSON: dopamin yo'q, TRAP, Lewy tanachalari;\n• Striatum (caudatus) - HUNTINGTON: CAG, 4-xromosoma, xoreya, ex vacuo qorinchalar;\n• Nucleus subthalamicus - HEMIBALLIZM: qarama-qarshi tomon, lakunar insult;\n• Putamen / lentiform yadro - WILSON: mis, ATP7B, 13-xromosoma, Kayser-Fleischer.\n\n🔸 Mantiq qoidasi: tormoz (bilvosita yo'l, STN) buzilsa - harakat ko'p; gaz (to'g'ri yo'l, dopamin) yetishmasa - harakat kam.\n\n💡 USMLE: har qanday harakat buzilishi savolida avval shu xaritada nuqtani toping, keyin yosh, irsiyat va laborator belgilarni moslang.\n\n🖼 Sxemada: Conexiones nucleorum basalium - to'liq xarita va kasalliklar joyi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d18_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 71-year-old man has a 3-year history of a resting tremor of the left hand that disappears when he reaches for objects. He walks with short shuffling steps, his face shows little expression, and passive flexion of the wrist meets ratchet-like resistance. He dies of pneumonia.",
+          "savol": "Which finding is most likely at autopsy?",
+          "javoblar": [
+            "Pallor of the substantia nigra pars compacta",
+            "Atrophy of the caudate nucleus",
+            "Infarct of the subthalamic nucleus",
+            "Copper deposits in the putamen",
+            "Atrophy of the cerebellar vermis"
+          ],
+          "togri": 0,
+          "izoh": "Tinch tremor, sudraluvchi yurish, tishli g'ildirak rigidligi - Parkinson: SN pars compacta dopaminergik neyronlari yo'qolib, qora modda oqaradi.",
+          "vinyetka_uz": "71 yoshli erkakda 3 yildan beri chap qo'lda tinch holatdagi tremor bor, narsaga qo'l cho'zganda yo'qoladi. Kalta, sudraluvchi qadamlar bilan yuradi, yuzi ifodasiz, bilakni passiv bukishda tishli g'ildiraksimon qarshilik seziladi. Zotiljamdan vafot etadi.",
+          "savol_uz": "Autopsiyada qaysi topilma eng ehtimolli?",
+          "javoblar_uz": [
+            "SN pars compacta oqarishi",
+            "caudatus atrofiyasi",
+            "STN infarkti",
+            "putamenda mis",
+            "vermis atrofiyasi"
+          ]
+        },
+        {
+          "vinyetka": "A neuropathologist examines the midbrain of a patient who had progressive bradykinesia and rigidity. Surviving pigmented neurons contain round, eosinophilic cytoplasmic inclusions with a dense core and a pale halo.",
+          "savol": "These inclusions are mainly composed of which protein?",
+          "javoblar": [
+            "Alpha-synuclein",
+            "Hyperphosphorylated tau",
+            "Beta-amyloid",
+            "Huntingtin",
+            "Prion protein"
+          ],
+          "togri": 0,
+          "izoh": "Lewy tanachalari - sitoplazmadagi eozinofil kiritmalar, tarkibi alfa-sinuklein (\"Parkinsynuclein\").",
+          "vinyetka_uz": "Progressiv bradikineziya va rigidlik bo'lgan bemorning o'rta miyasini neyropatolog tekshiradi. Tirik qolgan pigmentli neyronlarda markazi zich, atrofi och halqali yumaloq eozinofil sitoplazmatik kiritmalar bor.",
+          "savol_uz": "Bu kiritmalar asosan qaysi oqsildan iborat?",
+          "javoblar_uz": [
+            "alfa-sinuklein",
+            "giperfosforlangan tau",
+            "beta-amiloid",
+            "huntingtin",
+            "prion oqsili"
+          ]
+        },
+        {
+          "vinyetka": "A 42-year-old woman has irritability, depression, and brief, irregular, dance-like movements of her face and hands. Her father developed similar symptoms at age 50 and died in a nursing home.",
+          "savol": "Which genetic abnormality is most likely?",
+          "javoblar": [
+            "CAG repeat expansion in HTT on chromosome 4",
+            "CGG repeat expansion in FMR1 on the X chromosome",
+            "GAA repeat expansion in the frataxin gene",
+            "ATP7B mutation on chromosome 13",
+            "CTG repeat expansion in DMPK"
+          ],
+          "togri": 0,
+          "izoh": "Xoreya + psixik o'zgarish + autosom-dominant oila tarixi = Huntington: 4-xromosomadagi HTT genida CAG takrori kengaygan.",
+          "vinyetka_uz": "42 yoshli ayolda jizzakilik, depressiya va yuz hamda qo'llarida qisqa, tartibsiz, raqssimon harakatlar bor. Otasida ham 50 yoshda shunday belgilar boshlangan va u parvarish uyida vafot etgan.",
+          "savol_uz": "Qaysi genetik nuqson eng ehtimolli?",
+          "javoblar_uz": [
+            "HTT da CAG, 4-xromosoma",
+            "FMR1 da CGG, X-xromosoma",
+            "frataksinda GAA",
+            "ATP7B, 13-xromosoma",
+            "DMPK da CTG"
+          ]
+        },
+        {
+          "vinyetka": "A man developed chorea and dementia at age 47. His son developed rigidity, seizures and severe chorea at age 19. Genetic testing shows a larger number of trinucleotide repeats in the son than in the father.",
+          "savol": "Which phenomenon explains the earlier onset in the son?",
+          "javoblar": [
+            "Anticipation",
+            "Incomplete penetrance",
+            "Genomic imprinting",
+            "Mitochondrial heteroplasmy",
+            "Locus heterogeneity"
+          ],
+          "togri": 0,
+          "izoh": "Takrorlar avloddan avlodga ko'payib, kasallik ertaroq va og'irroq boshlanadi - antitsipatsiya. Huntingtonda ota orqali o'tganda kuchliroq.",
+          "vinyetka_uz": "Erkakda 47 yoshda xoreya va demensiya boshlangan. Uning o'g'lida 19 yoshda rigidlik, tutqanoqlar va og'ir xoreya paydo bo'lgan. Genetik tahlilda o'g'lidagi trinukleotid takrorlari otasinikidan ko'p.",
+          "savol_uz": "O'g'lida kasallik erta boshlanishini qaysi hodisa tushuntiradi?",
+          "javoblar_uz": [
+            "antitsipatsiya",
+            "to'liqsiz penetrantlik",
+            "genomik imprinting",
+            "mitoxondrial geteroplazmiya",
+            "lokus geterogenligi"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old man with progressive chorea, personality change and a positive family history is evaluated. Biochemical analysis of his brain tissue would show which pattern of neurotransmitter change?",
+          "savol": "Which pattern is expected?",
+          "javoblar": [
+            "Dopamine up, GABA down, acetylcholine down",
+            "Dopamine down, GABA up, acetylcholine up",
+            "Dopamine down, GABA normal, acetylcholine up",
+            "Serotonin down, norepinephrine down, dopamine down",
+            "Glutamate down, GABA up, dopamine normal"
+          ],
+          "togri": 0,
+          "izoh": "Huntingtonda striatumning GABA va ACh neyronlari yo'qoladi; dopamin nisbatan ortadi: ↑DA, ↓GABA, ↓ACh.",
+          "vinyetka_uz": "45 yoshli erkak progressiv xoreya, shaxsiyat o'zgarishi va oilaviy anamnez bilan tekshiriladi. Uning miya to'qimasini biokimyoviy tahlil qilinsa, neyromediatorlar qanday o'zgargan bo'ladi?",
+          "savol_uz": "Qaysi o'zgarish kutiladi?",
+          "javoblar_uz": [
+            "DA ↑, GABA ↓, ACh ↓",
+            "DA ↓, GABA ↑, ACh ↑",
+            "DA ↓, GABA normal, ACh ↑",
+            "serotonin, NA, DA ↓",
+            "glutamat ↓, GABA ↑, DA normal"
+          ]
+        },
+        {
+          "vinyetka": "A 39-year-old woman has 2 years of involuntary writhing and jerky movements, depression and declining memory. Her mother had the same disease. MRI of the head is obtained.",
+          "savol": "Which MRI finding is most likely?",
+          "javoblar": [
+            "Caudate atrophy with enlarged frontal horns",
+            "Obstruction of the cerebral aqueduct",
+            "Bilateral globus pallidus T2 hyperintensity",
+            "Isolated cerebellar vermis atrophy",
+            "Periventricular white matter plaques"
+          ],
+          "togri": 0,
+          "izoh": "Huntington: caudatus va putamen atrofiyasi, yon qorinchalar oldingi shoxlari ex vacuo kengayadi (\"boxcar\"), bosim normal.",
+          "vinyetka_uz": "39 yoshli ayolda 2 yildan beri ixtiyorsiz buraluvchi va siltanuvchi harakatlar, depressiya va xotira pasayishi bor. Onasi ham shu kasallik bilan og'rigan. Boshning MRT tekshiruvi qilinadi.",
+          "savol_uz": "MRTda qaysi topilma eng ehtimolli?",
+          "javoblar_uz": [
+            "caudatus atrofiyasi, oldingi shoxlar keng",
+            "miya suv yo'li tiqilishi",
+            "ikki tomonlama pallidum T2 signali",
+            "faqat vermis atrofiyasi",
+            "periventrikulyar oq modda plaklari"
+          ]
+        },
+        {
+          "vinyetka": "A 74-year-old woman with long-standing hypertension and diabetes suddenly develops wild, large-amplitude flinging movements of her right arm and leg. Strength and sensation are normal.",
+          "savol": "Where is the lesion most likely located?",
+          "javoblar": [
+            "Left subthalamic nucleus",
+            "Right subthalamic nucleus",
+            "Left substantia nigra pars compacta",
+            "Left caudate nucleus",
+            "Right cerebellar hemisphere"
+          ],
+          "togri": 0,
+          "izoh": "Bir tomonlama keskin uloqtiruvchi harakatlar - hemiballizm: QARAMA-QARSHI (chap) talamus osti yadrosida lakunar infarkt.",
+          "vinyetka_uz": "Uzoq yillik gipertenziya va qandli diabeti bor 74 yoshli ayolda to'satdan o'ng qo'l va oyog'ida katta amplitudali, keskin uloqtiruvchi harakatlar paydo bo'ldi. Kuch va sezgi normal.",
+          "savol_uz": "Shikast qayerda joylashgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "chap talamus osti yadrosi",
+            "o'ng talamus osti yadrosi",
+            "chap SN pars compacta",
+            "chap dumli yadro",
+            "o'ng miyacha yarimshari"
+          ]
+        },
+        {
+          "vinyetka": "A patient develops hemiballismus after a small infarct of the subthalamic nucleus. A neuroscience student is asked to explain the movement disorder using the basal ganglia circuit.",
+          "savol": "Which change best explains the abnormal movements?",
+          "javoblar": [
+            "Less excitation of GPi, so the thalamus is disinhibited",
+            "More excitation of GPi, so the thalamus is inhibited",
+            "Loss of dopamine input to the striatum",
+            "Loss of GABAergic striatal neurons",
+            "Interruption of cerebellar output to the thalamus"
+          ],
+          "togri": 0,
+          "izoh": "STN glutamat bilan GPi ni qo'zg'atadi. STN yo'q - GPi susayadi - talamus tormozdan bo'shaydi - po'stloq ortiqcha qo'zg'aladi.",
+          "vinyetka_uz": "Bemorda talamus osti yadrosining kichik infarktidan keyin hemiballizm rivojlandi. Neyrobiologiya talabasidan bu buzilishni bazal yadrolar halqasi orqali tushuntirish so'raladi.",
+          "savol_uz": "Qaysi o'zgarish g'ayritabiiy harakatlarni eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "GPi kam qo'zg'aladi, talamus bo'shaydi",
+            "GPi ko'p qo'zg'aladi, talamus tormozlanadi",
+            "striatumga dopamin kelmaydi",
+            "striatum GABA neyronlari yo'qolgan",
+            "miyacha chiqishi uzilgan"
+          ]
+        },
+        {
+          "vinyetka": "In an experiment, striatal neurons expressing D1 dopamine receptors are selectively stimulated in a mouse, and the animal's spontaneous movement increases.",
+          "savol": "These striatal neurons directly inhibit which structure?",
+          "javoblar": [
+            "Globus pallidus internus",
+            "Globus pallidus externus",
+            "Subthalamic nucleus",
+            "VA/VL nuclei of the thalamus",
+            "Substantia nigra pars compacta"
+          ],
+          "togri": 0,
+          "izoh": "D1 neyronlar - to'g'ri yo'l: striatum GABA bilan GPi/SNr ni tormozlaydi, talamus bo'shaydi - harakat ko'payadi (\"D1-Rect\").",
+          "vinyetka_uz": "Tajribada sichqon striatumidagi D1 dopamin retseptorli neyronlar tanlab qo'zg'atiladi va hayvonning o'z-o'zidan harakati ko'payadi.",
+          "savol_uz": "Bu striatum neyronlari qaysi strukturani bevosita tormozlaydi?",
+          "javoblar_uz": [
+            "ichki oqish shar (GPi)",
+            "tashqi oqish shar (GPe)",
+            "talamus osti yadrosi",
+            "talamusning VA/VL yadrolari",
+            "SN pars compacta"
+          ]
+        },
+        {
+          "vinyetka": "A researcher maps the neurotransmitters of the basal ganglia. She finds that only one nucleus inside the basal ganglia sends a glutamatergic (excitatory) projection, and it ends on the globus pallidus internus.",
+          "savol": "Which nucleus is it?",
+          "javoblar": [
+            "Subthalamic nucleus",
+            "Globus pallidus externus",
+            "Caudate nucleus",
+            "Substantia nigra pars reticulata",
+            "Putamen"
+          ],
+          "togri": 0,
+          "izoh": "Talamus osti yadrosi - bazal yadrolar ichidagi yagona glutamatergik yadro; bilvosita yo'lda GPi ni qo'zg'atadi.",
+          "vinyetka_uz": "Tadqiqotchi bazal yadrolar neyromediatorlarini o'rganmoqda. U bazal yadrolar ichida faqat bitta yadro glutamatergik (qo'zg'atuvchi) tola yuborishini va u ichki oqish sharda tugashini aniqladi.",
+          "savol_uz": "Bu qaysi yadro?",
+          "javoblar_uz": [
+            "talamus osti yadrosi",
+            "tashqi oqish shar",
+            "dumli yadro",
+            "SN pars reticulata",
+            "putamen"
+          ]
+        },
+        {
+          "vinyetka": "A 30-year-old man with schizophrenia is started on haloperidol. Three weeks later he has a masked face, slow movements, a shuffling gait and rigidity.",
+          "savol": "Which change in the basal ganglia circuit best explains these signs?",
+          "javoblar": [
+            "Overactivity of the indirect pathway",
+            "Overactivity of the direct pathway",
+            "Degeneration of nigral neurons",
+            "Loss of subthalamic nucleus output",
+            "Copper deposition in the putamen"
+          ],
+          "togri": 0,
+          "izoh": "Haloperidol D2 ni bloklaydi: dopamin bilvosita yo'lni tormozlay olmaydi - u kuchayadi - GPi talamusni ko'proq tormozlaydi (parkinsonizm).",
+          "vinyetka_uz": "Shizofreniyasi bor 30 yoshli erkakka haloperidol buyurildi. Uch haftadan keyin uning yuzi niqobsimon, harakatlari sekin, yurishi sudraluvchi va mushaklari rigid bo'lib qoldi.",
+          "savol_uz": "Bazal yadrolar halqasidagi qaysi o'zgarish bu belgilarni eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "bilvosita yo'l haddan tashqari faol",
+            "to'g'ri yo'l haddan tashqari faol",
+            "qora modda neyronlari yemirilgan",
+            "STN chiqishi yo'qolgan",
+            "putamenda mis to'plangan"
+          ]
+        },
+        {
+          "vinyetka": "A 19-year-old college student has a tremor that worsens when he holds his arms out, slurred speech, and new mood swings. ALT and AST are elevated. Slit-lamp exam shows a golden-brown ring at the edge of the cornea.",
+          "savol": "Which laboratory result is most likely?",
+          "javoblar": [
+            "Low serum ceruloplasmin",
+            "High serum ceruloplasmin",
+            "Low 24-hour urine copper",
+            "High transferrin saturation",
+            "Low serum alpha-1 antitrypsin"
+          ],
+          "togri": 0,
+          "izoh": "Yosh bemor + jigar + nevrologik/psixik belgilar + Kayser-Fleischer halqasi = Wilson: seruloplazmin past, siydikda mis yuqori.",
+          "vinyetka_uz": "19 yoshli talabada qo'llarini oldinga cho'zganda kuchayadigan tremor, nutqning noaniqligi va yangi paydo bo'lgan kayfiyat o'zgarishlari bor. ALT va AST oshgan. Tirqishli chiroqda shox parda chetida oltin-jigarrang halqa ko'rinadi.",
+          "savol_uz": "Qaysi laborator natija eng ehtimolli?",
+          "javoblar_uz": [
+            "zardob seruloplazmini past",
+            "zardob seruloplazmini yuqori",
+            "sutkalik siydikda mis past",
+            "transferrin to'yinishi yuqori",
+            "alfa-1 antitripsin past"
+          ]
+        },
+        {
+          "vinyetka": "A 16-year-old girl is diagnosed with acute hepatitis, Coombs-negative hemolytic anemia and low serum ceruloplasmin. Her parents are healthy; her brother has cirrhosis.",
+          "savol": "Which genetic defect is most likely?",
+          "javoblar": [
+            "Autosomal recessive ATP7B mutation, chromosome 13",
+            "Autosomal recessive HFE mutation, chromosome 6",
+            "Autosomal dominant HTT expansion, chromosome 4",
+            "X-linked recessive ATP7A mutation",
+            "SERPINA1 mutation, chromosome 14"
+          ],
+          "togri": 0,
+          "izoh": "Wilson - autosom-retsessiv (ota-ona sog', aka-uka kasal), 13-xromosomadagi ATP7B mis tashuvchi ATFaza geni.",
+          "vinyetka_uz": "16 yoshli qizda o'tkir gepatit, Kumbs-manfiy gemolitik anemiya va zardob seruloplazmini pastligi aniqlandi. Ota-onasi sog'lom; akasida jigar sirrozi bor.",
+          "savol_uz": "Qaysi genetik nuqson eng ehtimolli?",
+          "javoblar_uz": [
+            "AR, ATP7B, 13-xromosoma",
+            "AR, HFE, 6-xromosoma",
+            "AD, HTT, 4-xromosoma",
+            "X-birikkan, ATP7A",
+            "SERPINA1, 14-xromosoma"
+          ]
+        },
+        {
+          "vinyetka": "An ophthalmologist examines a 22-year-old man with dysarthria and dystonia and sees a brownish-green ring around the periphery of the cornea.",
+          "savol": "In which structure is the pigment deposited?",
+          "javoblar": [
+            "Descemet membrane of the cornea",
+            "Anterior lens capsule",
+            "Stroma of the iris",
+            "Retinal pigment epithelium",
+            "Bulbar conjunctiva"
+          ],
+          "togri": 0,
+          "izoh": "Kayser-Fleischer halqasi - shox parda chetidagi Descemet membranasida mis cho'kmasi (rangdor pardada emas).",
+          "vinyetka_uz": "Oftalmolog dizartriya va distoniyasi bor 22 yoshli erkakni ko'rib, shox parda chekkasi atrofida jigarrang-yashil halqani topadi.",
+          "savol_uz": "Pigment qaysi strukturada to'plangan?",
+          "javoblar_uz": [
+            "shox pardaning Descemet membranasi",
+            "gavharning old kapsulasi",
+            "rangdor parda stromasi",
+            "to'r parda pigment epiteliysi",
+            "ko'z olmasi kon'yunktivasi"
+          ]
+        },
+        {
+          "vinyetka": "A 24-year-old woman is diagnosed with Wilson disease after presenting with tremor and elevated liver enzymes. The physician wants a drug that binds copper and increases its urinary excretion.",
+          "savol": "Which drug is most appropriate?",
+          "javoblar": [
+            "Penicillamine",
+            "Deferoxamine",
+            "Levodopa",
+            "Tetrabenazine",
+            "Haloperidol"
+          ],
+          "togri": 0,
+          "izoh": "Wilsonda xelator - D-penitsillamin yoki trientin; rux so'rilishni kamaytiradi. Deferoksamin temir xelatori.",
+          "vinyetka_uz": "24 yoshli ayolga tremor va jigar fermentlari oshgani sababli Wilson kasalligi tashxisi qo'yildi. Shifokor misni bog'lab, uning siydik bilan chiqishini oshiradigan dori tanlamoqchi.",
+          "savol_uz": "Qaysi dori eng mos?",
+          "javoblar_uz": [
+            "penitsillamin",
+            "deferoksamin",
+            "levodopa",
+            "tetrabenazin",
+            "haloperidol"
+          ]
+        },
+        {
+          "vinyetka": "A 66-year-old retired teacher notices that her handwriting becomes progressively smaller across each line. She needs several attempts to get up from a chair, and her steps are short and slow.",
+          "savol": "These features are best described as which cardinal sign?",
+          "javoblar": [
+            "Bradykinesia",
+            "Ataxia",
+            "Spasticity",
+            "Chorea",
+            "Ideomotor apraxia"
+          ],
+          "togri": 0,
+          "izoh": "Mikrografiya, harakatni boshlash qiyinligi, kalta qadamlar - bradikineziya (TRAP dagi A), Parkinsonizm uchun majburiy belgi.",
+          "vinyetka_uz": "66 yoshli nafaqadagi o'qituvchi ayol yozuvi har satrda tobora kichrayib borayotganini sezdi. U stuldan turish uchun bir necha marta urinadi, qadamlari kalta va sekin.",
+          "savol_uz": "Bu belgilar qaysi asosiy simptom sifatida eng to'g'ri ta'riflanadi?",
+          "javoblar_uz": [
+            "bradikineziya",
+            "ataksiya",
+            "spastiklik",
+            "xoreya",
+            "ideomotor apraksiya"
+          ]
+        },
+        {
+          "vinyetka": "An MRI of a patient with chronic liver disease and a movement disorder shows symmetric lesions in a lens-shaped nucleus lying just lateral to the internal capsule.",
+          "savol": "This nucleus is formed by which structures?",
+          "javoblar": [
+            "Putamen and globus pallidus",
+            "Caudate nucleus and putamen",
+            "Caudate nucleus and globus pallidus",
+            "Subthalamic nucleus and substantia nigra",
+            "Thalamus and hypothalamus"
+          ],
+          "togri": 0,
+          "izoh": "Nucleus lentiformis = putamen + globus pallidus; striatum = putamen + caudatus. Wilson - hepatolentikulyar degeneratsiya.",
+          "vinyetka_uz": "Surunkali jigar kasalligi va harakat buzilishi bo'lgan bemorning MRT sida ichki kapsulaning lateralida yotgan, yasmiqsimon yadroda simmetrik o'choqlar topildi.",
+          "savol_uz": "Bu yadro qaysi strukturalardan tashkil topgan?",
+          "javoblar_uz": [
+            "putamen va oqish shar",
+            "dumli yadro va putamen",
+            "dumli yadro va oqish shar",
+            "talamus osti yadrosi va qora modda",
+            "talamus va gipotalamus"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Striatum qaysi ikki yadrodan iborat?",
+          "javob": "Nucleus caudatus + putamen - dumli yadro va po'choq"
+        },
+        {
+          "savol": "Nucleus lentiformis qaysi qismlardan iborat?",
+          "javob": "Putamen + globus pallidus - yasmiqsimon yadro"
+        },
+        {
+          "savol": "Bazal yadrolar ichidagi yagona qo'zg'atuvchi (glutamatergik) yadro?",
+          "javob": "Nucleus subthalamicus - talamus osti yadrosi"
+        },
+        {
+          "savol": "Bazal yadrolarning chiqish yadrolari qaysilar?",
+          "javob": "GPi + substantia nigra pars reticulata - talamusni tormozlaydi"
+        },
+        {
+          "savol": "D1 retseptor qaysi yo'lni boshqaradi va qanday?",
+          "javob": "Via directa - qo'zg'atadi (\"D1-Rect\")"
+        },
+        {
+          "savol": "D2 retseptor qaysi yo'lni boshqaradi va qanday?",
+          "javob": "Via indirecta - tormozlaydi"
+        },
+        {
+          "savol": "Parkinsonda qaysi neyronlar yo'qoladi?",
+          "javob": "Substantia nigra pars compacta dopaminergik neyronlari"
+        },
+        {
+          "savol": "Parkinsonning to'rt asosiy belgisi (TRAP)?",
+          "javob": "Tremor (tinch), Rigidlik, Akineziya/bradikineziya, Postural beqarorlik"
+        },
+        {
+          "savol": "Lewy tanachalari tarkibidagi oqsil?",
+          "javob": "Alfa-sinuklein - \"Parkinsynuclein\""
+        },
+        {
+          "savol": "Huntington: gen, xromosoma va takror?",
+          "javob": "HTT, 4-xromosoma, (CAG)n - autosom-dominant"
+        },
+        {
+          "savol": "Hemiballizmda qaysi struktura shikastlanadi?",
+          "javob": "Qarama-qarshi nucleus subthalamicus (ko'pincha lakunar insult)"
+        },
+        {
+          "savol": "Wilson kasalligi geni va asosiy laborator belgisi?",
+          "javob": "ATP7B (13-xromosoma, AR); seruloplazmin past, siydikda mis yuqori"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t18_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miyaning oldingi kommissura sathidagi frontal kesimi. '?' bilan belgilangan, tashqi kapsula (capsula externa) ichkarisida yotgan va ichki kapsula tolalari bilan kesib o'tilgan yirik kulrang yadro qaysi?",
+          "javoblar": [
+            "Putamen - po'choq",
+            "Globus pallidus - oqish shar",
+            "Claustrum - devorcha",
+            "Nucleus amygdalae - bodomsimon yadro"
+          ],
+          "togri": 0,
+          "izoh": "Putamen - striatumning motor qismi va nucleus lentiformisning lateral bo'lagi; lateralda capsula externa va claustrum, medialda globus pallidus."
+        },
+        {
+          "fayl": "usmle_rasmlar/t18_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miya oyoqchalari yo'nalishidagi kesim. '?' bilan belgilangan, talamus ostida, qora modda ustida yotgan kichik linzasimon yadro qaysi?",
+          "javoblar": [
+            "Nucleus subthalamicus (Corpus Luysi) - talamus osti yadrosi",
+            "Nucleus ruber - qizil yadro",
+            "Substantia nigra - qora modda",
+            "Globus pallidus - oqish shar"
+          ],
+          "togri": 0,
+          "izoh": "Talamus osti yadrosi (Luys tanasi) - bazal yadrolardagi yagona glutamatergik yadro; shikasti qarama-qarshi tomonda hemiballizm beradi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t18_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miya oyoqchalari bo'ylab frontal kesim. '?' bilan belgilangan, miya oyoqchasi asosi va tegmentum orasida yotgan, pigmentli neyronlarga boy qatlam qaysi?",
+          "javoblar": [
+            "Substantia nigra - qora modda",
+            "Nucleus ruber - qizil yadro",
+            "Nucleus subthalamicus - talamus osti yadrosi",
+            "Lemniscus medialis - medial halqa"
+          ],
+          "togri": 0,
+          "izoh": "Substantia nigra: pars compacta - dopamin (nigrostriatal yo'l), pars reticulata - GPi kabi chiqish yadrosi. Compacta yo'qolsa - Parkinson."
+        }
+      ],
+      "xulosa": [
+        "Bazal yadrolar: caudatus, putamen, globus pallidus (GPe/GPi), talamus osti yadrosi, qora modda; striatum = caudatus + putamen, lentiform = putamen + pallidum.",
+        "Halqa: po'stloq -> striatum (glutamat) -> GPi/SNr -> talamus (GABA) -> po'stloq; orqa miyaga to'g'ridan-to'g'ri chiqish yo'q.",
+        "To'g'ri yo'l: striatum GPi ni tormozlaydi, talamus bo'shaydi - harakat ↑; D1 uni kuchaytiradi (\"D1-Rect\").",
+        "Bilvosita yo'l: striatum -| GPe -| STN -> GPi -| talamus - harakat ↓; D2 uni tormozlaydi.",
+        "Dopaminning yakuniy ta'siri - harakat ↑; talamus osti yadrosi - halqadagi yagona qo'zg'atuvchi yadro.",
+        "Parkinson: SN pars compacta yo'qoladi (depigmentatsiya), Lewy tanachalari (alfa-sinuklein), 60 yoshdan keyin, demensiya kech.",
+        "TRAP: tinch \"pill-rolling\" tremor, tishli g'ildirak/qo'rg'oshin quvur rigidligi, bradikineziya (mikrografiya, sudraluvchi yurish), postural beqarorlik.",
+        "Huntington: AD, HTT, 4-xromosoma, CAG, antitsipatsiya; caudatus atrofiyasi, ex vacuo qorinchalar; ↑DA, ↓GABA, ↓ACh; 30-50 yosh.",
+        "Hemiballizm: qarama-qarshi talamus osti yadrosi shikasti (lakunar insult) - tananing yarmida keskin uloqtiruvchi harakatlar.",
+        "Wilson: AR, ATP7B (13-xromosoma); seruloplazmin ↓, siydikda mis ↑; jigar, bazal yadrolar, Kayser-Fleischer, gemoliz, Fanconi; penitsillamin/trientin, rux, transplantatsiya."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [

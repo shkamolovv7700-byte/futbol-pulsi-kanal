@@ -4911,5 +4911,1466 @@
     "AT da AFP pasayadi deb yodlash"
    ]
   }
+ ],
+ "18": [
+  {
+   "fayl": "usmle_rasmlar/m18_01.jpg",
+   "sarlavha": "Basal ganglia mansion: who lives in the deep gray",
+   "sahna": {
+    "ufq": 0.62,
+    "osmon": [
+     "#b3e5fc",
+     "#e1f5fe"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "rect": [
+       0.06,
+       0.18,
+       0.94,
+       0.9
+      ],
+      "rang": "#fff3e0",
+      "r": 24,
+      "chet": "#8d6e63",
+      "en": 5
+     },
+     {
+      "poly": [
+       [
+        0.03,
+        0.2
+       ],
+       [
+        0.5,
+        0.05
+       ],
+       [
+        0.97,
+        0.2
+       ]
+      ],
+      "rang": "#a1887f"
+     },
+     {
+      "rect": [
+       0.47,
+       0.22,
+       0.53,
+       0.86
+      ],
+      "rang": "#cfd8dc",
+      "r": 6
+     },
+     {
+      "matn": "Nucleus caudatus",
+      "xy": [
+       0.22,
+       0.25
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Capsula interna",
+      "xy": [
+       0.5,
+       0.92
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Putamen",
+      "xy": [
+       0.7,
+       0.25
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Globus pallidus",
+      "xy": [
+       0.82,
+       0.52
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus subthalamicus",
+      "xy": [
+       0.26,
+       0.84
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Substantia nigra",
+      "xy": [
+       0.73,
+       0.84
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🦎",
+      "xy": [
+       0.2,
+       0.42
+      ],
+      "s": 130,
+      "n": 1
+     },
+     {
+      "e": "🦓",
+      "xy": [
+       0.36,
+       0.6
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🐚",
+      "xy": [
+       0.68,
+       0.42
+      ],
+      "s": 120,
+      "n": 3
+     },
+     {
+      "e": "🌕",
+      "xy": [
+       0.84,
+       0.38
+      ],
+      "s": 95,
+      "n": 4
+     },
+     {
+      "e": "🔍",
+      "xy": [
+       0.64,
+       0.64
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🚧",
+      "xy": [
+       0.5,
+       0.48
+      ],
+      "s": 90,
+      "n": 6
+     },
+     {
+      "e": "⚡",
+      "xy": [
+       0.18,
+       0.7
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🖤",
+      "xy": [
+       0.86,
+       0.7
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Dumi uzun kaltakesak",
+     "manosi": "Nucleus caudatus - 'dumli yadro': bosh, tana va dum",
+     "mexanizm": "Yon qorincha devori bo'ylab C shaklida egiladi",
+     "usmle": "Boshi kichraysa oldingi shoxlar kengayadi (Huntington)",
+     "adashtirma": "Dum chakka bo'lagida tugaydi, talamusda emas"
+    },
+    {
+     "obraz": "Yo'l-yo'l zebra",
+     "manosi": "Striatum - 'yo'l-yo'l tana' = caudatus + putamen",
+     "mexanizm": "Ichki kapsula orasidagi kulrang ko'prikchalar chiziq beradi",
+     "usmle": "Striatum - bazal yadrolarning KIRISH eshigi",
+     "adashtirma": "Globus pallidus striatumga kirmaydi"
+    },
+    {
+     "obraz": "Dengiz chig'anog'i",
+     "manosi": "Putamen - lotincha 'po'choq', motor striatum",
+     "mexanizm": "Motor po'stloqdan glutamat va SNc dan dopamin oladi",
+     "usmle": "Wilsonda mis putamenga yig'iladi",
+     "adashtirma": "Putamen ham striatumda, ham lentiform yadroda"
+    },
+    {
+     "obraz": "Oqish to'lin oy",
+     "manosi": "Globus pallidus - 'oqish shar': GPe va GPi",
+     "mexanizm": "Tolalari ko'p - och rangli; ikkalasi GABAergik",
+     "usmle": "GPi - talamusni tormozlovchi chiqish yadrosi",
+     "adashtirma": "GPe chiqish emas - bilvosita yo'l bekati"
+    },
+    {
+     "obraz": "Lupa (linza)",
+     "manosi": "Nucleus lentiformis = putamen + globus pallidus",
+     "mexanizm": "Gorizontal kesimda linza (yasmiq) shaklida",
+     "usmle": "Hepato-LENTIKULYAR degeneratsiya = Wilson",
+     "adashtirma": "Caudatus lentiform yadroga kirmaydi"
+    },
+    {
+     "obraz": "Yo'l to'sig'i",
+     "manosi": "Capsula interna caudatusni lentiform yadrodan ajratadi",
+     "mexanizm": "Kortikospinal tolalar orqa oyoqchadan o'tadi",
+     "usmle": "Lentiform yadro kapsulaning lateralida",
+     "adashtirma": "Talamus ham kapsulaning medialida"
+    },
+    {
+     "obraz": "Chaqmoq",
+     "manosi": "Nucleus subthalamicus - yagona qo'zg'atuvchi (glutamat) yadro",
+     "mexanizm": "Bilvosita yo'lda GPi ni qo'zg'atadi",
+     "usmle": "Shikasti - qarama-qarshi hemiballizm",
+     "adashtirma": "Talamus osti yadrosi gipotalamus emas"
+    },
+    {
+     "obraz": "Qora yurak",
+     "manosi": "Substantia nigra - 'qora modda' (neyromelanin)",
+     "mexanizm": "Pars compacta - dopamin, pars reticulata - GABA chiqish",
+     "usmle": "Compacta oqarsa - Parkinson",
+     "adashtirma": "Reticulata GPi ning egizagi, dopamin bermaydi"
+    }
+   ],
+   "formula": "Uyda dumli kaltakesak zebra bilan yashaydi (striatum); chig'anoq va oqish oy lupa ostida (lentiform); devorda to'siq (kapsula); yerto'lada chaqmoq va qora yurak.",
+   "faktlar": [
+    "Striatum = caudatus + putamen",
+    "Lentiform = putamen + globus pallidus",
+    "GPi + SNr - chiqish, talamusni tormozlaydi",
+    "STN - yagona glutamatergik yadro",
+    "SN pars compacta - dopamin manbai"
+   ],
+   "xatolar": [
+    "Globus pallidusni striatumga qo'shish",
+    "Putamen faqat bitta guruhda deb o'ylash",
+    "STN ni GABAergik deb hisoblash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m18_02.jpg",
+   "sarlavha": "Gas and brake: direct vs indirect pathway",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#90caf9",
+     "#e3f2fd"
+    ],
+    "yer": "#bdbdbd",
+    "shakllar": [
+     {
+      "rect": [
+       0.0,
+       0.62,
+       1.0,
+       0.82
+      ],
+      "rang": "#616161"
+     },
+     {
+      "chiziq": [
+       [
+        0.02,
+        0.72
+       ],
+       [
+        0.98,
+        0.72
+       ]
+      ],
+      "rang": "#fff176",
+      "en": 6,
+      "uzuk": true
+     },
+     {
+      "chiziq": [
+       [
+        0.2,
+        0.42
+       ],
+       [
+        0.42,
+        0.58
+       ]
+      ],
+      "rang": "#43a047",
+      "en": 8,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.8,
+        0.42
+       ],
+       [
+        0.58,
+        0.58
+       ]
+      ],
+      "rang": "#e53935",
+      "en": 8,
+      "strelka": true
+     },
+     {
+      "matn": "Cortex praemotorius",
+      "xy": [
+       0.5,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Via directa",
+      "xy": [
+       0.17,
+       0.3
+      ],
+      "olcham": 20,
+      "rang": "#2e7d32",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Via indirecta",
+      "xy": [
+       0.83,
+       0.3
+      ],
+      "olcham": 20,
+      "rang": "#c62828",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "GPi",
+      "xy": [
+       0.38,
+       0.9
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Thalamus",
+      "xy": [
+       0.62,
+       0.9
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus subthalamicus",
+      "xy": [
+       0.86,
+       0.88
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "SN pars compacta",
+      "xy": [
+       0.12,
+       0.88
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🧠",
+      "xy": [
+       0.5,
+       0.27
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🏎️",
+      "xy": [
+       0.5,
+       0.66
+      ],
+      "s": 150,
+      "n": 2
+     },
+     {
+      "e": "⛽",
+      "xy": [
+       0.12,
+       0.46
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🛑",
+      "xy": [
+       0.88,
+       0.46
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🔒",
+      "xy": [
+       0.36,
+       0.8
+      ],
+      "s": 80,
+      "n": 5
+     },
+     {
+      "e": "🔑",
+      "xy": [
+       0.28,
+       0.6
+      ],
+      "s": 80,
+      "n": 6
+     },
+     {
+      "e": "⚡",
+      "xy": [
+       0.78,
+       0.8
+      ],
+      "s": 85,
+      "n": 7
+     },
+     {
+      "e": "⛲",
+      "xy": [
+       0.1,
+       0.75
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Haydovchi miyasi",
+     "manosi": "Premotor po'stloq harakatga qaror qiladi va striatumni qo'zg'atadi",
+     "mexanizm": "Po'stloq -> striatum: glutamat",
+     "usmle": "Bazal yadrolar harakatni boshlamaydi, sozlaydi",
+     "adashtirma": "Bazal yadrolar orqa miyaga to'g'ridan chiqmaydi"
+    },
+    {
+     "obraz": "Poyga mashinasi",
+     "manosi": "Mashina = motor po'stloq va harakat",
+     "mexanizm": "Talamus (VA/VL) po'stloqni qo'zg'atsa mashina yuradi",
+     "usmle": "Halqa: po'stloq-striatum-GPi-talamus-po'stloq",
+     "adashtirma": "Mashinani pastdan kortikospinal yo'l harakatlantiradi"
+    },
+    {
+     "obraz": "Benzin (gaz)",
+     "manosi": "To'g'ri yo'l - gaz pedali: harakatni yaratadi",
+     "mexanizm": "Striatum -| GPi -| talamus: ikki minus = plus",
+     "usmle": "Parkinsonda gaz susayadi",
+     "adashtirma": "To'g'ri yo'lda STN qatnashmaydi"
+    },
+    {
+     "obraz": "STOP belgisi",
+     "manosi": "Bilvosita yo'l - tormoz: keraksiz harakatni o'chiradi",
+     "mexanizm": "Striatum -| GPe -| STN -> GPi -| talamus",
+     "usmle": "Huntingtonda tormoz yo'qoladi - xoreya",
+     "adashtirma": "Bilvosita yo'l ham striatumdan boshlanadi"
+    },
+    {
+     "obraz": "Qulf",
+     "manosi": "GPi talamusni doimiy (tonik) qulflab turadi",
+     "mexanizm": "GPi/SNr - GABAergik chiqish yadrolari",
+     "usmle": "Har qanday harakat uchun shu qulfni ochish kerak",
+     "adashtirma": "Qulf GPe emas, GPi"
+    },
+    {
+     "obraz": "Kalit",
+     "manosi": "Striatum GPi ni tormozlab qulfni ochadi - disingibitsiya",
+     "mexanizm": "Tormozni tormozlash = faollashtirish",
+     "usmle": "(-) x (-) = (+) qoidasi",
+     "adashtirma": "Kalit talamusni o'zi qo'zg'atmaydi"
+    },
+    {
+     "obraz": "Chaqmoq",
+     "manosi": "STN qulfni kuchaytiradi: GPi ni glutamat bilan qo'zg'atadi",
+     "mexanizm": "GPe tormozdan bo'shagan STN faollashadi",
+     "usmle": "STN shikasti - hemiballizm",
+     "adashtirma": "STN to'g'ri yo'l qismi emas"
+    },
+    {
+     "obraz": "Qora favvora",
+     "manosi": "SN pars compacta dopamin favvorasi",
+     "mexanizm": "D1 - gazni bosadi, D2 - tormozni bo'shatadi",
+     "usmle": "Dopaminning yakuniy ta'siri - harakat ko'payadi",
+     "adashtirma": "D2 da dopamin tormozlaydi, qo'zg'atmaydi"
+    }
+   ],
+   "formula": "Miya qaror qiladi, mashina yuradi: chapda gaz (to'g'ri yo'l), o'ngda STOP (bilvosita); kalit GPi qulfini ochadi, chaqmoq qulfni mahkamlaydi, qora favvora gazni bosib tormozni bo'shatadi.",
+   "faktlar": [
+    "To'g'ri yo'l: striatum -| GPi - harakat ↑",
+    "Bilvosita: striatum -| GPe -| STN -> GPi - harakat ↓",
+    "GPi talamusni tonik tormozlaydi",
+    "D1 = D1-Rect (to'g'ri)",
+    "D2 - bilvosita yo'lni tormozlaydi"
+   ],
+   "xatolar": [
+    "Dopamin bilvosita yo'lni qo'zg'atadi deb o'ylash",
+    "STN ni to'g'ri yo'lga qo'shish",
+    "Striatum talamusni bevosita qo'zg'atadi deb hisoblash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m18_03.jpg",
+   "sarlavha": "Parkinson park: body TRAP",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#ffe0b2",
+     "#fff8e1"
+    ],
+    "yer": "#aed581",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.05,
+        0.85
+       ],
+       [
+        0.95,
+        0.85
+       ]
+      ],
+      "rang": "#8d6e63",
+      "en": 10
+     },
+     {
+      "matn": "Substantia nigra pars compacta",
+      "xy": [
+       0.24,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "alpha-synucleinum",
+      "xy": [
+       0.78,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Tremor",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Rigiditas",
+      "xy": [
+       0.38,
+       0.62
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Akinesia",
+      "xy": [
+       0.62,
+       0.62
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Postura",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "> 60 anni",
+      "xy": [
+       0.5,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🤍",
+      "xy": [
+       0.22,
+       0.3
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🎈",
+      "xy": [
+       0.78,
+       0.3
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "💊",
+      "xy": [
+       0.14,
+       0.48
+      ],
+      "s": 85,
+      "n": 3
+     },
+     {
+      "e": "⚙️",
+      "xy": [
+       0.38,
+       0.47
+      ],
+      "s": 95,
+      "n": 4
+     },
+     {
+      "e": "🐢",
+      "xy": [
+       0.6,
+       0.76
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "✏️",
+      "xy": [
+       0.66,
+       0.46
+      ],
+      "s": 80,
+      "n": 6
+     },
+     {
+      "e": "🎳",
+      "xy": [
+       0.86,
+       0.47
+      ],
+      "s": 95,
+      "n": 7
+     },
+     {
+      "e": "👴",
+      "xy": [
+       0.42,
+       0.8
+      ],
+      "s": 110,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Oqarib ketgan yurak",
+     "manosi": "Qora modda oqaradi - SNc dopaminergik neyronlari o'ladi",
+     "mexanizm": "Neyromelanin saqlovchi hujayralar yo'qoladi",
+     "usmle": "Autopsiyada o'rta miyada depigmentatsiya",
+     "adashtirma": "Caudatus atrofiyasi - Huntington"
+    },
+    {
+     "obraz": "Qizil shar",
+     "manosi": "Lewy tanachasi - alfa-sinuklein to'plami",
+     "mexanizm": "Sitoplazmadagi yumaloq eozinofil kiritma, halqali",
+     "usmle": "'Parkinsynuclein'",
+     "adashtirma": "Tau - Alzheimer va Pick"
+    },
+    {
+     "obraz": "Tabletka",
+     "manosi": "Tinch holatdagi 'pill-rolling' tremor",
+     "mexanizm": "Barmoqlar tabletka yumalatgandek; harakatda kamayadi",
+     "usmle": "Ko'pincha bir tomondan boshlanadi",
+     "adashtirma": "Maqsadga yaqinlashganda kuchaysa - miyacha"
+    },
+    {
+     "obraz": "Tishli g'ildirak",
+     "manosi": "Cogwheel va lead-pipe rigidlik",
+     "mexanizm": "Passiv harakat davomida butun qarshilik",
+     "usmle": "Tezlikka bog'liq emas, Babinski yo'q",
+     "adashtirma": "Spastiklik (UMN) tezlikka bog'liq"
+    },
+    {
+     "obraz": "Toshbaqa",
+     "manosi": "Bradikineziya: sekin, kam harakat, sudraluvchi yurish",
+     "mexanizm": "To'g'ri yo'l susaygan, GPi talamusni qattiq tormozlaydi",
+     "usmle": "Parkinsonizm uchun majburiy belgi",
+     "adashtirma": "Ataksiya - miyacha belgisi"
+    },
+    {
+     "obraz": "Qalam",
+     "manosi": "Mikrografiya - yozuv tobora kichrayadi",
+     "mexanizm": "Bradikineziyaning qo'l ko'rinishi",
+     "usmle": "Niqobsimon yuz, past ovoz ham shu guruhda",
+     "adashtirma": "Agrafiya - po'stloq belgisi, bu emas"
+    },
+    {
+     "obraz": "Yiqilayotgan keglilar",
+     "manosi": "Postural beqarorlik - yiqilishga moyillik",
+     "mexanizm": "Muvozanat reflekslari buziladi",
+     "usmle": "'Pull test' musbat; odatda keyingi bosqichda",
+     "adashtirma": "Romberg - proprioseptiv ataksiya testi"
+    },
+    {
+     "obraz": "Bobo",
+     "manosi": "Simptomlar odatda 60 yoshdan keyin; demensiya kech",
+     "mexanizm": "Neyronlarning katta qismi yo'qolgach belgilar chiqadi",
+     "usmle": "Erta demensiya + gallyutsinatsiya - Lewy demensiyasi",
+     "adashtirma": "Yosh bemorda parkinsonizm - Wilsonni tekshiring"
+    }
+   ],
+   "formula": "Parkda oqargan yurak qizil shar uchiradi; bobo tabletka yumalatadi, tishli g'ildirak aylantiradi, toshbaqa bilan yuradi, kichik harf yozadi va keglilar bilan yiqiladi - TRAP.",
+   "faktlar": [
+    "SN pars compacta yo'qoladi",
+    "Lewy tanachalari - alfa-sinuklein",
+    "TRAP: tremor, rigidlik, akineziya, postura",
+    "Tinch tremor 'pill-rolling'",
+    "Demensiya - kech belgi"
+   ],
+   "xatolar": [
+    "Parkinson tremorini intension tremor bilan adashtirish",
+    "Rigidlikni spastiklik deb atash",
+    "Lewy tanachalarini tau deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m18_04.jpg",
+   "sarlavha": "The HUNTer's chorea: chromosome 4 and CAG",
+   "sahna": {
+    "ufq": 0.58,
+    "osmon": [
+     "#c5cae9",
+     "#ede7f6"
+    ],
+    "yer": "#a5d6a7",
+    "shakllar": [
+     {
+      "rect": [
+       0.62,
+       0.15,
+       0.95,
+       0.5
+      ],
+      "rang": "#fce4ec",
+      "r": 20,
+      "chet": "#ad1457",
+      "en": 4
+     },
+     {
+      "matn": "HTT - chromosoma 4",
+      "xy": [
+       0.2,
+       0.13
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "(CAG)n",
+      "xy": [
+       0.46,
+       0.13
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus caudatus",
+      "xy": [
+       0.79,
+       0.11
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "NMDA - glutamatum",
+      "xy": [
+       0.22,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "30-50 anni",
+      "xy": [
+       0.5,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Chorea",
+      "xy": [
+       0.8,
+       0.9
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🏹",
+      "xy": [
+       0.18,
+       0.3
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🔁",
+      "xy": [
+       0.44,
+       0.3
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "⏩",
+      "xy": [
+       0.44,
+       0.52
+      ],
+      "s": 80,
+      "n": 3
+     },
+     {
+      "e": "🕳️",
+      "xy": [
+       0.72,
+       0.32
+      ],
+      "s": 95,
+      "n": 4
+     },
+     {
+      "e": "🌋",
+      "xy": [
+       0.2,
+       0.72
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "💃",
+      "xy": [
+       0.8,
+       0.7
+      ],
+      "s": 130,
+      "n": 6
+     },
+     {
+      "e": "🎭",
+      "xy": [
+       0.52,
+       0.75
+      ],
+      "s": 95,
+      "n": 7
+     },
+     {
+      "e": "🧪",
+      "xy": [
+       0.88,
+       0.33
+      ],
+      "s": 80,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Ovchi kamoni",
+     "manosi": "HUNTington - 'HUNT' 4 harf - 4-xromosoma, HTT geni",
+     "mexanizm": "Autosom-dominant: farzandlarga 50% xavf",
+     "usmle": "Oila tarixi ota yoki onada",
+     "adashtirma": "Wilson - 13-xromosoma, autosom-retsessiv"
+    },
+    {
+     "obraz": "Aylanma strelka",
+     "manosi": "(CAG)n trinukleotid takrori kengaygan",
+     "mexanizm": "CAG - glutamin: poliglutamin, toksik funksiya ortishi",
+     "usmle": "40 va undan ko'p takror - kasallik aniq",
+     "adashtirma": "Fragile X - CGG, Friedreich - GAA"
+    },
+    {
+     "obraz": "Oldinga o'tkazish tugmasi",
+     "manosi": "Antitsipatsiya: har avlodda ertaroq va og'irroq",
+     "mexanizm": "Takrorlar avloddan avlodga ko'payadi",
+     "usmle": "Ota orqali o'tganda kengayish kuchliroq",
+     "adashtirma": "Bu imprinting emas"
+    },
+    {
+     "obraz": "Chuqur",
+     "manosi": "Caudatus va putamen atrofiyasi",
+     "mexanizm": "Striatum GABA neyronlari yo'qoladi",
+     "usmle": "Yon qorinchalar ex vacuo kengayadi ('boxcar')",
+     "adashtirma": "Bosim normal - gidrosefaliya emas"
+    },
+    {
+     "obraz": "Vulqon",
+     "manosi": "Glutamat eksitotoksikligi NMDA retseptorlar orqali",
+     "mexanizm": "Ca2+ ko'p kiradi - neyron halok bo'ladi",
+     "usmle": "Neyronlar o'limi mexanizmi - savollarda tez-tez",
+     "adashtirma": "Dopamin neyronlari o'lmaydi"
+    },
+    {
+     "obraz": "Raqqosa",
+     "manosi": "Xoreya (raqssimon) va atetoz",
+     "mexanizm": "Bilvosita yo'l yo'qoladi - talamus bo'shaydi",
+     "usmle": "Giperkinetik buzilish",
+     "adashtirma": "Ballizm - STN shikasti, bir tomonlama"
+    },
+    {
+     "obraz": "Teatr niqoblari",
+     "manosi": "Agressiya, depressiya, demensiya",
+     "mexanizm": "Caudatus - kognitiv va xulq halqasi",
+     "usmle": "Ba'zan avval giyohvandlik deb o'ylanadi",
+     "adashtirma": "Psixik belgilar harakatdan oldin ham chiqishi mumkin"
+    },
+    {
+     "obraz": "Probirka",
+     "manosi": "Miyada ↑dopamin, ↓GABA, ↓ACh",
+     "mexanizm": "Caudatus ACh va GABA neyronlarini yo'qotadi",
+     "usmle": "Dopaminni kamaytirish xoreyani yengillatadi",
+     "adashtirma": "Parkinsonda aksincha - dopamin kam"
+    }
+   ],
+   "formula": "4-xromosomali ovchi (HUNT) CAG strelkasini aylantiradi va oldinga o'tkazadi; chuqurga (caudatus) tushadi, vulqon (glutamat) otiladi, raqqosa niqob bilan raqsga tushadi; probirkada dopamin ko'p.",
+   "faktlar": [
+    "AD, HTT, 4-xromosoma, CAG",
+    "Antitsipatsiya",
+    "Caudatus atrofiyasi, ex vacuo qorinchalar",
+    "NMDA eksitotoksikligi",
+    "↑DA, ↓GABA, ↓ACh; 30-50 yosh"
+   ],
+   "xatolar": [
+    "Huntingtonni autosom-retsessiv deyish",
+    "Qorinchalar kengayishini gidrosefaliya deb o'ylash",
+    "Huntingtonda dopamin kamayadi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m18_05.jpg",
+   "sarlavha": "Hemiballismus: half of the body goes ballistic",
+   "sahna": {
+    "ufq": 0.6,
+    "osmon": [
+     "#80deea",
+     "#e0f7fa"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.14
+       ],
+       [
+        0.5,
+        0.94
+       ]
+      ],
+      "rang": "#455a64",
+      "en": 5,
+      "uzuk": true
+     },
+     {
+      "matn": "Sinister",
+      "xy": [
+       0.25,
+       0.13
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Dexter",
+      "xy": [
+       0.75,
+       0.13
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus subthalamicus",
+      "xy": [
+       0.25,
+       0.55
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Infarctus lacunaris",
+      "xy": [
+       0.25,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Thalamus liber",
+      "xy": [
+       0.75,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🔌",
+      "xy": [
+       0.24,
+       0.35
+      ],
+      "s": 95,
+      "n": 1
+     },
+     {
+      "e": "💧",
+      "xy": [
+       0.12,
+       0.72
+      ],
+      "s": 80,
+      "n": 2
+     },
+     {
+      "e": "🧂",
+      "xy": [
+       0.36,
+       0.73
+      ],
+      "s": 80,
+      "n": 3
+     },
+     {
+      "e": "🪞",
+      "xy": [
+       0.5,
+       0.45
+      ],
+      "s": 90,
+      "n": 4
+     },
+     {
+      "e": "🥏",
+      "xy": [
+       0.82,
+       0.32
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🏋️",
+      "xy": [
+       0.68,
+       0.55
+      ],
+      "s": 120,
+      "n": 6
+     },
+     {
+      "e": "🔓",
+      "xy": [
+       0.84,
+       0.72
+      ],
+      "s": 80,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Uzilgan vilka",
+     "manosi": "Talamus osti yadrosi (STN) ishdan chiqdi",
+     "mexanizm": "STN - glutamat bilan GPi ni qo'zg'atuvchi yadro",
+     "usmle": "STN shikasti - hemiballizm",
+     "adashtirma": "SN pars compacta shikasti - Parkinson"
+    },
+    {
+     "obraz": "Kichik tomchi (ko'lcha)",
+     "manosi": "Lakunar infarkt - 'lacuna' = kichik ko'l",
+     "mexanizm": "Kichik penetratsiyalovchi arteriya tiqilishi",
+     "usmle": "Eng ko'p sabab - lakunar insult",
+     "adashtirma": "Katta MCA infarktida afaziya va parez bo'ladi"
+    },
+    {
+     "obraz": "Tuzdon",
+     "manosi": "Xavf omili - gipertenziya (va diabet)",
+     "mexanizm": "Lipogialinoz kichik arteriyalarni toraytiradi",
+     "usmle": "Keksa gipertoniya bemorda to'satdan boshlanadi",
+     "adashtirma": "Hemiballizm irsiy emas"
+    },
+    {
+     "obraz": "Ko'zgu",
+     "manosi": "Belgilar QARAMA-QARSHI tomonda",
+     "mexanizm": "Kortikospinal yo'l piramidalarda kesishadi",
+     "usmle": "Chap STN - o'ng tomonda ballizm",
+     "adashtirma": "Miyacha belgilari esa o'z tomonida"
+    },
+    {
+     "obraz": "Uloqtirilgan disk",
+     "manosi": "Keskin, katta amplitudali uloqtiruvchi harakatlar",
+     "mexanizm": "Proksimal mushaklar (yelka, son) siltanadi",
+     "usmle": "'Half of body going ballistic'",
+     "adashtirma": "Xoreya - kichikroq, raqssimon, ikki tomonlama"
+    },
+    {
+     "obraz": "Og'ir ko'taruvchi",
+     "manosi": "Kuch va sezgi saqlangan",
+     "mexanizm": "Kortikospinal yo'lning o'zi shikastlanmagan",
+     "usmle": "Parez yo'q - bazal yadrolar belgisi",
+     "adashtirma": "Parez bo'lsa ichki kapsula infarktini o'ylang"
+    },
+    {
+     "obraz": "Ochiq qulf",
+     "manosi": "GPi susayadi - talamus tormozdan bo'shaydi",
+     "mexanizm": "STN dan qo'zg'atish yo'q - GPi talamusni kam tormozlaydi",
+     "usmle": "Giperkinetik buzilish mexanizmi",
+     "adashtirma": "Talamusning o'zi shikastlanmagan"
+    }
+   ],
+   "formula": "Chap tomonda vilka uzildi: kichik tomchi va tuzdon aybdor; ko'zguda o'ng tomon disk uloqtiradi, kuchi joyida, qulf esa ochiq.",
+   "faktlar": [
+    "Qarama-qarshi STN shikasti",
+    "Ko'pincha lakunar insult",
+    "Keskin proksimal uloqtiruvchi harakatlar",
+    "STN yo'q - GPi susayadi - talamus bo'shaydi",
+    "Kuch va sezgi saqlangan"
+   ],
+   "xatolar": [
+    "Shikastni harakat tomonida qidirish",
+    "Hemiballizmni xoreya bilan adashtirish",
+    "STN ni bilvosita emas, to'g'ri yo'lga qo'shish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m18_06.jpg",
+   "sarlavha": "Wilson's copper mine: liver, lentiform, cornea",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#ffcc80",
+     "#fff3e0"
+    ],
+    "yer": "#bcaaa4",
+    "shakllar": [
+     {
+      "poly": [
+       [
+        0.0,
+        0.55
+       ],
+       [
+        0.18,
+        0.3
+       ],
+       [
+        0.36,
+        0.55
+       ]
+      ],
+      "rang": "#8d6e63"
+     },
+     {
+      "matn": "ATP7B - chromosoma 13",
+      "xy": [
+       0.2,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Ceruloplasminum",
+      "xy": [
+       0.5,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hepar",
+      "xy": [
+       0.12,
+       0.92
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus lentiformis",
+      "xy": [
+       0.4,
+       0.92
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Membrana Descemet",
+      "xy": [
+       0.68,
+       0.92
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Zincum / penicillaminum",
+      "xy": [
+       0.84,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🪙",
+      "xy": [
+       0.18,
+       0.42
+      ],
+      "s": 90,
+      "n": 1
+     },
+     {
+      "e": "🚚",
+      "xy": [
+       0.5,
+       0.33
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "🥩",
+      "xy": [
+       0.12,
+       0.75
+      ],
+      "s": 95,
+      "n": 3
+     },
+     {
+      "e": "🔍",
+      "xy": [
+       0.4,
+       0.74
+      ],
+      "s": 95,
+      "n": 4
+     },
+     {
+      "e": "👁️",
+      "xy": [
+       0.68,
+       0.74
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🎙️",
+      "xy": [
+       0.88,
+       0.66
+      ],
+      "s": 85,
+      "n": 6
+     },
+     {
+      "e": "🧲",
+      "xy": [
+       0.78,
+       0.35
+      ],
+      "s": 85,
+      "n": 7
+     },
+     {
+      "e": "🦪",
+      "xy": [
+       0.92,
+       0.38
+      ],
+      "s": 80,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Mis tanga",
+     "manosi": "Mis to'planishi - ATP7B (13-xromosoma), autosom-retsessiv",
+     "mexanizm": "Gepatotsit mis tashuvchi ATFazasi buzilgan",
+     "usmle": "Ota-ona sog', aka-uka kasal - AR",
+     "adashtirma": "Menkes - ATP7A, X-birikkan, mis yetishmaydi"
+    },
+    {
+     "obraz": "Bo'sh yuk mashinasi",
+     "manosi": "Seruloplazmin past - mis 'mashinaga' yuklanmaydi",
+     "mexanizm": "Mis apotseruloplazminga qo'shilmaydi va o'tga chiqmaydi",
+     "usmle": "Zardob seruloplazmini ↓, siydikda mis ↑",
+     "adashtirma": "Gemoxromatozda transferrin to'yinishi oshadi"
+    },
+    {
+     "obraz": "Jigar bo'lagi (go'sht)",
+     "manosi": "Jigar: gepatit, o'tkir yetishmovchilik, sirroz",
+     "mexanizm": "Mis birinchi bo'lib jigarda yig'iladi",
+     "usmle": "Yosh bemordagi tushunarsiz gepatit - Wilsonni tekshiring",
+     "adashtirma": "Alfa-1 antitripsin - o'pka + jigar"
+    },
+    {
+     "obraz": "Lupa (linza)",
+     "manosi": "Nucleus lentiformis (putamen) - hepato-LENTIKULYAR",
+     "mexanizm": "Mis bazal yadrolarda to'planadi",
+     "usmle": "Tremor, distoniya, parkinsonizm",
+     "adashtirma": "Parkinson kasalligi 60 yoshdan keyin"
+    },
+    {
+     "obraz": "Ko'z",
+     "manosi": "Kayser-Fleischer halqasi - Descemet membranasida mis",
+     "mexanizm": "Shox parda chetida jigarrang-yashil halqa",
+     "usmle": "Nevrologik belgili bemorlarda deyarli doim",
+     "adashtirma": "Rangdor pardada emas, shox pardada"
+    },
+    {
+     "obraz": "Mikrofon",
+     "manosi": "Dizartriya va psixik o'zgarishlar",
+     "mexanizm": "Bazal yadrolar va po'stloq ishtiroki",
+     "usmle": "Simptomlar odatda 40 yoshgacha",
+     "adashtirma": "Psixoz birinchi belgi bo'lishi mumkin"
+    },
+    {
+     "obraz": "Magnit",
+     "manosi": "Xelatsiya: penitsillamin yoki trientin",
+     "mexanizm": "Misni bog'lab siydik bilan chiqaradi",
+     "usmle": "O'tkir jigar yetishmovchiligida - transplantatsiya",
+     "adashtirma": "Deferoksamin - temir xelatori"
+    },
+    {
+     "obraz": "Ustritsa (ruxga boy)",
+     "manosi": "Rux misning ichakda so'rilishini kamaytiradi",
+     "mexanizm": "Metallotionein misni enterotsitda ushlab qoladi",
+     "usmle": "Saqlovchi davo sifatida",
+     "adashtirma": "Rux xelator emas"
+    }
+   ],
+   "formula": "Mis konida tanga topildi, lekin seruloplazmin mashinasi bo'sh; mis jigar, linza va ko'zga yopishdi; mikrofonda nutq buzildi; magnit va ustritsa misni olib ketdi.",
+   "faktlar": [
+    "AR, ATP7B, 13-xromosoma",
+    "Seruloplazmin ↓, siydikda mis ↑",
+    "Jigar + bazal yadrolar + Kayser-Fleischer",
+    "Gemolitik anemiya, Fanconi sindromi",
+    "Penitsillamin/trientin, rux, transplantatsiya"
+   ],
+   "xatolar": [
+    "Kayser-Fleischerni rangdor pardada deb o'ylash",
+    "Seruloplazmin yuqori deb tanlash",
+    "Wilsonni autosom-dominant deyish"
+   ]
+  }
  ]
 }
