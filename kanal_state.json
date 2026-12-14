@@ -389,7 +389,8 @@
     "yt:wjgj4-Zi3cs",
     "https://sports.uz/oz/news/view/reshford-barselona-ga-qaytadi",
     "yt:Nr88QY81XCA",
-    "yt:uOvbV8fOm3E"
+    "yt:uOvbV8fOm3E",
+    "https://daryo.uz/2026/12/14/manchester-yunayted-egalari-klubni-qaysi-holatda-sotishi-mumkinligi-malum-qilindi/"
   ],
   "used_quiz": [
     23,
@@ -434,7 +435,6 @@
   ],
   "feed_initialized": true,
   "recent_titles": [
-    "Fahrlanaman! Simeone \"Barsa\"ga yutqazganidan keyin bor gapni aytdi",
     "«Barselona» La Liga tarixidagi ikkinchi eng yaxshi natijani ko‘rsatdi",
     "\"Barsa\" futbolchisini Manchesterda kutishyapti",
     "“Manchester Yunayted” rahbariyati Kerrikni iste’foga chiqarmoqchi emas — OAV",
@@ -493,85 +493,14 @@
     "“Manchester Yunayted” ketma-ket 7 o‘yindan beri Chempionlar Ligasi safar o‘yinida g‘alaba qozona olmayapti",
     "Trent Aleksandr-Arnold «Real»dagi kelajagi bo‘yicha qarorini ma’lum qildi.",
     "Goli inobatga olinmagan Shomurodovga kutilmagan baho berishdi",
-    "Reshford \"Barselona\"ga qaytadi"
+    "Reshford \"Barselona\"ga qaytadi",
+    "“Manchester Yunayted” egalari klubni qaysi holatda sotishi mumkinligi ma’lum qilindi"
   ],
-  "last_slot": "2026-12-13 22:00",
+  "last_slot": "2026-12-14 12:00",
   "scorers_idx": 2,
   "last_video_source": "Serie A",
   "table_idx": 2,
   "live": {
-    "401878755": {
-      "goals": [
-        "364-3911.0",
-        "364-4906.0",
-        "364-594.0",
-        "364-760.0"
-      ],
-      "ft": true,
-      "score": [
-        4,
-        0
-      ],
-      "lag": 0
-    },
-    "401882804": {
-      "goals": [
-        "102-242.0",
-        "102-370.0",
-        "83-3385.0",
-        "83-3612.0",
-        "83-3968.0"
-      ],
-      "ft": true,
-      "score": [
-        3,
-        2
-      ],
-      "lag": 0
-    },
-    "401875008": {
-      "goals": [
-        "111-3162.0",
-        "111-3493.0",
-        "111-3876.0",
-        "111-4238.0"
-      ],
-      "ft": true,
-      "score": [
-        4,
-        0
-      ],
-      "lag": 0
-    },
-    "401874989": {
-      "goals": [
-        "103-1132.0",
-        "103-194.0",
-        "103-2829.0",
-        "103-3592.0",
-        "103-4042.0",
-        "4057-1494.0"
-      ],
-      "ft": true,
-      "score": [
-        5,
-        1
-      ],
-      "lag": 0
-    },
-    "401882803": {
-      "goals": [
-        "1068-1751.0",
-        "1068-5400.0",
-        "1068-570.0"
-      ],
-      "ft": true,
-      "score": [
-        0,
-        3
-      ],
-      "lag": 0
-    },
     "401875001": {
       "goals": [
         "105-2050.0",
@@ -1564,12 +1493,80 @@
     "401884707": {
       "goals": [
         "132-1693.0",
-        "7911-1099.0"
+        "7911-1099.0",
+        "7911-3866.0",
+        "7911-5091.0"
       ],
-      "ft": false,
+      "ft": true,
+      "score": [
+        3,
+        1
+      ],
+      "lag": 0
+    },
+    "401879207": {
+      "goals": [
+        "360-4802.0",
+        "384-2076.0",
+        "384-3483.0"
+      ],
+      "ft": true,
+      "score": [
+        2,
+        1
+      ],
+      "lag": 0
+    },
+    "401882769": {
+      "goals": [
+        "86-1351.0",
+        "86-3036.0",
+        "86-4089.0",
+        "86-4604.0",
+        "86-5184.0"
+      ],
+      "ft": true,
+      "score": [
+        5,
+        0
+      ],
+      "lag": 0
+    },
+    "401875028": {
+      "goals": [
+        "103-2756.0",
+        "114-3066.0"
+      ],
+      "ft": true,
       "score": [
         1,
         1
+      ],
+      "lag": 0
+    },
+    "401884702": {
+      "goals": [
+        "131-1538.0",
+        "131-3042.0",
+        "131-5254.0"
+      ],
+      "ft": true,
+      "score": [
+        0,
+        3
+      ],
+      "lag": 0
+    },
+    "401876368": {
+      "goals": [
+        "167-1602.0",
+        "176-1080.0",
+        "176-2050.0"
+      ],
+      "ft": true,
+      "score": [
+        1,
+        2
       ],
       "lag": 0
     }
@@ -1579,9 +1576,9 @@
     "admins": [
       8456959367
     ],
-    "last_id": 980,
+    "last_id": 984,
     "strikes": {},
-    "reset_day": "2026-12-07"
+    "reset_day": "2026-12-14"
   },
   "foto_cache": {
     "Camp Nou": {
@@ -2557,6 +2554,11 @@
     "Nathaniel Brown (footballer)": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg/1280px-Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0"
+    },
+    "Fisnik Asllani": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Fisnik_Asllani_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Artur Kraus",
       "license": "CC BY-SA 4.0"
     }
   },
