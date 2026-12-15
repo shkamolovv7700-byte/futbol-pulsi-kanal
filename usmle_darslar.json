@@ -17786,6 +17786,1122 @@
         "Hemiballizm: qarama-qarshi talamus osti yadrosi shikasti (lakunar insult) - tananing yarmida keskin uloqtiruvchi harakatlar.",
         "Wilson: AR, ATP7B (13-xromosoma); seruloplazmin ↓, siydikda mis ↑; jigar, bazal yadrolar, Kayser-Fleischer, gemoliz, Fanconi; penitsillamin/trientin, rux, transplantatsiya."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 7-dars: talamus, gipotalamus va limbik tizim",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/7-lesson._Thalamus_Hypothalamus_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Thalamus: the gateway to the cortex",
+          "bandlar": [
+            "Paired egg-shaped gray mass of the diencephalon",
+            "Forms the lateral walls of the third ventricle",
+            "Linked across the midline by the massa intermedia",
+            "Hypothalamic sulcus separates it from the hypothalamus"
+          ],
+          "izoh": "🥚 Talamus (thalamus) - oraliq miyaning (diencephalon) eng katta qismi: ikki tomonda tuxumsimon kulrang modda massasi.\n\n🔸 Joylashuvi:\n• Medial yuzasi - III qorinchaning (ventriculus tertius) yon devori;\n• Ikki talamus ko'pincha massa intermedia (talamuslararo bitishma) bilan tutashadi;\n• Pastda sulcus hypothalamicus uni gipotalamusdan ajratadi;\n• Lateralda - ichki kapsula (capsula interna), oldinda - foramen interventriculare (Monro).\n\n🔸 Vazifasi: po'stloqqa boradigan deyarli barcha ma'lumotning \"darvozasi\" - sezgi, harakat, limbik signallar shu yerda qayta ulanadi (relay).\n\n💡 USMLE: talamus qon bilan asosan a. cerebri posterior shoxlaridan ta'minlanadi - shuning uchun lakunar infarktlar ko'p uchraydi.\n\n🖼 Atlasda (median kesim): Thalamus, Massa intermedia, Sulcus hypothalamicus, Ventriculus tertius, Foramen interventriculare, Corpus mamillare.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_01.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Thalamus: relay for every sense except smell",
+          "bandlar": [
+            "All ascending sensory pathways synapse in the thalamus",
+            "Exception: olfaction reaches the cortex without a thalamic relay",
+            "Each sense has its own specific nucleus",
+            "Motor loops (basal ganglia, cerebellum) also pass through it"
+          ],
+          "izoh": "🚉 Talamusni katta \"temir yo'l vokzali\" deb tasavvur qiling: har bir sezgi poyezdi shu yerda to'xtab, keyin o'z po'stloq hududiga jo'naydi.\n\n🔸 Qoida: barcha ko'tariluvchi sezgi yo'llari po'stloqqa yetishdan oldin talamusda sinaps hosil qiladi:\n• tana sezgisi -> VPL;\n• yuz sezgisi va ta'm -> VPM;\n• ko'rish -> LGN;\n• eshitish -> MGN.\n\n🔸 Yagona istisno - HID (olfactus): tractus olfactorius signali to'g'ridan-to'g'ri hid po'stlog'iga (piriform po'stloq, uncus atrofi) boradi.\n\n🔸 Harakat ham: bazal yadrolar va miyacha signallari VA/VL orqali motor po'stloqqa uzatiladi.\n\n💡 USMLE: \"qaysi sezgi talamusda qayta ulanmaydi?\" - javob doimo HID.\n\n🖼 Sxemada: Thalamus yadrolari - VPL, VPM, LGN, MGN, VA, VL ajratilgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_02.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Thalamus in coronal section",
+          "bandlar": [
+            "Internal medullary lamina divides anterior, medial and lateral groups",
+            "Anterior nucleus sits in the fork of the Y-shaped lamina",
+            "Mammillothalamic tract runs to the anterior nucleus",
+            "Hypothalamus lies below, internal capsule lateral"
+          ],
+          "izoh": "🔪 Frontal (koronar) kesimda talamusning ichki tuzilishi yaxshi ko'rinadi.\n\n🔸 Lamina medullaris interna - Y harfi shaklidagi oq modda plastinkasi; u talamusni guruhlarga bo'ladi:\n• Nucleus anterior thalami - Y ning ayrisida, oldinda;\n• Nucleus medialis (mediodorsal, MD) - lamina ichkarisida;\n• Nucleus lateralis - lamina tashqarisida (ventral qismida VA, VL, VPL, VPM joylashgan).\n\n🔸 Fasciculus mamillothalamicus (Vicq d'Azyr) - corpus mamillaredan oldingi yadroga keladi (limbik halqa).\n\n🔸 Qo'shnilar: lateralda capsula interna va nucleus lentiformis, pastda hypothalamus, o'rtada III qorincha.\n\n💡 USMLE: ichki kapsula orqa oyoqchasi talamus bilan lentiform yadro orasida - talamus qon quyilishi ko'pincha kapsulaga ham tarqaladi (sezgi + harakat buzilishi).\n\n🖼 Atlasda: Nucleus anterior, lateralis, medialis thalami, Fasciculus thalamomamillaris, Hypothalamus, Nuclei corporis mamillaris.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Thalamus in axial section",
+          "bandlar": [
+            "Thalamus lies medial to the posterior limb of the internal capsule",
+            "Pulvinar forms its posterior pole",
+            "Medial geniculate body sits under the pulvinar",
+            "Caudate head anterior, lentiform nucleus lateral"
+          ],
+          "izoh": "🧭 Gorizontal (aksial) kesim - KT va MRTda eng ko'p ko'riladigan tekislik.\n\n🔸 Talamus III qorincha yonida, ichki kapsulaning orqa oyoqchasidan (pars occipitalis capsulae internae) medialda yotadi.\n\n🔸 Orqa uchi - pulvinar (\"yostiq\"); uning ostida corpus geniculatum mediale va laterale joylashgan.\n\n🔸 Taqqoslash uchun:\n• oldinda - caput nuclei caudati;\n• lateralda - putamen va globus pallidus (nucleus lentiformis);\n• orqada - hippocampus va fimbria (yon qorincha pastki shoxida).\n\n🔸 Ichki kapsula tizzasi (genu) va orqa oyoqchasi talamus bilan caudatus va lentiform yadro orasidan o'tadi.\n\n💡 USMLE: aksial KTda gipertenziv qon quyilishining klassik joylari - putamen (eng ko'p), talamus, ko'prik, miyacha.\n\n🖼 Atlasda: Nucleus medialis et lateralis thalami, Pulvinar, Corpus geniculatum mediale, Capsula interna, Hippocampus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_04.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "VPL: body sensation relay",
+          "bandlar": [
+            "Ventral posterolateral nucleus of the thalamus",
+            "Inputs: spinothalamic tract + dorsal columns/medial lemniscus",
+            "Pain, temperature, touch, pressure, vibration, proprioception",
+            "Projects to the postcentral gyrus (parietal lobe)"
+          ],
+          "izoh": "🦵 VPL (nucleus ventralis posterolateralis) - TANA va qo'l-oyoqlardan keladigan barcha sezgilarning talamusdagi bekati.\n\n🔸 Kiruvchi yo'llar:\n• Spinotalamik yo'l (anterolateral tizim) - og'riq, harorat, dag'al teginish, bosim;\n• Orqa ustunlar - medial lemniscus (DCML) - nozik teginish, vibratsiya, ongli proprioseptsiya.\n\n🔸 Chiquvchi yo'l: ichki kapsula orqa oyoqchasi orqali birlamchi somatosensor po'stloqqa - gyrus postcentralis (tepa bo'lagi, Brodmann 3,1,2).\n\n🔸 Ikkala yo'l ham talamusgacha kesishib bo'lgan - shuning uchun VPL shikastlansa, tananing QARAMA-QARSHI yarmida sezgi yo'qoladi.\n\n💡 USMLE: \"barcha modalliklar bo'yicha qarama-qarshi gemianesteziya, kuch saqlangan\" - talamus (VPL/VPM) lakunar infarkti.\n\n🖼 Sxemada: retseptor -> orqa miya/uzunchoq miya -> VPL -> gyrus postcentralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "VPM: the face nucleus",
+          "bandlar": [
+            "Ventral posteromedial nucleus",
+            "Input: trigeminal pathway (face) + gustatory pathway (taste)",
+            "Output: face area of the postcentral gyrus",
+            "Mnemonic: Very Pretty Makeup goes on the face"
+          ],
+          "izoh": "💄 VPM (nucleus ventralis posteromedialis) - YUZ sezgisi va TA'M bekati.\n\n🔸 Kiruvchi yo'llar:\n• Uchlik nerv (CN V) - trigeminal yadrolar (bosh, ko'prik, orqa miya yadrolari) -> trigeminal lemniscus -> VPM;\n• Ta'm yo'li - nucleus tractus solitarii -> VPM.\n\n🔸 Chiquvchi yo'l: gyrus postcentralisning pastki-lateral qismi (gomunkulusda yuz sohasi).\n\n🔸 Joylashuvi: VPL dan medialda - \"medial = yuz\". Bosh tanaga nisbatan medialroq joylashgan deb eslang.\n\n🧠 Mnemonika: \"Very Pretty Makeup goes on the face\" - VPM = yuz (pardoz yuzga suriladi).\n\n💡 USMLE: VPM shikastida qarama-qarshi tomonda yuz sezgisi yo'qoladi; VPL bilan birga zararlansa - yuz + qo'l + oyoq (talamik sindrom).\n\n🖼 Sxemada: CN V -> trigeminal yadrolar -> VPM -> gyrus postcentralis (yuz sohasi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Taste pathway through VPM",
+          "bandlar": [
+            "Anterior 2/3 tongue: CN VII (chorda tympani)",
+            "Posterior 1/3: CN IX; epiglottis region: CN X",
+            "All synapse in the nucleus of the solitary tract",
+            "Then VPM -> gustatory cortex (insula/frontal operculum)"
+          ],
+          "izoh": "👅 Ta'm yo'li ham talamusda VPM orqali o'tadi.\n\n🔸 1-neyron (ta'm tolalari):\n• tilning oldingi 2/3 qismi - CN VII (chorda tympani);\n• tilning orqa 1/3 qismi - CN IX;\n• hiqildoq usti (epiglottis) sohasi - CN X.\n\n🔸 2-neyron: uchalasi ham uzunchoq miyadagi nucleus tractus solitarii ning oldingi (rostral, \"gustator\") qismida tugaydi.\n\n🔸 3-neyron: VPM (uning mayda hujayrali qismi) -> ta'm po'stlog'i: insula va frontal operculum, ya'ni postsentral pushta etagiga yaqin hudud.\n\n🔸 Shuning uchun VPM bir vaqtda ikki vazifani bajaradi: yuz sezgisi + ta'm.\n\n💡 USMLE: nucleus solitarius - \"visseral sezgi markazi\": ta'm + baroreseptor/xemoreseptor (CN IX, X). Ta'm buzilishida avval qaysi nerv, keyin yadro va VPM ni o'ylang.\n\n🖼 Sxemada: CN VII/IX/X -> nucleus tractus solitarii -> VPM -> cortex gustatorius.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "LGN: the vision relay",
+          "bandlar": [
+            "Lateral geniculate body under the pulvinar",
+            "Input: CN II -> optic chiasm -> optic tract",
+            "Output: optic radiation to the primary visual cortex (occipital)",
+            "Mnemonic: Lateral = Light"
+          ],
+          "izoh": "👁 Corpus geniculatum laterale (LGN) - KO'RISH bekati.\n\n🔸 Yo'l: to'r parda (retina) -> CN II (n. opticus) -> chiasma opticum (burun tomoni tolalari kesishadi) -> tractus opticus -> LGN.\n\n🔸 LGN dan ko'rish nurlanishi (radiatio optica, Gratiolet) chiqadi:\n• pastki tolalar (Meyer halqasi) chakka bo'lagi orqali;\n• yuqori tolalar tepa bo'lagi orqali;\n• oxiri - ensa bo'lagidagi birlamchi ko'rish po'stlog'i (sulcus calcarinus atrofi, Brodmann 17).\n\n🔸 LGN 6 qavatli: har bir qavat bitta ko'zdan signal oladi.\n\n🧠 Mnemonika: Lateral = Light (yorug'lik, ko'rish).\n\n💡 USMLE: LGN yoki tractus opticus shikasti - qarama-qarshi gomonim gemianopsiya.\n\n🖼 Atlasda (orqadan ko'rinish): Corpus geniculatum laterale, Corpus geniculatum mediale, Pulvinar, Brachium quadrigeminum superius et inferius.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_08.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "MGN: the hearing relay",
+          "bandlar": [
+            "Medial geniculate body - auditory relay",
+            "Input: superior olive and inferior colliculus",
+            "Output: primary auditory cortex (transverse temporal gyrus)",
+            "Mnemonic: Medial = Music"
+          ],
+          "izoh": "🎵 Corpus geniculatum mediale (MGN) - ESHITISH bekati.\n\n🔸 Eshitish yo'li bosqichma-bosqich:\n• chig'anoq (cochlea) -> CN VIII -> koxlear yadrolar;\n• yuqori oliva (oliva superior) - bu yerdan signal IKKALA tomonga ko'tariladi;\n• lateral lemniscus -> pastki to'rttepalik (colliculus inferior);\n• pastki to'rttepalik dastasi (brachium colliculi inferioris) -> MGN;\n• MGN -> birlamchi eshitish po'stlog'i: chakka bo'lagining ko'ndalang pushtalari (Heschl, Brodmann 41, 42).\n\n🧠 Mnemonika: Medial = Music (musiqa, eshitish).\n\n🔸 Eshitish yo'li yuqori olivadan boshlab ikki tomonlama ekani muhim.\n\n💡 USMLE: bir tomonlama MGN yoki eshitish po'stlog'i shikasti karlik bermaydi (ikki tomondan signal keladi). Bir quloq karligi - quloq, CN VIII yoki koxlear yadrolar darajasida.\n\n🖼 Sxemada: cochlea -> oliva superior -> colliculus inferior -> MGN -> gyrus temporalis transversus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "VA and VL: motor relay nuclei",
+          "bandlar": [
+            "Ventral anterior and ventral lateral nuclei",
+            "Inputs: basal ganglia (GPi/SNr) and cerebellum (dentate)",
+            "Output: motor and premotor cortex (frontal lobe)",
+            "Mnemonic: Venus Astronauts Vow to Love moving"
+          ],
+          "izoh": "🚀 VA (nucleus ventralis anterior) va VL (nucleus ventralis lateralis) - talamusning HARAKAT bekatlari.\n\n🔸 Kiruvchi signallar:\n• bazal yadrolardan - GPi va SN pars reticulata (asosan VA ga, GABAergik tormoz);\n• miyachadan - nucleus dentatus -> yuqori miyacha oyoqchasi -> (qizil yadro yonidan) -> asosan VL ga.\n\n🔸 Chiquvchi signal: birlamchi motor va premotor po'stloq (peshona bo'lagi) -> kortikospinal yo'l.\n\n🔸 Ma'nosi: bazal yadrolar va miyacha harakatni to'g'ridan-to'g'ri boshqarmaydi - ular talamus orqali po'stloqni \"sozlaydi\".\n\n🧠 Mnemonika: \"Venus Astronauts Vow to Love moving\" - VA/VL = harakat.\n\n💡 USMLE: VL shikasti - qarama-qarshi tomonda miyacha tipidagi ataksiya; bu yadrolar Parkinsonda chuqur miya stimulyatsiyasining nishonlaridan biri bo'lishi mumkin.\n\n🖼 Sxemada: bazal yadrolar + miyacha -> VA/VL -> motor po'stloq.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Thalamic nuclei: summary table",
+          "bandlar": [
+            "VPL: body -> postcentral gyrus; VPM: face, taste",
+            "LGN: vision -> occipital; MGN: hearing -> temporal",
+            "VA/VL: basal ganglia + cerebellum -> motor cortex",
+            "Lateral = Light, Medial = Music, VPM = Makeup"
+          ],
+          "izoh": "📋 Talamus yadrolari - bitta jadvalda (USMLE'da eng ko'p so'raladigan qism).\n\n🔸 VPL - kirish: spinotalamik yo'l + medial lemniscus; sezgi: tana bo'yicha og'riq, harorat, teginish, bosim, vibratsiya, proprioseptsiya; po'stloq: gyrus postcentralis.\n\n🔸 VPM - kirish: trigeminal yo'l + ta'm yo'li; sezgi: yuz, ta'm; po'stloq: gyrus postcentralis (yuz sohasi), ta'm - insula.\n\n🔸 LGN - kirish: CN II, chiasma, tractus opticus; ko'rish; po'stloq: ensa bo'lagi.\n\n🔸 MGN - kirish: oliva superior, colliculus inferior; eshitish; po'stloq: chakka bo'lagi.\n\n🔸 VA/VL - kirish: bazal yadrolar, miyacha; harakat; po'stloq: peshona bo'lagi motor sohasi.\n\n🧠 Mnemonikalar: Lateral = Light; Medial = Music; Very Pretty Makeup - face; Venus Astronauts Vow to Love moving.\n\n💡 USMLE: savolda \"qaysi talamus yadrosi?\" bo'lsa, avval qaysi SEZGI ekanini aniqlang - yadro o'zi chiqadi.\n\n🖼 Sxemada: tabula summaria - ingressus, functio, cortex.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Anterior and mediodorsal nuclei: limbic thalamus",
+          "bandlar": [
+            "Anterior nucleus: mammillary body -> cingulate gyrus",
+            "It is part of the limbic system (memory, emotion)",
+            "Mediodorsal (MD): prefrontal cortex, amygdala links",
+            "MD + mammillary bodies damaged in Wernicke-Korsakoff"
+          ],
+          "izoh": "💭 Talamusda faqat sezgi va harakat bekatlari emas, \"limbik\" yadrolar ham bor - dars ularni limbik tizim va Wernicke-Korsakoff qismida tilga oladi.\n\n🔸 Nucleus anterior thalami:\n• corpus mamillaredan fasciculus mamillothalamicus (Vicq d'Azyr) orqali signal oladi;\n• gyrus cinguliga yuboradi;\n• limbik tizimning rasmiy tarkibiy qismi - xotira va emotsiya halqasida ishtirok etadi.\n\n🔸 Nucleus medialis dorsalis (MD):\n• prefrontal po'stloq va amigdala bilan bog'langan;\n• xotira, kayfiyat, motivatsiya.\n\n🔸 Klinika: Wernicke-Korsakoff sindromida corpora mamillaria bilan birga talamusning medial-dorsal yadrosi zararlanadi - natijada yangi xotira shakllanmaydi.\n\n💡 USMLE: \"surunkali alkogolik, konfabulyatsiya, MRTda so'rg'ichsimon tanalar atrofiyasi\" - Korsakoff; zararlangan talamus yadrosi - MD.\n\n🖼 Sxemada: nucleus anterior va MD ajratilgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Thalamic syndrome: lacunar stroke",
+          "bandlar": [
+            "Usually a lacunar infarct of the thalamus (VPL/VPM)",
+            "Contralateral loss of ALL sensory modalities",
+            "Face, arm and leg affected; motor power spared",
+            "Penetrating branches of the PCA are occluded"
+          ],
+          "izoh": "⚡ Talamik sindrom (Dejerine-Roussy) - ko'pincha talamusning LAKUNAR infarkti.\n\n🔸 Sabab: gipertoniya va qandli diabetda mayda teshib kiruvchi arteriolalar (a. cerebri posterior dan chiquvchi talamoperforant va talamogenikulyar shoxlar) lipogialinoz tufayli yopiladi - 1,5 sm dan kichik infarkt.\n\n🔸 Klinika (o'tkir davr):\n• QARAMA-QARSHI tomonda yuz, qo'l va oyoqda sezgi yo'qolishi;\n• BARCHA modalliklar: og'riq, harorat, teginish, vibratsiya, proprioseptsiya;\n• mushak kuchi odatda saqlanadi - \"sof sezgi insulti\" (pure sensory stroke).\n\n🔸 Nima uchun barcha modalliklar? Chunki spinotalamik yo'l ham, medial lemniscus ham shu yerda - VPL/VPM da birlashadi.\n\n💡 USMLE: \"gipertonik bemorda to'satdan chap yarim tanada barcha turdagi sezgi yo'qoldi, kuch normal\" - o'ng talamus lakunar infarkti.\n\n🖼 Sxemada: chap talamus infarkti -> o'ng yarim tanada gemianesteziya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Thalamic pain (Dejerine-Roussy) syndrome",
+          "bandlar": [
+            "As sensory loss resolves, chronic central pain may appear",
+            "Pain is on the contralateral side, paroxysmal and burning",
+            "Light touch can trigger severe pain (allodynia)",
+            "Sensory exam may be near normal; treat as neuropathic pain"
+          ],
+          "izoh": "🔥 Talamik og'riq - talamus insultidan keyingi o'ziga xos asorat.\n\n🔸 Kechishi:\n• avval qarama-qarshi tomonda sezgi yo'qoladi;\n• haftalar-oylar davomida sezgi qisman tiklanadi;\n• shu tiklanish davrida (\"resolution\") og'ir, surunkali, markaziy neyropatik og'riq paydo bo'ladi.\n\n🔸 Og'riq xususiyati:\n• tananing QARAMA-QARSHI yarmida;\n• xurujsimon (paroksizmal), kuydiruvchi, sanchuvchi;\n• yengil teginish, kiyim, sovuq ham kuchli og'riq qo'zg'atadi - allodiniya, giperpatiya;\n• sezgi tekshiruvi deyarli normal bo'lishi mumkin, ammo bemor qattiq og'riqdan shikoyat qiladi.\n\n🔸 Oddiy analgetiklar (NSAID, opioidlar) yomon yordam beradi; neyropatik og'riq dorilari ishlatiladi (amitriptilin, gabapentin/pregabalin).\n\n💡 USMLE: \"talamus insultidan bir necha oy o'tib o'sha tomonda teginishdan kuchayuvchi kuydiruvchi og'riq\" - Dejerine-Roussy.\n\n🖼 Sxemada: infarkt -> gemianesteziya -> qisman tiklanish -> markaziy og'riq.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypothalamus: location on the brain base",
+          "bandlar": [
+            "Floor and lower lateral walls of the third ventricle",
+            "Seen from below: chiasm, tuber cinereum, mammillary bodies",
+            "Infundibulum connects it to the pituitary",
+            "Small (~4 g) but controls homeostasis"
+          ],
+          "izoh": "🎛 Gipotalamus (hypothalamus) - oraliq miyaning eng pastki qismi, sulcus hypothalamicus dan pastda.\n\n🔸 Miya asosidan qaraganda (oldindan orqaga):\n• Chiasma opticum - ko'rish nervlari kesishmasi;\n• Tuber cinereum - kulrang do'mboq; undan voronka (infundibulum) chiqib, gipofizni ushlab turadi;\n• Corpora mamillaria - ikki dumaloq so'rg'ichsimon tana (limbik tizim, Wernicke-Korsakoff);\n• Orqada - fossa interpeduncularis va miya oyoqchalari.\n\n🔸 Ichkaridan: III qorinchaning tubi va pastki yon devorlari.\n\n🔸 Og'irligi ~4 g, lekin ichki muhit doimiyligini (gomeostaz) boshqaradi.\n\n💡 USMLE: chiasma opticum gipotalamus va gipofiz bilan qo'shni - shuning uchun bu sohadagi o'smalar (kraniofaringioma, gipofiz adenomasi) bitemporal gemianopsiya + endokrin buzilish beradi.\n\n🖼 Atlasda (miya asosi): Chiasma opticum, Tuber cinereum, Corpus mamillare, Tractus opticus, Lamina terminalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_15.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Hypothalamus: TAN HATS",
+          "bandlar": [
+            "Thirst and water balance; Adenohypophysis control",
+            "Neurohypophysis hormone release (ADH, oxytocin)",
+            "Hunger; Autonomic regulation; Temperature",
+            "Sexual urges (GnRH)"
+          ],
+          "izoh": "🎩 Gipotalamus vazifalarini eslash uchun mnemonika - TAN HATS:\n\n🔸 T - Thirst: chanqoq va suv balansi (OVLT, ADH);\n🔸 A - Adenohypophysis: old gipofizni rilizing-gormonlar orqali boshqarish;\n🔸 N - Neurohypophysis: gipotalamusda sintez qilingan ADH va oksitotsinni orqa gipofizdan chiqarish;\n🔸 H - Hunger: ochlik (lateral yadro) va to'yinish (ventromedial yadro);\n🔸 A - Autonomic: simpatik va parasimpatik tizimni boshqarish;\n🔸 T - Temperature: issiqlikni chiqarish (oldingi yadro) va saqlash (orqa yadro);\n🔸 S - Sexual urges: jinsiy xulq, GnRH.\n\n🔸 Umumiy g'oya: gipotalamus organizmning \"termostat + endokrin dispetcher + vegetativ markaz\"idir.\n\n💡 USMLE: gipotalamus shikasti bitta emas, bir nechta tizimda birdan buzilish beradi (qandsiz diabet + semizlik + harorat beqarorligi) - shu kombinatsiya gipotalamusga ishora.\n\n🖼 Sxemada: TAN HATS - har bir harf bitta funksiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "OVLT and area postrema: windows without a BBB",
+          "bandlar": [
+            "Circumventricular organs lack a blood-brain barrier",
+            "OVLT (lamina terminalis) senses plasma osmolarity",
+            "Area postrema (dorsal medulla) responds to emetics",
+            "Fenestrated capillaries let them sample the blood"
+          ],
+          "izoh": "🪟 Gipotalamus qondagi o'zgarishlarni qanday \"ko'radi\"? Gematoensefalik to'siq (GET) yo'q maxsus hududlar - sirkumventrikulyar organlar orqali.\n\n🔸 OVLT (organum vasculosum laminae terminalis):\n• III qorinchaning oldingi devori - lamina terminalisda;\n• plazma osmolyarligi oshganini sezadi -> chanqoq hissi + supraoptik/paraventrikulyar yadrolardan ADH ajralishi -> suv tutiladi va ichiladi.\n\n🔸 Area postrema:\n• uzunchoq miyaning orqa yuzasida, IV qorincha tubida;\n• qondagi qusturuvchi moddalar (emetiklar, toksinlar, kimyoterapiya) ni sezadi - xemoreseptor trigger zona (CTZ) -> qusish.\n\n🔸 Bu hududlarda kapillyarlar fenestrlangan - katta molekulalar ham o'tadi.\n\n💡 USMLE: ondansetron (5-HT3), metoklopramid (D2) antagonistlari aynan area postrema orqali qusishni kamaytiradi.\n\n🖼 Sxemada: OVLT -> chanqoq + ADH; area postrema -> qusish.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypothalamic function: autonomic master",
+          "bandlar": [
+            "Drives both sympathetic and parasympathetic outflow",
+            "Autonomic control, temperature regulation",
+            "Water balance via ADH and thirst",
+            "Pituitary control (anterior and posterior)"
+          ],
+          "izoh": "🧭 Gipotalamusning asosiy funksiyalari - to'rt yo'nalish:\n\n🔸 1) Vegetativ nazorat: simpatik va parasimpatik tizimni qo'zg'atadi. Paraventrikulyar yadro va boshqa neyronlar miya stvoli yadrolari va orqa miyaning lateral shoxlariga (IML) tola yuboradi - yurak urishi, qon bosimi, ovqat hazm qilish, qorachiq.\n\n🔸 2) Harorat: oldingi qism issiqlikni chiqaradi, orqa qism saqlaydi; isitma ham shu \"termostat\" sozlamasi ko'tarilishidir (PGE2).\n\n🔸 3) Suv balansi: osmolyarlik oshsa - chanqoq + ADH.\n\n🔸 4) Gipofiz nazorati: old gipofiz - portal tizim orqali rilizing/ingibitor gormonlar; orqa gipofiz - aksonlar orqali ADH va oksitotsin.\n\n🔸 Gipotalamus emotsiyani (limbik tizim) tana javobiga aylantiradi - qo'rqqanda yurak tez urishi shu yo'l bilan.\n\n💡 USMLE: gipotalamusdan pastga tushuvchi simpatik tolalar zararlansa (masalan, Wallenberg sindromi), Horner sindromi paydo bo'ladi.\n\n🖼 Sxemada: hypothalamus -> vegetativ tizim, harorat, suv, gipofiz.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypothalamic nuclei: the map",
+          "bandlar": [
+            "Anterior region: preoptic, anterior, SCN, supraoptic",
+            "Middle: paraventricular, ventromedial, lateral area",
+            "Posterior: posterior nucleus, mammillary bodies",
+            "Each nucleus = one function (hunger, satiety, heat...)"
+          ],
+          "izoh": "🗺 Gipotalamus yadrolari - har birining aniq \"kasbi\" bor. Avval xaritani ko'z oldiga keltiring.\n\n🔸 Oldingi (chiasma usti) qism:\n• nucleus praeopticus - GnRH, termoregulyatsiya;\n• nucleus anterior - sovutish;\n• nucleus suprachiasmaticus (SCN) - sutkalik ritm;\n• nucleus supraopticus - ADH.\n\n🔸 O'rta (tuber) qism:\n• nucleus paraventricularis - oksitotsin (va ADH, CRH, TRH);\n• nucleus ventromedialis - to'yinish;\n• area lateralis - ochlik.\n\n🔸 Orqa (so'rg'ichsimon) qism:\n• nucleus posterior - isitish;\n• corpora mamillaria - xotira (limbik halqa).\n\n🔸 Keyingi postlarda har bir yadroni alohida ko'rib chiqamiz.\n\n💡 USMLE: savollar ko'pincha yadro shikasti oqibatini so'raydi: lateral - ozish; ventromedial - semirish; oldingi - gipertermiya; orqa - poykilotermiya; SCN - uyqu ritmi buziladi.\n\n🖼 Sxemada: gipotalamusning sagittal sxemasi - barcha yadrolar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_19.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Lateral nucleus: the hunger center",
+          "bandlar": [
+            "Lateral hypothalamic area drives hunger",
+            "Stimulated by ghrelin, inhibited by leptin",
+            "Lesion -> anorexia; failure to thrive in infants",
+            "Mnemonic: Lateral injury makes you Lean"
+          ],
+          "izoh": "🍔 Nucleus (area) lateralis - OCHLIK markazi.\n\n🔸 Vazifasi: ovqat izlash va yeyish istagini (appetit) qo'zg'atadi.\n\n🔸 Gormonlar ta'siri:\n• Grelin (oshqozondan) - lateral yadroni qo'zg'atadi -> ochlik oshadi;\n• Leptin (yog' to'qimasidan) - lateral yadroni tormozlaydi -> ochlik kamayadi.\n\n🔸 Shikastlanish oqibati: ochlik markazi yo'qolsa, bemor ovqat yemaydi:\n• kattalarda - anoreksiya, ozib ketish (kaxeksiya);\n• go'daklarda - rivojlanishdan orqada qolish (failure to thrive).\n\n🧠 Mnemonika: \"Lateral injury makes you Lean\" - lateral yadro shikasti sizni ozg'in qiladi.\n\n💡 USMLE: lateral (ochlik) va ventromedial (to'yinish) yadrolarni adashtirmang: shikast doimo YO'QOLGAN funksiyaning teskarisini beradi - ochlik markazi yo'q = ozish.\n\n🖼 Sxemada: nucleus lateralis ajratilgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ventromedial nucleus: the satiety center",
+          "bandlar": [
+            "Ventromedial nucleus signals satiety",
+            "Stimulated by leptin",
+            "Lesion (e.g., craniopharyngioma) -> hyperphagia, obesity",
+            "Mnemonic: VentroMedial injury makes you Very Massive"
+          ],
+          "izoh": "🛑 Nucleus ventromedialis (VMH) - TO'YINISH markazi.\n\n🔸 Vazifasi: \"yetarli, to'ydim\" signalini beradi va ovqat yeyishni to'xtatadi.\n\n🔸 Gormon: leptin (yog' to'qimasidan) bu yadroni qo'zg'atadi - yog' zaxirasi ko'p bo'lsa, appetit pasayadi.\n\n🔸 Shikastlanish oqibati: to'yinish markazi yo'qoladi -> bemor to'xtovsiz yeydi:\n• giperfagiya (haddan tashqari ko'p yeyish);\n• semizlik;\n• klassik sabab - kraniofaringioma (gipotalamusni ezuvchi o'sma), shuningdek travma, nurlanish.\n\n🧠 Mnemonika: \"VentroMedial injury makes you Very Massive\".\n\n💡 USMLE: \"bolada kraniofaringioma operatsiyasidan keyin tez semirish va to'xtovsiz ochlik\" - ventromedial yadro shikasti (gipotalamik semizlik). Ko'pincha qandsiz diabet ham qo'shiladi.\n\n🖼 Sxemada: nucleus ventromedialis ajratilgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Anterior nucleus: cooling (A/C)",
+          "bandlar": [
+            "Dissipates heat: sweating, cutaneous vasodilation",
+            "Parasympathetic in character",
+            "Lesion -> hyperthermia",
+            "Mnemonic: A/C = Anterior Cooling"
+          ],
+          "izoh": "❄️ Nucleus anterior hypothalami - SOVUTISH markazi.\n\n🔸 Vazifasi: tana harorati ko'tarilsa, issiqlikni chiqaradi:\n• teri qon tomirlarini kengaytiradi (vazodilatatsiya);\n• terlashni kuchaytiradi;\n• parasimpatik yo'nalishdagi javob.\n\n🔸 Shikastlanish oqibati: issiqlikni chiqara olmaydi -> GIPERtermiya (harorat ko'tariladi).\n\n🧠 Mnemonika: A/C = Anterior Cooling - konditsioner (air conditioner) oldinda turadi.\n\n🔸 Preoptik soha bilan birga tana \"termostati\"ni tashkil qiladi: isitmada pirogenlar (IL-1, IL-6, TNF) -> PGE2 -> termostat yuqoriroq sozlanadi.\n\n💡 USMLE: \"oldingi gipotalamus shikasti\" = gipertermiya; \"orqa gipotalamus shikasti\" = poykilotermiya (harorat muhitga bog'liq bo'lib qoladi). Bu juftlikni birga eslang.\n\n🖼 Sxemada: nucleus anterior ajratilgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Posterior nucleus: heating (hot pot)",
+          "bandlar": [
+            "Conserves and generates heat: vasoconstriction, shivering",
+            "Sympathetic in character",
+            "Lesion -> poikilothermia (body follows room temperature)",
+            "Mnemonic: heating controlled by the posterior 'hot pot'"
+          ],
+          "izoh": "🔥 Nucleus posterior hypothalami - ISITISH markazi.\n\n🔸 Vazifasi: tana soviganda issiqlikni saqlaydi va hosil qiladi:\n• teri tomirlarini toraytiradi (vazokonstriktsiya);\n• titroq (mushak qaltirashi) bilan issiqlik ishlab chiqaradi;\n• simpatik yo'nalishdagi javob.\n\n🔸 Shikastlanish oqibati: poykilotermiya - tana harorati atrof-muhit haroratiga ergashadi (sovuqda soviydi, issiqda qiziydi), chunki ham isitish, ham ko'pincha sovutish tolalari (ular orqa qismdan o'tadi) ishdan chiqadi.\n\n🧠 Mnemonika: \"hot pot\" - Posterior = isitish.\n\n🔸 Juftlik: oldingi = parasimpatik + sovutish; orqa = simpatik + isitish.\n\n💡 USMLE: orqa gipotalamus shikastini gipotermiya deb javob berish xato bo'lishi mumkin - eng to'g'ri atama \"poykilotermiya\".\n\n🖼 Sxemada: nucleus posterior ajratilgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Suprachiasmatic nucleus: circadian clock",
+          "bandlar": [
+            "Master circadian pacemaker (sleep-wake cycle)",
+            "Receives light via the retinohypothalamic tract",
+            "Controls pineal melatonin secretion",
+            "Mnemonic: SCN = Sun-Censing Nucleus"
+          ],
+          "izoh": "☀️ Nucleus suprachiasmaticus (SCN) - organizmning asosiy \"soati\" (sutkalik, sirkad ritm).\n\n🔸 Joylashuvi: chiasma opticum ustida - shuning uchun yorug'lik signalini bevosita oladi.\n\n🔸 Yo'l:\n• to'r pardaning melanopsinli ganglioz hujayralari -> tractus retinohypothalamicus -> SCN;\n• SCN -> paraventrikulyar yadro -> orqa miya lateral shoxi (IML) -> yuqori bo'yin simpatik tuguni -> epifiz (glandula pinealis);\n• epifiz kechasi melatonin ajratadi, yorug'lik uni tormozlaydi.\n\n🔸 SCN boshqaradi: uyqu-uyg'oqlik, ertalabki kortizol cho'qqisi, tana harorati, gormonlar ritmi.\n\n🧠 Mnemonika: SCN = Sun-Censing Nucleus (quyoshni sezuvchi yadro).\n\n💡 USMLE: jet-lag, smenali ish, ko'r odamlarda uyqu ritmi buzilishi - SCN sinxronizatsiyasi buzilgan; melatonin/ramelteon ritmni tiklashga yordam beradi.\n\n🖼 Sxemada: retina -> SCN -> epifiz -> melatonin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Supraoptic and paraventricular nuclei: ADH and oxytocin",
+          "bandlar": [
+            "Magnocellular neurons synthesize ADH and oxytocin",
+            "SAD POX: Supraoptic = ADH, Paraventricular = OXytocin",
+            "Carried by neurophysins down axons to the posterior pituitary",
+            "Stored and released there; lesion -> central diabetes insipidus"
+          ],
+          "izoh": "💧 Nucleus supraopticus va nucleus paraventricularis - orqa gipofiz gormonlarining \"zavodi\".\n\n🔸 Gormonlar gipotalamusda SINTEZ qilinadi:\n• supraoptik yadro - asosan ADH (vazopressin);\n• paraventrikulyar yadro - asosan oksitotsin.\n\n🧠 Mnemonika: SAD POX - Supraoptic = ADH, Paraventricular = OXytocin.\n\n🔸 Tashilishi: gormon tashuvchi oqsil - neyrofizin bilan birga aksonlar bo'ylab (tractus hypothalamohypophysialis, voronka orqali) orqa gipofizga (neurohypophysis) tushadi; u yerda SAQLANADI va kerak bo'lganda qonga chiqariladi.\n\n🔸 Demak, orqa gipofiz gormon ishlab chiqarmaydi - faqat ombor.\n\n💡 USMLE: bu yadrolar yoki voronka zararlansa - markaziy qandsiz diabet (poliuriya, polidipsiya, suyultirilgan siydik), desmopressin bilan tuzaladi. Orqa gipofiz olib tashlansa ham, gipotalamus sintez qilishda davom etgani uchun DI ko'pincha vaqtinchalik bo'ladi.\n\n🖼 Sxemada: SON va PVN dan orqa gipofizga aksonlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Preoptic nucleus: GnRH and Kallmann syndrome",
+          "bandlar": [
+            "Thermoregulation and sexual behavior; releases GnRH",
+            "GnRH neurons originate in the olfactory placode",
+            "Failed migration -> Kallmann syndrome",
+            "Kallmann: anosmia + hypogonadotropic hypogonadism"
+          ],
+          "izoh": "🌸 Nucleus praeopticus - termoregulyatsiya, jinsiy xulq va GnRH ajralishi markazi.\n\n🔸 GnRH neyronlarining kelib chiqishi: embrionda ular hid plakodasida (burun chuqurchasi) paydo bo'ladi va hid nervlari bo'ylab gipotalamusga KO'CHIB keladi.\n\n🔸 Kallmann sindromi - bu ko'chish buziladi:\n• GnRH yo'q -> FSH, LH past -> testosteron/estradiol past (gipogonadotrop gipogonadizm);\n• hid piyozchasi rivojlanmaydi -> ANOSMIYA (hid sezmaslik);\n• balog'atga yetish kechikadi yoki bo'lmaydi; erkaklarda mikropenis, kriptorxizm bo'lishi mumkin.\n\n🔸 GnRH impulsli (pulsatil) ajralsa FSH/LH ni qo'zg'atadi; uzluksiz berilsa, aksincha tormozlaydi (leyprolid - prostata saratonida).\n\n💡 USMLE: \"balog'atga yetmagan o'smir, hid sezmaydi, FSH/LH past\" - Kallmann; davosi pulsatil GnRH yoki jinsiy gormonlar.\n\n🖼 Sxemada: GnRH neyronlari migratsiyasi va Kallmann.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ghrelin: the hunger hormone",
+          "bandlar": [
+            "Made by the stomach; stimulates hunger (orexigenic)",
+            "Also releases GH via the GH secretagogue receptor",
+            "Increased by fasting, sleep deprivation, Prader-Willi",
+            "Acts on the lateral hypothalamus: 'ghrow hunghry'"
+          ],
+          "izoh": "🥣 Grelin - OCHLIK gormoni.\n\n🔸 Manbai: oshqozon (asosan tub qismi) - och qoringa ko'payadi, ovqatdan keyin kamayadi.\n\n🔸 Ta'siri:\n• gipotalamusning lateral (ochlik) markazini qo'zg'atadi -> appetit oshadi (oreksigen ta'sir);\n• o'sish gormoni sekretagog retseptori (GHSR) orqali GH ajralishini ham kuchaytiradi.\n\n🔸 Grelin OSHADI:\n• ochlikda (ro'za);\n• uyqusizlikda;\n• Prader-Willi sindromida - shu sababli bunday bemorlarda to'xtovsiz ochlik va semizlik.\n\n🧠 Mnemonika: \"Ghrelin makes you ghrow hunghry\" - grelin ochlikni ham, o'sishni (GH) ham kuchaytiradi.\n\n💡 USMLE: uyqusizlik ikki tomonlama semirtiradi: grelin oshadi + leptin kamayadi. Prader-Willi (15-xromosoma, otadan kelgan qism yo'q) - grelin baland.\n\n🖼 Sxemada: oshqozon -> grelin -> lateral yadro -> ochlik + GH.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Leptin: the satiety hormone",
+          "bandlar": [
+            "Made by adipose tissue; signals satiety",
+            "Acts on the ventromedial hypothalamus to reduce appetite",
+            "Leptin gene mutation -> severe early obesity",
+            "Obese people: high leptin but leptin resistance"
+          ],
+          "izoh": "🥗 Leptin - TO'YINISH gormoni.\n\n🔸 Manbai: yog' to'qimasi - yog' qancha ko'p bo'lsa, leptin shuncha ko'p.\n\n🔸 Ta'siri: gipotalamusning ventromedial (to'yinish) markazini qo'zg'atadi -> appetit pasayadi (anoreksigen ta'sir).\n\n🧠 Mnemonika: \"Leptin keeps you thin\" - leptin ozg'in tutadi.\n\n🔸 Leptin KAMAYADI:\n• ochlikda (yog' zaxirasi kamaygan);\n• uyqusizlikda.\n\n🔸 Klinika:\n• leptin geni yoki retseptori mutatsiyasi -> bolalikdan og'ir semizlik (rekombinant leptin bilan davolanadi);\n• oddiy semizlikda esa leptin YUQORI, lekin miya unga sezgir emas - leptinga rezistentlik; shuning uchun leptin qo'shimchasi semizlikni davolamaydi.\n\n💡 USMLE: \"semiz bemorda leptin darajasi?\" - oshgan (rezistentlik), pasaygan emas.\n\n🖼 Sxemada: yog' to'qimasi -> leptin -> ventromedial yadro -> appetit kamayadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_28.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Endocannabinoids and appetite",
+          "bandlar": [
+            "Act on cannabinoid receptors in the hypothalamus",
+            "Also in the nucleus accumbens (reward)",
+            "Homeostatic + hedonic control of food intake",
+            "Exogenous cannabinoids cause 'the munchies'"
+          ],
+          "izoh": "🌿 Endokannabinoidlar - organizmning o'z kannabinoidlari (masalan, anandamid), ular ham appetitni oshiradi.\n\n🔸 Ta'sir joylari - ikki muhim hudud:\n• gipotalamus - ovqatlanishning GOMEOSTATIK nazorati (energiya yetishmasa yeyish);\n• nucleus accumbens - GEDONIK nazorat (lazzat, mukofot, \"mazali ovqat yeyish istagi\").\n\n🔸 Mexanizm: CB1 retseptorlari faollashadi -> ochlik kuchayadi va ovqat lazzatliroq tuyuladi.\n\n🔸 Tashqi kannabinoidlar (marixuana, THC) ham shu retseptorlarga ta'sir qiladi -> kuchli ishtaha, ayniqsa shirin va yog'li ovqatga (\"the munchies\").\n\n🔸 Klinik qo'llanish: sintetik kannabinoid dronabinol OITS kaxeksiyasi va kimyoterapiyadagi ko'ngil aynishida appetitni oshirish uchun ishlatiladi.\n\n💡 USMLE: \"marixuana iste'molidan keyin to'satdan kuchli ochlik\" - CB1 orqali gipotalamus va nucleus accumbens.\n\n🖼 Sxemada: hypothalamus (gomeostatik) + nucleus accumbens (gedonik) -> CB1 -> appetit.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypothalamic releasing hormones",
+          "bandlar": [
+            "TRH -> TSH (and prolactin)",
+            "CRH -> ACTH",
+            "GHRH -> growth hormone",
+            "GnRH (pulsatile) -> FSH and LH"
+          ],
+          "izoh": "🧪 Gipotalamus old gipofizni (adenohypophysis) \"buyruq\" gormonlari - rilizing-gormonlar orqali boshqaradi.\n\n🔸 Yo'l: gipotalamus neyronlari gormonni eminentia mediana dagi kapillyarlarga chiqaradi -> gipofiz portal venalari -> old gipofiz.\n\n🔸 Asosiy juftliklar:\n• TRH -> TSH (va prolaktin ham oshadi) -> qalqonsimon bez;\n• CRH -> ACTH -> buyrak usti po'stlog'i (kortizol);\n• GHRH -> GH (o'sish gormoni) -> jigar (IGF-1);\n• GnRH -> FSH va LH -> jinsiy bezlar (faqat impulsli ajralganda).\n\n🔸 Uch pog'onali tizim: gipotalamus -> gipofiz -> periferik bez; oxirgi gormon yuqori pog'onalarni manfiy teskari aloqa bilan tormozlaydi.\n\n💡 USMLE: birlamchi gipotireozda TRH oshadi -> prolaktin ham oshib, galaktoreya/amenoreya berishi mumkin.\n\n🖼 Sxemada: TRH, CRH, GHRH, GnRH va ularning nishonlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Inhibitory hypothalamic hormones",
+          "bandlar": [
+            "Dopamine (prolactin-inhibiting hormone) -> less prolactin",
+            "Somatostatin (GH-inhibiting hormone) -> less GH (and TSH)",
+            "Prolactin feeds back to inhibit GnRH",
+            "Hyperprolactinemia -> amenorrhea, infertility"
+          ],
+          "izoh": "✋ Ba'zi gipotalamik moddalar gormon ajralishini TO'XTATADI.\n\n🔸 Dopamin (PIH - prolaktinni tormozlovchi gormon):\n• tuberoinfundibular yo'l orqali old gipofizga keladi va prolaktinni doimiy (tonik) tormozlab turadi;\n• voronka kesilsa yoki D2 blokatorlari (antipsixotiklar, metoklopramid) berilsa - prolaktin OSHADI.\n\n🔸 Somatostatin (GHIH):\n• GH ajralishini kamaytiradi (TSH ni ham);\n• oktreotid - uning analogi, akromegaliyada ishlatiladi.\n\n🔸 Prolaktinning teskari aloqasi:\n• prolaktin gipotalamusda GnRH ni tormozlaydi -> FSH/LH kamayadi;\n• shuning uchun prolaktinomada amenoreya, bepushtlik, libido pasayishi; emizish davrida tabiiy kontratsepsiya effekti.\n\n💡 USMLE: prolaktin - gipotalamus asosan TORMOZLAB turadigan yagona old gipofiz gormoni; gipofiz oyoqchasi shikastida boshqalar kamayadi, prolaktin esa oshadi.\n\n🖼 Sxemada: dopamin, somatostatin, prolaktin -> GnRH.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Craniopharyngioma",
+          "bandlar": [
+            "Rare tumor from Rathke pouch remnants",
+            "Children; cystic and calcified suprasellar mass",
+            "Compresses the optic chiasm -> bitemporal hemianopia",
+            "Compresses the hypothalamus -> hypothalamic syndrome"
+          ],
+          "izoh": "🧱 Kraniofaringioma - Ratke cho'ntagi (og'iz bo'shlig'i ektodermasidan old gipofiz rivojlanadigan cho'ntak) qoldiqlaridan o'sadigan kam uchraydigan o'sma.\n\n🔸 Xususiyatlari:\n• ko'pincha bolalarda (shuningdek 50-60 yoshda ikkinchi cho'qqi);\n• turk egari ustida (suprasellyar) joylashadi;\n• kistali, ichida \"mashina moyi\"ga o'xshash suyuqlik; KTda kalsifikatlar;\n• gistologik jihatdan benign, lekin joylashuvi tufayli xavfli.\n\n🔸 Bosim belgilari:\n• chiasma opticum ezilsa - bitemporal gemianopsiya (ikki chakka ko'rish maydoni yo'qoladi);\n• gipotalamus va gipofiz ezilsa - gipotalamik sindrom: qandsiz diabet, o'sish to'xtashi, semizlik, gipopituitarizm;\n• bosh og'rig'i (gidrosefaliya).\n\n💡 USMLE: \"bola: bosh og'rig'i + bitemporal gemianopsiya + bo'yi past + KTda kalsifikatsiyalangan suprasellyar massa\" - kraniofaringioma.\n\n🖼 Sxemada: kistali, kalsifikatli o'sma -> chiasma va gipotalamus bosimi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypothalamic syndrome",
+          "bandlar": [
+            "Diabetes insipidus from loss of ADH",
+            "Fatigue: loss of CRH -> low ACTH and cortisol",
+            "Obesity from ventromedial damage",
+            "Loss of temperature regulation"
+          ],
+          "izoh": "⚠️ Gipotalamik sindrom - gipotalamus shikastlanganda (o'sma, ayniqsa kraniofaringioma, travma, nurlanish, infiltrativ kasallik) bir nechta tizim birdan buziladi.\n\n🔸 Asosiy belgilar:\n• Qandsiz diabet (diabetes insipidus) - ADH yo'qoladi: poliuriya, polidipsiya, gipernatriyemiya xavfi;\n• Holsizlik - CRH yo'qoladi -> ACTH va kortizol pasayadi (ikkilamchi/uchlamchi buyrak usti yetishmovchiligi);\n• Semizlik - ventromedial (to'yinish) markazi shikasti -> giperfagiya;\n• Haroratni boshqarish buziladi - gipertermiya, gipotermiya yoki poykilotermiya.\n\n🔸 Qo'shimcha bo'lishi mumkin: GnRH yo'qolishi (gipogonadizm), GH yetishmovchiligi (bolada o'sish to'xtashi), uyqu ritmi buzilishi.\n\n💡 USMLE: qandsiz diabet + semizlik + harorat beqarorligi birga kelsa - zararlanish gipofizda emas, gipotalamusda (gipofiz o'zi harorat va appetitni boshqarmaydi).\n\n🖼 Sxemada: DI + holsizlik + semizlik + termoregulyatsiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Limbic system: key components",
+          "bandlar": [
+            "Hippocampus, amygdala, fornix, mammillary bodies",
+            "Cingulate gyrus and anterior thalamic nuclei",
+            "Entorhinal cortex (parahippocampal gyrus)",
+            "Ring of structures on the medial hemisphere"
+          ],
+          "izoh": "💞 Limbik tizim (lotincha limbus - \"chet, hoshiya\") - yarimshar medial yuzasida miya stvoli atrofida halqa hosil qiluvchi tuzilmalar.\n\n🔸 Asosiy tarkibiy qismlar:\n• Hippocampus - chakka bo'lagi ichida, yon qorinchaning pastki shoxi tubida;\n• Amygdala (nucleus amygdalae) - hippokamp oldida, chakka bo'lagi uchida;\n• Fornix - hippokampdan so'rg'ichsimon tanalarga boruvchi tola yoyi;\n• Corpora mamillaria - gipotalamus orqasida;\n• Nucleus anterior thalami;\n• Gyrus cinguli - qadoqsimon tana (corpus callosum) ustida yoy shaklida;\n• Entorinal po'stloq - gyrus parahippocampalis (atlasda gyrus hippocampi) oldingi qismi, uncus atrofi.\n\n💡 USMLE: bu tuzilmalar bitta halqaga bog'langan (Papez halqasi) - halqaning istalgan joyi zararlansa, xotira buziladi.\n\n🖼 Atlasda (medial yuza): Gyrus cinguli, Gyrus hippocampi, Uncus, Isthmus gyri fornicati, Corpus callosum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_34.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Limbic system functions: the 5 F's",
+          "bandlar": [
+            "Emotion, long-term memory, olfaction",
+            "Behavior modulation and autonomic function",
+            "Feeding, Fleeing, Fighting, Feeling and Sex",
+            "Papez circuit links the components"
+          ],
+          "izoh": "🎭 Limbik tizim nima qiladi?\n\n🔸 Funksiyalari:\n• emotsiya (qo'rquv, g'azab, quvonch);\n• uzoq muddatli xotira (hippokamp);\n• hid sezish (hid yo'llari limbik tizimga bevosita kiradi - shuning uchun hidlar xotira va hissiyotni kuchli uyg'otadi);\n• xulqni modulyatsiya qilish;\n• vegetativ funksiyalar (gipotalamus orqali).\n\n🧠 Mashhur \"5 F\": Feeding (ovqatlanish), Fleeing (qochish), Fighting (kurashish), Feeling (his qilish) va Sex (jinsiy xulq).\n\n🔸 Papez halqasi (tarkibiy qismlarni bog'laydi): hippocampus -> fornix -> corpus mamillare -> tractus mamillothalamicus -> nucleus anterior thalami -> gyrus cinguli -> entorinal po'stloq -> hippocampus.\n\n💡 USMLE: limbik tizim buzilishlari - Klüver-Bucy (amigdala), anterograd amneziya (hippokamp), Korsakoff (so'rg'ichsimon tanalar, MD).\n\n🖼 Sxemada: 5 F, funksiyalar va Papez halqasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Amygdala and Kluver-Bucy syndrome",
+          "bandlar": [
+            "Bilateral amygdala (anterior temporal lobe) damage",
+            "Hyperphagia, hyperorality, inappropriate sexual behavior",
+            "Visual agnosia; loss of fear (placidity)",
+            "Rare complication of HSV-1 encephalitis"
+          ],
+          "izoh": "🐒 Amigdala (nucleus amygdalae, \"bodomsimon yadro\") - chakka bo'lagining old-medial qismida, hippokamp oldida; qo'rquv va emotsional xotira markazi.\n\n🔸 Klüver-Bucy sindromi - IKKI tomonlama amigdala (chakka bo'laklari old qismi) shikasti:\n• Giperfagiya - haddan tashqari ko'p yeyish, vazn ortishi;\n• Giperoraliya - narsalarni og'izga solib tekshirish istagi;\n• Noo'rin jinsiy xulq - giperseksuallik, jonsiz narsalarga nisbatan ham;\n• Ko'rish agnoziyasi - ko'rgan narsasini tanimaslik (\"psixik ko'rlik\");\n• qo'rquvning yo'qolishi, yuvoshlik.\n\n🔸 Sabablari: HSV-1 ensefaliti (chakka bo'laklarini tanlab zararlaydi - kam uchraydigan asorat), travma, frontotemporal demensiya.\n\n💡 USMLE: \"gerpetik ensefalitdan keyin bemor hamma narsani og'ziga soladi va noo'rin jinsiy xulq ko'rsatadi\" - ikki tomonlama amigdala.\n\n🖼 Atlasda (frontal kesim): Nucleus amygdalae, Chiasma opticum, Insula, Putamen, Globus pallidus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_36.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Hippocampus lesion: anterograde amnesia",
+          "bandlar": [
+            "Hippocampus consolidates new long-term memories",
+            "Bilateral lesion -> anterograde amnesia",
+            "Old memories largely preserved",
+            "Lies in the floor of the temporal (inferior) horn"
+          ],
+          "izoh": "🧩 Hippocampus (\"dengiz oti\") - chakka bo'lagi ichida, yon qorinchaning pastki shoxi (cornu inferius) tubida yotadi.\n\n🔸 Vazifasi: yangi ma'lumotni qisqa muddatli xotiradan UZOQ muddatli xotiraga o'tkazish (konsolidatsiya). Tayyor eski xotiralar esa po'stloqda saqlanadi.\n\n🔸 Ikki tomonlama shikast oqibati - ANTEROGRAD amneziya:\n• bemor yangi xotira hosil qila olmaydi (5 daqiqa oldin nima bo'lganini eslay olmaydi);\n• eski xotiralar, intellekt, ko'nikmalar (protsedural xotira) asosan saqlanadi.\n\n🔸 Tuzilishi: hippokamp, fascia dentata, fimbria (fornixning boshlanishi), yonida gyrus parahippocampalis.\n\n💡 USMLE: klassik misol - ikki tomonlama medial chakka bo'lagi olib tashlangan bemor H.M.: yangi narsani yodlay olmagan, lekin yangi motor ko'nikmani o'rgana olgan.\n\n🖼 Atlasda (pastki shox orqali kesim): Hippocampus, Fimbria hippocampi, Fascia dentata, Gyrus hippocampi, Cornu inferius ventriculi lateralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_37.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Hippocampus: hypoxia and blood supply",
+          "bandlar": [
+            "Very sensitive to hypoxic damage (CA1 pyramidal cells)",
+            "Cardiac arrest, CO poisoning, status epilepticus",
+            "Infarction: hippocampal branches of the PCA",
+            "Also supplied by the anterior choroidal artery"
+          ],
+          "izoh": "🫁 Hippokamp miyaning gipoksiyaga ENG sezgir qismlaridan biri.\n\n🔸 Nima uchun? CA1 sohasidagi piramidal neyronlar (Sommer sektori) glutamat eksitotoksikligiga juda moyil: kislorod yetishmasa, birinchi bo'lib nobud bo'ladi.\n\n🔸 Global gipoksiya sabablari:\n• yurak to'xtashi va reanimatsiya;\n• is gazidan (CO) zaharlanish;\n• status epileptikus, og'ir gipoglikemiya.\n Natija - tirik qolgan bemorda anterograd amneziya.\n\n🔸 Qon ta'minoti (infarkt manbalari):\n• a. cerebri posterior ning hippokampal shoxlari;\n• a. choroidea anterior (a. carotis interna dan).\n\n🔸 Boshqa gipoksiyaga sezgir hududlar: miyacha Purkinje hujayralari, po'stloqning 3, 5, 6-qavatlari (laminar nekroz), qon ta'minoti chegarasidagi (watershed) zonalar.\n\n💡 USMLE: \"yurak to'xtashidan keyin tiklangan bemor yangi narsalarni eslay olmaydi\" - hippokamp CA1 gipoksik shikasti.\n\n🖼 Sxemada: CA1 piramidal neyroni, gipoksiya sabablari va arteriyalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wernicke-Korsakoff syndrome: overview",
+          "bandlar": [
+            "Both caused by thiamine (B1) deficiency",
+            "Usually chronic alcohol use; also malnutrition, hyperemesis",
+            "Mammillary body atrophy in ~80% of cases",
+            "Medial (dorsal) thalamic nuclei are also damaged"
+          ],
+          "izoh": "🍺 Wernicke-Korsakoff sindromi - tiamin (B1 vitamini) yetishmovchiligining nevrologik oqibati.\n\n🔸 Ikki qism:\n• Wernicke ensefalopatiyasi - O'TKIR, hayot uchun xavfli, o'z vaqtida davolansa qaytuvchi;\n• Korsakoff sindromi - SURUNKALI amnestik holat, ko'pincha davolanmagan Wernicke'dan keyin rivojlanadi.\n\n🔸 Sabablari:\n• surunkali alkogolizm (yomon ovqatlanish + B1 so'rilishi va saqlanishi buziladi) - eng ko'p;\n• ochlik, uzoq qusish (giperemezis gravidarum), bariatrik operatsiya, uzoq parenteral oziqlanish.\n\n🔸 Zararlanadigan tuzilmalar:\n• so'rg'ichsimon tanalar - atrofiya ~80% holatda;\n• talamusning medial-dorsal yadrolari;\n• suv yo'li atrofidagi kulrang modda, miyacha chuvalchangi.\n\n💡 USMLE: MRTda so'rg'ichsimon tanalar kichraygan alkogolik bemor - Wernicke-Korsakoff.\n\n🖼 Sxemada: Wernicke vs Korsakoff, shikastlanish joylari va sabablar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wernicke encephalopathy: the triad",
+          "bandlar": [
+            "Confusion",
+            "Ophthalmoplegia / nystagmus (often CN VI palsy)",
+            "Ataxia (wide-based gait)",
+            "Often reversible with prompt IV thiamine"
+          ],
+          "izoh": "👀 Wernicke ensefalopatiyasi - klassik TRIADA:\n\n🔸 1) Konfuziya (chalkashlik) - diqqat buzilgan, befarqlik, dezoriyentatsiya.\n🔸 2) Oftalmoplegiya / nistagm - ko'z harakati buzilishi, ko'pincha lateral to'g'ri mushak falaji (CN VI), gorizontal nistagm, konjugat qarash falaji.\n🔸 3) Ataksiya - keng asosli, beqaror yurish (miyacha chuvalchangi va vestibulyar tizim).\n\n🧠 Mnemonika: CorONA beer - Confusion, Ophthalmoplegia/Nystagmus, Ataxia (pivo - alkogolni eslatadi).\n\n🔸 Muhim: to'liq triada faqat taxminan uchdan bir bemorda uchraydi - shubha tug'ilishining o'zi davolash uchun yetarli.\n\n🔸 Davolash: zudlik bilan v/i tiamin; ko'z belgilari soatlar ichida, ataksiya va konfuziya kunlar-haftalar ichida yaxshilanadi.\n\n💡 USMLE: \"alkogolik, chalkash, nistagm, yura olmaydi\" - birinchi qadam v/i tiamin (glyukozadan OLDIN).\n\n🖼 Sxemada: konfuziya, oftalmoplegiya, ataksiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Korsakoff syndrome: amnesia and confabulation",
+          "bandlar": [
+            "Anterograde amnesia: cannot form new memories",
+            "Recent memory affected more than remote",
+            "Confabulation: fills memory gaps with invented stories",
+            "Apathy, personality change; usually permanent"
+          ],
+          "izoh": "🗯 Korsakoff sindromi - surunkali alkogolizm fonida rivojlanadigan amnestik buzilish.\n\n🔸 Xotira:\n• anterograd amneziya - yangi xotira shakllanmaydi;\n• yaqin o'tmish xotirasi uzoq o'tmishga nisbatan ko'proq zararlanadi (retrograd amneziya ham bo'ladi).\n\n🔸 Konfabulyatsiya: bemor eslay olmagan bo'shliqlarni o'zi to'qigan hikoyalar bilan to'ldiradi va ularga o'zi ishonadi - bu yolg'on emas, xotira yetishmovchiligining belgisi.\n\n🔸 Xulq: befarqlik, qiziqish va tashvishning yo'qligi (apatiya), shaxs o'zgarishi.\n\n🔸 Anatomik asos: so'rg'ichsimon tanalar va talamusning medial-dorsal yadrosi shikasti (Wernicke + Korsakoff birga = Wernicke-Korsakoff sindromi).\n\n🔸 Prognoz: odatda doimiy; tiamin davosi faqat qisman yordam beradi.\n\n💡 USMLE: Wernicke - o'tkir va qaytuvchi; Korsakoff - surunkali va doimiy. \"Kecha qayerda bo'lganini so'rasa, ishonch bilan uydirma hikoya qiladi\" - Korsakoff.\n\n🖼 Sxemada: amneziya, konfabulyatsiya, xulq va zararlangan tuzilmalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Thiamine before glucose; the banana bag",
+          "bandlar": [
+            "Glucose without thiamine can precipitate Wernicke",
+            "Thiamine is a cofactor of glucose metabolism",
+            "Give thiamine BEFORE dextrose in alcoholics/malnourished",
+            "Banana bag: thiamine, folic acid, magnesium sulfate"
+          ],
+          "izoh": "🍌 Muhim klinik qoida: TIAMIN glyukozadan OLDIN!\n\n🔸 Mexanizm:\n• alkogolikda tiamin zaxirasi allaqachon kam;\n• v/i glyukoza berilsa, glyukoza almashinuvi kuchayadi;\n• glyukoza parchalanishidagi tiaminga bog'liq fermentlar qolgan oz B1 ni ham tez sarflaydi;\n• neyronlarda ATP yetishmaydi -> Wernicke ensefalopatiyasi qo'zg'aladi yoki og'irlashadi.\n\n🔸 \"Banan qopi\" (banana bag) - alkogolik bemorlarga beriladigan v/i infuziya:\n• tiamin (B1);\n• foliy kislotasi;\n• magniy sulfat (magniy tiaminning faolligi uchun zarur, alkogoliklarda kam);\n• multivitaminlar - ular eritmani sarg'ish (banan rangida) qiladi.\n\n💡 USMLE: \"hushsiz alkogolik, qandi past - qaysi dori birinchi?\" - avval tiamin, keyin dekstroza (amalda ko'pincha birga, lekin tiamin oldin).\n\n🖼 Sxemada: glyukoza tiaminni sarflaydi -> Wernicke; banana bag tarkibi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Thiamine (TPP) enzymes: Be APT",
+          "bandlar": [
+            "TPP = active form of vitamin B1",
+            "Branched-chain ketoacid dehydrogenase; alpha-KG dehydrogenase",
+            "Pyruvate dehydrogenase; transketolase (HMP shunt)",
+            "Deficiency -> ATP depletion; brain and heart hit first"
+          ],
+          "izoh": "⚙️ Tiaminning faol shakli - tiamin pirofosfat (TPP); u bir necha muhim fermentning kofaktori.\n\n🧠 Mnemonika: \"Be APT\":\n🔸 B - Branched-chain ketoacid dehydrogenase: tarmoqlangan zanjirli aminokislotalar (leytsin, izoleytsin, valin) parchalanishi;\n🔸 A - alfa-ketoglutarat degidrogenaza: Krebs (TCA) sikli;\n🔸 P - Pyruvate dehydrogenase: glikolizni TCA sikli bilan bog'laydi (piruvat -> atsetil-KoA);\n🔸 T - Transketolaza: pentozofosfat (HMP) yo'li.\n\n🔸 B1 yetishmasa: glyukoza oxirigacha parchalanmaydi -> ATP kamayadi, piruvat va laktat yig'iladi; glyukoza infuziyasi buni yanada kuchaytiradi.\n\n🔸 Eng ko'p kislorod va energiya talab qiladigan to'qimalar - MIYA va YURAK - birinchi zararlanadi (Wernicke, beri-beri).\n\n💡 USMLE: piruvat degidrogenaza uchun kofaktorlar - B1, B2, B3, B5, lipoat (\"Tender Loving Care For Nancy\").\n\n🖼 Sxemada: Be APT - to'rt ferment.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Diagnosing thiamine deficiency",
+          "bandlar": [
+            "Measure RBC transketolase activity",
+            "Activity rises markedly after B1 is added",
+            "Blood thiamine levels can also be measured",
+            "Never delay treatment waiting for the test"
+          ],
+          "izoh": "🔬 Tiamin yetishmovchiligi qanday tasdiqlanadi?\n\n🔸 Eritrotsit transketolazasi faolligi:\n• transketolaza TPP ga bog'liq ferment, eritrotsitlarda ham bor;\n• bemor eritrotsitlariga B1 (TPP) qo'shilganda ferment faolligi KESKIN OSHSA - demak, ferment kofaktorsiz \"och\" qolgan edi, ya'ni tiamin yetishmaydi;\n• agar B1 qo'shilganda faollik deyarli o'zgarmasa - zaxira yetarli.\n\n🔸 Boshqa usul: qonda tiamin (TPP) darajasini to'g'ridan-to'g'ri o'lchash.\n\n🔸 Qo'shimcha topilmalar: laktat va piruvat oshishi (laktatsidoz), MRTda so'rg'ichsimon tanalar va medial talamus o'zgarishi.\n\n🔸 Klinik qoida: Wernicke shubhasida tahlil natijasi KUTILMAYDI - darhol tiamin beriladi.\n\n💡 USMLE: \"B1 qo'shilgandan keyin eritrotsit transketolaza faolligi oshdi\" - tiamin yetishmovchiligi diagnozi.\n\n🖼 Sxemada: B1 qo'shishdan oldin va keyin transketolaza faolligi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Beriberi: dry vs wet",
+          "bandlar": [
+            "Dry beriberi: symmetric polyneuropathy, muscle wasting",
+            "Wet beriberi: high-output cardiac failure",
+            "Wet form is due to systemic vasodilation",
+            "Spell it Ber1Ber1 to remember vitamin B1"
+          ],
+          "izoh": "🍚 Beri-beri - tiamin yetishmovchiligining periferik ko'rinishlari (tarixan oqlangan guruch bilan ovqatlanganlarda).\n\n🔸 Quruq beri-beri (asab tizimi):\n• simmetrik periferik polineyropatiya - oyoqlarda uvishish, sezgi pasayishi;\n• mushak atrofiyasi va holsizlik;\n• yurish qiyinlashadi.\n\n🔸 Ho'l beri-beri (yurak):\n• tizimli vazodilatatsiya -> periferik qarshilik pasayadi;\n• yurak ko'p qon haydashga majbur -> yuqori qon chiqarishli (high-output) yurak yetishmovchiligi;\n• dilatatsion kardiomiopatiya, shishlar, taxikardiya.\n\n🧠 Mnemonika: beriberi so'zini Ber1Ber1 deb yozing - B1 vitamini.\n\n🔸 Wernicke-Korsakoff, quruq va ho'l beri-beri - bitta sabab (B1) ning turli a'zolardagi ko'rinishi.\n\n💡 USMLE: \"alkogolik, oyoqlarda shish, issiq qo'l-oyoq, taxikardiya, yurak chiqarishi yuqori\" - ho'l beri-beri; tiamin bilan tez yaxshilanadi.\n\n🖼 Sxemada: quruq (nervlar) vs ho'l (yurak) beri-beri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d19_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 68-year-old man with hypertension and diabetes suddenly loses sensation over the entire left side of his face, arm and leg. Pain, temperature, vibration and position sense are all absent on the left. Strength and reflexes are normal.",
+          "savol": "Which structure is most likely infarcted?",
+          "javoblar": [
+            "Right VPL and VPM nuclei of the thalamus",
+            "Right posterior limb of the internal capsule (motor)",
+            "Left lateral medulla",
+            "Right postcentral gyrus, leg area only",
+            "Left dorsal columns of the spinal cord"
+          ],
+          "togri": 0,
+          "izoh": "Barcha modalliklar bo'yicha qarama-qarshi gemianesteziya, kuch normal - o'ng talamus VPL/VPM lakunar infarkti (sof sezgi insulti).",
+          "vinyetka_uz": "Gipertoniya va diabeti bor 68 yoshli erkak to'satdan yuzi, qo'li va oyog'ining butun chap tomonida sezgini yo'qotdi. Chap tomonda og'riq, harorat, vibratsiya va holat sezgisi yo'q. Kuch va reflekslar normal.",
+          "savol_uz": "Qaysi tuzilma infarktga uchragan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "o'ng VPL va VPM",
+            "o'ng ichki kapsula orqa oyoqchasi",
+            "chap lateral medulla",
+            "o'ng postsentral pushta, oyoq",
+            "chap orqa ustunlar"
+          ]
+        },
+        {
+          "vinyetka": "Four months after a right thalamic lacunar stroke, a 72-year-old woman reports burning, paroxysmal pain over her left arm and leg. Light touch from her clothing makes the pain much worse. Standard analgesics have not helped.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Dejerine-Roussy thalamic pain syndrome",
+            "Complex regional pain syndrome",
+            "Recurrent infarct of the left thalamus",
+            "Diabetic small-fiber neuropathy",
+            "Syringomyelia"
+          ],
+          "togri": 0,
+          "izoh": "Talamus insultidan keyin qarama-qarshi tomonda allodiniyali kuydiruvchi og'riq - Dejerine-Roussy; neyropatik og'riq dorilari kerak.",
+          "vinyetka_uz": "O'ng talamus lakunar insultidan 4 oy o'tib 72 yoshli ayol chap qo'li va oyog'ida kuydiruvchi, xurujsimon og'riqdan shikoyat qiladi. Kiyimning yengil tegishi og'riqni ancha kuchaytiradi. Oddiy analgetiklar yordam bermagan.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "Dejerine-Roussy talamik og'rig'i",
+            "kompleks regionar og'riq sindromi",
+            "chap talamus qayta infarkti",
+            "diabetik ingichka tola neyropatiyasi",
+            "siringomiyeliya"
+          ]
+        },
+        {
+          "vinyetka": "A 55-year-old man has numbness of the right side of his face and loss of taste on the right half of his tongue. Sensation of his trunk and limbs is normal. MRI shows a small lesion in the left thalamus.",
+          "savol": "Which thalamic nucleus is involved?",
+          "javoblar": [
+            "Ventral posteromedial (VPM)",
+            "Ventral posterolateral (VPL)",
+            "Lateral geniculate",
+            "Ventral lateral (VL)",
+            "Anterior nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Yuz sezgisi va ta'm VPM orqali o'tadi (Very Pretty Makeup - face); tana va qo'l-oyoq - VPL.",
+          "vinyetka_uz": "55 yoshli erkakda yuzining o'ng tomoni uvishgan va tilining o'ng yarmida ta'm yo'qolgan. Tana va qo'l-oyoqlarda sezgi normal. MRTda chap talamusda kichik o'choq.",
+          "savol_uz": "Qaysi talamus yadrosi zararlangan?",
+          "javoblar_uz": [
+            "VPM",
+            "VPL",
+            "lateral tizzasimon tana",
+            "VL",
+            "oldingi yadro"
+          ]
+        },
+        {
+          "vinyetka": "A patient with a small vascular lesion has a right homonymous hemianopia. Pupillary light reflexes are normal. Imaging shows the lesion in the thalamus just inferolateral to the pulvinar.",
+          "savol": "Which structure is damaged?",
+          "javoblar": [
+            "Left lateral geniculate nucleus",
+            "Left medial geniculate nucleus",
+            "Optic chiasm",
+            "Right lateral geniculate nucleus",
+            "Left superior colliculus"
+          ],
+          "togri": 0,
+          "izoh": "Ko'rish bekati - LGN (Lateral = Light). Chap LGN shikasti - o'ng gomonim gemianopsiya; qorachiq refleksi tolalari LGN gacha ajraladi.",
+          "vinyetka_uz": "Kichik qon tomir o'chog'i bo'lgan bemorda o'ng tomonlama gomonim gemianopsiya bor. Qorachiqning yorug'likka reaksiyasi normal. Tasvirda o'choq talamusda, pulvinardan pastki-lateralda.",
+          "savol_uz": "Qaysi tuzilma zararlangan?",
+          "javoblar_uz": [
+            "chap LGN",
+            "chap MGN",
+            "ko'rish kesishmasi",
+            "o'ng LGN",
+            "chap yuqori do'mboqcha"
+          ]
+        },
+        {
+          "vinyetka": "In an experiment, an electrode records neurons that fire in response to tones of specific frequencies. The neurons receive input from the inferior colliculus and project to the transverse temporal gyrus.",
+          "savol": "Where is the electrode located?",
+          "javoblar": [
+            "Medial geniculate nucleus",
+            "Lateral geniculate nucleus",
+            "Ventral posteromedial nucleus",
+            "Pulvinar",
+            "Ventral anterior nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Pastki to'rttepalikdan kirib, Heschl pushtasiga chiquvchi eshitish bekati - MGN (Medial = Music).",
+          "vinyetka_uz": "Tajribada elektrod ma'lum chastotadagi tovushlarga javoban impuls beruvchi neyronlarni qayd etadi. Bu neyronlar pastki to'rttepalikdan signal oladi va ko'ndalang chakka pushtasiga yuboradi.",
+          "savol_uz": "Elektrod qayerda joylashgan?",
+          "javoblar_uz": [
+            "MGN",
+            "LGN",
+            "VPM",
+            "pulvinar",
+            "VA"
+          ]
+        },
+        {
+          "vinyetka": "A 60-year-old woman develops clumsiness and intention tremor of the left arm after a small stroke. MRI shows a lesion in the thalamic nucleus that receives fibers from the contralateral dentate nucleus via the superior cerebellar peduncle.",
+          "savol": "Which nucleus is affected?",
+          "javoblar": [
+            "Right ventral lateral nucleus",
+            "Right ventral posterolateral nucleus",
+            "Left ventral lateral nucleus",
+            "Right medial geniculate nucleus",
+            "Right mediodorsal nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Miyacha (dentatus) signali VL ga keladi va motor po'stloqqa uzatiladi; o'ng VL shikasti chap qo'lda ataksiya beradi.",
+          "vinyetka_uz": "60 yoshli ayolda kichik insultdan keyin chap qo'lda noaniqlik va intension tremor paydo bo'ldi. MRTda qarama-qarshi tishsimon yadrodan yuqori miyacha oyoqchasi orqali tola oladigan talamus yadrosida o'choq.",
+          "savol_uz": "Qaysi yadro zararlangan?",
+          "javoblar_uz": [
+            "o'ng VL",
+            "o'ng VPL",
+            "chap VL",
+            "o'ng MGN",
+            "o'ng MD"
+          ]
+        },
+        {
+          "vinyetka": "A 9-year-old boy has headaches, poor growth and progressive loss of his peripheral vision. He drinks and urinates excessively. CT shows a cystic, calcified suprasellar mass.",
+          "savol": "From which embryologic structure did this tumor arise?",
+          "javoblar": [
+            "Rathke pouch remnants",
+            "Neurohypophysis (infundibulum)",
+            "Pineal gland",
+            "Arachnoid cap cells",
+            "Astrocytes of the optic nerve"
+          ],
+          "togri": 0,
+          "izoh": "Kalsifikatli, kistali suprasellyar massa + bitemporal gemianopsiya + DI - kraniofaringioma, Ratke cho'ntagi qoldiqlaridan.",
+          "vinyetka_uz": "9 yoshli bolada bosh og'rig'i, o'sish sekinlashuvi va periferik ko'rishning asta-sekin yo'qolishi bor. U ko'p suv ichadi va ko'p siydi. KTda kistali, kalsifikatsiyalangan suprasellyar massa.",
+          "savol_uz": "Bu o'sma qaysi embrional tuzilmadan kelib chiqqan?",
+          "javoblar_uz": [
+            "Ratke cho'ntagi qoldiqlari",
+            "neyrogipofiz (voronka)",
+            "epifiz",
+            "araxnoidal hujayralar",
+            "ko'rish nervi astrotsitlari"
+          ]
+        },
+        {
+          "vinyetka": "After surgery for a craniopharyngioma, a 12-year-old girl becomes constantly hungry, eats large amounts and gains 15 kg in 6 months.",
+          "savol": "Damage to which hypothalamic nucleus best explains this?",
+          "javoblar": [
+            "Ventromedial nucleus",
+            "Lateral nucleus",
+            "Suprachiasmatic nucleus",
+            "Anterior nucleus",
+            "Supraoptic nucleus"
+          ],
+          "togri": 0,
+          "izoh": "To'yinish markazi - ventromedial yadro (leptin qo'zg'atadi). Shikasti - giperfagiya va semizlik (Very Massive).",
+          "vinyetka_uz": "Kraniofaringioma operatsiyasidan keyin 12 yoshli qiz doimo och, ko'p ovqat yeydi va 6 oyda 15 kg vazn qo'shdi.",
+          "savol_uz": "Qaysi gipotalamus yadrosi shikasti buni eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "ventromedial yadro",
+            "lateral yadro",
+            "suprachiasmatik yadro",
+            "oldingi yadro",
+            "supraoptik yadro"
+          ]
+        },
+        {
+          "vinyetka": "An infant has failure to thrive and refuses feeding despite normal swallowing and no gastrointestinal disease. MRI shows bilateral lesions of the hypothalamic area stimulated by ghrelin.",
+          "savol": "Which area is damaged?",
+          "javoblar": [
+            "Lateral hypothalamic area",
+            "Ventromedial nucleus",
+            "Posterior nucleus",
+            "Paraventricular nucleus",
+            "Mammillary bodies"
+          ],
+          "togri": 0,
+          "izoh": "Ochlik markazi - lateral gipotalamus (grelin qo'zg'atadi, leptin tormozlaydi). Shikasti - anoreksiya, go'dakda rivojlanmaslik.",
+          "vinyetka_uz": "Go'dakda yutish normal va oshqozon-ichak kasalligi bo'lmasa ham rivojlanishdan orqada qolish va ovqatdan bosh tortish bor. MRTda grelin qo'zg'atadigan gipotalamus sohasida ikki tomonlama o'choqlar.",
+          "savol_uz": "Qaysi soha zararlangan?",
+          "javoblar_uz": [
+            "lateral gipotalamus",
+            "ventromedial yadro",
+            "orqa yadro",
+            "paraventrikulyar yadro",
+            "so'rg'ichsimon tanalar"
+          ]
+        },
+        {
+          "vinyetka": "A 40-year-old man has a hypothalamic lesion after radiation therapy. In a cold room his body temperature falls, and in a hot room it rises; he does not shiver or sweat appropriately.",
+          "savol": "Which part of the hypothalamus is most likely damaged?",
+          "javoblar": [
+            "Posterior hypothalamus",
+            "Anterior hypothalamus only",
+            "Suprachiasmatic nucleus",
+            "Supraoptic nucleus",
+            "Arcuate nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Orqa gipotalamus - isitish (hot pot); shikasti poykilotermiya beradi: harorat muhitga ergashadi.",
+          "vinyetka_uz": "Nurlanishdan keyin 40 yoshli erkakda gipotalamus shikasti bor. Sovuq xonada tana harorati tushadi, issiq xonada ko'tariladi; u kerakli paytda qaltiramaydi va terlamaydi.",
+          "savol_uz": "Gipotalamusning qaysi qismi zararlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "orqa gipotalamus",
+            "faqat oldingi gipotalamus",
+            "suprachiasmatik yadro",
+            "supraoptik yadro",
+            "arkuat yadro"
+          ]
+        },
+        {
+          "vinyetka": "A 17-year-old boy has not entered puberty. He cannot smell coffee or perfume. Serum LH, FSH and testosterone are low. MRI shows absent olfactory bulbs.",
+          "savol": "What is the underlying defect?",
+          "javoblar": [
+            "Failed migration of GnRH neurons from the olfactory placode",
+            "Primary testicular failure",
+            "Prolactin-secreting pituitary adenoma",
+            "Androgen receptor mutation",
+            "Extra X chromosome"
+          ],
+          "togri": 0,
+          "izoh": "Anosmiya + gipogonadotrop gipogonadizm - Kallmann: GnRH neyronlari hid plakodasidan gipotalamusga ko'chmagan.",
+          "vinyetka_uz": "17 yoshli o'smirda balog'atga yetish boshlanmagan. U kofe yoki atir hidini sezmaydi. Qonda LH, FSH va testosteron past. MRTda hid piyozchalari yo'q.",
+          "savol_uz": "Asosiy nuqson nima?",
+          "javoblar_uz": [
+            "GnRH neyronlari migratsiyasi buzilgan",
+            "birlamchi moyak yetishmovchiligi",
+            "prolaktin ajratuvchi adenoma",
+            "androgen retseptori mutatsiyasi",
+            "qo'shimcha X xromosoma"
+          ]
+        },
+        {
+          "vinyetka": "A 30-year-old woman develops polyuria (8 L/day) and polydipsia after a head injury. Urine is dilute; after desmopressin, urine osmolality rises sharply.",
+          "savol": "Damage to which neurons best explains this?",
+          "javoblar": [
+            "Supraoptic and paraventricular magnocellular neurons",
+            "Suprachiasmatic nucleus",
+            "Arcuate dopaminergic neurons",
+            "Lateral hypothalamic neurons",
+            "Anterior pituitary corticotrophs"
+          ],
+          "togri": 0,
+          "izoh": "ADH supraoptik (asosan) va paraventrikulyar yadrolarda sintezlanadi. Desmopressinga javob bor - markaziy qandsiz diabet.",
+          "vinyetka_uz": "Bosh jarohatidan keyin 30 yoshli ayolda poliuriya (8 l/kun) va polidipsiya paydo bo'ldi. Siydik suyultirilgan; desmopressindan keyin siydik osmolyalligi keskin oshadi.",
+          "savol_uz": "Qaysi neyronlar shikasti buni eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "supraoptik va paraventrikulyar neyronlar",
+            "suprachiasmatik yadro",
+            "arkuat dopaminergik neyronlar",
+            "lateral gipotalamus neyronlari",
+            "old gipofiz kortikotroflari"
+          ]
+        },
+        {
+          "vinyetka": "A 34-year-old man recovering from herpes simplex encephalitis puts keys and coins in his mouth, eats excessively and makes inappropriate sexual advances. He cannot recognize familiar objects by sight.",
+          "savol": "Which structures are most likely damaged?",
+          "javoblar": [
+            "Both amygdalae",
+            "Both mammillary bodies",
+            "Both hippocampi only",
+            "Both caudate nuclei",
+            "Both cingulate gyri"
+          ],
+          "togri": 0,
+          "izoh": "Giperoraliya, giperfagiya, giperseksuallik, ko'rish agnoziyasi - Klüver-Bucy: ikki tomonlama amigdala (HSV-1 asorati).",
+          "vinyetka_uz": "Oddiy gerpes ensefalitidan tuzalayotgan 34 yoshli erkak kalit va tangalarni og'ziga soladi, haddan tashqari ko'p yeydi va noo'rin jinsiy xatti-harakat qiladi. Tanish narsalarni ko'rib taniy olmaydi.",
+          "savol_uz": "Qaysi tuzilmalar zararlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "ikkala amigdala",
+            "ikkala so'rg'ichsimon tana",
+            "faqat ikkala gippokamp",
+            "ikkala dumli yadro",
+            "ikkala belbog' pushtasi"
+          ]
+        },
+        {
+          "vinyetka": "A 58-year-old man is resuscitated after 12 minutes of cardiac arrest. Weeks later he can recall his childhood and job, but cannot remember conversations from earlier the same day.",
+          "savol": "Neurons in which region were most likely lost?",
+          "javoblar": [
+            "CA1 pyramidal neurons of the hippocampus",
+            "Purkinje cells of the cerebellum",
+            "Neurons of the lateral geniculate",
+            "Substantia nigra pars compacta",
+            "Motor neurons of the anterior horn"
+          ],
+          "togri": 0,
+          "izoh": "Gipoksiyaga eng sezgir - gippokamp CA1 piramidal neyronlari; ikki tomonlama shikast anterograd amneziya beradi.",
+          "vinyetka_uz": "58 yoshli erkak 12 daqiqalik yurak to'xtashidan keyin reanimatsiya qilindi. Haftalar o'tib u bolaligi va ishini eslaydi, ammo shu kunning o'zida bo'lgan suhbatlarni eslay olmaydi.",
+          "savol_uz": "Qaysi sohadagi neyronlar nobud bo'lgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "gippokamp CA1 neyronlari",
+            "miyacha Purkinje hujayralari",
+            "LGN neyronlari",
+            "SN pars compacta",
+            "oldingi shox motoneyronlari"
+          ]
+        },
+        {
+          "vinyetka": "A homeless man with chronic alcohol use is brought in confused and unable to walk steadily. He has horizontal nystagmus and bilateral lateral rectus weakness. Fingerstick glucose is 55 mg/dL.",
+          "savol": "What is the most appropriate next step?",
+          "javoblar": [
+            "Give IV thiamine, then dextrose",
+            "Give IV dextrose first",
+            "Obtain brain MRI before any treatment",
+            "Give IV naloxone only",
+            "Start oral folic acid"
+          ],
+          "togri": 0,
+          "izoh": "Wernicke (konfuziya, oftalmoplegiya, ataksiya). Avval v/i tiamin, keyin glyukoza - aks holda glyukoza B1 ni sarflab, holatni og'irlashtiradi.",
+          "vinyetka_uz": "Surunkali alkogol iste'mol qiluvchi uysiz erkak chalkash holatda, mustahkam yura olmaydi. Gorizontal nistagm va ikki tomonlama lateral to'g'ri mushak zaifligi bor. Barmoqdan glyukoza 55 mg/dl.",
+          "savol_uz": "Eng to'g'ri keyingi qadam qaysi?",
+          "javoblar_uz": [
+            "avval v/i tiamin, keyin dekstroza",
+            "avval v/i dekstroza",
+            "davodan oldin MRT",
+            "faqat v/i nalokson",
+            "og'iz orqali foliy kislotasi"
+          ]
+        },
+        {
+          "vinyetka": "A 61-year-old man with long-standing alcohol use cannot remember events of the past few days. When asked what he did yesterday, he confidently describes a fishing trip that never happened. MRI shows atrophic mammillary bodies.",
+          "savol": "Which other structure is characteristically damaged in this condition?",
+          "javoblar": [
+            "Mediodorsal nucleus of the thalamus",
+            "Lateral geniculate nucleus",
+            "Subthalamic nucleus",
+            "Nucleus accumbens",
+            "Suprachiasmatic nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Amneziya + konfabulyatsiya + so'rg'ichsimon tanalar atrofiyasi - Korsakoff; talamusning medial-dorsal yadrosi ham zararlanadi.",
+          "vinyetka_uz": "Uzoq vaqt alkogol iste'mol qilgan 61 yoshli erkak oxirgi kunlardagi voqealarni eslay olmaydi. Kecha nima qilganini so'rashsa, hech qachon bo'lmagan baliq oviga borganini ishonch bilan hikoya qiladi. MRTda so'rg'ichsimon tanalar atrofik.",
+          "savol_uz": "Bu holatda yana qaysi tuzilma xarakterli tarzda zararlanadi?",
+          "javoblar_uz": [
+            "talamus MD yadrosi",
+            "LGN",
+            "talamus osti yadrosi",
+            "nucleus accumbens",
+            "suprachiasmatik yadro"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old man who drinks heavily has bilateral leg edema, warm extremities, tachycardia and a wide pulse pressure. Echocardiography shows a dilated heart with high cardiac output. Symptoms improve rapidly with a vitamin.",
+          "savol": "Deficiency of this vitamin impairs which enzyme?",
+          "javoblar": [
+            "Pyruvate dehydrogenase",
+            "Pyruvate carboxylase",
+            "Glucose-6-phosphatase",
+            "Methylmalonyl-CoA mutase",
+            "Glycogen phosphorylase"
+          ],
+          "togri": 0,
+          "izoh": "Ho'l beri-beri - B1 yetishmovchiligi. TPP kofaktori: piruvat degidrogenaza, alfa-KG DG, BCKD, transketolaza (Be APT).",
+          "vinyetka_uz": "Ko'p ichadigan 45 yoshli erkakda ikki tomonlama oyoq shishi, issiq qo'l-oyoqlar, taxikardiya va keng puls bosimi bor. Exokardiografiyada yurak kengaygan, yurak chiqarishi yuqori. Bir vitamin bilan alomatlar tez yaxshilanadi.",
+          "savol_uz": "Bu vitamin yetishmovchiligi qaysi fermentni buzadi?",
+          "javoblar_uz": [
+            "piruvat degidrogenaza",
+            "piruvat karboksilaza",
+            "glyukoza-6-fosfataza",
+            "metilmalonil-KoA mutaza",
+            "glikogen fosforilaza"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Qaysi sezgi talamusda qayta ulanmaydi?",
+          "javob": "Olfactus - hid (tractus olfactorius po'stloqqa bevosita)"
+        },
+        {
+          "savol": "Tana og'riq, harorat va vibratsiya sezgisining talamus yadrosi?",
+          "javob": "Nucleus ventralis posterolateralis (VPL)"
+        },
+        {
+          "savol": "Yuz sezgisi va ta'm qaysi talamus yadrosidan o'tadi?",
+          "javob": "Nucleus ventralis posteromedialis (VPM) - 'Makeup on the face'"
+        },
+        {
+          "savol": "Ko'rish va eshitish bekatlari?",
+          "javob": "Corpus geniculatum laterale (Light) va mediale (Music)"
+        },
+        {
+          "savol": "Bazal yadrolar va miyacha talamusning qaysi yadrolariga signal beradi?",
+          "javob": "VA va VL - harakat bekatlari"
+        },
+        {
+          "savol": "Ochlik va to'yinish markazlari?",
+          "javob": "Area lateralis - ochlik (grelin); nucleus ventromedialis - to'yinish (leptin)"
+        },
+        {
+          "savol": "Gipotalamusning sovutish va isitish yadrolari?",
+          "javob": "Nucleus anterior - sovutish (A/C); nucleus posterior - isitish (hot pot)"
+        },
+        {
+          "savol": "ADH va oksitotsin qayerda sintezlanadi?",
+          "javob": "Nucleus supraopticus - ADH, nucleus paraventricularis - oksitotsin (SAD POX)"
+        },
+        {
+          "savol": "Anosmiya + gipogonadotrop gipogonadizm?",
+          "javob": "Kallmann sindromi - GnRH neyronlari migratsiyasi buzilgan"
+        },
+        {
+          "savol": "Ikki tomonlama amigdala shikasti nima beradi?",
+          "javob": "Klüver-Bucy sindromi: giperoraliya, giperfagiya, giperseksuallik, ko'rish agnoziyasi"
+        },
+        {
+          "savol": "Wernicke triadasi?",
+          "javob": "Confusio, ophthalmoplegia/nystagmus, ataxia - 'CorONA beer'"
+        },
+        {
+          "savol": "Tiaminga bog'liq to'rt ferment?",
+          "javob": "BCKD, alfa-KG DG, piruvat DG, transketolaza - 'Be APT'"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t19_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "III qorincha orqali frontal kesim. '?' bilan belgilangan, talamusdan pastda, III qorinchaning tubi va pastki yon devorlarini hosil qiluvchi kulrang modda sohasi qaysi?",
+          "javoblar": [
+            "Hypothalamus - gipotalamus",
+            "Nucleus subthalamicus - talamus osti yadrosi",
+            "Substantia nigra - qora modda",
+            "Nucleus ruber - qizil yadro"
+          ],
+          "togri": 0,
+          "izoh": "Gipotalamus sulcus hypothalamicusdan pastda, III qorincha tubida yotadi: ochlik, to'yinish, harorat, suv balansi va gipofizni boshqaradi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t19_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "To'rttepalik va talamus orqadan. '?' bilan belgilangan, pulvinar ostida yotgan va ko'rish yo'li (tractus opticus) tolalari tugaydigan tizzasimon tana qaysi?",
+          "javoblar": [
+            "Corpus geniculatum laterale - lateral tizzasimon tana",
+            "Corpus geniculatum mediale - medial tizzasimon tana",
+            "Colliculus inferior - pastki do'mboqcha",
+            "Corpus pineale - epifiz"
+          ],
+          "togri": 0,
+          "izoh": "LGN - ko'rish bekati (Lateral = Light): tractus opticusdan signal olib, radiatio optica orqali ensa bo'lagiga yuboradi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t19_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Miya stvolining median kesimi. '?' bilan belgilangan, gipofiz voronkasidan orqada, oyoqchalararo chuqurcha oldida yotgan dumaloq tana qaysi?",
+          "javoblar": [
+            "Corpus mamillare - so'rg'ichsimon tana",
+            "Tuber cinereum - kulrang do'mboq",
+            "Nucleus ruber - qizil yadro",
+            "Corpus geniculatum mediale - medial tizzasimon tana"
+          ],
+          "togri": 0,
+          "izoh": "So'rg'ichsimon tanalar - limbik (Papez) halqa qismi; Wernicke-Korsakoffda ~80% holatda atrofiyaga uchraydi."
+        }
+      ],
+      "xulosa": [
+        "Talamus - hiddan tashqari barcha sezgilarning po'stloqqa yo'lidagi bekati; III qorinchaning yon devori.",
+        "VPL - tana sezgisi (spinotalamik + medial lemniscus), VPM - yuz va ta'm; ikkalasi -> gyrus postcentralis.",
+        "LGN - ko'rish (Lateral = Light) -> ensa; MGN - eshitish (Medial = Music) -> chakka; VA/VL - bazal yadrolar va miyacha -> motor po'stloq.",
+        "Talamik (Dejerine-Roussy) sindrom: lakunar infarkt, qarama-qarshi barcha modalliklar yo'qoladi, keyin allodiniyali surunkali og'riq.",
+        "Gipotalamus - TAN HATS: chanqoq, old va orqa gipofiz, ochlik, vegetativ tizim, harorat, jinsiy xulq; OVLT osmolyarlikni, area postrema qusturuvchilarni sezadi.",
+        "Lateral - ochlik (grelin +, shikast - ozish), ventromedial - to'yinish (leptin +, shikast - semirish); oldingi - sovutish, orqa - isitish; SCN - sutkalik ritm.",
+        "SAD POX: supraoptik - ADH, paraventrikulyar - oksitotsin; neyrofizin bilan orqa gipofizga; preoptik - GnRH, migratsiya buzilsa Kallmann (anosmiya).",
+        "Grelin (oshqozon) ochlikni va GH ni oshiradi; leptin (yog') to'yintiradi, semizlarda rezistentlik; endokannabinoidlar appetitni oshiradi.",
+        "Kraniofaringioma (Ratke cho'ntagi): bitemporal gemianopsiya + gipotalamik sindrom (DI, holsizlik, semizlik, harorat buzilishi).",
+        "Limbik tizim (5 F): amigdala - Klüver-Bucy, hippokamp - anterograd amneziya (CA1 gipoksiyaga sezgir); B1 yetishmovchiligi - Wernicke (CorONA), Korsakoff (konfabulyatsiya), beri-beri; tiamin glyukozadan oldin."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [

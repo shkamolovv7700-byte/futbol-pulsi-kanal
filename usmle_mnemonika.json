@@ -6372,5 +6372,1537 @@
     "Wilsonni autosom-dominant deyish"
    ]
   }
+ ],
+ "19": [
+  {
+   "fayl": "usmle_rasmlar/m19_01.jpg",
+   "sarlavha": "Thalamus station: every sense changes trains here",
+   "sahna": {
+    "ufq": 0.45,
+    "osmon": [
+     "#90caf9",
+     "#e3f2fd"
+    ],
+    "yer": "#bcaaa4",
+    "shakllar": [
+     {
+      "rect": [
+       0.0,
+       0.42,
+       1.0,
+       0.48
+      ],
+      "rang": "#8d6e63"
+     },
+     {
+      "chiziq": [
+       [
+        0.02,
+        0.45
+       ],
+       [
+        0.98,
+        0.45
+       ]
+      ],
+      "rang": "#5d4037",
+      "en": 4,
+      "uzuk": true
+     },
+     {
+      "matn": "Thalamus",
+      "xy": [
+       0.14,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "VPL",
+      "xy": [
+       0.5,
+       0.37
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "VPM",
+      "xy": [
+       0.86,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. solitarius",
+      "xy": [
+       0.14,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "LGN",
+      "xy": [
+       0.5,
+       0.68
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "MGN",
+      "xy": [
+       0.86,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "VA / VL",
+      "xy": [
+       0.47,
+       0.86
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Tractus olfactorius",
+      "xy": [
+       0.83,
+       0.86
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🚉",
+      "xy": [
+       0.14,
+       0.28
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "🧍",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "s": 150,
+      "n": 2
+     },
+     {
+      "e": "💄",
+      "xy": [
+       0.86,
+       0.28
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "👅",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "💡",
+      "xy": [
+       0.5,
+       0.56
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🎵",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🚀",
+      "xy": [
+       0.32,
+       0.86
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🌸",
+      "xy": [
+       0.68,
+       0.86
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Katta vokzal",
+     "manosi": "Thalamus - sezgilarning qayta ulanish bekati",
+     "mexanizm": "Barcha ko'tariluvchi yo'llar shu yerda sinaps qiladi",
+     "usmle": "Talamus = po'stloq darvozasi",
+     "adashtirma": "Talamus faqat sezgi emas, harakat ham uzatadi"
+    },
+    {
+     "obraz": "Butun tanasi bilan turgan odam",
+     "manosi": "VPL - tana va qo'l-oyoq sezgisi",
+     "mexanizm": "Spinotalamik yo'l + medial lemniscus kiradi",
+     "usmle": "VPL shikasti - qarama-qarshi tana gemianesteziyasi",
+     "adashtirma": "Yuz VPL da emas, VPM da"
+    },
+    {
+     "obraz": "Lab bo'yog'i (pardoz)",
+     "manosi": "VPM - yuz sezgisi",
+     "mexanizm": "Very Pretty Makeup goes on the face",
+     "usmle": "Trigeminal yo'l VPM ga keladi",
+     "adashtirma": "VPM medial, VPL lateral"
+    },
+    {
+     "obraz": "Til",
+     "manosi": "Ta'm ham VPM orqali o'tadi",
+     "mexanizm": "N. solitarius -> VPM -> insula",
+     "usmle": "VPM shikasti: yuz + ta'm",
+     "adashtirma": "Ta'm yo'li talamusni chetlab o'tmaydi"
+    },
+    {
+     "obraz": "Yonib turgan lampochka",
+     "manosi": "LGN - ko'rish (Lateral = Light)",
+     "mexanizm": "Tractus opticus -> LGN -> ensa bo'lagi",
+     "usmle": "LGN shikasti - qarama-qarshi gomonim gemianopsiya",
+     "adashtirma": "Qorachiq refleksi LGN dan o'tmaydi"
+    },
+    {
+     "obraz": "Musiqa notasi",
+     "manosi": "MGN - eshitish (Medial = Music)",
+     "mexanizm": "Colliculus inferior -> MGN -> Heschl pushtasi",
+     "usmle": "Bir tomonlama MGN shikasti karlik bermaydi",
+     "adashtirma": "MGN va LGN joyini almashtirmang"
+    },
+    {
+     "obraz": "Raketa va astronavtlar",
+     "manosi": "VA/VL - harakat bekati",
+     "mexanizm": "Venus Astronauts Vow to Love moving",
+     "usmle": "Bazal yadrolar va miyacha VA/VL orqali po'stloqqa",
+     "adashtirma": "VA/VL sezgi emas, motor yadrolar"
+    },
+    {
+     "obraz": "Gul vokzaldan o'tmay uchib ketadi",
+     "manosi": "Hid talamusda qayta ulanmaydi",
+     "mexanizm": "Tractus olfactorius po'stloqqa bevosita",
+     "usmle": "Hid - yagona istisno",
+     "adashtirma": "Ta'm talamusdan o'tadi, hid o'tmaydi"
+    }
+   ],
+   "formula": "Vokzalda odam (VPL) pardoz qilib (VPM) til chiqaradi, lampochka (LGN) va musiqa (MGN) ostida raketa (VA/VL) uchadi; gul esa vokzalga kirmaydi (hid).",
+   "faktlar": [
+    "VPL - tana, VPM - yuz va ta'm",
+    "LGN - ko'rish, MGN - eshitish",
+    "VA/VL - bazal yadrolar va miyacha -> motor po'stloq",
+    "Hid talamusda ulanmaydi",
+    "Talamus yadrolari po'stloqning aniq hududiga chiqadi"
+   ],
+   "xatolar": [
+    "VPL va VPM ni almashtirish",
+    "LGN ni eshitish bilan bog'lash",
+    "Hidni ham talamusdan o'tadi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m19_02.jpg",
+   "sarlavha": "Thalamic stroke: silent side, then burning pain",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#ffccbc",
+     "#fff3e0"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "matn": "A. cerebri posterior",
+      "xy": [
+       0.5,
+       0.36
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Thalamus (VPL/VPM)",
+      "xy": [
+       0.14,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hemianaesthesia",
+      "xy": [
+       0.5,
+       0.7
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "💥",
+      "xy": [
+       0.14,
+       0.28
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🌿",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🪞",
+      "xy": [
+       0.86,
+       0.28
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🌈",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "💪",
+      "xy": [
+       0.5,
+       0.56
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🪶",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🔥",
+      "xy": [
+       0.32,
+       0.86
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "💊",
+      "xy": [
+       0.68,
+       0.86
+      ],
+      "s": 90,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Kichik portlash",
+     "manosi": "Lakunar infarkt talamusda",
+     "mexanizm": "Mayda teshib kiruvchi arteriola yopiladi",
+     "usmle": "Talamik sindrom ko'pincha lakunar",
+     "adashtirma": "Katta hududiy insult emas"
+    },
+    {
+     "obraz": "Ingichka novdalar",
+     "manosi": "A. cerebri posterior shoxchalari",
+     "mexanizm": "Talamoperforant va talamogenikulyar arteriyalar",
+     "usmle": "Gipertoniya va diabet - lipogialinoz",
+     "adashtirma": "Talamusni asosan PCA ta'minlaydi, MCA emas"
+    },
+    {
+     "obraz": "Ko'zgu",
+     "manosi": "Belgilar QARAMA-QARSHI tomonda",
+     "mexanizm": "Sezgi yo'llari talamusgacha kesishgan",
+     "usmle": "O'ng talamus - chap yarim tana",
+     "adashtirma": "Bir tomonlama emas"
+    },
+    {
+     "obraz": "Kamalak - barcha ranglar",
+     "manosi": "BARCHA sezgi turlari yo'qoladi",
+     "mexanizm": "Spinotalamik va lemniskal yo'l VPL da birlashadi",
+     "usmle": "Og'riq + vibratsiya birga yo'qolsa - talamus",
+     "adashtirma": "Dissotsiatsiyalangan yo'qotish orqa miyaga xos"
+    },
+    {
+     "obraz": "Kuchli bilak",
+     "manosi": "Mushak kuchi saqlanadi",
+     "mexanizm": "Motor tolalar ichki kapsulada, talamusda emas",
+     "usmle": "Sof sezgi insulti",
+     "adashtirma": "Kuch yo'qolsa - kapsula ham zararlangan"
+    },
+    {
+     "obraz": "Pat",
+     "manosi": "Yengil teginish og'riq qo'zg'atadi",
+     "mexanizm": "Allodiniya - markaziy sensitizatsiya",
+     "usmle": "Kiyim tegsa ham og'riydi",
+     "adashtirma": "Sezgi tekshiruvi deyarli normal bo'lishi mumkin"
+    },
+    {
+     "obraz": "Olov",
+     "manosi": "Kuydiruvchi xurujsimon og'riq",
+     "mexanizm": "Sezgi tiklanish davrida paydo bo'ladi",
+     "usmle": "Dejerine-Roussy sindromi",
+     "adashtirma": "Darhol emas, haftalar-oylar keyin"
+    },
+    {
+     "obraz": "Dori tabletkasi",
+     "manosi": "Neyropatik og'riq dorilari",
+     "mexanizm": "Amitriptilin, gabapentin/pregabalin",
+     "usmle": "Oddiy analgetiklar yordam bermaydi",
+     "adashtirma": "Opioid asosiy davo emas"
+    }
+   ],
+   "formula": "Kichik portlash (lakuna) PCA novdasida, ko'zguda kamalak yo'qoladi, kuchli bilak qoladi; keyin pat tegsa olov yonadi - dori kerak.",
+   "faktlar": [
+    "Talamik sindrom - lakunar infarkt",
+    "Qarama-qarshi barcha modalliklar yo'qoladi",
+    "Kuch saqlanadi",
+    "Keyinchalik allodiniyali markaziy og'riq",
+    "Davosi neyropatik dorilar"
+   ],
+   "xatolar": [
+    "Og'riqni insult bilan bir vaqtda deb o'ylash",
+    "Talamik insultda gemiparezni kutish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m19_03.jpg",
+   "sarlavha": "Hypothalamus house: TAN HATS rooms",
+   "sahna": {
+    "ufq": 0.9,
+    "osmon": [
+     "#b3e5fc",
+     "#e1f5fe"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "rect": [
+       0.04,
+       0.12,
+       0.96,
+       0.96
+      ],
+      "rang": "#fff8e1",
+      "r": 24,
+      "chet": "#8d6e63",
+      "en": 5
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.14
+       ],
+       [
+        0.5,
+        0.94
+       ]
+      ],
+      "rang": "#d7ccc8",
+      "en": 4,
+      "uzuk": true
+     },
+     {
+      "matn": "Area lateralis",
+      "xy": [
+       0.14,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. ventromedialis",
+      "xy": [
+       0.5,
+       0.36
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. anterior",
+      "xy": [
+       0.86,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. posterior",
+      "xy": [
+       0.14,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. suprachiasmaticus",
+      "xy": [
+       0.5,
+       0.68
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. supraopticus",
+      "xy": [
+       0.86,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. paraventricularis",
+      "xy": [
+       0.47,
+       0.86
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. praeopticus",
+      "xy": [
+       0.83,
+       0.86
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🍔",
+      "xy": [
+       0.14,
+       0.28
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🛑",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "s": 95,
+      "n": 2
+     },
+     {
+      "e": "❄️",
+      "xy": [
+       0.86,
+       0.28
+      ],
+      "s": 95,
+      "n": 3
+     },
+     {
+      "e": "🍲",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "☀️",
+      "xy": [
+       0.5,
+       0.56
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "💧",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "s": 95,
+      "n": 6
+     },
+     {
+      "e": "🤱",
+      "xy": [
+       0.32,
+       0.86
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "👃",
+      "xy": [
+       0.68,
+       0.86
+      ],
+      "s": 95,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Burger",
+     "manosi": "Area lateralis - OCHLIK markazi",
+     "mexanizm": "Grelin qo'zg'atadi, leptin tormozlaydi",
+     "usmle": "Shikasti - ozish (Lateral = Lean)",
+     "adashtirma": "Ventromedial bilan adashtirmang"
+    },
+    {
+     "obraz": "To'xta belgisi",
+     "manosi": "N. ventromedialis - TO'YINISH",
+     "mexanizm": "Leptin qo'zg'atadi",
+     "usmle": "Shikasti - giperfagiya, semizlik (Very Massive)",
+     "adashtirma": "Kraniofaringioma ko'pincha shu yadroni ezadi"
+    },
+    {
+     "obraz": "Qor parchasi",
+     "manosi": "N. anterior - SOVUTISH",
+     "mexanizm": "Vazodilatatsiya, ter; parasimpatik",
+     "usmle": "Shikasti - gipertermiya (A/C)",
+     "adashtirma": "Isitish emas"
+    },
+    {
+     "obraz": "Issiq qozon",
+     "manosi": "N. posterior - ISITISH",
+     "mexanizm": "Vazokonstriktsiya, titroq; simpatik",
+     "usmle": "Shikasti - poykilotermiya (hot pot)",
+     "adashtirma": "Faqat gipotermiya emas"
+    },
+    {
+     "obraz": "Quyosh",
+     "manosi": "SCN - sutkalik ritm",
+     "mexanizm": "Retina -> SCN -> epifiz (melatonin)",
+     "usmle": "Sun-Censing Nucleus",
+     "adashtirma": "Chiasma USTIDA joylashgan"
+    },
+    {
+     "obraz": "Suv tomchisi",
+     "manosi": "N. supraopticus - ADH",
+     "mexanizm": "Neyrofizin bilan orqa gipofizga",
+     "usmle": "Shikasti - markaziy qandsiz diabet (SAD)",
+     "adashtirma": "Orqa gipofiz ADH ni sintez qilmaydi"
+    },
+    {
+     "obraz": "Emizayotgan ona",
+     "manosi": "N. paraventricularis - oksitotsin",
+     "mexanizm": "Sut chiqishi va bachadon qisqarishi",
+     "usmle": "POX: Paraventricular = OXytocin",
+     "adashtirma": "PVN CRH va TRH ham ishlab chiqaradi"
+    },
+    {
+     "obraz": "Burun",
+     "manosi": "N. praeopticus - GnRH",
+     "mexanizm": "GnRH neyronlari hid plakodasidan ko'chadi",
+     "usmle": "Migratsiya buzilsa - Kallmann (anosmiya)",
+     "adashtirma": "Kallmannda FSH/LH past, yuqori emas"
+    }
+   ],
+   "formula": "Uyda burger (ochlik) va STOP (to'yinish), qor (oldingi - sovutish) va issiq qozon (orqa - isitish), quyosh (SCN), suv (ADH), ona (oksitotsin), burun (GnRH).",
+   "faktlar": [
+    "Lateral - ochlik, ventromedial - to'yinish",
+    "Oldingi - sovutish, orqa - isitish",
+    "SCN - sutkalik ritm",
+    "SAD POX",
+    "Preoptik - GnRH, Kallmann"
+   ],
+   "xatolar": [
+    "Lateral shikastda semirish deb javob berish",
+    "Oldingi va orqa yadro haroratini almashtirish",
+    "ADH orqa gipofizda sintezlanadi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m19_04.jpg",
+   "sarlavha": "Appetite signals: ghrelin, leptin and the munchies",
+   "sahna": {
+    "ufq": 0.48,
+    "osmon": [
+     "#fff59d",
+     "#fffde7"
+    ],
+    "yer": "#ffe0b2",
+    "shakllar": [
+     {
+      "matn": "Ventriculus",
+      "xy": [
+       0.14,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Textus adiposus",
+      "xy": [
+       0.5,
+       0.36
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus accumbens",
+      "xy": [
+       0.86,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "OVLT",
+      "xy": [
+       0.32,
+       0.95
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Area postrema",
+      "xy": [
+       0.68,
+       0.95
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🥣",
+      "xy": [
+       0.14,
+       0.28
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🧈",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🥱",
+      "xy": [
+       0.86,
+       0.28
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🍩",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🦛",
+      "xy": [
+       0.5,
+       0.56
+      ],
+      "s": 120,
+      "n": 5
+     },
+     {
+      "e": "🌿",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🧂",
+      "xy": [
+       0.32,
+       0.86
+      ],
+      "s": 95,
+      "n": 7
+     },
+     {
+      "e": "🤮",
+      "xy": [
+       0.68,
+       0.86
+      ],
+      "s": 95,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Bo'sh kosa",
+     "manosi": "Grelin - och oshqozondan",
+     "mexanizm": "Lateral gipotalamusni qo'zg'atadi",
+     "usmle": "Ghrelin makes you ghrow hunghry (GH ham)",
+     "adashtirma": "Grelin yog'dan emas, oshqozondan"
+    },
+    {
+     "obraz": "Sariyog'",
+     "manosi": "Leptin - yog' to'qimasidan",
+     "mexanizm": "Ventromedial yadro - to'yinish",
+     "usmle": "Leptin keeps you thin",
+     "adashtirma": "Leptin oshqozondan emas"
+    },
+    {
+     "obraz": "Esnayotgan yuz",
+     "manosi": "Uyqusizlik",
+     "mexanizm": "Grelin oshadi, leptin kamayadi",
+     "usmle": "Uyqusizlik semizlikka moyil qiladi",
+     "adashtirma": "Ikkalasi bir yo'nalishda o'zgarmaydi"
+    },
+    {
+     "obraz": "Donut",
+     "manosi": "Prader-Willi - grelin yuqori",
+     "mexanizm": "To'xtovsiz ochlik, giperfagiya",
+     "usmle": "Bolalikdagi semizlik + gipotoniya",
+     "adashtirma": "Leptin yetishmovchiligi bilan adashtirmang"
+    },
+    {
+     "obraz": "Semiz begemot",
+     "manosi": "Semizlarda leptin YUQORI",
+     "mexanizm": "Leptinga rezistentlik",
+     "usmle": "Leptin qo'shimchasi semizlikni davolamaydi",
+     "adashtirma": "Semizda leptin past emas"
+    },
+    {
+     "obraz": "Yashil barg",
+     "manosi": "Endokannabinoidlar - CB1",
+     "mexanizm": "Gipotalamus + nucleus accumbens",
+     "usmle": "Marixuana - 'the munchies'",
+     "adashtirma": "Faqat gipotalamus emas, mukofot tizimi ham"
+    },
+    {
+     "obraz": "Tuzdon",
+     "manosi": "OVLT - osmolyarlikni sezadi",
+     "mexanizm": "GET yo'q; chanqoq + ADH",
+     "usmle": "Lamina terminalisda joylashgan",
+     "adashtirma": "Area postrema bilan adashtirmang"
+    },
+    {
+     "obraz": "Qusayotgan yuz",
+     "manosi": "Area postrema - qusish markazi",
+     "mexanizm": "Uzunchoq miya, IV qorincha tubi; GET yo'q",
+     "usmle": "Xemoreseptor trigger zona (CTZ)",
+     "adashtirma": "Gipotalamus ichida emas"
+    }
+   ],
+   "formula": "Bo'sh kosa (grelin) ochlik, sariyog' (leptin) to'qlik; esnagan odam donut yeydi, semiz begemot leptinni sezmaydi, barg (CB1) ishtaha ochadi; tuz chanqatadi, area postrema qustiradi.",
+   "faktlar": [
+    "Grelin: oshqozon, ochlik, GH",
+    "Leptin: yog', to'yinish, semizlarda rezistentlik",
+    "Uyqusizlik: grelin oshadi, leptin kamayadi",
+    "Kannabinoidlar: gipotalamus + accumbens",
+    "OVLT - osmolyarlik, area postrema - qusish"
+   ],
+   "xatolar": [
+    "Semizda leptin past deb o'ylash",
+    "Grelin manbaini yog' deyish",
+    "OVLT va area postremani almashtirish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m19_05.jpg",
+   "sarlavha": "Pituitary commands and the craniopharyngioma rock",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#d1c4e9",
+     "#ede7f6"
+    ],
+    "yer": "#cfd8dc",
+    "shakllar": [
+     {
+      "matn": "Hypothalamus",
+      "xy": [
+       0.14,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hypophysis",
+      "xy": [
+       0.5,
+       0.36
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Saccus Rathke",
+      "xy": [
+       0.14,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Chiasma opticum",
+      "xy": [
+       0.5,
+       0.68
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "📜",
+      "xy": [
+       0.14,
+       0.28
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🍼",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "✂️",
+      "xy": [
+       0.86,
+       0.28
+      ],
+      "s": 95,
+      "n": 3
+     },
+     {
+      "e": "🪨",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "👀",
+      "xy": [
+       0.5,
+       0.56
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🚽",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "s": 95,
+      "n": 6
+     },
+     {
+      "e": "😴",
+      "xy": [
+       0.32,
+       0.86
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🌡️",
+      "xy": [
+       0.68,
+       0.86
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Buyruq qog'ozi",
+     "manosi": "Rilizing-gormonlar",
+     "mexanizm": "TRH-TSH, CRH-ACTH, GHRH-GH, GnRH-FSH/LH",
+     "usmle": "Portal tizim orqali old gipofizga",
+     "adashtirma": "Orqa gipofiz portal tizimdan foydalanmaydi"
+    },
+    {
+     "obraz": "Emizik shishasi",
+     "manosi": "Dopamin prolaktinni tormozlaydi",
+     "mexanizm": "Prolaktin GnRH ni tormozlaydi",
+     "usmle": "D2 blokatorlari - giperprolaktinemiya",
+     "adashtirma": "Prolaktin oyoqcha kesilsa OSHADI"
+    },
+    {
+     "obraz": "Qaychi",
+     "manosi": "Somatostatin GH ni kesadi",
+     "mexanizm": "GH (va TSH) ajralishi kamayadi",
+     "usmle": "Oktreotid - akromegaliyada",
+     "adashtirma": "Somatostatin GHRH emas, GHIH"
+    },
+    {
+     "obraz": "Toshli qoya",
+     "manosi": "Kraniofaringioma - kalsifikatli",
+     "mexanizm": "Ratke cho'ntagi qoldiqlari",
+     "usmle": "Bolada suprasellyar kalsifikatli kista",
+     "adashtirma": "Gipofiz adenomasi kalsifikatsiyalanmaydi"
+    },
+    {
+     "obraz": "Ikki ko'z yon tomonga qaramaydi",
+     "manosi": "Bitemporal gemianopsiya",
+     "mexanizm": "Chiasma opticum eziladi",
+     "usmle": "Chakka ko'rish maydonlari yo'qoladi",
+     "adashtirma": "Gomonim emas, bitemporal"
+    },
+    {
+     "obraz": "Unitaz",
+     "manosi": "Qandsiz diabet - ADH yo'q",
+     "mexanizm": "Poliuriya, polidipsiya",
+     "usmle": "Gipotalamik sindromning birinchi belgisi",
+     "adashtirma": "Qandli diabet emas"
+    },
+    {
+     "obraz": "Uxlayotgan yuz",
+     "manosi": "Holsizlik - CRH yo'q",
+     "mexanizm": "ACTH va kortizol pasayadi",
+     "usmle": "Uchlamchi buyrak usti yetishmovchiligi",
+     "adashtirma": "Addison emas (ACTH past)"
+    },
+    {
+     "obraz": "Termometr",
+     "manosi": "Harorat boshqaruvi buziladi",
+     "mexanizm": "Gipotalamik sindrom: DI + holsizlik + semizlik + harorat",
+     "usmle": "Bir nechta tizim birdan - gipotalamus",
+     "adashtirma": "Gipofiz o'zi haroratni boshqarmaydi"
+    }
+   ],
+   "formula": "Gipotalamus buyruq qog'ozi yozadi, dopamin shishani to'xtatadi, qaychi GH ni kesadi; qoya (kraniofaringioma) ko'zlarni yoniga qaratmaydi, unitaz, uyqu va termometr - gipotalamik sindrom.",
+   "faktlar": [
+    "TRH, CRH, GHRH, GnRH - old gipofiz",
+    "Dopamin - prolaktin, somatostatin - GH",
+    "Prolaktin GnRH ni tormozlaydi",
+    "Kraniofaringioma: Ratke, kalsifikat, bitemporal",
+    "Gipotalamik sindrom: DI, holsizlik, semizlik, harorat"
+   ],
+   "xatolar": [
+    "Somatostatinni rilizing-gormon deyish",
+    "Kraniofaringiomada gomonim gemianopsiya deyish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m19_06.jpg",
+   "sarlavha": "Limbic garden: horse, almond and the 5 F's",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#c8e6c9",
+     "#f1f8e9"
+    ],
+    "yer": "#a5d6a7",
+    "shakllar": [
+     {
+      "matn": "Hippocampus",
+      "xy": [
+       0.14,
+       0.4
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Amygdala",
+      "xy": [
+       0.14,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Gyrus cinguli",
+      "xy": [
+       0.47,
+       0.86
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Fornix",
+      "xy": [
+       0.19,
+       0.86
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🐎",
+      "xy": [
+       0.14,
+       0.28
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "📓",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "s": 95,
+      "n": 2
+     },
+     {
+      "e": "🤿",
+      "xy": [
+       0.86,
+       0.28
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🥜",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "s": 95,
+      "n": 4
+     },
+     {
+      "e": "👄",
+      "xy": [
+       0.5,
+       0.56
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🦠",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "s": 95,
+      "n": 6
+     },
+     {
+      "e": "⭕",
+      "xy": [
+       0.32,
+       0.86
+      ],
+      "s": 95,
+      "n": 7
+     },
+     {
+      "e": "🖐️",
+      "xy": [
+       0.68,
+       0.86
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Ot (hippo-campus = dengiz oti)",
+     "manosi": "Hippocampus - yangi xotira",
+     "mexanizm": "Qisqa xotirani uzoq xotiraga o'tkazadi",
+     "usmle": "Ikki tomonlama shikast - anterograd amneziya",
+     "adashtirma": "Eski xotiralar saqlanadi"
+    },
+    {
+     "obraz": "Bo'sh daftar",
+     "manosi": "Yangi narsa yozilmaydi",
+     "mexanizm": "Anterograd amneziya",
+     "usmle": "5 daqiqa oldingi suhbatni eslamaydi",
+     "adashtirma": "Retrograd amneziya bilan adashtirmang"
+    },
+    {
+     "obraz": "Kislorod niqobi",
+     "manosi": "CA1 neyronlari gipoksiyaga sezgir",
+     "mexanizm": "Yurak to'xtashi, CO, status epileptikus",
+     "usmle": "Reanimatsiyadan keyin amneziya",
+     "adashtirma": "Miyacha Purkinje ham sezgir, lekin xotira - CA1"
+    },
+    {
+     "obraz": "Bodom-yong'oq",
+     "manosi": "Amygdala - 'bodomsimon yadro'",
+     "mexanizm": "Qo'rquv va emotsional xotira",
+     "usmle": "Ikki tomonlama shikast - Klüver-Bucy",
+     "adashtirma": "Hippokamp emas, uning oldida"
+    },
+    {
+     "obraz": "Lablar",
+     "manosi": "Giperoraliya, giperfagiya, giperseksuallik",
+     "mexanizm": "Klüver-Bucy + ko'rish agnoziyasi",
+     "usmle": "Narsalarni og'izga soladi",
+     "adashtirma": "Bir tomonlama shikast yetmaydi"
+    },
+    {
+     "obraz": "Mikrob",
+     "manosi": "HSV-1 ensefaliti",
+     "mexanizm": "Chakka bo'laklarini tanlab zararlaydi",
+     "usmle": "Klüver-Bucy ning kam uchraydigan sababi",
+     "adashtirma": "HSV-2 emas"
+    },
+    {
+     "obraz": "Halqa",
+     "manosi": "Papez halqasi",
+     "mexanizm": "Hippokamp-fornix-mamillar-anterior talamus-cinguli",
+     "usmle": "Halqa uzilsa - xotira buziladi",
+     "adashtirma": "Gyrus cinguli ham limbik"
+    },
+    {
+     "obraz": "Besh barmoq",
+     "manosi": "5 F: Feeding, Fleeing, Fighting, Feeling, Sex",
+     "mexanizm": "Emotsiya, xotira, hid, xulq, ANS",
+     "usmle": "Limbik tizim funksiyalari",
+     "adashtirma": "Hid ham limbik tizimga kiradi"
+    }
+   ],
+   "formula": "Bog'da ot (hippokamp) bo'sh daftarga yoza olmaydi va kislorod niqobi kerak; bodom (amigdala) yonida lablar hamma narsani yeydi - mikrob (HSV) sababchi; halqa va besh barmoq - Papez va 5 F.",
+   "faktlar": [
+    "Hippokamp - anterograd amneziya",
+    "CA1 - gipoksiyaga eng sezgir",
+    "Amigdala ikki tomonlama - Klüver-Bucy",
+    "Klüver-Bucy sababi - HSV-1 ensefaliti",
+    "Limbik tizim: 5 F"
+   ],
+   "xatolar": [
+    "Hippokamp shikastida eski xotira yo'qoladi deyish",
+    "Klüver-Bucy ni hippokamp bilan bog'lash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m19_07.jpg",
+   "sarlavha": "Wernicke-Korsakoff bar: thiamine first",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#ffe0b2",
+     "#fff8e1"
+    ],
+    "yer": "#a1887f",
+    "shakllar": [
+     {
+      "rect": [
+       0.0,
+       0.5,
+       1.0,
+       0.56
+      ],
+      "rang": "#6d4c41"
+     },
+     {
+      "matn": "Thiaminum (B1)",
+      "xy": [
+       0.5,
+       0.36
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Corpora mamillaria",
+      "xy": [
+       0.5,
+       0.68
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Thalamus (MD)",
+      "xy": [
+       0.5,
+       0.735
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Transketolasum (RBC)",
+      "xy": [
+       0.86,
+       0.74
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🍺",
+      "xy": [
+       0.14,
+       0.28
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🍌",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "s": 105,
+      "n": 2
+     },
+     {
+      "e": "🍭",
+      "xy": [
+       0.86,
+       0.28
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🎣",
+      "xy": [
+       0.14,
+       0.62
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🥚",
+      "xy": [
+       0.5,
+       0.56
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🐝",
+      "xy": [
+       0.86,
+       0.62
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🌊",
+      "xy": [
+       0.32,
+       0.86
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🍂",
+      "xy": [
+       0.68,
+       0.86
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Pivo krujkasi",
+     "manosi": "Wernicke triadasi - CorONA beer",
+     "mexanizm": "Confusion, Ophthalmoplegia/Nystagmus, Ataxia",
+     "usmle": "Alkogolikda B1 yetishmovchiligi",
+     "adashtirma": "To'liq triada atigi ~1/3 da"
+    },
+    {
+     "obraz": "Banan",
+     "manosi": "Banana bag",
+     "mexanizm": "Tiamin + foliy kislota + magniy sulfat",
+     "usmle": "Alkogoliklarga v/i infuziya",
+     "adashtirma": "Faqat glyukoza berish xato"
+    },
+    {
+     "obraz": "Shirin konfet",
+     "manosi": "Glyukoza tiamindan KEYIN",
+     "mexanizm": "Glyukoza qolgan B1 ni sarflaydi",
+     "usmle": "Avval tiamin, keyin dekstroza",
+     "adashtirma": "Glyukoza Wernicke ni qo'zg'atishi mumkin"
+    },
+    {
+     "obraz": "Qarmoq",
+     "manosi": "Konfabulyatsiya (Korsakoff)",
+     "mexanizm": "Bo'lmagan baliq ovini hikoya qiladi",
+     "usmle": "Anterograd amneziya + konfabulyatsiya",
+     "adashtirma": "Bu ataylab yolg'on emas"
+    },
+    {
+     "obraz": "Kichraygan tuxum",
+     "manosi": "So'rg'ichsimon tanalar atrofiyasi",
+     "mexanizm": "~80% holatda; talamus MD ham",
+     "usmle": "MRT belgisi",
+     "adashtirma": "Hippokamp emas"
+    },
+    {
+     "obraz": "Ari (Be)",
+     "manosi": "Be APT - TPP fermentlari",
+     "mexanizm": "BCKD, alfa-KG DG, piruvat DG, transketolaza",
+     "usmle": "Miya va yurak birinchi zararlanadi",
+     "adashtirma": "Piruvat karboksilaza B1 ga bog'liq emas (biotin)"
+    },
+    {
+     "obraz": "To'lqin (ho'l)",
+     "manosi": "Ho'l beri-beri - yurak",
+     "mexanizm": "Vazodilatatsiya - yuqori chiqarishli yetishmovchilik",
+     "usmle": "Shish, taxikardiya, issiq qo'l-oyoq",
+     "adashtirma": "Past chiqarishli emas"
+    },
+    {
+     "obraz": "Quruq barg",
+     "manosi": "Quruq beri-beri - nervlar",
+     "mexanizm": "Simmetrik polineyropatiya, mushak atrofiyasi",
+     "usmle": "Ber1Ber1 = B1",
+     "adashtirma": "Yurak emas, periferik nerv"
+    }
+   ],
+   "formula": "Barda pivo (CorONA), avval banan (B1), keyin konfet (glyukoza); qarmoqli odam to'qiydi, ikki tuxum kichraygan; ari (Be APT) to'lqin (ho'l) va quruq barg (quruq beri-beri) orasida.",
+   "faktlar": [
+    "Wernicke: konfuziya, oftalmoplegiya, ataksiya - qaytuvchi",
+    "Korsakoff: amneziya, konfabulyatsiya - doimiy",
+    "Tiamin glyukozadan oldin",
+    "TPP: Be APT; tashxis - RBC transketolaza",
+    "Quruq beri-beri - nerv, ho'l - yurak"
+   ],
+   "xatolar": [
+    "Glyukozani tiamindan oldin berish",
+    "Korsakoffni qaytuvchi deb o'ylash",
+    "Ho'l beri-berini past chiqarishli deb o'ylash"
+   ]
+  }
  ]
 }
