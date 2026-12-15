@@ -7904,5 +7904,1409 @@
     "Ho'l beri-berini past chiqarishli deb o'ylash"
    ]
   }
+ ],
+ "20": [
+  {
+   "fayl": "usmle_rasmlar/m20_01.jpg",
+   "sarlavha": "Brain Hill: the upside-down man and three rivers",
+   "sahna": {
+    "ufq": 0.62,
+    "osmon": [
+     "#90caf9",
+     "#e3f2fd"
+    ],
+    "yer": "#a5d6a7",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.08,
+       0.3,
+       0.92,
+       1.05
+      ],
+      "rang": "#f8bbd0",
+      "chet": "#ad1457",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.47,
+       0.3,
+       0.53,
+       1.0
+      ],
+      "rang": "#64b5f6"
+     },
+     {
+      "matn": "Fissura longitudinalis (ACA)",
+      "xy": [
+       0.5,
+       0.97
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Gyrus praecentralis",
+      "xy": [
+       0.66,
+       0.38
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "MCA",
+      "xy": [
+       0.1,
+       0.93
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "PCA",
+      "xy": [
+       0.9,
+       0.2
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Circulus Willisi",
+      "xy": [
+       0.83,
+       0.93
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🦶",
+      "xy": [
+       0.5,
+       0.44
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🌊",
+      "xy": [
+       0.16,
+       0.72
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "🖐️",
+      "xy": [
+       0.34,
+       0.56
+      ],
+      "s": 150,
+      "n": 3
+     },
+     {
+      "e": "👄",
+      "xy": [
+       0.3,
+       0.8
+      ],
+      "s": 120,
+      "n": 4
+     },
+     {
+      "e": "👑",
+      "xy": [
+       0.66,
+       0.52
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🎥",
+      "xy": [
+       0.9,
+       0.34
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "💍",
+      "xy": [
+       0.7,
+       0.83
+      ],
+      "s": 100,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "O'rtadagi daryoga osilgan oyoq",
+     "manosi": "Oyoq va panja - medial yuzada (lobulus paracentralis)",
+     "mexanizm": "Gomunkulus boshini pastga qilib yotgan: oyoqlar yarim sharlar orasidagi yoriqda",
+     "usmle": "ACA insulti -> qarama-qarshi oyoq kuchsiz",
+     "adashtirma": "Oyoq lateral yuzada emas"
+    },
+    {
+     "obraz": "Yon tomondagi to'lqin",
+     "manosi": "MCA - lateral konveksitet daryosi",
+     "mexanizm": "MCA fissura lateralis dan chiqib butun yon yuzani suvlaydi",
+     "usmle": "MCA insulti: yuz + qo'l > oyoq",
+     "adashtirma": "Oyoqni MCA bilan bog'lamang"
+    },
+    {
+     "obraz": "Ulkan kaft",
+     "manosi": "Qo'l va barmoqlar po'stloqda juda katta joy egallaydi",
+     "mexanizm": "Nozik harakat va ko'p nerv - katta kortikal soha",
+     "usmle": "Kichik kortikal infarkt faqat qo'lni zararlashi mumkin",
+     "adashtirma": "Kattalik - tana o'lchamiga emas, innervatsiyaga bog'liq"
+    },
+    {
+     "obraz": "Katta lablar pastda",
+     "manosi": "Yuz, lab, til - lateralda, eng pastda, fissura lateralis yonida",
+     "mexanizm": "Somatotopik tartib: medialdan lateralga oyoq -> qo'l -> yuz",
+     "usmle": "MCA insultida yuz zararlanadi, ACA da deyarli yo'q",
+     "adashtirma": "Yuz tepada emas, pastda"
+    },
+    {
+     "obraz": "Toj",
+     "manosi": "Gyrus praecentralis - motor \"qirol\" (4-soha)",
+     "mexanizm": "Tractus corticospinalis shu yerdan boshlanadi va piramidada kesishadi",
+     "usmle": "Lezyon -> qarama-qarshi UMN falaj",
+     "adashtirma": "Sezgi gyrus postcentralis da"
+    },
+    {
+     "obraz": "Orqadagi kinoproyektor",
+     "manosi": "PCA - ensa bo'lagi, ko'rish",
+     "mexanizm": "PCA a. basilaris dan chiqib ensa bo'lagini ta'minlaydi",
+     "usmle": "PCA insulti -> qarama-qarshi gemianopsiya",
+     "adashtirma": "Ko'rish po'stlog'i MCA ning asosiy sohasi emas"
+    },
+    {
+     "obraz": "Uzuk (halqa)",
+     "manosi": "Willis halqasi - oldingi va orqa tizim anastomozi",
+     "mexanizm": "ACA - Acom - ICA - Pcom - PCA halqasi",
+     "usmle": "Berry anevrizma ko'pincha Acom da",
+     "adashtirma": "MCA halqaning o'z qismi emas"
+    }
+   ],
+   "formula": "Oyoq daryoda (ACA), kaft va lablar yon to'lqinda (MCA), toj tepada (motor), kino orqada (PCA), hammasi uzuk bilan bog'langan (Willis).",
+   "faktlar": [
+    "Oyoq - medial yuza, ACA",
+    "Yuz va qo'l - lateral yuza, MCA",
+    "Qo'l, lab, til - katta kortikal soha",
+    "Gyrus praecentralis - motor, postcentralis - sezgi",
+    "Willis halqasi oldingi va orqa tizimni bog'laydi"
+   ],
+   "xatolar": [
+    "Oyoqni MCA ga bog'lash",
+    "Gomunkulusda yuzni tepaga qo'yish",
+    "MCA ni Willis halqasining qismi deb hisoblash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m20_02.jpg",
+   "sarlavha": "The CEO's office: frontal lobe and the eye-pushers",
+   "sahna": {
+    "ufq": 0.66,
+    "osmon": [
+     "#ffe0b2",
+     "#fff8e1"
+    ],
+    "yer": "#bcaaa4",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.24,
+       0.55,
+       0.66
+      ],
+      "rang": "#ffffff",
+      "chet": "#6d4c41",
+      "en": 5,
+      "r": 12
+     },
+     {
+      "rect": [
+       0.58,
+       0.24,
+       0.95,
+       0.66
+      ],
+      "rang": "#e3f2fd",
+      "chet": "#1565c0",
+      "en": 5,
+      "r": 12
+     },
+     {
+      "matn": "Cortex praefrontalis",
+      "xy": [
+       0.3,
+       0.2
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Frontal eye field (area 8)",
+      "xy": [
+       0.765,
+       0.2
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Dementia frontotemporalis",
+      "xy": [
+       0.3,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "PPRF (pons)",
+      "xy": [
+       0.84,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "💼",
+      "xy": [
+       0.14,
+       0.4
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🎉",
+      "xy": [
+       0.31,
+       0.38
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "🎲",
+      "xy": [
+       0.46,
+       0.44
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🍔",
+      "xy": [
+       0.14,
+       0.8
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "👶",
+      "xy": [
+       0.36,
+       0.8
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "👀",
+      "xy": [
+       0.68,
+       0.44
+      ],
+      "s": 120,
+      "n": 6
+     },
+     {
+      "e": "⚡",
+      "xy": [
+       0.87,
+       0.44
+      ],
+      "s": 110,
+      "n": 7
+     },
+     {
+      "e": "🏃",
+      "xy": [
+       0.84,
+       0.8
+      ],
+      "s": 110,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Direktor portfeli",
+     "manosi": "Prefrontal po'stloq - ijro funksiyasi: reja, qaror, diqqat",
+     "mexanizm": "Frontal bo'lakning oldingi 2/3 qismi miyaning \"bosh direktori\"",
+     "usmle": "Lezyon kuchni emas, xulqni buzadi",
+     "adashtirma": "Prefrontal - motor po'stloq emas"
+    },
+    {
+     "obraz": "Ofisdagi bayram, noo'rin quvonch",
+     "manosi": "Disinhibitsiya - uyat-andishani yo'qotish",
+     "mexanizm": "Orbitofrontal tormoz yo'qoladi",
+     "usmle": "Frontal lob sindromi: noo'rin hazil, impulsivlik",
+     "adashtirma": "Klüver-Bucy bilan adashtirmang (giperoraliya yo'q)"
+    },
+    {
+     "obraz": "Zar tashlash",
+     "manosi": "Noto'g'ri mulohaza, xavfli qarorlar",
+     "mexanizm": "Dorsolateral prefrontal - rejalashtirish va oldindan ko'rish",
+     "usmle": "Pulga beparvo bo'lib qolgan bemor -> frontal",
+     "adashtirma": "Xotira odatda nisbatan saqlangan"
+    },
+    {
+     "obraz": "Burger",
+     "manosi": "Giperfagiya",
+     "mexanizm": "Frontal lob sindromida ishtaha ortadi",
+     "usmle": "Frontotemporal demensiya: xulq + ko'p yeyish",
+     "adashtirma": "Giperfagiya amigdala lezyonida ham bor"
+    },
+    {
+     "obraz": "Chaqaloq",
+     "manosi": "Primitiv reflekslar qaytadi (ushlash, so'rish)",
+     "mexanizm": "Frontal po'stloq ularni tormozlardi - tormoz yo'qoldi",
+     "usmle": "Kattada ushlash refleksi -> frontal lezyon",
+     "adashtirma": "Chaqaloqda bu normal"
+    },
+    {
+     "obraz": "Bir tomonga qaragan ko'zlar",
+     "manosi": "Destruktiv FEF lezyoni -> ko'zlar LEZYONGA qaraydi",
+     "mexanizm": "Sog' FEF ko'zni zararlangan tomonga itaradi",
+     "usmle": "MCA insulti: ko'zlar gemiplegiyadan uzoqqa",
+     "adashtirma": "PPRF da aksincha"
+    },
+    {
+     "obraz": "Chaqmoq",
+     "manosi": "FEF tutqanog'i -> ko'zlar fokusdan UZOQQA",
+     "mexanizm": "Qo'zg'algan FEF ko'zni qarama-qarshi tomonga itaradi",
+     "usmle": "Tutqanoqda bosh va ko'z fokusga qarshi buriladi",
+     "adashtirma": "Destruktiv lezyonning teskarisi"
+    },
+    {
+     "obraz": "Qarama-qarshi tomonga yugurayotgan odam",
+     "manosi": "PPRF (ko'prik) lezyoni -> ko'zlar lezyondan uzoqqa, falaj tomonga",
+     "mexanizm": "PPRF - o'z tomoniga qarash markazi",
+     "usmle": "Ko'prik insulti: ko'zlar falajlangan tomonga",
+     "adashtirma": "FEF bilan almashtirmang"
+    }
+   ],
+   "formula": "Direktor (prefrontal) bayram qilib (disinhibitsiya) zar tashlaydi, burger yeydi va chaqaloqdek ushlaydi; ko'zlar aybdorga qaraydi (FEF), chaqmoq ularni haydaydi (tutqanoq), ko'prikdagi odam qochadi (PPRF).",
+   "faktlar": [
+    "Prefrontal lezyon - xulq va shaxsiyat o'zgarishi",
+    "Frontal lob sindromi frontotemporal demensiyada",
+    "Primitiv reflekslar - frontal release signs",
+    "FEF destruktiv -> ko'zlar lezyonga",
+    "PPRF -> ko'zlar lezyondan uzoqqa"
+   ],
+   "xatolar": [
+    "FEF va PPRF lezyonida ko'z yo'nalishini almashtirish",
+    "Tutqanoq va destruktiv lezyonni bir xil deb o'ylash",
+    "Frontal sindromni Klüver-Bucy bilan adashtirish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m20_03.jpg",
+   "sarlavha": "Language town: broken mouth, word salad and a broken bridge",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#b3e5fc",
+     "#e1f5fe"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "rect": [
+       0.36,
+       0.53,
+       0.64,
+       0.6
+      ],
+      "rang": "#8d6e63",
+      "chet": "#4e342e",
+      "en": 3
+     },
+     {
+      "chiziq": [
+       [
+        0.36,
+        0.53
+       ],
+       [
+        0.5,
+        0.42
+       ],
+       [
+        0.64,
+        0.53
+       ]
+      ],
+      "rang": "#6d4c41",
+      "en": 8
+     },
+     {
+      "matn": "Broca (gyrus frontalis inferior)",
+      "xy": [
+       0.2,
+       0.16
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Wernicke (gyrus temporalis superior)",
+      "xy": [
+       0.79,
+       0.16
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Fasciculus arcuatus",
+      "xy": [
+       0.5,
+       0.66
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Dysarthria",
+      "xy": [
+       0.86,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Aphasia globalis",
+      "xy": [
+       0.14,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🧱",
+      "xy": [
+       0.1,
+       0.36
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "😤",
+      "xy": [
+       0.27,
+       0.38
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🥗",
+      "xy": [
+       0.73,
+       0.36
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "😊",
+      "xy": [
+       0.9,
+       0.38
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "👂",
+      "xy": [
+       0.82,
+       0.62
+      ],
+      "s": 90,
+      "n": 5
+     },
+     {
+      "e": "🦜",
+      "xy": [
+       0.5,
+       0.3
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "💥",
+      "xy": [
+       0.18,
+       0.8
+      ],
+      "s": 110,
+      "n": 7
+     },
+     {
+      "e": "🎺",
+      "xy": [
+       0.7,
+       0.84
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Singan g'ishtlar",
+     "manosi": "Broca afaziyasi - nutq uzuq-yuluq, ravon emas",
+     "mexanizm": "\"Broken boca\": og'iz singan, gap bo'lak-bo'lak chiqadi",
+     "usmle": "Chap gyrus frontalis inferior; o'ng qo'l-yuz kuchsiz",
+     "adashtirma": "Tushunish saqlangan"
+    },
+    {
+     "obraz": "Asabiy yuz",
+     "manosi": "Broca bemori o'z xatosini biladi - xafa",
+     "mexanizm": "Wernicke butun, u o'zini eshitib tushunadi",
+     "usmle": "Insight saqlangan = Broca",
+     "adashtirma": "Wernicke bemori xotirjam"
+    },
+    {
+     "obraz": "Salat",
+     "manosi": "Wernicke - so'z salati: ravon, lekin ma'nosiz",
+     "mexanizm": "Tushunish markazi yo'q: so'z tanlanmaydi, neologizmlar",
+     "usmle": "Chap gyrus temporalis superior (orqa)",
+     "adashtirma": "Duduqlanish va to'xtashlar yo'q"
+    },
+    {
+     "obraz": "Beparvo tabassum",
+     "manosi": "Wernicke bemori xatosini sezmaydi",
+     "mexanizm": "O'z nutqini ham tushunmaydi",
+     "usmle": "Insight yo'q, ko'pincha falaj ham yo'q",
+     "adashtirma": "Psixoz bilan adashtirish mumkin"
+    },
+    {
+     "obraz": "Quloq",
+     "manosi": "Wernicke eshitish po'stlog'i yonida - tushunish markazi",
+     "mexanizm": "Eshitilgan so'z shu yerda ma'noga aylanadi",
+     "usmle": "Buyruqni bajara olmaydi",
+     "adashtirma": "Eshitish o'zi normal"
+    },
+    {
+     "obraz": "Ko'prik ustidagi to'tiqush",
+     "manosi": "Fasciculus arcuatus - conduction afaziyasi: takrorlay olmaydi",
+     "mexanizm": "Wernicke -> Broca ko'prigi uzilgan",
+     "usmle": "Ravon + tushunadi + takrorlash yo'q",
+     "adashtirma": "Tushunish buzilmagan"
+    },
+    {
+     "obraz": "Portlash",
+     "manosi": "Global afaziya - Broca ham, Wernicke ham",
+     "mexanizm": "Katta chap MCA poyasi infarkti",
+     "usmle": "Gapirmaydi, tushunmaydi, takrorlamaydi + o'ng gemiplegiya",
+     "adashtirma": "Ikki alohida kichik insult shart emas"
+    },
+    {
+     "obraz": "Noto'g'ri chalinayotgan truba",
+     "manosi": "Dizartriya - talaffuz (motor) buzilishi",
+     "mexanizm": "Mushaklar yomon ishlaydi, til butun",
+     "usmle": "Yozma javob to'g'ri bo'lsa - dizartriya",
+     "adashtirma": "Afaziya emas"
+    }
+   ],
+   "formula": "Singan g'ishtlar oldida asabiy Broca, salat yonida jilmaygan Wernicke, ko'prikdagi to'tiqush takrorlay olmaydi, portlashda hammasi buziladi, truba esa faqat noto'g'ri chalinadi.",
+   "faktlar": [
+    "Broca: ravon emas, tushunadi, takrorlay olmaydi, xafa",
+    "Wernicke: ravon, tushunmaydi, takrorlay olmaydi, insight yo'q",
+    "Conduction: faqat takrorlash buzilgan (arcuate)",
+    "Global: hammasi buzilgan (katta MCA)",
+    "Dizartriya - motor, afaziya - til"
+   ],
+   "xatolar": [
+    "Broca afaziyasida tushunish buzilgan deb o'ylash",
+    "Conduction ni Wernicke bilan adashtirish",
+    "Dizartriyani afaziya deb atash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m20_04.jpg",
+   "sarlavha": "The half-world house: neglect and Gerstmann's office",
+   "sahna": {
+    "ufq": 0.64,
+    "osmon": [
+     "#d1c4e9",
+     "#ede7f6"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "rect": [
+       0.03,
+       0.22,
+       0.5,
+       0.66
+      ],
+      "rang": "#eeeeee",
+      "chet": "#9e9e9e",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.26,
+       0.22,
+       0.5,
+       0.66
+      ],
+      "rang": "#fff9c4",
+      "chet": "#9e9e9e",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.54,
+       0.22,
+       0.97,
+       0.66
+      ],
+      "rang": "#ffffff",
+      "chet": "#5e35b1",
+      "en": 5,
+      "r": 12
+     },
+     {
+      "matn": "Lobus parietalis dexter (non dominans)",
+      "xy": [
+       0.27,
+       0.17
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Gyrus angularis sinister (dominans)",
+      "xy": [
+       0.755,
+       0.17
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Neglectus hemispatialis",
+      "xy": [
+       0.27,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Syndroma Gerstmann",
+      "xy": [
+       0.76,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🕐",
+      "xy": [
+       0.38,
+       0.38
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🍽️",
+      "xy": [
+       0.38,
+       0.57
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🪒",
+      "xy": [
+       0.12,
+       0.8
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "👀",
+      "xy": [
+       0.36,
+       0.82
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "✍️",
+      "xy": [
+       0.63,
+       0.4
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🧮",
+      "xy": [
+       0.87,
+       0.4
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "☝️",
+      "xy": [
+       0.63,
+       0.82
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🔀",
+      "xy": [
+       0.87,
+       0.82
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Raqamlari faqat o'ngda turgan soat",
+     "manosi": "Neglect: soat chizishda chap yarmi bo'sh",
+     "mexanizm": "O'ng parietal - fazoga diqqat markazi",
+     "usmle": "O'ng parietal insulti -> chap neglect",
+     "adashtirma": "Bu ko'rish maydoni nuqsoni emas"
+    },
+    {
+     "obraz": "Yarim yeyilgan likopcha",
+     "manosi": "Bemor faqat o'ng yarmini yeydi",
+     "mexanizm": "Chap tomon idrok etilmaydi, garchi ko'rish normal bo'lsa ham",
+     "usmle": "Klassik vinyetka belgisi",
+     "adashtirma": "Gemianopsiyada bemor boshini burib ko'radi"
+    },
+    {
+     "obraz": "Ustara",
+     "manosi": "Yuzning faqat o'ng yarmini qiradi",
+     "mexanizm": "Chap tana yarmi ham \"yo'q\"",
+     "usmle": "Ko'pincha anozognoziya bilan",
+     "adashtirma": "Bu falaj tufayli emas"
+    },
+    {
+     "obraz": "Ikkala tomonga qaraydigan ko'zlar",
+     "manosi": "O'ng yarim shar ikkala tomonni kuzatadi -> o'ng neglect kam",
+     "mexanizm": "Chap yarim shar faqat o'ngni kuzatadi",
+     "usmle": "Neglect deyilsa - o'ng parietal",
+     "adashtirma": "Chap parietal -> neglect emas, Gerstmann"
+    },
+    {
+     "obraz": "Yozayotgan qo'l",
+     "manosi": "Agrafiya",
+     "mexanizm": "Dominant gyrus angularis yozuvni boshqaradi",
+     "usmle": "Gerstmann 1-belgisi",
+     "adashtirma": "Qo'l kuchi normal"
+    },
+    {
+     "obraz": "Cho'tlar (abak)",
+     "manosi": "Akalkuliya",
+     "mexanizm": "Dominant parietal - hisob-kitob bo'limi",
+     "usmle": "Gerstmann 2-belgisi",
+     "adashtirma": "Bu demensiya emas"
+    },
+    {
+     "obraz": "Ko'tarilgan barmoq",
+     "manosi": "Barmoq agnoziyasi",
+     "mexanizm": "Barmoqlarni nomlay yoki ko'rsata olmaydi",
+     "usmle": "Gerstmann 3-belgisi",
+     "adashtirma": "Barmoq sezgisi normal"
+    },
+    {
+     "obraz": "Aralash strelkalar",
+     "manosi": "O'ng-chapni ajrata olmaslik",
+     "mexanizm": "Tana sxemasi buzilgan",
+     "usmle": "Gerstmann 4-belgisi; hammasi chap gyrus angularis",
+     "adashtirma": "Neglect bilan adashtirmang"
+    }
+   ],
+   "formula": "O'ng uyda (o'ng parietal) soat, likopcha va soqol yarimta; chap ofisda (chap gyrus angularis) qo'l yoza olmaydi, cho't sanamaydi, barmoq adashadi, strelkalar aralashadi.",
+   "faktlar": [
+    "O'ng (nodominant) parietal -> chap neglect",
+    "Neglectda ko'rish va sezgi normal bo'lishi mumkin",
+    "O'ng tomonlama neglect kam uchraydi",
+    "Chap (dominant) parietal -> Gerstmann",
+    "Gerstmann: agrafiya, akalkuliya, barmoq agnoziyasi, o'ng-chap"
+   ],
+   "xatolar": [
+    "Neglectni chap parietal bilan bog'lash",
+    "Neglectni gemianopsiya deb o'ylash",
+    "Gerstmann ni o'ng tomonga qo'yish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m20_05.jpg",
+   "sarlavha": "Pie in the sky, pie on the floor: the vision cinema",
+   "sahna": {
+    "ufq": 0.58,
+    "osmon": [
+     "#4fc3f7",
+     "#e1f5fe"
+    ],
+    "yer": "#a1887f",
+    "shakllar": [
+     {
+      "rect": [
+       0.62,
+       0.2,
+       0.97,
+       0.56
+      ],
+      "rang": "#263238",
+      "chet": "#000000",
+      "en": 4,
+      "r": 8
+     },
+     {
+      "rect": [
+       0.66,
+       0.24,
+       0.93,
+       0.5
+      ],
+      "rang": "#eceff1"
+     },
+     {
+      "matn": "Ansa Meyer (lobus temporalis)",
+      "xy": [
+       0.26,
+       0.15
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Via Baum (lobus parietalis)",
+      "xy": [
+       0.26,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Cortex occipitalis (PCA)",
+      "xy": [
+       0.795,
+       0.15
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Corpus amygdaloideum",
+      "xy": [
+       0.62,
+       0.96
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Gyri temporales transversi",
+      "xy": [
+       0.36,
+       0.66
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🥧",
+      "xy": [
+       0.14,
+       0.3
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🥧",
+      "xy": [
+       0.14,
+       0.82
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "🎯",
+      "xy": [
+       0.73,
+       0.37
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🌗",
+      "xy": [
+       0.87,
+       0.37
+      ],
+      "s": 90,
+      "n": 4
+     },
+     {
+      "e": "🕶️",
+      "xy": [
+       0.9,
+       0.8
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🎧",
+      "xy": [
+       0.36,
+       0.48
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🍭",
+      "xy": [
+       0.56,
+       0.8
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🌸",
+      "xy": [
+       0.4,
+       0.84
+      ],
+      "s": 90,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Osmonda uchayotgan pirog",
+     "manosi": "Meyer's loop (temporal) -> qarama-qarshi YUQORI kvadrant",
+     "mexanizm": "Pastki retina tolalari chakka bo'lagi orqali aylanib o'tadi",
+     "usmle": "Temporal lobektomiyadan keyin \"pie in the sky\"",
+     "adashtirma": "Temporal = Tepa, parietal emas"
+    },
+    {
+     "obraz": "Polda yotgan pirog",
+     "manosi": "Baum's loop (parietal) -> qarama-qarshi PASTKI kvadrant",
+     "mexanizm": "Yuqori retina tolalari parietal bo'lakdan to'g'ri o'tadi",
+     "usmle": "Parietal insult: \"pie on the floor\" + neglect",
+     "adashtirma": "Parietal = Pastda (pol)"
+    },
+    {
+     "obraz": "Ekrandagi nishon markazi",
+     "manosi": "Makula saqlanadi - PCA insultida markaz omon",
+     "mexanizm": "Ensa qutbini MCA ham ta'minlaydi",
+     "usmle": "Gomonim gemianopsiya + o'qiy oladi -> PCA",
+     "adashtirma": "Tractus opticus lezyonida makula saqlanmaydi"
+    },
+    {
+     "obraz": "Yarim oy",
+     "manosi": "Ensa bo'lagi -> qarama-qarshi gomonim gemianopsiya",
+     "mexanizm": "Chiasmadan keyin har tomon qarama-qarshi maydonni ko'radi",
+     "usmle": "O'ng PCA -> chap gemianopsiya",
+     "adashtirma": "Bitemporal emas - u chiasma"
+    },
+    {
+     "obraz": "Qora ko'zoynak taqqan, lekin \"ko'raman\" deydigan odam",
+     "manosi": "Ikki tomonlama ensa -> kortikal ko'rlik; Anton - ko'rligini inkor qiladi",
+     "mexanizm": "Qorachiq refleksi po'stloqqa bormaydi -> normal",
+     "usmle": "A. basilaris uchiga emboliya",
+     "adashtirma": "Qorachiqlar reaksiyasi saqlangan"
+    },
+    {
+     "obraz": "Quloqchinlar",
+     "manosi": "Heschl burmalari - birlamchi eshitish po'stlog'i",
+     "mexanizm": "Har quloq ikkala tomonga ulanadi",
+     "usmle": "Faqat IKKI tomonlama lezyon kortikal karlik beradi",
+     "adashtirma": "Bir tomonlama lezyon karlik bermaydi"
+    },
+    {
+     "obraz": "Konfet (hamma narsani og'izga)",
+     "manosi": "Klüver-Bucy: ikki tomonlama amigdala",
+     "mexanizm": "Giperoraliya, giperfagiya, giperseksuallik, ko'rish agnoziyasi",
+     "usmle": "HSV-1 ensefalitidan keyin",
+     "adashtirma": "Hippokamp emas - u amneziya"
+    },
+    {
+     "obraz": "Gul",
+     "manosi": "Hid piyozchasi frontal ostida; temporalda birlamchi hid po'stlog'i (uncus)",
+     "mexanizm": "Hid talamusdan o'tmaydi",
+     "usmle": "Uncus fokusi - yoqimsiz hid aurasi",
+     "adashtirma": "Piyozcha temporal bo'lakda emas"
+    }
+   ],
+   "formula": "Osmonda pirog (Meyer, temporal), polda pirog (Baum, parietal); kinoda markaz nishoni omon (makula), ekranning yarmi qorong'i (PCA), qora ko'zoynakli odam ko'rmasa ham maqtanadi (Anton); quloqchin ikki tomonlama, konfet og'izga (amigdala), gul esa pastda (hid).",
+   "faktlar": [
+    "Meyer (temporal) -> yuqori kvadrant",
+    "Baum (parietal) -> pastki kvadrant",
+    "PCA -> gemianopsiya, makula saqlangan",
+    "Ikki tomonlama ensa -> kortikal ko'rlik, qorachiq refleksi normal",
+    "Klüver-Bucy - ikki tomonlama amigdala, HSV-1"
+   ],
+   "xatolar": [
+    "Meyer va Baum kvadrantlarini almashtirish",
+    "Bir tomonlama eshitish po'stlog'i karlik beradi deb o'ylash",
+    "Hid piyozchasini temporal bo'lakka joylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m20_06.jpg",
+   "sarlavha": "Lesion gallery: posture statues and the brainstem corridor",
+   "sahna": {
+    "ufq": 0.6,
+    "osmon": [
+     "#cfd8dc",
+     "#eceff1"
+    ],
+    "yer": "#b0bec5",
+    "shakllar": [
+     {
+      "rect": [
+       0.03,
+       0.2,
+       0.33,
+       0.62
+      ],
+      "rang": "#ffffff",
+      "chet": "#37474f",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "rect": [
+       0.36,
+       0.2,
+       0.66,
+       0.62
+      ],
+      "rang": "#ffffff",
+      "chet": "#37474f",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "rect": [
+       0.69,
+       0.2,
+       0.97,
+       0.62
+      ],
+      "rang": "#ffffff",
+      "chet": "#37474f",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "matn": "Supra nucleum rubrum",
+      "xy": [
+       0.18,
+       0.66
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Truncus encephali",
+      "xy": [
+       0.51,
+       0.66
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Mesencephalon dorsale",
+      "xy": [
+       0.83,
+       0.66
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Formatio reticularis",
+      "xy": [
+       0.11,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus subthalamicus",
+      "xy": [
+       0.31,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Vermis cerebelli",
+      "xy": [
+       0.5,
+       0.97
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "FLM",
+      "xy": [
+       0.86,
+       0.97
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🫀",
+      "xy": [
+       0.18,
+       0.4
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🧍",
+      "xy": [
+       0.51,
+       0.4
+      ],
+      "s": 140,
+      "n": 2
+     },
+     {
+      "e": "🌅",
+      "xy": [
+       0.83,
+       0.4
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "😴",
+      "xy": [
+       0.11,
+       0.82
+      ],
+      "s": 90,
+      "n": 4
+     },
+     {
+      "e": "🤾",
+      "xy": [
+       0.31,
+       0.82
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "⛵",
+      "xy": [
+       0.52,
+       0.82
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🚧",
+      "xy": [
+       0.72,
+       0.82
+      ],
+      "s": 90,
+      "n": 7
+     },
+     {
+      "e": "👁️",
+      "xy": [
+       0.9,
+       0.82
+      ],
+      "s": 90,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Yurak (qo'llar yurak oldida)",
+     "manosi": "Dekortikatsion poza: qo'llar bukilgan, oyoqlar yozilgan",
+     "mexanizm": "Qizil yadro saqlangan -> rubrospinal qo'lni bukadi",
+     "usmle": "Lezyon qizil yadrodan yuqori; \"hands near the cor\"",
+     "adashtirma": "Prognoz deserebratsiondan yaxshiroq"
+    },
+    {
+     "obraz": "Tik qotib turgan haykal",
+     "manosi": "Deserebratsion poza: hammasi yozilgan",
+     "mexanizm": "Qizil yadro yo'qolgan, faqat vestibulospinal qoladi",
+     "usmle": "Miya ustuni lezyoni, prognoz yomonroq",
+     "adashtirma": "Qo'llar bukilmagan"
+    },
+    {
+     "obraz": "Botayotgan quyosh",
+     "manosi": "Parinaud: yuqoriga qaray olmaydi",
+     "mexanizm": "Dorsal o'rta miya (tektum) bosilgan",
+     "usmle": "Pineal o'sma, light-near dissotsiatsiya",
+     "adashtirma": "Gorizontal qarash normal"
+    },
+    {
+     "obraz": "Uxlayotgan yuz",
+     "manosi": "RAS lezyoni -> koma",
+     "mexanizm": "Retikulyar formatsiya po'stloqni uyg'otadi",
+     "usmle": "Kichik miya ustuni lezyoni ham koma beradi",
+     "adashtirma": "Bir tomonlama po'stloq lezyoni koma bermaydi"
+    },
+    {
+     "obraz": "To'p uloqtirayotgan sportchi",
+     "manosi": "Subtalamik yadro -> qarama-qarshi gemiballizm",
+     "mexanizm": "STN qo'zg'atishi yo'qoladi -> talamus ortiqcha faol",
+     "usmle": "Gipertenziv lakunar infarkt",
+     "adashtirma": "Bazal gangliyada tremor, xoreya, atetoz"
+    },
+    {
+     "obraz": "Chayqalayotgan qayiq",
+     "manosi": "Vermis -> tana ataksiyasi (\"mast dengizchi\")",
+     "mexanizm": "Markaziy miyacha - markaziy tana",
+     "usmle": "Alkogolizmda vermis degeneratsiyasi",
+     "adashtirma": "Yarim shar lezyoni - qo'l-oyoq, ipsilateral"
+    },
+    {
+     "obraz": "To'siq",
+     "manosi": "MLF lezyoni -> INO",
+     "mexanizm": "VI yadro va qarama-qarshi III yadro orasidagi ko'prik uzilgan",
+     "usmle": "Adduksiya yo'q, qarama-qarshi ko'zda nistagm",
+     "adashtirma": "Konvergensiya saqlangan"
+    },
+    {
+     "obraz": "Ko'z",
+     "manosi": "INO + yosh bemor -> tarqoq skleroz",
+     "mexanizm": "Demielinizatsiya MLF ni tanlab zararlaydi",
+     "usmle": "Ikki tomonlama INO - MS",
+     "adashtirma": "Keksalarda - insult"
+    }
+   ],
+   "formula": "Birinchi haykal qo'lini yuragiga qo'ygan (dekortikatsion), ikkinchisi tik qotgan (deserebratsion), uchinchisi quyosh botishiga qaraydi (Parinaud); pastda sportchi uloqtiradi (STN), uxlovchi uxlaydi (RAS), qayiq chayqaladi (vermis), to'siq ko'zni to'xtatadi (MLF).",
+   "faktlar": [
+    "Dekortikatsion - qizil yadrodan yuqori, qo'llar bukilgan",
+    "Deserebratsion - miya ustuni, hammasi yozilgan, prognoz yomon",
+    "Parinaud - yuqoriga qarash falaji, pinealoma",
+    "STN -> qarama-qarshi gemiballizm",
+    "MLF -> INO, tarqoq skleroz"
+   ],
+   "xatolar": [
+    "Dekortikatsion va deserebratsion lezyon joyini almashtirish",
+    "INO da konvergensiya ham yo'qoladi deb o'ylash",
+    "Vermis va yarim shar belgilarini adashtirish"
+   ]
+  }
  ]
 }

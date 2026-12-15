@@ -18902,6 +18902,1220 @@
         "Kraniofaringioma (Ratke cho'ntagi): bitemporal gemianopsiya + gipotalamik sindrom (DI, holsizlik, semizlik, harorat buzilishi).",
         "Limbik tizim (5 F): amigdala - Klüver-Bucy, hippokamp - anterograd amneziya (CA1 gipoksiyaga sezgir); B1 yetishmovchiligi - Wernicke (CorONA), Korsakoff (konfabulyatsiya), beri-beri; tiamin glyukozadan oldin."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 8-dars: bosh miya po'stlog'i, afaziyalar va tez-tez uchraydigan lezyonlar",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/8-lesson._Crebral_cortex_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Cerebral cortex: the four lobes",
+          "bandlar": [
+            "Cortex = outer gray layer folded into gyri and sulci",
+            "Central sulcus separates frontal from parietal lobe",
+            "Lateral (Sylvian) fissure separates temporal lobe below",
+            "Occipital lobe lies behind the parieto-occipital fissure"
+          ],
+          "izoh": "🧠 Bosh miya po'stlog'i (cortex cerebri) - yarim sharlarning ustki kulrang qavati. U burmalar (gyrus) va egatlarga (sulcus) yig'ilgan, shuning uchun kichik bosh suyagiga katta yuza sig'adi.\n\n🔸 To'rtta asosiy bo'lak va chegaralari:\n• Lobus frontalis (peshona) - sulcus centralis (Rolandi) oldida;\n• Lobus parietalis (tepa) - sulcus centralis orqasida, fissura parietooccipitalis gacha;\n• Lobus temporalis (chakka) - fissura lateralis (Sylvii) ostida;\n• Lobus occipitalis (ensa) - eng orqada.\n\n🔸 Asosiy qoida: har bir bo'lakning o'z vazifasi bor, shuning uchun lezyon QAYERDA bo'lsa, belgilar ham shunga qarab o'zgaradi. Klinik vinyetkada simptomlardan joyni topish - USMLE ning asosiy talabi.\n\n🧭 Yuzdan orqaga eslang: Fikrlaydi va harakatlantiradi (frontal) -> Paypaslaydi (parietal) -> Tinglaydi (temporal, quloq yonida) -> Ko'radi (occipital).\n\n🖼 Atlasda (o'ng yarim shar, yon tomondan): Lobus frontalis, parietalis, temporalis, occipitalis, Sulcus centralis, Fissura cerebri lateralis, Gyrus frontalis inferior (pars opercularis, triangularis).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_01.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Central sulcus: precentral and postcentral gyri",
+          "bandlar": [
+            "Gyrus centralis anterior = primary motor cortex (area 4)",
+            "Gyrus centralis posterior = primary somatosensory cortex (3,1,2)",
+            "Both run from the vertex down to the lateral fissure",
+            "Each controls/feels the CONTRALATERAL half of the body"
+          ],
+          "izoh": "🧭 Yuqoridan qaralganda sulcus centralis (Rolandi) aniq ko'rinadi: u ikki muhim burmani ajratadi.\n\n🔸 Gyrus centralis anterior (praecentralis) - frontal bo'lakda:\n• birlamchi motor po'stloq (Brodmann 4-soha);\n• tractus corticospinalis va corticobulbaris shu yerdan boshlanadi;\n• qarama-qarshi tomondagi ixtiyoriy harakatni boshqaradi.\n\n🔸 Gyrus centralis posterior (postcentralis) - parietal bo'lakda:\n• birlamchi somatosensor po'stloq (3, 1, 2-sohalar);\n• talamusning VPL (tana) va VPM (yuz) yadrolaridan signal oladi;\n• qarama-qarshi tomon teginish, og'riq, harorat, proprioseptsiyani his qiladi.\n\n💡 USMLE: \"qo'lda kuchsizlik + giperrefleksiya\" -> precentral; \"qo'lda sezgi yo'qolishi, kuch normal\" -> postcentral. Ikkalasida ham belgilar QARAMA-QARSHI tomonda.\n\n🖼 Atlasda (yuqoridan): Gyrus centralis anterior et posterior, Sulcus centralis, Gyrus supramarginalis, Gyrus angularis, Sulcus interparietalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_02.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Medial surface of the hemisphere",
+          "bandlar": [
+            "Paracentral lobule continues motor and sensory strips medially",
+            "Leg and foot are represented here (ACA territory)",
+            "Cingulate gyrus wraps the corpus callosum (limbic)",
+            "Cuneus and lingual gyrus flank the calcarine fissure (vision)"
+          ],
+          "izoh": "🔍 Yarim sharning medial (ichki) yuzasi - ikki yarim shar orasidagi yoriqqa (fissura longitudinalis) qaragan tomon.\n\n🔸 Lobulus paracentralis - precentral va postcentral burmalarning medial davomi. Bu yerda OYOQ va panja (hamda siydik pufagi nazorati) joylashgan. Qon bilan a. cerebri anterior (ACA) ta'minlaydi.\n\n🔸 Gyrus cinguli - corpus callosumni o'rab turadi; limbik tizim qismi (emotsiya, motivatsiya).\n\n🔸 Fissura calcarina - ensa bo'lagida, birlamchi ko'rish po'stlog'i (17-soha) uning ikki labida:\n• yuqorida - cuneus (ko'rish maydonining PASTKI qismi);\n• pastda - gyrus lingualis (ko'rish maydonining YUQORI qismi).\n\n🔸 Pastda: uncus va gyrus hippocampi (parahippokampal) - hid va xotira bilan bog'liq.\n\n💡 USMLE: ACA insultida oyoq zararlanadi, chunki oyoq sohasi aynan medial yuzada.\n\n🖼 Atlasda: Lobulus paracentralis, Gyrus cinguli, Praecuneus, Cuneus, Fissura calcarina, Gyrus lingualis, Uncus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Homunculus: the body map on the cortex",
+          "bandlar": [
+            "Somatotopic map in the precentral and postcentral gyri",
+            "Foot/leg medial (in the fissure), face/tongue lowest laterally",
+            "Hand, lips and face have huge areas: rich innervation",
+            "Explains why a small lesion gives a focal deficit"
+          ],
+          "izoh": "👤 Gomunkulus (\"kichik odam\") - motor va sezgi po'stlog'idagi tana xaritasi. Tananing har bir qismi po'stloqda o'z joyiga ega (somatotopik tartib).\n\n🔸 Joylashuv tartibi (medialdan lateralga):\n• jinsiy a'zolar, panja, oyoq - medial yuzada (yarim sharlar orasida);\n• son, tana, yelka - yarim shar tepasida;\n• qo'l, kaft, barmoqlar - yon yuzada;\n• yuz, lab, til, halqum - eng pastda, fissura lateralis yonida.\n\n🔸 Nega xarita \"buzilgan\"? Qo'l, barmoqlar, lab va til juda nozik ishlaydi va ko'p nerv bilan ta'minlangan - shuning uchun ular po'stloqda katta joy egallaydi. Orqa va tana esa kichik.\n\n💡 USMLE: lezyon xaritaning qaysi qismiga tushsa, o'sha tana qismi zararlanadi: masalan, lateral pastki qism -> yuz va qo'l, medial qism -> oyoq.\n\n🧠 Tasavvur: miya tepasidan boshini pastga osiltirib yotgan odam - oyoqlari o'rtadagi yoriqqa tushgan, yuzi esa yon tomonda pastda.\n\n🖼 Sxemada: koronar kesimda gomunkulus qismlari va ularning nisbiy kattaligi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_04.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Motor vs sensory homunculus",
+          "bandlar": [
+            "Motor: precentral gyrus (area 4), origin of corticospinal tract",
+            "Sensory: postcentral gyrus (areas 3, 1, 2)",
+            "Same somatotopic order on both sides of the central sulcus",
+            "Lesion: contralateral weakness vs contralateral sensory loss"
+          ],
+          "izoh": "⚖️ Ikkita gomunkulus bor va ular sulcus centralis ning ikki tomonida yonma-yon yotadi.\n\n🔸 Motor gomunkulus - gyrus praecentralis (frontal bo'lak, 4-soha):\n• ixtiyoriy harakat buyrug'ini beradi;\n• tractus corticospinalis piramidada kesishgani uchun QARAMA-QARSHI tomonni boshqaradi;\n• lezyon -> qarama-qarshi tomonda UMN tipidagi falaj.\n\n🔸 Sezgi gomunkulusi - gyrus postcentralis (parietal bo'lak, 3, 1, 2-sohalar):\n• teginish, vibratsiya, proprioseptsiya, og'riq va harorat;\n• lezyon -> qarama-qarshi tomonda sezgi yo'qolishi.\n\n🔸 Ikkalasining xaritasi bir xil: oyoq medialda, yuz lateral pastda. Shuning uchun bitta arteriya insulti odatda ham harakatni, ham sezgini bir xil tana qismida buzadi.\n\n💡 USMLE: \"qarama-qarshi yuz va qo'lda kuchsizlik VA sezgi yo'qolishi, oyoq deyarli normal\" - MCA; \"oyoqda ko'proq\" - ACA.\n\n🖼 Sxemada: qizil - precentral (motor), ko'k - postcentral (sezgi) burma.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Homunculus and its arteries: ACA vs MCA",
+          "bandlar": [
+            "ACA supplies the medial surface: contralateral leg and foot",
+            "MCA supplies the lateral convexity: face, hand and arm",
+            "MCA stroke: face + arm > leg weakness and sensory loss",
+            "ACA stroke: leg > arm; face largely spared"
+          ],
+          "izoh": "🩸 Gomunkulus xaritasini qon tomir xaritasi bilan solishtirish - insultni joylashtirishning eng tez yo'li.\n\n🔸 A. cerebri anterior (ACA):\n• yarim sharning medial yuzasini (lobulus paracentralis) ta'minlaydi;\n• u yerda OYOQ va panja joylashgan;\n• ACA infarkti -> qarama-qarshi oyoqda kuchsizlik va sezgi yo'qolishi; qo'l kamroq, yuz deyarli saqlanadi.\n\n🔸 A. cerebri media (MCA):\n• lateral (yon) yuzani - konveksitetni ta'minlaydi;\n• u yerda YUZ, qo'l, kaft;\n• MCA infarkti -> qarama-qarshi yuz va qo'lda kuchsizlik va sezgi yo'qolishi, oyoq kamroq; dominant yarim sharda afaziya, nodominantda neglect.\n\n💡 USMLE kaliti: \"oyoq > qo'l\" = ACA; \"yuz va qo'l > oyoq\" = MCA.\n\n🧠 Eslab qoling: oyoqlar o'rtadagi \"daryo\"ga (ACA) tushib turibdi, yuz va qo'llar yon tomondagi \"dengiz\"da (MCA).\n\n🖼 Sxemada: koronar kesimda ko'k - ACA (medial), jigarrang - MCA (lateral) sohasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Circle of Willis: anatomy",
+          "bandlar": [
+            "Ring of arteries around the optic chiasm and hypothalamus",
+            "Anterior: ACAs joined by the anterior communicating artery",
+            "Lateral: ICAs linked to PCAs by posterior communicating arteries",
+            "Posterior: PCAs from the basilar artery (vertebrobasilar)"
+          ],
+          "izoh": "⭕ Circulus arteriosus cerebri (Willisi) - miya asosidagi arterial halqa. U sella turcica ustida, chiasma opticum, tuber cinereum va so'rg'ichsimon tanalarni (corpora mamillaria) o'rab turadi.\n\n🔸 Halqa qismlari (oldindan orqaga):\n• a. communicans anterior - ikkala ACA ni bog'laydi;\n• aa. cerebri anteriores (ACA, A1 qismi);\n• aa. carotides internae (ICA) uchlari;\n• aa. communicantes posteriores - ICA ni PCA bilan bog'laydi;\n• aa. cerebri posteriores (PCA, P1 qismi) - a. basilaris ning oxirgi shoxlari.\n\n🔸 A. cerebri media (MCA) - ICA ning davomi; halqaning o'ziga kirmaydi, lekin undan chiqadi.\n\n🔸 Orqa tizim: ikki a. vertebralis -> a. basilaris -> PCA lar.\n\n💡 USMLE: berry (qopchasimon) anevrizmalar aynan shu halqada, ko'pincha a. communicans anterior da uchraydi.\n\n🖼 Atlasda (miya asosi): A. cerebri anterior, media, posterior, A. communicans anterior et posterior, A. carotis interna, A. basilaris, Aa. vertebrales.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_07.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Circle of Willis: a collateral bypass",
+          "bandlar": [
+            "Links the anterior (carotid) and posterior (vertebrobasilar) systems",
+            "Slow carotid occlusion can be compensated through the ring",
+            "Often incomplete; acute occlusions outpace collaterals",
+            "Anterior communicating artery: most common berry aneurysm site"
+          ],
+          "izoh": "🔗 Willis halqasining asosiy vazifasi - anastomoz: oldingi (ICA) va orqa (vertebrobazilyar) qon aylanish tizimlarini bog'lash.\n\n🔸 Qanday ishlaydi?\n• bir ICA asta-sekin torayib yopilsa, qon ikkinchi ICA dan a. communicans anterior orqali o'tadi;\n• yoki a. basilaris dan a. communicans posterior orqali oldinga oqadi;\n• shuning uchun sekin rivojlangan stenoz belgisiz kechishi mumkin.\n\n🔸 Cheklovlari:\n• ko'p odamda halqa TO'LIQ emas (bir segment ingichka yoki yo'q);\n• to'satdan (o'tkir) emboliyada kollaterallar ulgurmaydi -> infarkt;\n• halqadan keyingi shoxlar (ACA, MCA, PCA distal qismi) uchun anastomoz kuchsiz.\n\n💡 USMLE: Willis halqasi tarmoqlanish joylarida qopchasimon anevrizmalar hosil bo'ladi; eng ko'p - a. communicans anterior. Yorilsa -> subaraxnoidal qon quyilish (\"hayotimdagi eng kuchli bosh og'rig'i\").\n\n🖼 Sxemada: halqaning barcha qismlari va ularga quyiladigan arteriyalar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_08.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "ACA territory: the medial surface",
+          "bandlar": [
+            "ACA runs in the longitudinal fissure over the corpus callosum",
+            "Supplies medial frontal and parietal lobes (paracentral lobule)",
+            "Infarct: contralateral leg/foot weakness and sensory loss",
+            "Medial prefrontal damage may add behavioral change"
+          ],
+          "izoh": "🩸 A. cerebri anterior (ACA) ICA dan chiqib, fissura longitudinalis ichida corpus callosum ustida orqaga yuradi.\n\n🔸 Ta'minlaydigan sohalari:\n• frontal va parietal bo'laklarning medial yuzasi;\n• lobulus paracentralis - oyoq va panjaning motor va sezgi sohasi;\n• corpus callosum ning katta qismi;\n• fissura parietooccipitalis gacha.\n\n🔸 ACA infarkti belgilari:\n• qarama-qarshi OYOQ va panjada kuchsizlik va sezgi yo'qolishi;\n• qo'l kamroq, yuz deyarli saqlanadi;\n• medial prefrontal soha zararlansa - xulq o'zgarishi, abuliya (tashabbussizlik).\n\n🔸 Orqaroqda - a. cerebri posterior (PCA): cuneus va fissura calcarina sohasini ta'minlaydi.\n\n💡 USMLE: \"faqat o'ng oyoq kuchsiz va sezgisi past, qo'l va yuz normal\" -> chap ACA.\n\n🖼 Atlasda (medial yuza arteriyalari): A. cerebri anterior, A. cerebri posterior, A. communicans anterior et posterior, Corpus callosum, Cuneus, Fissura calcarina.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_09.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "MCA territory: the lateral convexity",
+          "bandlar": [
+            "Largest territory: most of the lateral hemisphere surface",
+            "Face and arm motor/sensory, Broca and Wernicke areas",
+            "Also optic radiations (Meyer and Baum loops) and FEF",
+            "Most common site of ischemic stroke"
+          ],
+          "izoh": "🌊 A. cerebri media (MCA) - ICA ning to'g'ridan-to'g'ri davomi. U fissura lateralis ichidan chiqib, yarim sharning butun yon yuzasiga tarqaladi.\n\n🔸 MCA sohasidagi muhim tuzilmalar:\n• precentral va postcentral burmalarning yuz va qo'l qismi;\n• Broca (frontal) va Wernicke (temporal) markazlari - dominant yarim sharda;\n• parietal po'stloq (fazoviy idrok);\n• frontal eye fields;\n• ko'rish nurlanishi (radiatio optica): Meyer va Baum yo'llari.\n\n🔸 MCA infarkti:\n• qarama-qarshi yuz va qo'lda kuchsizlik va sezgi yo'qolishi (oyoq kamroq);\n• dominant (chap) - afaziya; nodominant (o'ng) - hemispatial neglect;\n• ko'zlar lezyon tomonga qaraydi (FEF);\n• qarama-qarshi gomonim gemianopsiya yoki kvadrant anopsiya.\n\n💡 USMLE: MCA - ishemik insultning eng ko'p uchraydigan joyi.\n\n🖼 Sxemada: pushti - MCA sohasi, binafsha - PCA (ensa).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "PCA territory: occipital lobe and more",
+          "bandlar": [
+            "PCA arises from the basilar artery (posterior circulation)",
+            "Supplies occipital lobe, inferior temporal lobe and thalamus",
+            "Infarct: contralateral homonymous hemianopia, macula spared",
+            "Bilateral PCA infarcts: cortical blindness"
+          ],
+          "izoh": "🎥 A. cerebri posterior (PCA) - a. basilaris ning oxirgi shoxlari; orqa (vertebrobazilyar) tizimga tegishli.\n\n🔸 Ta'minlaydigan sohalari:\n• ensa bo'lagi - birlamchi ko'rish po'stlog'i (fissura calcarina);\n• chakka bo'lagining pastki-medial yuzasi (hippokamp qismi);\n• talamus (chuqur shoxlar) va o'rta miya.\n\n🔸 PCA infarkti belgilari:\n• qarama-qarshi gomonim gemianopsiya;\n• ko'pincha MAKULA SAQLANADI (MCA ham ensa qutbini ta'minlaydi);\n• talamus zararlansa - qarama-qarshi sezgi buzilishi;\n• ikki tomonlama -> kortikal ko'rlik.\n\n💡 USMLE: \"to'satdan ko'rish maydonining yarmi yo'qoldi, kuch va nutq normal, markaziy ko'rish saqlangan\" -> qarama-qarshi PCA.\n\n🖼 Sxemada: binafsha - PCA sohasi (ensa bo'lagi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Frontal lobe: the largest lobe",
+          "bandlar": [
+            "Largest lobe, in front of the central sulcus",
+            "Movement and its planning; thinking, feeling, deciding",
+            "Key areas: motor cortex, FEF, Broca area, prefrontal cortex",
+            "Supplied mainly by MCA (lateral) and ACA (medial)"
+          ],
+          "izoh": "🏢 Frontal (peshona) bo'lak - eng katta bo'lak; sulcus centralis oldida, fissura lateralis ustida joylashgan.\n\n🔸 Umumiy vazifalari:\n• harakat va uni rejalashtirish;\n• fikrlash, his qilish, tasavvur qilish;\n• qaror qabul qilish, xulq va shaxsiyat.\n\n🔸 To'rtta asosiy sohasi:\n• motor po'stloq (gyrus praecentralis) - qarama-qarshi ixtiyoriy harakat;\n• frontal eye fields (8-soha) - ko'zlarni boshqarish;\n• Broca markazi (gyrus frontalis inferior, dominant) - nutq hosil qilish;\n• prefrontal po'stloq (oldingi 2/3) - shaxsiyat, ijro funksiyasi.\n\n🔸 Burmalar: gyrus frontalis superior, medius, inferior; inferior burma pars opercularis, triangularis va orbitalis ga bo'linadi.\n\n💡 USMLE: frontal lezyon belgilari - qarama-qarshi falaj, Broca afaziyasi, ko'zning lezyonga og'ishi, xulq buzilishi (disinhibitsiya).\n\n🖼 Atlasda: Lobus frontalis, Gyrus frontalis superior, medius, inferior, Sulcus praecentralis, Pars opercularis, triangularis, orbitalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_12.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Primary motor cortex lesion",
+          "bandlar": [
+            "Area 4: precentral gyrus, origin of corticospinal fibers",
+            "Lesion: contralateral UMN weakness in the mapped body part",
+            "Spasticity, hyperreflexia, Babinski sign (after acute phase)",
+            "Fibers cross in the medullary pyramids: hence contralateral"
+          ],
+          "izoh": "👑 Birlamchi motor po'stloq (4-soha) - gyrus praecentralis. Bu yerdagi katta piramidal (Betz) hujayralarning aksonlari tractus corticospinalis ni hosil qiladi.\n\n🔸 Nega qarama-qarshi tomon? Tolalar uzunchoq miyaning piramidalarida (decussatio pyramidum) kesishadi. Shuning uchun o'ng po'stloq chap tanani boshqaradi.\n\n🔸 Lezyon belgilari (yuqori motoneyron, UMN):\n• qarama-qarshi tomonda kuchsizlik (parez yoki falaj);\n• spastiklik, giperrefleksiya;\n• Babinski belgisi musbat;\n• atrofiya kam (faqat ishlatmaslikdan);\n• o'tkir davrda falaj bo'shashgan bo'lishi mumkin (\"spinal/serebral shok\").\n\n🔸 Gomunkulus bo'yicha: faqat zararlangan qism falajlanadi - masalan, kichik kortikal infarkt faqat qo'l yoki yuzni zararlaydi.\n\n💡 USMLE: UMN (spastik, Babinski +) va LMN (atrofiya, fasikulyatsiya, giporefleksiya) belgilarini ajrating.\n\n🖼 Sxemada: gyrus praecentralis va undagi lezyon.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Frontal eye fields (area 8)",
+          "bandlar": [
+            "Posterior middle frontal gyrus, Brodmann area 8",
+            "Drives conjugate gaze of BOTH eyes to the OPPOSITE side",
+            "Controls voluntary saccades (fast jumps, as in reading)",
+            "Helps track objects; acts via the contralateral PPRF"
+          ],
+          "izoh": "👀 Frontal eye fields (FEF) - frontal bo'lakda, gyrus frontalis medius ning orqa qismida joylashgan Brodmann 8-sohasi.\n\n🔸 Vazifasi:\n• ikkala ko'zni birgalikda (konjugat) QARAMA-QARSHI tomonga buradi;\n• ixtiyoriy sakkadalarni boshqaradi - ko'zning tez sakrashlari (masalan, o'qishda qatordan qatorga, u yoqdan bu yoqqa qarash);\n• narsalarni kuzatishga yordam beradigan murakkab funksiya.\n\n🔸 Yo'li: o'ng FEF -> chap ko'prikdagi PPRF (paramedian pontine reticular formation) -> chap n. abducens yadrosi -> chap ko'z tashqariga, MLF orqali o'ng ko'z ichkariga. Natija: ikkala ko'z CHAPGA qaraydi.\n\n🔸 Odatda ikkala FEF muvozanatda: biri ko'zni o'ngga, ikkinchisi chapga \"itaradi\".\n\n💡 USMLE: FEF = \"ko'zni qarshi tomonga itaradigan qo'l\". Bittasi yo'qolsa, ikkinchisi ustun keladi.\n\n🖼 Sxemada: FEF joylashuvi; o'ng FEF faol bo'lsa ko'zlar bemorning chap tomoniga buriladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "FEF destructive lesion: eyes look toward the lesion",
+          "bandlar": [
+            "Destroyed right FEF: unopposed left FEF pushes eyes to the RIGHT",
+            "Eyes deviate TOWARD the lesion",
+            "Hemiparesis is contralateral: eyes look AWAY from weak side",
+            "Typical in MCA stroke; usually transient"
+          ],
+          "izoh": "🎯 FEF ning destruktiv lezyoni (masalan, MCA insulti) - klassik USMLE savoli.\n\n🔸 Mexanizm:\n• normalda o'ng FEF ko'zni chapga, chap FEF esa o'ngga itaradi;\n• o'ng FEF nobud bo'lsa - faqat chap FEF qoladi;\n• chap FEF ko'zlarni O'NGGA, ya'ni LEZYON tomonga buradi.\n\n🔸 Falaj bilan munosabat:\n• o'ng MCA insulti chap tomonda gemiparez beradi;\n• ko'zlar esa o'ngga - ya'ni falajlangan tomondan UZOQQA qaraydi;\n• shuning uchun aytadilar: \"bemor lezyoniga qaraydi\".\n\n🔸 Odatda vaqtinchalik - bir necha kun ichida qarama-qarshi tizimlar kompensatsiya qiladi.\n\n🧠 Mnemonika: po'stloq lezyonida ko'zlar \"aybdorni ko'rsatadi\" - lezyonga qaraydi.\n\n💡 USMLE: \"chap gemiplegiya + ko'zlar o'ngga og'gan\" -> o'ng yarim shar (FEF, MCA).\n\n🖼 Sxemada: boshning ustidan ko'rinishi; o'ng FEF yo'q, ko'zlar o'ngga.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "FEF vs PPRF lesion; seizure focus",
+          "bandlar": [
+            "FEF (cortex) lesion: eyes toward lesion, away from hemiparesis",
+            "PPRF (pons) lesion: eyes AWAY from lesion, toward hemiparesis",
+            "PPRF is the ipsilateral horizontal gaze center",
+            "Irritative FEF focus (seizure): eyes turn AWAY from the focus"
+          ],
+          "izoh": "⚖️ Ko'z og'ishi lezyon joyini ko'rsatadi - po'stloqmi yoki ko'prikmi.\n\n🔸 FEF (po'stloq) lezyoni:\n• ko'zlar LEZYON tomonga qaraydi;\n• gemiparez qarama-qarshi tomonda -> ko'zlar falajdan UZOQQA.\n\n🔸 PPRF (ko'prik) lezyoni:\n• PPRF - o'z tomoniga gorizontal qarash markazi (ipsilateral);\n• o'ng PPRF yo'qolsa, ko'zlar o'ngga qaray olmaydi va chapga - LEZYONDAN UZOQQA og'adi;\n• ko'prikdagi kortikospinal tolalar hali kesishmagan -> gemiparez chapda;\n• demak ko'zlar FALAJ tomonga qaraydi.\n\n🔸 Qo'zg'atuvchi (irritativ) FEF lezyoni - epileptik tutqanoq: o'ng FEF ortiqcha ishlaydi va ko'zlarni (ko'pincha boshni ham) CHAPGA - fokusdan uzoqqa buradi. Destruktiv lezyonning aksi.\n\n💡 USMLE jadvali: FEF -> lezyonga; PPRF -> lezyondan; tutqanoq -> fokusdan.\n\n🖼 Sxemada: o'ng FEF va o'ng PPRF lezyonlarida ko'zlarning yo'nalishi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Broca area: location",
+          "bandlar": [
+            "Inferior frontal gyrus: pars opercularis and triangularis",
+            "Dominant hemisphere (left in ~95% of right-handers)",
+            "Motor planning of speech: moves the muscles of speech",
+            "Supplied by superior division of the left MCA"
+          ],
+          "izoh": "📍 Broca markazi - frontal bo'lakda, gyrus frontalis inferior ning pars opercularis va pars triangularis qismlarida (Brodmann 44, 45).\n\n🔸 Joylashuvi:\n• DOMINANT yarim shar - deyarli barcha o'naqaylarda va ko'p chapaqaylarda CHAP;\n• motor po'stloqning yuz-til-halqum sohasi yonida, fissura lateralis ustida.\n\n🔸 Vazifasi:\n• nutqni HOSIL QILISH (gapirish), tushunish emas;\n• nutq mushaklarining harakatini rejalashtiradi;\n• nutqni ravon va aniq qiladi;\n• yozma nutq ham shu yerga bog'liq.\n\n🔸 Qon ta'minoti: chap MCA ning yuqori shoxi. Shuning uchun Broca afaziyasi ko'pincha o'ng qo'l va yuz kuchsizligi bilan birga keladi (yaqin motor soha).\n\n💡 USMLE: Broca - \"old, motor, ekspressiv\"; Wernicke - \"orqa, sensor, retseptiv\".\n\n🖼 Atlasda: Gyrus frontalis inferior, Pars opercularis, Pars triangularis, Pars orbitalis, Sulcus frontalis inferior, Ramus anterior ascendens fissurae lateralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_17.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Broca (expressive) aphasia",
+          "bandlar": [
+            "Non-fluent, effortful, telegraphic speech with stops and stutters",
+            "Comprehension intact; repetition impaired",
+            "Insight preserved: patient is frustrated",
+            "Often with right face/arm weakness (left MCA superior division)"
+          ],
+          "izoh": "💔 Broca (ekspressiv, motor) afaziyasi - bemor nima demoqchi ekanini BILADI, lekin AYTA OLMAYDI.\n\n🔸 Belgilari:\n• nutq ravon emas: qisqa jumlalar, uzuq-yuluq, to'xtab-to'xtab, duduqlanib;\n• \"telegraf uslubi\" - asosan otlar, bog'lovchi va qo'shimchalar tushib qoladi;\n• tushunish SAQLANGAN - buyruqlarni bajaradi;\n• takrorlash BUZILGAN;\n• o'z xatosini sezadi -> xafa, asabiy (insight saqlangan).\n\n🔸 Hamroh belgilar: o'ng qo'l va yuzda kuchsizlik (yaqin motor po'stloq), oyoq odatda kamroq.\n\n🧠 Mnemonika: \"Broca = broken boca\" (boca - ispancha \"og'iz\"): og'iz singan, gap uzilib chiqadi.\n\n💡 USMLE: vinyetkada \"broken speech\", \"stutters, stops and starts\", \"frustrated\" so'zlarini qidiring -> chap gyrus frontalis inferior.\n\n🖼 Sxemada: Broca sohasi va afaziya belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wernicke area: location",
+          "bandlar": [
+            "Posterior superior temporal gyrus of the dominant hemisphere",
+            "Next to the primary auditory cortex",
+            "Comprehension of language (not production)",
+            "Supplied by the inferior division of the left MCA"
+          ],
+          "izoh": "📍 Wernicke markazi - chakka bo'lagida, gyrus temporalis superior ning orqa qismida (Brodmann 22-soha orqasi).\n\n🔸 Joylashuvi:\n• DOMINANT (odatda chap) yarim shar;\n• birlamchi eshitish po'stlog'i (gyri temporales transversi) yonida - eshitilgan so'z shu yerda ma'noga aylanadi;\n• orqada parietal bo'lak (gyrus supramarginalis, angularis) bilan chegaradosh.\n\n🔸 Vazifasi:\n• nutqni TUSHUNISH (hosil qilish emas);\n• so'zlarni ma'no bilan bog'lash;\n• o'qilgan matnni tushunishda ham ishtirok etadi.\n\n🔸 Qon ta'minoti: chap MCA ning pastki shoxi. Bu shox yopilsa, motor po'stloq odatda zararlanmaydi -> Wernicke afaziyasida ko'pincha falaj YO'Q.\n\n💡 USMLE: \"falajsiz, ravon, lekin ma'nosiz nutq\" -> chap gyrus temporalis superior.\n\n🖼 Atlasda: Gyrus temporalis superior, medius, inferior, Sulcus temporalis superior, Lobus temporalis, Lobus occipitalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_19.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Wernicke (receptive) aphasia",
+          "bandlar": [
+            "Fluent but meaningless speech: word salad, made-up words",
+            "Comprehension impaired; repetition impaired",
+            "No insight: patient is unaware of the errors",
+            "No stutters or pauses: speech flows freely"
+          ],
+          "izoh": "🥗 Wernicke (retseptiv, sensor) afaziyasi - bemor RAVON gapiradi, lekin uning gapida MA'NO YO'Q.\n\n🔸 Belgilari:\n• nutq ravon, tez, grammatik shakli bor;\n• so'zlar noto'g'ri tanlanadi (parafaziya), o'ylab topilgan so'zlar (neologizmlar) - \"so'z salati\";\n• tushunish BUZILGAN - oddiy buyruqni ham bajara olmaydi;\n• takrorlash BUZILGAN;\n• o'z xatosini SEZMAYDI (insight yo'q) -> xotirjam, ba'zan noo'rin xursand yoki jahldor.\n\n🔸 Muhim farq: Broca dagi duduqlanish, to'xtash, qiynalish Wernicke da YO'Q.\n\n🔸 Ko'pincha falaj bo'lmaydi; psixiatrik kasallik (psixoz) bilan adashtirilishi mumkin. Yuqori kvadrant anopsiya (Meyer yo'li yaqinligi) qo'shilishi mumkin.\n\n🧠 Mnemonika: \"Wernicke is a word salad and makes no sense\" - so'z ko'p, ma'no yo'q.\n\n💡 USMLE: \"fluent, nonsensical, unaware\" -> Wernicke.\n\n🖼 Sxemada: Wernicke sohasi va afaziya belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Aphasia vs dysarthria",
+          "bandlar": [
+            "Aphasia: higher-order language deficit (understand/produce/use)",
+            "Caused by dominant (usually left) hemisphere pathology",
+            "Dysarthria: motor inability to articulate; language intact",
+            "Dysarthric patients write and understand normally"
+          ],
+          "izoh": "🗣 Afaziya va dizartriya - butunlay boshqa narsalar, USMLE ularni ataylab adashtirishga urinadi.\n\n🔸 Afaziya:\n• tilning OLIY buzilishi - tilni tushunish, hosil qilish yoki to'g'ri ishlatish qobiliyati yo'qoladi;\n• og'zaki nutq bilan birga yozish va o'qish ham zararlanadi;\n• sabab - dominant (odatda chap) yarim shar patologiyasi (Broca, Wernicke, arcuate fasciculus).\n\n🔸 Dizartriya:\n• HARAKAT buzilishi - so'zni talaffuz qiluvchi mushaklar yaxshi ishlamaydi;\n• til (grammatika, so'z tanlash) to'liq saqlangan;\n• bemor to'g'ri yozadi va tushunadi;\n• sabablari: miyacha (skanlangan nutq), miya ustuni, kranial nervlar (IX, X, XII), mushak kasalliklari (miasteniya).\n\n🧠 Qisqa qoida: afaziya - NIMA deyishda xato; dizartriya - QANDAY talaffuz qilishda xato.\n\n💡 USMLE: \"nutqi ravshan emas, lekin yozib bergan javobi to'g'ri\" -> dizartriya, afaziya emas.\n\n🖼 Sxemada: afaziya va dizartriya taqqoslanishi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Arcuate fasciculus: conduction aphasia",
+          "bandlar": [
+            "Arcuate fasciculus links Wernicke area to Broca area",
+            "Lesion: fluent speech, good comprehension",
+            "Hallmark: cannot REPEAT phrases",
+            "Phonemic errors; patient is aware of them"
+          ],
+          "izoh": "🌉 Fasciculus arcuatus - Wernicke va Broca markazlarini bog'lovchi oq modda tolalari \"ko'prigi\". U fissura lateralis atrofidan, parietal operculum (gyrus supramarginalis) ostidan aylanib o'tadi.\n\n🔸 Nutq zanjiri: quloq eshitadi -> Wernicke tushunadi -> fasciculus arcuatus -> Broca gapirtiradi -> og'iz.\n\n🔸 Conduction (o'tkazuvchanlik) afaziyasi - shu ko'prik uzilsa:\n• nutq RAVON (Broca butun);\n• tushunish SAQLANGAN (Wernicke butun);\n• TAKRORLASH keskin buzilgan - eshitgan iborani Broca ga yetkaza olmaydi;\n• tovush almashtirish xatolari (fonemik parafaziya), bemor xatosini sezib, tuzatishga urinadi.\n\n🔸 Sabab: ko'pincha chap MCA ning kichik embolik infarkti (supramarginal soha).\n\n🧠 Mnemonika: ko'prik buzilgan - to'tiqush (takrorlash) ishlamaydi.\n\n💡 USMLE: \"ravon gapiradi, savolga to'g'ri javob beradi, lekin 'no ifs, ands or buts' ni takrorlay olmaydi\" -> fasciculus arcuatus.\n\n🖼 Sxemada: Wernicke - arcuate fasciculus - Broca zanjiri va lezyon.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Global aphasia",
+          "bandlar": [
+            "Both Broca and Wernicke areas (and their link) affected",
+            "Non-fluent speech, poor comprehension, poor repetition",
+            "Usually a large left MCA (stem) infarct",
+            "Often with right hemiplegia and hemianopia"
+          ],
+          "izoh": "💥 Global afaziya - nutqning BARCHA tomonlari buziladi: Broca ham, Wernicke ham zararlangan.\n\n🔸 Belgilari:\n• nutq ravon emas - bir-ikki so'z yoki umuman gapirmaydi;\n• tushunish buzilgan;\n• takrorlash buzilgan;\n• o'qish va yozish ham yo'qoladi.\n\n🔸 Sabab: katta chap MCA infarkti (MCA ning asosiy poyasi yoki ICA yopilishi) - u frontal va temporal nutq markazlarini birga ta'minlaydi.\n\n🔸 Hamroh belgilar (katta MCA insulti):\n• o'ng gemiplegiya (yuz va qo'l ko'proq);\n• o'ng tomonda sezgi yo'qolishi;\n• o'ng gomonim gemianopsiya;\n• ko'zlar chapga (lezyonga) og'ishi.\n\n🔸 Prognoz: qisman tiklanishi mumkin, odatda Broca tipiga o'tadi (tushunish birinchi qaytadi).\n\n💡 USMLE: \"gapirmaydi, buyruqni ham tushunmaydi, o'ng tomon falaj\" -> chap MCA poyasi.\n\n🖼 Sxemada: chap MCA sohasining katta infarkti, ikkala markaz zararlangan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Aphasia comparison table",
+          "bandlar": [
+            "Broca: non-fluent, comprehension OK, repetition impaired",
+            "Wernicke: fluent, comprehension impaired, repetition impaired",
+            "Conduction: fluent, comprehension OK, repetition impaired",
+            "Global: all three impaired"
+          ],
+          "izoh": "📊 Afaziyani 3 ta savol bilan aniqlang: 1) ravonmi? 2) tushunadimi? 3) takrorlay oladimi?\n\n🔸 Broca: ravon EMAS | tushunadi | takrorlay olmaydi. Joyi: gyrus frontalis inferior. Insight saqlangan (xafa).\n\n🔸 Wernicke: RAVON | tushunmaydi | takrorlay olmaydi. Joyi: gyrus temporalis superior (orqa). Insight yo'q.\n\n🔸 Conduction: RAVON | tushunadi | takrorlay OLMAYDI. Joyi: fasciculus arcuatus.\n\n🔸 Global: ravon emas | tushunmaydi | takrorlay olmaydi. Joyi: Broca + Wernicke (katta MCA).\n\n🧭 Algoritm:\n• ravon emas + tushunadi -> Broca;\n• ravon + tushunmaydi -> Wernicke;\n• ravon + tushunadi + takrorlay olmaydi -> conduction;\n• hech narsa yo'q -> global.\n\n💡 USMLE: \"insight\" savolni ham hal qiladi - xafa, o'z xatosini biladigan bemor Broca; xotirjam, xatosini sezmaydigan bemor Wernicke.\n\n🖼 Sxemada: to'rt afaziyaning taqqoslash jadvali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Prefrontal cortex: the executive",
+          "bandlar": [
+            "Anterior two-thirds of the frontal lobe",
+            "Executive functions: planning, judgment, decision-making",
+            "Attention, concentration, working memory",
+            "Inhibits inappropriate behavior; shapes personality"
+          ],
+          "izoh": "💼 Prefrontal po'stloq - frontal bo'lakning oldingi 2/3 qismi; miyaning \"bosh direktori\".\n\n🔸 Vazifalari (ijro funksiyalari, executive functions):\n• rejalashtirish, oldindan ko'ra bilish, qaror qabul qilish;\n• to'g'ri mulohaza (judgment);\n• diqqatni jamlash va orientatsiya;\n• ishchi xotira - ma'lumotni qisqa vaqt \"qo'lda ushlab\" ishlash;\n• noo'rin xatti-harakatni to'xtatish (ijtimoiy tormoz);\n• shaxsiyat va emotsional munosabat.\n\n🔸 Tuzilishi: dorsolateral (fikrlash, rejalashtirish), orbitofrontal (ijtimoiy xulq, tormozlash), medial (motivatsiya) qismlar.\n\n🔸 Qon ta'minoti: lateral qismi - MCA, medial va orbital qismlari - ACA.\n\n💡 USMLE: prefrontal lezyon ko'pincha kuch, sezgi yoki nutqni buzmaydi - asosiy belgi XULQ va SHAXSIYAT o'zgarishi. Shuning uchun uni \"jim soha\" deb ham atashgan.\n\n🖼 Sxemada: prefrontal soha va uning vazifalari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Frontal lobe syndrome",
+          "bandlar": [
+            "Disinhibition, impulsivity, socially inappropriate behavior",
+            "Poor concentration, disorientation, poor judgment",
+            "Hyperphagia, loss of empathy, apathy; akinetic mutism if severe",
+            "Seen in frontotemporal dementia, tumors, trauma"
+          ],
+          "izoh": "🍾 Frontal lob sindromi - prefrontal po'stloq lezyonining natijasi.\n\n🔸 Asosiy belgilari:\n• disinhibitsiya - uyat-andishani yo'qotish, noo'rin hazil, ijtimoiy qoidalarni buzish;\n• impulsivlik, o'ylamay qaror qilish;\n• diqqat va konsentratsiya buzilishi, chalkashlik (dezorientatsiya);\n• noto'g'ri mulohaza (poor judgment), ijro funksiyasi buzilgan;\n• giperfagiya, empatiyaning yo'qolishi;\n• apatiya, tashabbussizlik; og'ir hollarda akinetik mutizm (harakatsiz va jim);\n• primitiv reflekslarning qaytishi.\n\n🔸 Sabablari: frontotemporal demensiya (Pick kasalligi), o'smalar (meningioma), bosh travmasi, ACA insulti.\n\n🔸 Klassik tarixiy misol - Phineas Gage: temir lom frontal bo'lagini teshib o'tgach, xotirjam odam qo'pol va impulsiv bo'lib qolgan.\n\n💡 USMLE: \"yoshroq bemorda (50-60) xotira nisbatan saqlangan, lekin shaxsiyat va xulq keskin o'zgargan\" -> frontotemporal demensiya.\n\n🖼 Sxemada: frontal lob sindromining 6 ta guruh belgisi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Primitive reflexes (frontal release signs)",
+          "bandlar": [
+            "Infantile reflexes normally suppressed by the frontal cortex",
+            "Grasp, sucking, rooting, palmomental, glabellar tap",
+            "Reappear with diffuse or frontal cortical damage",
+            "Classic in dementia and frontal lobe lesions"
+          ],
+          "izoh": "👶 Primitiv reflekslar - chaqaloqlarda normal bo'ladigan reflekslar. Frontal po'stloq yetilgach ularni tormozlaydi; po'stloq zararlansa, ular yana \"ozod\" bo'ladi (frontal release signs).\n\n🔸 Asosiy reflekslar:\n• ushlash (grasp) - kaftga teginilsa, qo'l mahkam ushlab oladi;\n• so'rish (sucking) - labga teginilsa, so'rish harakati;\n• izlash (rooting) - yonoqqa teginilsa, bosh o'sha tomonga buriladi;\n• palmomental - kaft chizilsa, iyak mushagi qisqaradi;\n• glabellar (Myerson) - qosh orasiga urilsa, ko'z qisish to'xtamaydi.\n\n🔸 Qachon uchraydi:\n• frontal bo'lak lezyoni (o'sma, insult);\n• demensiyalar (frontotemporal, ilg'or Alzheimer);\n• diffuz miya shikasti.\n\n🔸 Chaqaloqda bu reflekslar normal va bir necha oy ichida yo'qoladi; kattalarda qaytishi - patologiya belgisi.\n\n💡 USMLE: \"shaxsiyat o'zgarishi + kaftga tegsa ushlab oladi\" -> frontal lob lezyoni.\n\n🖼 Sxemada: beshta primitiv refleks va ularni chaqirish usuli.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Parietal lobe: overview",
+          "bandlar": [
+            "Behind the central sulcus, above the lateral fissure",
+            "Postcentral gyrus: primary somatosensory cortex",
+            "Inferior parietal lobule: supramarginal and angular gyri",
+            "Spatial awareness; also carries the upper optic radiation"
+          ],
+          "izoh": "🧭 Parietal (tepa) bo'lak - sulcus centralis orqasida, fissura lateralis ustida, fissura parietooccipitalis gacha.\n\n🔸 Qismlari:\n• gyrus postcentralis - birlamchi somatosensor po'stloq;\n• lobulus parietalis superior - sezgi ma'lumotini birlashtirish, tana sxemasi;\n• lobulus parietalis inferior - gyrus supramarginalis va gyrus angularis (dominant tomonda til, hisob, yozish);\n• sulcus interparietalis ularni ajratadi.\n\n🔸 Vazifalari:\n• sezgi (teginish, og'riq, holat);\n• fazoni his qilish va diqqatni fazoda taqsimlash (asosan o'ng);\n• o'qish, yozish, hisoblash (asosan chap).\n\n🔸 Chuqurida: ko'rish nurlanishining yuqori qismi (Baum yo'li) o'tadi.\n\n💡 USMLE: o'ng parietal -> neglect; chap parietal -> Gerstmann; chuqur parietal -> qarama-qarshi pastki kvadrant anopsiyasi.\n\n🖼 Atlasda: Lobus parietalis, Lobulus parietalis superior et inferior, Gyrus supramarginalis, Gyrus angularis, Sulcus interparietalis, Fissura parietooccipitalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_28.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Hemispatial neglect",
+          "bandlar": [
+            "Lesion of the NONdominant (usually right) parietal cortex",
+            "Patient ignores the contralateral (left) side of the world",
+            "Vision and somatic sensation may be normal",
+            "Fails to report or respond to stimuli on the affected side"
+          ],
+          "izoh": "🌗 Hemispatial neglect - nodominant (odatda O'NG) parietal po'stloq lezyonida dunyoning CHAP yarmi bemor uchun \"yo'q bo'lib qoladi\".\n\n🔸 Belgilari:\n• qarama-qarshi (chap) tomondagi narsalarni sezmaydi, ularga javob bermaydi;\n• ko'rish va tana sezgisi NORMAL bo'lishi mumkin - muammo idrok etishda emas, DIQQATda;\n• chap tomondan gapirilsa, o'ng tomonga o'girilib qidiradi;\n• ko'pincha anozognoziya - o'z kasalligini (masalan, chap falajni) inkor qiladi;\n• chap tomon \"begona\"dek tuyulishi mumkin.\n\n🔸 Bu - qarama-qarshi tomon agnoziyasining bir turi: bemor ko'radi, lekin \"anglamaydi\".\n\n🔸 Sabab: ko'pincha o'ng MCA (pastki shox) insulti.\n\n💡 USMLE: \"insultdan keyin bemor likopchaning faqat o'ng yarmidagi ovqatni yeydi, soqolining faqat o'ng tomonini oladi\" -> o'ng parietal bo'lak.\n\n🖼 Sxemada: o'ng parietal bo'lak va neglect belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neglect at the bedside; why right-sided neglect is rare",
+          "bandlar": [
+            "Clock drawing: all numbers crowded on the right half",
+            "Line bisection: mark shifted to the right",
+            "Eats only the right half of the plate; shaves half the face",
+            "Right hemisphere attends to BOTH sides: right neglect is rare"
+          ],
+          "izoh": "🕐 Neglectni yotoq yonida oddiy testlar bilan aniqlash mumkin.\n\n🔸 Testlar va topilmalar:\n• soat chizish - barcha raqamlar o'ng yarimga to'planadi, chap yarim bo'sh;\n• chiziqni teng ikkiga bo'lish - belgi o'ngga suriladi;\n• narsalarni chizib ko'chirish (gul, uy) - chap yarmi tushib qoladi;\n• chiziqlarni o'chirish testi - chap tomondagilarni o'tkazib yuboradi.\n\n🔸 Kundalik hayotda: likopchaning faqat o'ng yarmidagi ovqatni yeydi, yuzining o'ng yarmini qiradi yoki bo'yanadi, chap yengini kiymaydi, eshik romining chap tomoniga uriladi.\n\n🔸 Nega o'ng tomonlama neglect kam uchraydi?\n• o'ng yarim shar fazoning IKKALA tomoniga diqqat qiladi;\n• chap yarim shar asosan o'ng tomonni kuzatadi;\n• chap parietal zararlansa, o'ng yarim shar o'ng tomonni ham \"zahira\" sifatida kuzatib turadi (redundant processing).\n\n💡 USMLE: neglect deyilsa - deyarli doim CHAP neglect, O'NG parietal lezyon.\n\n🖼 Sxemada: soat, chiziq va likopcha testlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Gerstmann syndrome",
+          "bandlar": [
+            "Lesion of the DOMINANT (left) parietal cortex, angular gyrus",
+            "Agraphia: cannot write",
+            "Acalculia: cannot calculate",
+            "Finger agnosia and left-right disorientation"
+          ],
+          "izoh": "✍️ Gerstmann sindromi - dominant (odatda CHAP) parietal po'stloq, ayniqsa gyrus angularis (lobulus parietalis inferior) lezyoni.\n\n🔸 To'rtta klassik belgi (\"4 A\"):\n• Agrafiya - yoza olmaydi (qo'l kuchi normal bo'lsa ham);\n• Akalkuliya - oddiy hisob-kitobni qila olmaydi;\n• barmoq Agnoziyasi - barmoqlarini nomlay olmaydi yoki ko'rsata olmaydi;\n• o'ng-chap Adashish - tomonlarni farqlay olmaydi.\n\n🔸 Ko'pincha hamroh: aleksiya (o'qiy olmaslik), yengil afaziya - chunki soha Wernicke markaziga yaqin.\n\n🔸 Taqqoslash:\n• dominant (chap) parietal - \"hisob-kitob va yozuv bo'limi\" -> Gerstmann;\n• nodominant (o'ng) parietal - \"fazo bo'limi\" -> neglect.\n\n🔸 Sabab: chap MCA pastki shoxi insulti, o'sma.\n\n💡 USMLE: \"bemor yoza olmaydi, 7+5 ni hisoblay olmaydi, ko'rsatkich barmog'ini ko'rsata olmaydi\" -> chap gyrus angularis.\n\n🖼 Sxemada: Gerstmann sindromining to'rt belgisi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Optic radiation: two routes to the occipital lobe",
+          "bandlar": [
+            "Fibers leave the lateral geniculate nucleus (LGN)",
+            "Meyer loop: through the temporal lobe; inferior retina, UPPER field",
+            "Baum (dorsal) loop: through the parietal lobe; superior retina, LOWER field",
+            "Both end in the calcarine (primary visual) cortex"
+          ],
+          "izoh": "🛣 Radiatio optica (ko'rish nurlanishi) - talamusdagi corpus geniculatum laterale (LGN) dan ensa po'stlog'iga boradigan tolalar. Ular IKKI yo'l bilan boradi.\n\n🔸 Meyer's loop (pastki yo'l):\n• chakka bo'lagi orqali - lateral qorinchaning pastki shoxi atrofidan oldinga burilib o'tadi;\n• to'r pardaning PASTKI qismidan tola tashiydi;\n• to'r parda pastki qismi ko'rish maydonining YUQORI qismini ko'radi.\n\n🔸 Baum's loop (dorsal yo'l):\n• parietal bo'lak orqali to'g'ri orqaga;\n• to'r pardaning YUQORI qismidan;\n• ko'rish maydonining PASTKI qismi.\n\n🔸 Ikkala yo'l fissura calcarina atrofidagi birlamchi ko'rish po'stlog'ida tugaydi: Meyer tolalari - gyrus lingualis ga (pastki lab), Baum tolalari - cuneus ga (yuqori lab).\n\n🔸 Ikkalasi ham MCA ta'minlaydigan sohalardan o'tadi.\n\n💡 USMLE: maydon teskari! Pastki retina -> yuqori maydon (Meyer, temporal); yuqori retina -> pastki maydon (Baum, parietal).\n\n🖼 Sxemada: LGN -> Meyer va Baum yo'llari -> cortex calcarinus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Baum loop lesion: 'pie on the floor'",
+          "bandlar": [
+            "Parietal lobe lesion damages the dorsal optic radiation",
+            "Contralateral INFERIOR homonymous quadrantanopia",
+            "Right parietal lesion: left lower quadrant lost in both eyes",
+            "Mnemonic: Parietal = 'pie on the floor'"
+          ],
+          "izoh": "🥧 Baum yo'li (dorsal optic radiation) parietal bo'lak orqali o'tadi va ko'rish maydonining PASTKI qismini tashiydi.\n\n🔸 Lezyon (masalan, o'ng parietal):\n• qarama-qarshi tomonda PASTKI gomonim kvadrant anopsiya;\n• o'ng lezyon -> ikkala ko'zda chap pastki chorak qorong'i;\n• \"gomonim\" - har ikkala ko'zda maydonning bir xil tomoni.\n\n🔸 Hamroh belgilar parietal lezyonga xos bo'ladi: o'ngda - neglect, chapda - Gerstmann, qarama-qarshi sezgi buzilishi.\n\n🔸 Sabab: MCA (pastki-orqa shoxlari) insulti, o'sma.\n\n🧠 Mnemonika: \"Pie on the floor\" - Parietal - Pastda (pol). Pirog polda yotibdi - pastki kvadrant yo'q.\n\n💡 USMLE: savolda kvadrant anopsiya berilsa, avval tepami yoki pastmi - aniqlang: tepa -> temporal (Meyer), past -> parietal (Baum). So'ng qaysi tomon: chap maydon -> o'ng lezyon.\n\n🖼 Sxemada: o'ng Baum yo'li lezyoni va chap pastki kvadrant anopsiyasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Temporal lobe: overview",
+          "bandlar": [
+            "Below the lateral fissure; pole points forward",
+            "Primary auditory cortex and Wernicke area (lateral)",
+            "Meyer loop of the optic radiation runs inside it",
+            "Medial: hippocampus, amygdala, uncus (memory, emotion, smell)"
+          ],
+          "izoh": "👂 Temporal (chakka) bo'lak - fissura lateralis ostida, quloq yonida joylashgan.\n\n🔸 Lateral yuzasi:\n• gyrus temporalis superior, medius, inferior;\n• birlamchi eshitish po'stlog'i (gyri temporales transversi, Heschl);\n• Wernicke markazi (dominant tomonda).\n\n🔸 Ichki va medial qismlari:\n• Meyer's loop - ko'rish nurlanishining pastki tolalari;\n• hippocampus - yangi xotira hosil qilish;\n• amygdala (corpus amygdaloideum) - qo'rquv, emotsiya;\n• uncus va gyrus parahippocampalis - birlamchi hid po'stlog'i.\n\n🔸 Lezyon belgilari:\n• ikki tomonlama eshitish po'stlog'i -> kortikal karlik;\n• Wernicke -> retseptiv afaziya;\n• Meyer -> qarama-qarshi yuqori kvadrant anopsiya;\n• ikki tomonlama hippokamp -> anterograd amneziya (Alzheimer);\n• ikki tomonlama amigdala -> Klüver-Bucy (HSV-1).\n\n💡 USMLE: temporal bo'lak epilepsiyasi - eng ko'p uchraydigan fokal epilepsiya (aura: hid, deja vu).\n\n🖼 Atlasda (miya asosi): Polus temporalis, Uncus, Gyrus temporalis medius et inferior, Gyrus fusiformis, Gyrus hippocampi, Bulbus olfactorius.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_34.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Primary auditory cortex: cortical deafness",
+          "bandlar": [
+            "Transverse temporal gyri (Heschl), areas 41 and 42",
+            "Hidden on the upper surface of the temporal lobe",
+            "Each ear projects to BOTH sides (bilateral pathways)",
+            "Bilateral lesions: cortical deafness; unilateral: subtle loss"
+          ],
+          "izoh": "🎧 Birlamchi eshitish po'stlog'i - gyri temporales transversi (Heschl burmalari), 41-42 sohalar. Ular chakka bo'lagining yuqori yuzasida, fissura lateralis ichida yashiringan.\n\n🔸 Eshitish yo'li: chig'anoq -> koxlear yadrolar -> oliva -> lemniscus lateralis -> colliculus inferior -> MGN (talamus) -> Heschl burmalari.\n\n🔸 Muhim xususiyat: har bir quloqdan keladigan signal miya ustunida IKKALA tomonga tarqaladi. Shuning uchun:\n• bir tomonlama eshitish po'stlog'i lezyoni -> sezilarli karlik bermaydi (faqat tovush manbasini aniqlash biroz qiyinlashadi);\n• IKKI tomonlama lezyon -> \"kortikal\" karlik: quloq va eshitish nervi butun, lekin bemor eshitmaydi yoki tovushni tanimaydi.\n\n🔸 Yaqinida: Wernicke markazi - eshitilgan nutqni tushunadi.\n\n💡 USMLE: \"bir tomonlama karlik\" ko'rsatilsa, sababni po'stloqdan emas, quloq yoki n. vestibulocochlearis dan qidiring.\n\n🖼 Atlasda (gorizontal kesim): Gyri temporales transversi, Sulci temporales transversi, Insula (gyri breves, gyrus longus), Sulcus circularis, Fissura cerebri lateralis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_35.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Meyer loop lesion: 'pie in the sky'",
+          "bandlar": [
+            "Temporal lobe lesion damages the inferior optic radiation",
+            "Contralateral SUPERIOR homonymous quadrantanopia",
+            "Classic after temporal lobectomy or MCA inferior division stroke",
+            "Mnemonic: Temporal = Top = 'pie in the sky'"
+          ],
+          "izoh": "🥧 Meyer's loop - ko'rish nurlanishining chakka bo'lagi orqali o'tuvchi pastki tolalari; ko'rish maydonining YUQORI qismini tashiydi.\n\n🔸 Lezyon (masalan, o'ng chakka bo'lagi):\n• qarama-qarshi tomonda YUQORI gomonim kvadrant anopsiya;\n• o'ng lezyon -> ikkala ko'zda chap yuqori chorak yo'q.\n\n🔸 Sabablari:\n• MCA pastki shoxi insulti;\n• chakka bo'lagi o'smasi yoki absessi;\n• epilepsiya uchun old temporal lobektomiya - tolalar chakka qutbiga juda yaqin aylanib o'tgani uchun operatsiyada osongina shikastlanadi.\n\n🔸 Hamroh belgilar: dominant tomonda Wernicke afaziyasi, temporal epilepsiya.\n\n🧠 Mnemonika: \"Pie in the sky\" - Temporal - Tepa. Osmonda pirog uchib yuribdi - yuqori kvadrant yo'q.\n\n💡 USMLE: \"temporal lobektomiyadan keyin chap yuqori kvadrant ko'rinmaydi\" -> o'ng Meyer's loop (to'r pardaning pastki qismidan kelgan tolalar).\n\n🖼 Sxemada: o'ng Meyer yo'li lezyoni va chap yuqori kvadrant anopsiyasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Olfactory bulb and olfactory cortex: a slide correction",
+          "bandlar": [
+            "Olfactory bulb lies under the FRONTAL lobe (olfactory sulcus)",
+            "Olfactory tract runs back to the anterior perforated substance",
+            "Primary olfactory cortex: uncus/piriform area of medial temporal lobe",
+            "Smell reaches cortex WITHOUT a thalamic relay"
+          ],
+          "izoh": "🌸 Slayddagi kichik noaniqlik: \"olfactory bulb\" temporal bo'lak ichida ko'rsatilgan. Aslida hid piyozchasi (bulbus olfactorius) FRONTAL bo'lakning pastki (orbital) yuzasida, sulcus olfactorius da yotadi.\n\n🔸 Hid yo'li:\n• burun shilliq qavatidagi retseptorlar -> lamina cribrosa teshiklari -> bulbus olfactorius;\n• tractus olfactorius orqaga -> trigonum olfactorium -> substantia perforata anterior;\n• stria olfactoria lateralis -> birlamchi hid po'stlog'i: uncus va uning atrofi (piriform, periamigdaloid soha) - medial TEMPORAL bo'lakda.\n\n🔸 Demak temporal bo'lakda piyozcha emas, birlamchi hid po'stlog'i bor.\n\n🔸 Hid - talamusda qayta ulanmasdan po'stloqqa boradigan yagona sezgi.\n\n💡 USMLE: frontal asos travmasi yoki olfaktor chuqurcha meningiomasi -> anosmiya; uncus sohasidagi fokus -> yoqimsiz hid aurasi (uncinate tutqanoq).\n\n🖼 Atlasda (miya asosi): Bulbus olfactorius, Tractus olfactorius, Trigonum olfactorium, Sulcus olfactorius, Gyrus rectus, Gyri orbitales, Polus temporalis, Uncus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_37.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Kluver-Bucy syndrome",
+          "bandlar": [
+            "Bilateral amygdala (anterior temporal lobe) damage",
+            "Hyperphagia with weight gain; hyperorality",
+            "Inappropriate sexual behavior, even toward objects",
+            "Visual agnosia; rare complication of HSV-1 encephalitis"
+          ],
+          "izoh": "🐒 Klüver-Bucy sindromi - IKKI tomonlama amigdala (chakka bo'laklarining old-medial qismi) shikasti. Amigdala qo'rquv, xavfni baholash va emotsiyani boshqaradi; u yo'qolsa xulq \"tormozsiz\" bo'ladi.\n\n🔸 Belgilari:\n• giperfagiya - haddan tashqari ko'p yeyish, vazn ortishi;\n• giperoraliya - hamma narsani og'ziga solib tekshirish;\n• noo'rin jinsiy xulq - giperseksuallik, hatto jonsiz narsalarga nisbatan;\n• ko'rish agnoziyasi - ko'rgan narsasini tanimaydi (\"psixik ko'rlik\");\n• qo'rquv va jahlning yo'qolishi - yuvoshlik.\n\n🔸 Sabablari:\n• HSV-1 ensefaliti - chakka bo'laklarini tanlab zararlaydi (kam uchraydigan asorat);\n• bosh travmasi, ikki tomonlama temporal lobektomiya;\n• frontotemporal demensiya.\n\n💡 USMLE: \"gerpetik ensefalitdan keyin bemor hamma narsani og'ziga soladi, noo'rin jinsiy xulq\" -> ikki tomonlama amigdala. Prefrontal sindromdagi disinhibitsiya bilan adashtirmang: Klüver-Bucy da giperoraliya va ko'rish agnoziyasi bor.\n\n🖼 Sxemada: Klüver-Bucy sindromining belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Occipital lobe: calcarine visual cortex",
+          "bandlar": [
+            "Primary visual cortex (area 17) lines the calcarine fissure",
+            "Cuneus (above) = lower visual field; lingual gyrus = upper field",
+            "Macula represented at the occipital pole",
+            "Blood supply: PCA (pole also from MCA)"
+          ],
+          "izoh": "👁 Oksipital (ensa) bo'lak - ko'rish markazi; miyaning eng orqa qismi.\n\n🔸 Birlamchi ko'rish po'stlog'i (17-soha, striat po'stloq) - medial yuzada fissura calcarina ning ikki labida:\n• cuneus (yuqori lab) - qarama-qarshi ko'rish maydonining PASTKI choragi;\n• gyrus lingualis (pastki lab) - YUQORI chorak;\n• makula (markaziy, aniq ko'rish) - ensa qutbida, keng sohani egallaydi;\n• periferik maydon - oldinroqda.\n\n🔸 Atrofida ko'rish assotsiativ sohalari (18, 19) - shakl, rang, harakatni tahlil qiladi.\n\n🔸 Qon ta'minoti: asosan PCA (a. calcarina); ensa qutbiga MCA ning shoxlari ham yetib boradi.\n\n🔸 Lezyonlar:\n• bir tomonlama -> qarama-qarshi gomonim gemianopsiya, makula saqlangan;\n• ikki tomonlama -> kortikal ko'rlik.\n\n💡 USMLE: ensa bo'lagi lezyonida qorachiq refleksi NORMAL - refleks yo'li po'stloqqa bormaydi.\n\n🖼 Atlasda (medial yuza): Cuneus, Fissura calcarina, Gyrus lingualis, Fissura parietooccipitalis, Isthmus gyri fornicati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_39.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "PCA stroke: contralateral homonymous hemianopia",
+          "bandlar": [
+            "Unilateral occipital lesion: same half-field lost in BOTH eyes",
+            "Right occipital lesion: left homonymous hemianopia",
+            "Macula usually spared (dual blood supply)",
+            "Lesion is behind the chiasm"
+          ],
+          "izoh": "🎬 PCA insulti ensa bo'lagini zararlaydi va ko'rish maydonining yarmini olib qo'yadi.\n\n🔸 Gomonim gemianopsiya:\n• ikkala ko'zda maydonning BIR XIL (qarama-qarshi) yarmi yo'qoladi;\n• o'ng ensa bo'lagi -> chap gomonim gemianopsiya;\n• chunki chiasmadan keyin har bir tomon ikkala ko'zdan qarama-qarshi maydon ma'lumotini oladi (o'z tomonidagi temporal + qarshi tomondagi nazal tolalar).\n\n🔸 Lezyon chiasmadan KEYIN istalgan joyda (tractus opticus, LGN, radiatio optica, po'stloq) gomonim defekt beradi. Po'stloq lezyonining farqi - makulaning saqlanishi.\n\n🔸 Bemor shikoyati: bir tomondagi narsalarga uriladi, o'qishda qatorning boshi yoki oxirini yo'qotadi; ko'pincha boshqa nevrologik belgilar yo'q.\n\n💡 USMLE: \"ikkala ko'zda chap tomonni ko'rmaydi, markaziy ko'rish saqlangan, kuch normal\" -> o'ng PCA.\n\n🖼 Sxemada: o'ng ensa bo'lagi infarkti va makula saqlangan chap gomonim gemianopsiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Macular sparing",
+          "bandlar": [
+            "Macula: central, high-resolution vision (reading)",
+            "Represented at the occipital pole, a PCA-MCA border zone",
+            "Dual supply: PCA and MCA branches",
+            "PCA infarcts often spare the macula"
+          ],
+          "izoh": "🎯 Makula saqlanishi - PCA insultining o'ziga xos belgisi.\n\n🔸 Makula - to'r pardaning markaziy qismi: aniq, yuqori sifatli ko'rish (o'qish, yuzlarni tanish). U ensa po'stlog'ining QUTBIDA katta joy egallaydi.\n\n🔸 Nega saqlanadi?\n• ensa qutbi PCA va MCA chegarasida joylashgan;\n• makula sohasi IKKALA arteriyadan qon oladi (ikki tomonlama ta'minot);\n• PCA yopilganda MCA shoxlari qutbni ta'minlashda davom etadi;\n• natijada gemianopsiya bo'lsa ham markaziy ko'rish orolchasi qoladi.\n\n🔸 Diagnostik ahamiyati:\n• makula saqlangan gomonim gemianopsiya -> ensa po'stlog'i (PCA);\n• makula ham yo'qolgan (\"makula bo'linishi\") -> ko'pincha tractus opticus yoki radiatio optica lezyoni.\n\n💡 USMLE: \"chap gomonim gemianopsiya, lekin bemor kitobni o'qiy oladi\" -> o'ng PCA, makula saqlangan.\n\n🖼 Sxemada: ensa qutbi (sariq) - MCA va PCA sohalari chegarasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cortical blindness and Anton syndrome",
+          "bandlar": [
+            "Bilateral occipital lesions (both PCAs): complete visual loss",
+            "Pupillary light reflexes and fundi are NORMAL",
+            "Classic cause: embolus to the top of the basilar artery",
+            "Anton syndrome: patient denies blindness and confabulates"
+          ],
+          "izoh": "🕶 Kortikal ko'rlik - IKKALA ensa bo'lagining lezyoni.\n\n🔸 Belgilari:\n• ikkala ko'zda ko'rish to'liq yo'qoladi;\n• qorachiqlar yorug'likka NORMAL javob beradi;\n• ko'z tubi normal;\n• ko'z harakatlari saqlangan.\n\n🔸 Nega qorachiq refleksi saqlanadi? Refleks yo'li: to'r parda -> n. opticus -> tractus opticus -> o'rta miyadagi pretektal yadro -> Edinger-Westphal -> n. oculomotorius. U LGN va po'stloqqa bormaydi.\n\n🔸 Sabablari:\n• a. basilaris uchiga emboliya (ikkala PCA bir vaqtda yopiladi);\n• yurak to'xtashidan keyingi gipoksiya (chegara zonalari);\n• PRES (og'ir gipertenziya, eklampsiya).\n\n🔸 Anton sindromi - bemor ko'r, lekin buni INKOR qiladi va ko'rayotgandek gapirib, to'qib chiqaradi (konfabulyatsiya). Bu ko'rish anozognoziyasi.\n\n💡 USMLE: \"ko'rmaydi, qorachiqlar reaksiyasi normal, o'zini ko'raman deydi\" -> ikki tomonlama ensa, Anton.\n\n🖼 Sxemada: ikkala ko'zda to'liq ko'rlik va Anton sindromi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Visual field defects behind the chiasm",
+          "bandlar": [
+            "Optic tract: contralateral homonymous hemianopia",
+            "Meyer loop (temporal): contralateral upper quadrantanopia",
+            "Baum loop (parietal): contralateral lower quadrantanopia",
+            "Occipital cortex (PCA): hemianopia with macular sparing"
+          ],
+          "izoh": "🗺 Chiasmadan keyingi barcha lezyonlar GOMONIM (ikkala ko'zda bir tomon) va QARAMA-QARSHI defekt beradi. Farq - qaysi qism yo'qolishida.\n\n🔸 O'ng tomon lezyonlari (maydonning chap qismi yo'qoladi):\n• tractus opticus -> chap gomonim gemianopsiya (to'liq yarim);\n• Meyer's loop (chakka bo'lagi) -> chap YUQORI kvadrant - \"pie in the sky\";\n• Baum's loop (tepa bo'lagi) -> chap PASTKI kvadrant - \"pie on the floor\";\n• ensa po'stlog'i (PCA) -> chap gomonim gemianopsiya, makula SAQLANGAN.\n\n🔸 Eslatma (chiasma va undan oldingi lezyonlar):\n• n. opticus -> bir ko'zda to'liq ko'rlik;\n• chiasma (gipofiz o'smasi) -> bitemporal gemianopsiya.\n\n🧭 Algoritm:\n1) bir ko'zmi, ikkalasimi?\n2) gomonimmi?\n3) yarimmi, chorakmi (tepa - temporal, past - parietal)?\n4) makula saqlanganmi (po'stloq)?\n\n💡 USMLE: yo'qolgan maydonning tomoni lezyon tomoniga QARAMA-QARSHI.\n\n🖼 Sxemada: o'ng tomonlama lezyonlarda ko'rish maydonlari (qora - ko'rmaydigan qism).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Common lesions I: cortex and gaze centers",
+          "bandlar": [
+            "Prefrontal cortex: frontal lobe syndrome (frontotemporal dementia)",
+            "FEF: eyes look toward the lesion (MCA stroke)",
+            "PPRF: eyes look away from the lesion",
+            "Dominant parietal: Gerstmann; nondominant parietal: neglect"
+          ],
+          "izoh": "🗂 \"Tez-tez uchraydigan miya lezyonlari\" jadvali - butun neyroanatomiya bo'yicha qisqa lug'at. 1-qism: po'stloq va qarash markazlari.\n\n🔸 Prefrontal po'stloq -> frontal lob sindromi: disinhibitsiya, giperfagiya, impulsivlik, empatiya yo'qolishi, ijro funksiyasi buzilishi, akinetik mutizm. Frontotemporal demensiyada uchraydi.\n\n🔸 Frontal eye fields -> ko'zlar LEZYONGA qaraydi (gemiplegiyadan uzoqqa). MCA insultida.\n\n🔸 PPRF (ko'prik) -> ko'zlar LEZYONDAN uzoqqa qaraydi (gemiplegiya tomonga).\n\n🔸 Dominant parietal po'stloq -> Gerstmann sindromi: agrafiya, akalkuliya, barmoq agnoziyasi, o'ng-chapni ajrata olmaslik.\n\n🔸 Nodominant parietal po'stloq -> hemispatial neglect: dunyoning qarama-qarshi yarmini anglamaslik.\n\n💡 USMLE: bu jadvalni \"belgi -> joy\" ko'rinishida yodlang - savollar odatda bitta belgi (masalan, \"soatning faqat o'ng yarmini chizdi\") bilan boshlanadi va joyni so'raydi.\n\n🖼 Sxemada: lezyon joyi va uning asosiy belgisi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Common lesions II: basal ganglia and subthalamic nucleus",
+          "bandlar": [
+            "Basal ganglia: resting tremor, chorea, athetosis",
+            "Parkinson disease (substantia nigra), Huntington disease (caudate)",
+            "Subthalamic nucleus: contralateral hemiballismus",
+            "Hemiballismus: often a lacunar stroke in hypertension"
+          ],
+          "izoh": "🎢 Bazal gangliyalar harakatni boshlash va to'xtatishni modulyatsiya qiladi. Ular zararlansa - kuchsizlik emas, NORMAL BO'LMAGAN harakatlar paydo bo'ladi.\n\n🔸 Bazal gangliyalar lezyoni:\n• tinchlikdagi tremor - Parkinson kasalligi (qora modda dopaminergik neyronlari);\n• xoreya - tez, tartibsiz, raqsga o'xshash harakatlar - Huntington kasalligi (dum yadro atrofiyasi);\n• atetoz - sekin, burama, ilonsimon harakatlar (ko'pincha barmoqlarda).\n\n🔸 Nucleus subthalamicus lezyoni:\n• QARAMA-QARSHI tomonda gemiballizm - qo'l yoki oyoqning keskin, katta amplitudali \"uloqtiruvchi\" harakati;\n• sabab: ko'pincha gipertenziyali bemorda lakunar infarkt;\n• mexanizm: STN ning qo'zg'atuvchi ta'siri yo'qoladi -> GPi tormozi kamayadi -> talamus va po'stloq ortiqcha faol.\n\n💡 USMLE: \"to'satdan bir qo'l o'z-o'zidan zarb bilan uloqtirilmoqda\" -> qarama-qarshi STN.\n\n🖼 Sxemada: bazal gangliyalar va STN lezyonlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Common lesions III: limbic structures",
+          "bandlar": [
+            "Mammillary bodies (bilateral): Wernicke-Korsakoff, thiamine deficiency",
+            "Amygdala (bilateral): Kluver-Bucy syndrome, HSV-1 encephalitis",
+            "Hippocampus (bilateral): anterograde amnesia, Alzheimer disease",
+            "All three require BILATERAL lesions for the full syndrome"
+          ],
+          "izoh": "🧩 Jadvalning limbik qismi - uchala tuzilma ham IKKI tomonlama zararlanganda to'liq sindrom beradi.\n\n🔸 Corpora mamillaria (ikki tomonlama) -> Wernicke-Korsakoff sindromi:\n• sabab - tiamin (B1) yetishmovchiligi, ko'pincha alkogolizm;\n• Wernicke: konfuziya, oftalmoplegiya/nistagm, ataksiya;\n• Korsakoff: amneziya va konfabulyatsiya.\n\n🔸 Amygdala (ikki tomonlama) -> Klüver-Bucy sindromi:\n• disinhibitsiya: giperfagiya, giperseksuallik, giperoraliya;\n• sabab - HSV-1 ensefaliti.\n\n🔸 Hippocampus (ikki tomonlama) -> anterograd amneziya:\n• yangi xotira hosil bo'lmaydi, eski xotira saqlanadi;\n• Alzheimer kasalligida hippokamp erta zararlanadi; gipoksiyaga ham juda sezgir (CA1).\n\n💡 USMLE: \"alkogolik, ataksiya + nistagm, keyin konfabulyatsiya\" -> so'rg'ichsimon tanalar; \"ensefalitdan keyin hamma narsani og'ziga soladi\" -> amigdala.\n\n🖼 Sxemada: uch limbik tuzilma va ularning sindromlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_46.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dorsal midbrain: Parinaud syndrome",
+          "bandlar": [
+            "Lesion of the dorsal midbrain (superior colliculi, pretectum)",
+            "Vertical (upward) gaze palsy",
+            "Pupils: light-near dissociation; eyelid retraction (Collier sign)",
+            "Often due to a pineal gland tumor; may cause hydrocephalus"
+          ],
+          "izoh": "🌅 Parinaud sindromi (dorsal o'rta miya sindromi) - o'rta miyaning orqa (tektum) qismi bosilishi yoki zararlanishi.\n\n🔸 Belgilari:\n• vertikal qarash falaji - ayniqsa YUQORIGA qaray olmaydi (\"botayotgan quyosh\" belgisi bolalarda);\n• qorachiqlar: yorug'likka yomon, yaqindagi narsaga (akkomodatsiyaga) yaxshi qisqaradi - light-near dissotsiatsiya;\n• qovoqning tortilishi (Collier belgisi);\n• yuqoriga qarashga urinishda konvergent-retraksion nistagm.\n\n🔸 Sabablari:\n• epifiz (glandula pinealis) o'smasi - germinoma, ayniqsa o'smir o'g'il bolalarda (eng ko'p);\n• o'rta miya insulti, gidrotsefaliya, tarqoq skleroz.\n\n🔸 Pineal o'sma Sylvius suv yo'lini ham bosib, obstruktiv gidrotsefaliya (bosh og'rig'i, qusish) berishi mumkin.\n\n💡 USMLE: \"o'smir yigit, bosh og'rig'i, yuqoriga qaray olmaydi\" -> pinealoma, Parinaud.\n\n🖼 Sxemada: yuqoriga qarash falaji va Parinaud belgilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_47.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Reticular activating system: arousal and coma",
+          "bandlar": [
+            "Network in the upper pons and midbrain reticular formation",
+            "Projects via thalamic intralaminar nuclei to the whole cortex",
+            "Maintains arousal and wakefulness",
+            "Lesion: reduced consciousness, coma"
+          ],
+          "izoh": "😴 Retikulyar faollashtiruvchi tizim (RAS) - miya ustunidagi (ko'prikning yuqori qismi va o'rta miya) formatio reticularis neyronlari tarmog'i.\n\n🔸 Yo'li: RAS -> talamusning intralaminar yadrolari -> butun po'stloq. Shu signallar po'stloqni \"uyg'oq\" holda ushlab turadi.\n\n🔸 Vazifasi: hushyorlik (arousal) va uyg'oqlikni saqlash. Ong uchun ikkalasi kerak: RAS (uyg'otadi) + ikkala yarim shar po'stlog'i (ongning \"mazmuni\").\n\n🔸 Lezyon belgilari:\n• hushyorlik pasayishi - uyquchanlik, stupor;\n• koma.\n\n🔸 Komaga olib keladigan joylar:\n• miya ustuni (RAS) - kichik lezyon ham yetarli (masalan, a. basilaris trombozi);\n• IKKALA yarim sharning keng zararlanishi (gipoksiya, intoksikatsiya);\n• bir tomonlama yarim shar lezyoni o'zi koma bermaydi - faqat shish va siljish (gerniatsiya) miya ustunini bossa.\n\n💡 USMLE: \"kichik ko'prik-o'rta miya qon quyilishidan keyin chuqur koma\" -> RAS.\n\n🖼 Sxemada: RAS -> talamus -> po'stloq zanjiri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_48.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "MLF lesion: internuclear ophthalmoplegia",
+          "bandlar": [
+            "MLF links the abducens nucleus to the contralateral CN III nucleus",
+            "Lesion: ipsilateral eye cannot adduct on lateral gaze",
+            "Contralateral abducting eye shows nystagmus",
+            "Convergence preserved; bilateral INO in young = multiple sclerosis"
+          ],
+          "izoh": "👁 Fasciculus longitudinalis medialis (MLF) - n. abducens yadrosini qarama-qarshi n. oculomotorius yadrosi bilan bog'laydigan qalin miyelinli yo'l. U ikkala ko'zning gorizontal qarashda birga harakatlanishini ta'minlaydi.\n\n🔸 Internuklear oftalmoplegiya (INO) - MLF lezyoni:\n• lezyon tomonidagi ko'z qarama-qarshi tomonga qaraganda ichkariga (adduksiya) BURILMAYDI;\n• qarama-qarshi ko'z tashqariga buriladi, lekin unda nistagm bo'ladi;\n• konvergensiya SAQLANGAN - m. rectus medialis va n. III o'zi butun.\n\n🔸 Misol: o'ng MLF lezyoni, bemor chapga qaraydi -> o'ng ko'z ichkariga bormaydi, chap ko'zda nistagm.\n\n🔸 Sabablari:\n• yoshlarda, ayniqsa ikki tomonlama - tarqoq skleroz (demielinizatsiya);\n• keksalarda, bir tomonlama - insult.\n\n🧠 MLF = \"Medial Longitudinal Fasciculus = Multiple sclerosis\".\n\n💡 USMLE: INO ni n. III falajidan konvergensiya orqali ajrating.\n\n🖼 Sxemada: o'ng MLF lezyoni, chapga qarashdagi buzilish.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_49.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cerebellar hemisphere vs vermis",
+          "bandlar": [
+            "Hemisphere (lateral): limb ataxia, intention tremor, dysmetria",
+            "Hemisphere deficits are IPSILATERAL; fall toward the lesion",
+            "Vermis (central): truncal ataxia, wide-based 'drunken sailor' gait",
+            "Vermis: nystagmus, dysarthria; degenerates in chronic alcohol use"
+          ],
+          "izoh": "⛵ Miyacha lezyonlari joyiga qarab ikki xil ko'rinadi.\n\n🔸 Miyacha yarim shari (lateral):\n• intension tremor - maqsadga yaqinlashganda kuchayadi;\n• qo'l-oyoq ataksiyasi, dismetriya (barmoq-burun sinamasida o'tkazib yuborish);\n• disdiadoxokinez;\n• belgilar O'SHA (ipsilateral) tomonda; bemor lezyon tomonga yiqiladi.\n\n🔸 Nega ipsilateral? Miyacha yo'llari ikki marta kesishadi (yoki umuman kesishmaydi), natija bir tomonda qoladi.\n\n🔸 Miyacha chuvalchangi (vermis, markaziy):\n• tana ataksiyasi - keng oyoq qo'yib, chayqalib yurish (\"mast dengizchi\" yurishi);\n• nistagm, dizartriya;\n• surunkali alkogolizmda vermisning oldingi qismi degeneratsiyaga uchraydi;\n• bolalarda medulloblastoma vermisda o'sadi.\n\n🧠 Eslab qoling: yarim sharlar LATERAL joylashgan - lateral a'zolarga (qo'l-oyoq); vermis MARKAZIY - markaziy tanaga ta'sir qiladi.\n\n💡 USMLE: \"alkogolik, keng oyoq bilan chayqalib yuradi, qo'llari koordinatsiyasi deyarli normal\" -> vermis.\n\n🖼 Sxemada: yarim shar va vermis lezyonlarining taqqoslanishi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_50.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Decorticate (flexor) posturing",
+          "bandlar": [
+            "Lesion ABOVE the red nucleus (cortex, internal capsule)",
+            "Upper limbs flexed onto the chest; lower limbs extended",
+            "Rubrospinal (arm flexors) and vestibulospinal tracts intact",
+            "Mnemonic: 'your hands are near the cor (heart)'"
+          ],
+          "izoh": "💪 Dekortikatsion (flexor) poza - og'ir miya shikastlanishida og'riq qo'zg'atuvchisiga javoban yuzaga keladigan patologik poza.\n\n🔸 Ko'rinishi:\n• qo'llar tirsakda bukilgan, ko'krakka tortilgan, mushtlar qisilgan;\n• oyoqlar yozilgan (ekstenziya), panjalar pastga (plantar fleksiya).\n\n🔸 Lezyon joyi: qizil yadrodan (nucleus ruber) YUQORIDA - ko'pincha po'stloq, ichki kapsula yoki talamus.\n\n🔸 Mexanizm:\n• tractus corticospinalis uzilgan;\n• qizil yadro va tractus rubrospinalis SAQLANGAN - u qo'l bukuvchi mushaklarini qo'zg'atadi -> qo'llar bukiladi;\n• tractus vestibulospinalis saqlangan - antigravitatsion yozuvchi mushaklarni (ayniqsa oyoqda) qo'zg'atadi -> oyoqlar yoziladi.\n\n🔸 Prognoz: deserebratsion pozaga nisbatan yaxshiroq (miya ustuni butun).\n\n🧠 Mnemonika: \"Decorticate - your hands are near the cor\" (cor - lotincha \"yurak\"): qo'llar yurak oldida.\n\n💡 USMLE: Glazgo shkalasida motor javob: bukuvchi poza - 3 ball, yozuvchi poza - 2 ball.\n\n🖼 Sxemada: dekortikatsion poza va uning mexanizmi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_51.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Decerebrate (extensor) posturing",
+          "bandlar": [
+            "Lesion BETWEEN the red nucleus and the vestibular nuclei (brainstem)",
+            "Upper AND lower limbs extended; arms pronated",
+            "Rubrospinal input lost: only vestibulospinal extension remains",
+            "Worse prognosis than decorticate posturing"
+          ],
+          "izoh": "🧍 Deserebratsion (ekstensor) poza - lezyon miya ustunida, qizil yadro bilan vestibulyar yadrolar orasida (o'rta miya - ko'prikning yuqori qismi).\n\n🔸 Ko'rinishi:\n• qo'llar YOZILGAN, ichkariga burilgan (pronatsiya), bilak bukilgan;\n• oyoqlar yozilgan, panjalar pastga;\n• og'ir hollarda bo'yin va orqa ham orqaga egiladi (opistotonus).\n\n🔸 Mexanizm:\n• qizil yadro yoki undan chiqadigan rubrospinal yo'l yo'qolgan -> qo'llarni bukuvchi kuch yo'q;\n• vestibulyar yadrolar (lezyondan PASTDA) saqlangan va po'stloq tormozidan ozod -> tractus vestibulospinalis butun tanani yozadi.\n\n🔸 Prognoz: dekortikatsion pozaga qaraganda YOMONROQ - miya ustuni zararlangan (ko'pincha transtentorial gerniatsiya).\n\n🔸 Dekortikatsion poza deserebratsionga o'tsa - holat og'irlashmoqda (lezyon pastga tushmoqda).\n\n💡 USMLE: \"komadagi bemor og'riqqa javoban qo'l-oyoqlarini yozib, qo'llarini pronatsiya qiladi\" -> qizil yadrodan pastda, miya ustuni.\n\n🖼 Sxemada: deserebratsion poza va uning mexanizmi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d20_52.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 64-year-old right-handed man suddenly has trouble speaking. He produces short, effortful phrases with long pauses and is visibly frustrated. He follows three-step commands correctly but cannot repeat a simple sentence. His right face and arm are weak.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Left inferior frontal gyrus",
+            "Left superior temporal gyrus",
+            "Left arcuate fasciculus",
+            "Right inferior frontal gyrus",
+            "Left angular gyrus"
+          ],
+          "togri": 0,
+          "izoh": "Ravon emas, tushunish saqlangan, takrorlash buzilgan, bemor xafa - Broca afaziyasi: chap gyrus frontalis inferior (chap MCA yuqori shoxi).",
+          "vinyetka_uz": "64 yoshli o'naqay erkak to'satdan gapirishga qiynaldi. Qisqa, zo'riqib aytilgan iboralar, uzun to'xtashlar; ko'rinib turibdiki, xafa. Uch bosqichli buyruqni to'g'ri bajaradi, lekin oddiy jumlani takrorlay olmaydi. O'ng yuz va qo'li kuchsiz.",
+          "savol_uz": "Lezyon qayerda?",
+          "javoblar_uz": [
+            "chap pastki peshona pushtasi",
+            "chap yuqori chakka pushtasi",
+            "chap fasciculus arcuatus",
+            "o'ng pastki peshona pushtasi",
+            "chap gyrus angularis"
+          ]
+        },
+        {
+          "vinyetka": "A 70-year-old woman is brought in because her family says she 'talks nonsense.' She speaks rapidly and fluently with normal rhythm, but her sentences contain invented words and make no sense. She cannot follow simple commands or repeat phrases and seems unconcerned. Strength is normal.",
+          "savol": "Which structure is most likely damaged?",
+          "javoblar": [
+            "Posterior left superior temporal gyrus",
+            "Left inferior frontal gyrus",
+            "Left precentral gyrus",
+            "Right superior temporal gyrus",
+            "Left cuneus"
+          ],
+          "togri": 0,
+          "izoh": "Ravon, ma'nosiz nutq, tushunish va takrorlash buzilgan, insight yo'q, falaj yo'q - Wernicke afaziyasi: chap gyrus temporalis superior orqa qismi.",
+          "vinyetka_uz": "70 yoshli ayolni oilasi \"bema'ni gapiradi\" deb olib keldi. U tez va ravon, normal ohangda gapiradi, lekin jumlalarida o'ylab topilgan so'zlar bor va ma'nosi yo'q. Oddiy buyruqni bajara olmaydi, iborani takrorlay olmaydi va bundan bezovta emas. Kuch normal.",
+          "savol_uz": "Qaysi tuzilma zararlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "chap yuqori chakka pushtasi orqasi",
+            "chap pastki peshona pushtasi",
+            "chap presentral pushta",
+            "o'ng yuqori chakka pushtasi",
+            "chap cuneus"
+          ]
+        },
+        {
+          "vinyetka": "A 58-year-old man has a small embolic stroke. His speech is fluent and he answers questions appropriately, but when asked to repeat 'no ifs, ands, or buts' he produces sound substitutions and keeps trying to correct himself. Comprehension is intact.",
+          "savol": "Damage to which structure best explains this?",
+          "javoblar": [
+            "Arcuate fasciculus",
+            "Broca area",
+            "Wernicke area",
+            "Corpus callosum",
+            "Frontal eye field"
+          ],
+          "togri": 0,
+          "izoh": "Ravon nutq, tushunish saqlangan, faqat takrorlash buzilgan - conduction afaziyasi: Wernicke va Broca ni bog'lovchi fasciculus arcuatus uzilgan.",
+          "vinyetka_uz": "58 yoshli erkakda kichik embolik insult. Nutqi ravon, savollarga to'g'ri javob beradi, lekin \"no ifs, ands, or buts\" ni takrorlashda tovushlarni almashtiradi va xatosini tuzatishga urinadi. Tushunish saqlangan.",
+          "savol_uz": "Qaysi tuzilmaning shikasti buni yaxshiroq tushuntiradi?",
+          "javoblar_uz": [
+            "fasciculus arcuatus",
+            "Broca sohasi",
+            "Wernicke sohasi",
+            "qadoqsimon tana",
+            "frontal eye field"
+          ]
+        },
+        {
+          "vinyetka": "A 75-year-old woman with atrial fibrillation is found unable to speak. She produces no meaningful words, does not follow any commands and cannot repeat. She has dense right hemiplegia, right homonymous hemianopia and her eyes are deviated to the left.",
+          "savol": "Occlusion of which vessel is most likely?",
+          "javoblar": [
+            "Left middle cerebral artery stem",
+            "Left anterior cerebral artery",
+            "Left posterior cerebral artery",
+            "Basilar artery",
+            "Right middle cerebral artery"
+          ],
+          "togri": 0,
+          "izoh": "Global afaziya + o'ng gemiplegiya + gemianopsiya + ko'zlar chapga (lezyonga) - katta chap MCA poyasi infarkti.",
+          "vinyetka_uz": "Bo'lmachalar fibrillyatsiyasi bor 75 yoshli ayol gapira olmay qolgan holda topildi. Ma'noli so'z aytmaydi, hech qanday buyruqni bajarmaydi, takrorlay olmaydi. O'ng tomonda og'ir gemiplegiya, o'ng gomonim gemianopsiya bor, ko'zlari chapga og'gan.",
+          "savol_uz": "Qaysi tomir yopilgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "chap MCA poyasi",
+            "chap ACA",
+            "chap PCA",
+            "a. basilaris",
+            "o'ng MCA"
+          ]
+        },
+        {
+          "vinyetka": "A 69-year-old man recovering from a stroke eats only the food on the right side of his plate, shaves only the right side of his face and, when asked to draw a clock, places all the numbers on the right half. Visual fields and sensation are intact on formal testing.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Right parietal lobe",
+            "Left parietal lobe",
+            "Right occipital lobe",
+            "Left frontal lobe",
+            "Right temporal lobe"
+          ],
+          "togri": 0,
+          "izoh": "Chap tomon neglect (ko'rish va sezgi normal) - nodominant (o'ng) parietal po'stloq lezyoni; o'ng tomonlama neglect kam uchraydi.",
+          "vinyetka_uz": "Insultdan tiklanayotgan 69 yoshli erkak likopchaning faqat o'ng tomonidagi ovqatni yeydi, yuzining faqat o'ng tomonini qiradi, soat chizishni so'rashganda barcha raqamlarni o'ng yarmiga joylaydi. Rasmiy tekshiruvda ko'rish maydoni va sezgi normal.",
+          "savol_uz": "Lezyon qayerda?",
+          "javoblar_uz": [
+            "o'ng tepa bo'lagi",
+            "chap tepa bo'lagi",
+            "o'ng ensa bo'lagi",
+            "chap peshona bo'lagi",
+            "o'ng chakka bo'lagi"
+          ]
+        },
+        {
+          "vinyetka": "A 55-year-old right-handed accountant suddenly cannot add simple numbers or write his name. He cannot name or point to the finger the examiner names and confuses his left and right hands. Strength is normal.",
+          "savol": "Which area is most likely affected?",
+          "javoblar": [
+            "Left angular gyrus (dominant parietal)",
+            "Right angular gyrus (nondominant parietal)",
+            "Left inferior frontal gyrus",
+            "Left precentral gyrus",
+            "Bilateral hippocampi"
+          ],
+          "togri": 0,
+          "izoh": "Akalkuliya, agrafiya, barmoq agnoziyasi, o'ng-chap adashish - Gerstmann sindromi: dominant (chap) parietal, gyrus angularis.",
+          "vinyetka_uz": "55 yoshli o'naqay buxgalter to'satdan oddiy sonlarni qo'sha olmay, ismini yoza olmay qoldi. Shifokor aytgan barmog'ini nomlay yoki ko'rsata olmaydi, o'ng va chap qo'lini adashtiradi. Kuch normal.",
+          "savol_uz": "Qaysi soha zararlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "chap gyrus angularis",
+            "o'ng gyrus angularis",
+            "chap pastki peshona pushtasi",
+            "chap presentral pushta",
+            "ikkala hippokamp"
+          ]
+        },
+        {
+          "vinyetka": "A 67-year-old man has acute left hemiparesis affecting the face and arm more than the leg. On examination both of his eyes are deviated conjugately to the right, and he cannot voluntarily look to the left.",
+          "savol": "Damage to which structure explains the gaze deviation?",
+          "javoblar": [
+            "Right frontal eye field",
+            "Left frontal eye field",
+            "Right PPRF",
+            "Left medial longitudinal fasciculus",
+            "Left abducens nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Destruktiv FEF lezyonida ko'zlar lezyonga (o'ngga), gemiparezdan uzoqqa qaraydi - o'ng FEF (o'ng MCA).",
+          "vinyetka_uz": "67 yoshli erkakda o'tkir chap gemiparez: yuz va qo'l oyoqdan ko'proq zararlangan. Ko'rikda ikkala ko'z birga o'ngga og'gan, chapga ixtiyoriy qaray olmaydi.",
+          "savol_uz": "Ko'z og'ishini qaysi tuzilmaning shikasti tushuntiradi?",
+          "javoblar_uz": [
+            "o'ng FEF",
+            "chap FEF",
+            "o'ng PPRF",
+            "chap MLF",
+            "chap n. abducens yadrosi"
+          ]
+        },
+        {
+          "vinyetka": "During a focal seizure, a 30-year-old woman's head and both eyes turn forcefully to the left for about a minute. After the event she has no lasting deficit. EEG shows a focus in one frontal lobe.",
+          "savol": "Where is the seizure focus most likely located?",
+          "javoblar": [
+            "Right frontal eye field",
+            "Left frontal eye field",
+            "Right PPRF",
+            "Left occipital lobe",
+            "Left temporal lobe"
+          ],
+          "togri": 0,
+          "izoh": "Qo'zg'atuvchi (tutqanoq) FEF fokusi ko'zlarni fokusdan UZOQQA buradi: ko'zlar chapga - o'ng FEF.",
+          "vinyetka_uz": "Fokal tutqanoq paytida 30 yoshli ayolning boshi va ikkala ko'zi bir daqiqacha kuchli tarzda chapga buriladi. Xurujdan keyin doimiy nuqson qolmaydi. EEG bitta peshona bo'lagida fokus ko'rsatadi.",
+          "savol_uz": "Tutqanoq fokusi qayerda bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "o'ng FEF",
+            "chap FEF",
+            "o'ng PPRF",
+            "chap ensa bo'lagi",
+            "chap chakka bo'lagi"
+          ]
+        },
+        {
+          "vinyetka": "A 72-year-old man with a pontine stroke has weakness of the left arm and leg. Both eyes are deviated to the left, and he cannot look to the right with either eye, even on command or with head turning.",
+          "savol": "Which structure is most likely damaged?",
+          "javoblar": [
+            "Right paramedian pontine reticular formation",
+            "Right frontal eye field",
+            "Left frontal eye field",
+            "Left PPRF",
+            "Right oculomotor nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Ko'zlar lezyondan uzoqqa, falaj tomonga (chapga) qaraydi va o'ngga qaray olmaydi - o'ng PPRF (ko'prik) lezyoni.",
+          "vinyetka_uz": "Ko'prik insulti bo'lgan 72 yoshli erkakda chap qo'l va oyoq kuchsiz. Ikkala ko'z chapga og'gan, buyruq bilan ham, boshni burganda ham hech bir ko'zi bilan o'ngga qaray olmaydi.",
+          "savol_uz": "Qaysi tuzilma zararlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "o'ng PPRF",
+            "o'ng FEF",
+            "chap FEF",
+            "chap PPRF",
+            "o'ng n. oculomotorius yadrosi"
+          ]
+        },
+        {
+          "vinyetka": "A 28-year-old man undergoes right anterior temporal lobectomy for intractable epilepsy. Afterwards he reports that he bumps into objects located up and to his left. Visual field testing shows a defect in the same region in both eyes.",
+          "savol": "Which fibers were most likely damaged?",
+          "javoblar": [
+            "Fibers from the inferior retina in Meyer loop",
+            "Fibers from the superior retina in Baum loop",
+            "Crossing fibers in the optic chiasm",
+            "Left optic tract",
+            "Right cuneus"
+          ],
+          "togri": 0,
+          "izoh": "Chap yuqori gomonim kvadrant anopsiya (\"pie in the sky\") - o'ng Meyer's loop: to'r pardaning pastki qismidan keluvchi tolalar.",
+          "vinyetka_uz": "28 yoshli erkakka davolab bo'lmaydigan epilepsiya sababli o'ng old temporal lobektomiya qilindi. Keyin u chap tomon yuqorisidagi narsalarga urilishini aytadi. Ko'rish maydoni tekshiruvi ikkala ko'zda shu sohada nuqson ko'rsatadi.",
+          "savol_uz": "Qaysi tolalar shikastlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "Meyer yo'lidagi pastki retina tolalari",
+            "Baum yo'lidagi yuqori retina tolalari",
+            "chiasmadagi kesishuvchi tolalar",
+            "chap tractus opticus",
+            "o'ng cuneus"
+          ]
+        },
+        {
+          "vinyetka": "A 66-year-old woman has a stroke in the right parietal lobe. In addition to left-sided neglect, visual field testing shows loss of the lower left quadrant in both eyes.",
+          "savol": "Which pathway explains the visual field defect?",
+          "javoblar": [
+            "Right dorsal optic radiation (Baum loop)",
+            "Right Meyer loop",
+            "Left dorsal optic radiation",
+            "Optic chiasm",
+            "Right optic nerve"
+          ],
+          "togri": 0,
+          "izoh": "Chap pastki gomonim kvadrant anopsiya (\"pie on the floor\") - o'ng parietal bo'lak orqali o'tuvchi Baum yo'li (yuqori retina tolalari).",
+          "vinyetka_uz": "66 yoshli ayolda o'ng tepa bo'lagida insult. Chap tomon neglectdan tashqari, ko'rish maydoni tekshiruvi ikkala ko'zda chap pastki chorak yo'qolganini ko'rsatadi.",
+          "savol_uz": "Ko'rish maydoni nuqsonini qaysi yo'l tushuntiradi?",
+          "javoblar_uz": [
+            "o'ng Baum yo'li",
+            "o'ng Meyer yo'li",
+            "chap Baum yo'li",
+            "ko'ruv kesishmasi",
+            "o'ng ko'ruv nervi"
+          ]
+        },
+        {
+          "vinyetka": "A 71-year-old man suddenly notices he cannot see objects on his right side. Examination shows a right homonymous hemianopia in both eyes, but central vision is preserved and he can read the eye chart. Strength, sensation and speech are normal.",
+          "savol": "Occlusion of which artery is most likely?",
+          "javoblar": [
+            "Left posterior cerebral artery",
+            "Right posterior cerebral artery",
+            "Left middle cerebral artery",
+            "Left anterior cerebral artery",
+            "Right ophthalmic artery"
+          ],
+          "togri": 0,
+          "izoh": "O'ng gomonim gemianopsiya, makula saqlangan, boshqa belgi yo'q - chap ensa bo'lagi, chap PCA; qutbni MCA ham ta'minlaydi.",
+          "vinyetka_uz": "71 yoshli erkak to'satdan o'ng tomonidagi narsalarni ko'rmay qoldi. Ko'rikda ikkala ko'zda o'ng gomonim gemianopsiya, lekin markaziy ko'rish saqlangan va jadvalni o'qiy oladi. Kuch, sezgi va nutq normal.",
+          "savol_uz": "Qaysi arteriya yopilgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "chap PCA",
+            "o'ng PCA",
+            "chap MCA",
+            "chap ACA",
+            "o'ng a. ophthalmica"
+          ]
+        },
+        {
+          "vinyetka": "A 78-year-old woman with atrial fibrillation acutely cannot see in either eye. Pupils react briskly to light and fundi are normal. She insists she can see and describes the room in detail, but the details are wrong.",
+          "savol": "What is the most likely cause?",
+          "javoblar": [
+            "Embolus to the top of the basilar artery",
+            "Bilateral optic neuritis",
+            "Pituitary apoplexy",
+            "Central retinal artery occlusion",
+            "Left MCA stem occlusion"
+          ],
+          "togri": 0,
+          "izoh": "Ikki tomonlama ensa infarkti: ko'rlik, qorachiq refleksi normal, ko'rligini inkor qilib konfabulyatsiya - Anton sindromi; a. basilaris uchiga emboliya.",
+          "vinyetka_uz": "Bo'lmachalar fibrillyatsiyasi bor 78 yoshli ayol to'satdan ikkala ko'zida ko'rmay qoldi. Qorachiqlar yorug'likka tez javob beradi, ko'z tubi normal. U ko'raman deb turib oladi va xonani batafsil tasvirlaydi, lekin tafsilotlar noto'g'ri.",
+          "savol_uz": "Eng ehtimolli sabab nima?",
+          "javoblar_uz": [
+            "a. basilaris uchiga emboliya",
+            "ikki tomonlama optik nevrit",
+            "gipofiz apopleksiyasi",
+            "to'r parda markaziy arteriyasi okklyuziyasi",
+            "chap MCA poyasi okklyuziyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 34-year-old man recovers from herpes simplex encephalitis. Since then he eats excessively, puts keys and coins in his mouth, makes inappropriate sexual advances and no longer recognizes common objects by sight. He shows no fear.",
+          "savol": "Bilateral damage to which structure is responsible?",
+          "javoblar": [
+            "Amygdala",
+            "Hippocampus",
+            "Mammillary bodies",
+            "Prefrontal cortex",
+            "Lateral hypothalamus"
+          ],
+          "togri": 0,
+          "izoh": "Giperfagiya, giperoraliya, giperseksuallik, ko'rish agnoziyasi, qo'rquvsizlik - Klüver-Bucy: ikki tomonlama amigdala (HSV-1).",
+          "vinyetka_uz": "34 yoshli erkak gerpes simpleks ensefalitidan tuzaldi. O'shandan beri u haddan tashqari ko'p yeydi, kalit va tangalarni og'ziga soladi, noo'rin jinsiy xatti-harakat qiladi va oddiy narsalarni ko'rib tanimaydi. Qo'rquv ko'rsatmaydi.",
+          "savol_uz": "Qaysi tuzilmaning ikki tomonlama shikasti sabab?",
+          "javoblar_uz": [
+            "amigdala",
+            "hippokamp",
+            "so'rg'ichsimon tanalar",
+            "prefrontal po'stloq",
+            "lateral gipotalamus"
+          ]
+        },
+        {
+          "vinyetka": "A 57-year-old man is brought by his wife because over two years he has become rude, impulsive and careless with money. He tells crude jokes at funerals and has gained weight from overeating. Memory is relatively preserved. A grasp reflex is present.",
+          "savol": "Which region is primarily affected?",
+          "javoblar": [
+            "Prefrontal cortex",
+            "Bilateral hippocampi",
+            "Occipital cortex",
+            "Left superior temporal gyrus",
+            "Cerebellar vermis"
+          ],
+          "togri": 0,
+          "izoh": "Disinhibitsiya, impulsivlik, giperfagiya, primitiv refleks, xotira saqlangan - prefrontal po'stloq (frontotemporal demensiya).",
+          "vinyetka_uz": "57 yoshli erkakni xotini olib keldi: ikki yil ichida u qo'pol, impulsiv va pulga beparvo bo'lib qolgan. Ma'rakada qo'pol hazil qiladi, ko'p yeb vazni ortgan. Xotira nisbatan saqlangan. Ushlash refleksi bor.",
+          "savol_uz": "Asosan qaysi soha zararlangan?",
+          "javoblar_uz": [
+            "prefrontal po'stloq",
+            "ikkala hippokamp",
+            "ensa po'stlog'i",
+            "chap yuqori chakka pushtasi",
+            "miyacha chuvalchangi"
+          ]
+        },
+        {
+          "vinyetka": "After a severe head injury, a comatose patient responds to a painful stimulus by flexing his arms at the elbows and wrists onto his chest while his legs extend and his feet plantarflex.",
+          "savol": "Where is the lesion most likely located?",
+          "javoblar": [
+            "Above the red nucleus",
+            "Between the red nucleus and vestibular nuclei",
+            "Lower medulla",
+            "Cervical spinal cord",
+            "Cerebellar vermis"
+          ],
+          "togri": 0,
+          "izoh": "Qo'llar ko'krakka bukilgan, oyoqlar yozilgan - dekortikatsion poza: lezyon qizil yadrodan yuqorida; rubrospinal yo'l saqlangan.",
+          "vinyetka_uz": "Og'ir bosh travmasidan keyin komadagi bemor og'riqli qo'zg'atuvchiga javoban qo'llarini tirsak va bilakda bukib ko'kragiga tortadi, oyoqlari esa yoziladi va panjalari pastga bukiladi.",
+          "savol_uz": "Lezyon qayerda joylashgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "qizil yadrodan yuqorida",
+            "qizil va vestibulyar yadrolar orasida",
+            "uzunchoq miyaning pastki qismi",
+            "bo'yin orqa miyasi",
+            "miyacha chuvalchangi"
+          ]
+        },
+        {
+          "vinyetka": "A 62-year-old woman develops weakness and numbness of the right leg and foot. Her right arm is only mildly weak and her face and speech are normal.",
+          "savol": "Which artery is most likely occluded?",
+          "javoblar": [
+            "Left anterior cerebral artery",
+            "Left middle cerebral artery",
+            "Right anterior cerebral artery",
+            "Left posterior cerebral artery",
+            "Basilar artery"
+          ],
+          "togri": 0,
+          "izoh": "Oyoq > qo'l, yuz va nutq normal - qarama-qarshi ACA: oyoq sohasi medial yuzada (lobulus paracentralis).",
+          "vinyetka_uz": "62 yoshli ayolda o'ng oyoq va panjada kuchsizlik va uvishish paydo bo'ldi. O'ng qo'li faqat biroz kuchsiz, yuzi va nutqi normal.",
+          "savol_uz": "Qaysi arteriya yopilgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "chap ACA",
+            "chap MCA",
+            "o'ng ACA",
+            "chap PCA",
+            "a. basilaris"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Frontal eye fields qaysi Brodmann sohasida?",
+          "javob": "Area 8 - gyrus frontalis medius orqa qismi"
+        },
+        {
+          "savol": "Destruktiv FEF lezyonida ko'zlar qayerga qaraydi?",
+          "javob": "Lezyon tomonga (gemiplegiyadan uzoqqa)"
+        },
+        {
+          "savol": "PPRF (ko'prik) lezyonida ko'zlar qayerga qaraydi?",
+          "javob": "Lezyondan uzoqqa (gemiplegiya tomonga)"
+        },
+        {
+          "savol": "Broca markazi qayerda?",
+          "javob": "Gyrus frontalis inferior (pars opercularis, triangularis), dominant yarim shar"
+        },
+        {
+          "savol": "Wernicke markazi qayerda?",
+          "javob": "Gyrus temporalis superior orqa qismi, dominant yarim shar"
+        },
+        {
+          "savol": "Faqat takrorlash buzilgan afaziyada qaysi yo'l zararlangan?",
+          "javob": "Fasciculus arcuatus - conduction afaziyasi"
+        },
+        {
+          "savol": "Chap tomon neglect qaysi lezyonda?",
+          "javob": "O'ng (nodominant) lobus parietalis"
+        },
+        {
+          "savol": "Gerstmann sindromining 4 belgisi?",
+          "javob": "Agrafiya, akalkuliya, barmoq agnoziyasi, o'ng-chap adashish (chap gyrus angularis)"
+        },
+        {
+          "savol": "\"Pie in the sky\" qaysi yo'l lezyoni?",
+          "javob": "Meyer's loop (lobus temporalis) - qarama-qarshi yuqori kvadrant"
+        },
+        {
+          "savol": "PCA insultida makula nega saqlanadi?",
+          "javob": "Polus occipitalis ni MCA ham ta'minlaydi (ikki tomonlama qon)"
+        },
+        {
+          "savol": "Klüver-Bucy sindromi qaysi tuzilma shikasti?",
+          "javob": "Ikki tomonlama corpus amygdaloideum (ko'pincha HSV-1)"
+        },
+        {
+          "savol": "Dekortikatsion pozada lezyon qayerda?",
+          "javob": "Nucleus ruber dan yuqorida (po'stloq, ichki kapsula)"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t20_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "O'ng yarim shar yon tomondan, peshona qismi. '?' bilan belgilangan, gyrus frontalis inferior ning orqa qismi bo'lgan va dominant yarim sharda nutq hosil qiluvchi markazni tashkil etadigan qism qaysi?",
+          "javoblar": [
+            "Pars opercularis - qopqoq qism (Broca)",
+            "Pars orbitalis - ko'z kosasi qismi",
+            "Gyrus frontalis medius - o'rta peshona pushtasi",
+            "Gyrus temporalis superior - yuqori chakka pushtasi"
+          ],
+          "togri": 0,
+          "izoh": "Broca markazi - gyrus frontalis inferior ning pars opercularis va triangularis qismlari (dominant). Lezyon: ravon bo'lmagan nutq, tushunish saqlangan."
+        },
+        {
+          "fayl": "usmle_rasmlar/t20_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "O'ng yarim sharning medial yuzasi. '?' bilan belgilangan, fissura calcarina dan yuqorida va fissura parietooccipitalis dan pastda yotgan uchburchak burma qaysi?",
+          "javoblar": [
+            "Cuneus - pona",
+            "Gyrus lingualis - til pushtasi",
+            "Praecuneus - pona oldi bo'lakchasi",
+            "Lobulus paracentralis - paratsentral bo'lakcha"
+          ],
+          "togri": 0,
+          "izoh": "Cuneus - fissura calcarina ning yuqori labi: qarama-qarshi ko'rish maydonining PASTKI choragini ko'radi (Baum tolalari shu yerga keladi)."
+        },
+        {
+          "fayl": "usmle_rasmlar/t20_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "O'ng yarim shar yon tomondan. '?' bilan belgilangan, frontal va parietal bo'laklarni ajratib, birlamchi motor po'stloqni somatosensor po'stloqdan chegaralaydigan egat qaysi?",
+          "javoblar": [
+            "Sulcus centralis (Rolandi) - markaziy egat",
+            "Sulcus praecentralis - markaz oldi egati",
+            "Fissura cerebri lateralis (Sylvii) - yon egat",
+            "Sulcus interparietalis - tepa ichi egati"
+          ],
+          "togri": 0,
+          "izoh": "Sulcus centralis oldida gyrus praecentralis (motor, 4-soha), orqasida gyrus postcentralis (sezgi, 3-1-2). Ikkalasida ham gomunkulus."
+        }
+      ],
+      "xulosa": [
+        "Po'stloq 4 bo'lak: frontal (harakat, reja, Broca, shaxsiyat), parietal (sezgi, fazo), temporal (eshitish, Wernicke, xotira), oksipital (ko'rish).",
+        "Gomunkulus: oyoq medial (ACA), yuz va qo'l lateral (MCA); qo'l, lab va til katta joy egallaydi.",
+        "Willis halqasi: ACA - a. communicans anterior - ICA - a. communicans posterior - PCA; oldingi va orqa tizim anastomozi, anevrizma ko'pincha Acom da.",
+        "FEF (8-soha) ko'zni qarama-qarshi tomonga buradi: destruktiv lezyon -> ko'zlar lezyonga; PPRF lezyoni -> lezyondan uzoqqa; tutqanoq -> fokusdan uzoqqa.",
+        "Broca (gyrus frontalis inferior) - uzuq nutq, tushunadi, xafa; Wernicke (gyrus temporalis superior) - ravon so'z salati, tushunmaydi, insight yo'q.",
+        "Conduction - fasciculus arcuatus, faqat takrorlash buzilgan; global - hammasi; dizartriya - motor buzilish, til butun.",
+        "Prefrontal lezyon: disinhibitsiya, noto'g'ri mulohaza, giperfagiya, primitiv reflekslar (frontotemporal demensiya).",
+        "Nodominant (o'ng) parietal -> chap neglect; dominant (chap) parietal -> Gerstmann: agrafiya, akalkuliya, barmoq agnoziyasi, o'ng-chap adashish.",
+        "Meyer (temporal) -> qarama-qarshi yuqori kvadrant \"pie in the sky\"; Baum (parietal) -> pastki kvadrant \"pie on the floor\"; PCA -> gemianopsiya, makula saqlangan; ikki tomonlama -> kortikal ko'rlik (Anton).",
+        "Klüver-Bucy - amigdala (HSV-1); dekortikatsion - qizil yadrodan yuqori, qo'llar bukilgan; deserebratsion - miya ustuni, hammasi yozilgan, prognoz yomonroq."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [
