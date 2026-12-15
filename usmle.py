@@ -195,7 +195,7 @@ def plan_steps(data: dict) -> list[str]:
     """Qadamlar tartibi: avval 'reja', keyin rejada yo'q darslar odatiy tartibda -
     1 kun mavzu ('5:postlar'), ertasi o'sha darsning masalalari ('5:savollar').
     'aralash:1,2,3,4' - shu darslarning barcha vaziyatli masalalari bir kunda, aralashtirib."""
-    steps = list(data.get("reja", []))
+    steps = list(data.get("reja", [])) + [s for s in jadval().get("reja", []) if s not in data.get("reja", [])]
     covered = {f"{n}:savollar" for s in steps if s.startswith("aralash:") for n in step_lessons(s)}
     covered |= {f"{n}:postlar" for s in steps if s.startswith("postlar:") for n in step_lessons(s)}
     for n in range(1, len(data["darslar"]) + 1):
@@ -272,12 +272,29 @@ def due_count(total: int, now: datetime, start_min: int = None, end_min: int = N
     return min(total, int((minutes - start_min) / (span / total)) + 1)
 
 
+JADVAL_FILE = BASE_DIR / "usmle_jadval.json"  # egasining hafta jadvali (darslar fayliga tegmaslik uchun alohida)
+
+
+def jadval() -> dict:
+    try:
+        return json.loads(JADVAL_FILE.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
 def parity_ok(data: dict, step: str | None, day: str) -> bool:
-    """'toq_dars' yoqilgan bo'lsa: dars mavzulari faqat TOQ sanalarda, vaziyatli masalalar faqat JUFT sanalarda
-    boshlanadi (egasining talabi). Mos kelmasa - shu kuni yangi qadam boshlanmaydi, ertasi kuni boshlanadi."""
-    if not step or not data.get("toq_dars"):
+    """Qaysi kunda qanday qadam BOSHLANADI (egasining talabi). usmle_jadval.json: "dars_kunlari" / "keys_kunlari"
+    (0=dushanba ... 5=shanba) - mavzu faqat dars kunida, masalalar faqat keys kunida boshlanadi. U yo'q bo'lsa,
+    'toq_dars': mavzu toq sanada, masala juft sanada. Mos kelmasa - shu kuni yangi qadam boshlanmaydi."""
+    if not step:
         return True
     is_lesson = step.endswith(":postlar") or step.startswith("postlar:")
+    j = jadval()
+    if "dars_kunlari" in j:
+        wd = datetime.strptime(day, "%Y-%m-%d").weekday()
+        return wd in (j["dars_kunlari"] if is_lesson else j["keys_kunlari"])
+    if not data.get("toq_dars"):
+        return True
     return is_lesson == (int(day[-2:]) % 2 == 1)
 
 
@@ -676,6 +693,32 @@ def upcoming_plan(lessons_data: dict, today: datetime) -> list[str]:
     return lines
 
 
+def related_post(lesson: dict, q: dict) -> dict | None:
+    """Masalaga eng yaqin mavzu posti (so'zlar mosligi bo'yicha) - qiyin savolni chuqur tushuntirish uchun."""
+    words = lambda t: {w for w in re.findall(r"[a-z]{4,}", t.lower())}
+    target = words(" ".join([q["vinyetka"], q["savol"], q["javoblar"][q["togri"]], q["izoh"]]))
+    best = max(lesson["postlar"], key=lambda p: len(target & words(" ".join([p["sarlavha"], *p["bandlar"], p["izoh"]]))),
+               default=None)
+    return best
+
+
+async def post_hard_explain(client: TelegramClient, channel, lessons: list[dict], n: int, k: int) -> None:
+    """Yakshanba: qiyin savoldan keyin - to'g'ri javob (yashirin) va mavzuni qaytadan tushuntirish."""
+    q = lessons[n]["savollar"][k]
+    uz = (q.get("javoblar_uz") or [""] * len(q["javoblar"]))[q["togri"]]
+    answer = q["javoblar"][q["togri"]] + (f" ({uz})" if uz else "")
+    parts = [("🧑‍🏫 BATAFSIL TUSHUNTIRISH\n\n", "bold"),
+             ("Avval o'zingiz javob bering, keyin yashirin qismni oching.\n\n✅ To'g'ri javob: ", None),
+             (answer, "spoiler"), ("\n\n💡 Nega: ", None), (q["izoh"], "spoiler")]
+    p = related_post(lessons[n], q)
+    if p:
+        body = re.sub(r"<[^>]+>", "", p["izoh"])
+        parts += [(f"\n\n📖 Mavzuni takrorlaymiz - {p['sarlavha']}\n", "bold"), (body[:2500], None)]
+    parts.append((f"\n\n#dars{n + 1} #takrorlash #eng_qiyin\n\n📲 @{USERNAME}", None))
+    text, ents = rich(parts)
+    await client.send_message(channel, text, formatting_entities=ents, link_preview=False)
+
+
 async def post_review(client: TelegramClient, channel, lessons_data: dict, item: dict, today: datetime) -> None:
     lessons = lessons_data["darslar"]
     kind = item["turi"]
@@ -706,6 +749,7 @@ async def post_review(client: TelegramClient, channel, lessons_data: dict, item:
         for i, (n, k, pct, votes) in enumerate(top):
             note = f"Faqat {pct}% to'g'ri javob berdi ({votes} ta ovoz)" if pct is not None else "Muhim savol"
             await post_lesson(client, channel, f"qiyin:{note}", i, len(top), (n, "savollar", k, lessons[n]["savollar"][k]))
+            await post_hard_explain(client, channel, lessons, n, k)
     elif kind == "imtihon_bosh":
         await client.send_message(channel, (
             f"📝 <b>HAFTA IMTIHONI - 20:00</b>\n\nHozir shu hafta darslaridan {item['soni']} ta savol ketma-ket, "
