@@ -20116,6 +20116,1220 @@
         "Meyer (temporal) -> qarama-qarshi yuqori kvadrant \"pie in the sky\"; Baum (parietal) -> pastki kvadrant \"pie on the floor\"; PCA -> gemianopsiya, makula saqlangan; ikki tomonlama -> kortikal ko'rlik (Anton).",
         "Klüver-Bucy - amigdala (HSV-1); dekortikatsion - qizil yadrodan yuqori, qo'llar bukilgan; deserebratsion - miya ustuni, hammasi yozilgan, prognoz yomonroq."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 9-dars: insult (stroke) - turlari, arteriya hududlari va miya ustuni sindromlari",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/9-lesson_Stroke_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Brain stroke: what happens and why location matters",
+          "bandlar": [
+            "Stroke = sudden focal deficit from vascular cause",
+            "Ischemic (~85%): artery blocked -> infarction",
+            "Hemorrhagic: vessel ruptures -> blood in or around brain",
+            "Each artery feeds a territory -> deficit pattern points to it"
+          ],
+          "izoh": "🧠 Insult (stroke) - miyaning ma'lum bir qismida qon aylanishining to'satdan buzilishi natijasida paydo bo'ladigan o'choqli nevrologik belgilar.\n\n🔸 Ikki katta turi:\n• Ishemik insult (~85%) - arteriya tiqiladi, qon kelmaydi, to'qima infarktga uchraydi;\n• Gemorragik insult - tomir yoriladi, qon miya to'qimasiga yoki uning atrofiga quyiladi.\n\n🔸 Nega lokalizatsiya muhim? Har bir arteriya o'zining \"hududi\"ni (territoriyasini) ta'minlaydi. Qaysi arteriya berkilsa, faqat o'sha hudud vazifasi yo'qoladi: nutq, ko'rish, oyoq harakati, yutish va hokazo. Shuning uchun belgilar to'plamidan qaysi arteriya zararlanganini aniq aytish mumkin.\n\n🧭 Darsning yo'li: 1) neyron qanchalik tez o'ladi va qaysi hujayralar eng sezgir; 2) ishemik insult turlari va davolash; 3) TIA va chaqaloqlarda qon quyilish; 4) old va orqa qon aylanishi insultlari; 5) miya ustuni sindromlari va klinik misollar.\n\n💡 USMLE: vinyetkadagi har bir simptomni alohida tuzilmaga bog'lang, keyin ularni birlashtiradigan BITTA arteriyani toping.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_01.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Five minutes: the neuron's oxygen limit",
+          "bandlar": [
+            "Irreversible neuronal injury starts after ~5 min of hypoxia",
+            "Brain: high O2 demand, almost no glucose/O2 reserve",
+            "No ATP -> Na+/K+ pump fails -> Ca2+ influx, glutamate excitotoxicity",
+            "Penumbra around core is still salvageable -> 'time is brain'"
+          ],
+          "izoh": "⏱ Neyronlar kislorodsiz juda qisqa vaqt yashaydi: taxminan 5 daqiqalik gipoksiyadan keyin QAYTMAS shikastlanish boshlanadi.\n\n🔸 Nega miya bunchalik sezgir?\n• Miya tana vaznining ~2% ini tashkil qiladi, lekin kislorodning ~20% ini sarflaydi;\n• Glyukoza va kislorod zaxirasi deyarli yo'q - doimiy qon oqimiga bog'liq.\n\n🔸 Hujayra ichida nima bo'ladi:\n• ATP tugaydi -> Na+/K+-ATFaza to'xtaydi -> hujayra shishadi (sitotoksik shish);\n• membrana depolyarizatsiyalanadi -> glutamat ko'p chiqadi -> NMDA retseptorlari orqali Ca2+ kiradi (eksitotoksiklik);\n• Ca2+ fermentlarni (proteaza, lipaza) faollashtiradi -> hujayra o'ladi.\n\n🔸 Infarkt \"yadrosi\" atrofida penumbra bor - qon oqimi kamaygan, lekin hujayralar hali tirik. Tez davolash aynan shu sohani qutqaradi: \"vaqt - bu miya\".\n\n💡 USMLE: yurak to'xtashi, bo'g'ilish, cho'kish holatlarida birinchi bo'lib eng sezgir neyronlar zararlanadi (keyingi post).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_02.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Most vulnerable neurons: 'vulnerable hippos need pure water'",
+          "bandlar": [
+            "Hippocampus, CA1 (Sommer) sector - first to die",
+            "Neocortex: pyramidal neurons (laminar necrosis)",
+            "Cerebellum: Purkinje cells",
+            "Watershed (border) zones between arterial territories"
+          ],
+          "izoh": "🦛 Global gipoksiyada hamma neyron bir xil zararlanmaydi. Eng sezgir 4 joyni bitta jumla bilan eslang: \"Vulnerable hippos need pure water\".\n\n🔸 Hippos - hippocampus, ayniqsa CA1 sohasi (Sommer sektori). Yurak to'xtab qayta tiklangan bemorda keyin xotira buzilishi (anterograd amneziya) aynan shundan.\n🔸 Need - neocortex: po'stloqning piramidal neyronlari (3, 5, 6-qavatlar) - \"laminar nekroz\".\n🔸 Pure - Purkinje hujayralari (cerebellum): shikastlansa ataksiya.\n🔸 Water - watershed sohalar: ikki arteriya hududining chegarasi, bu yerga qon eng oxirida yetadi.\n\n🧭 Nega aynan shular? Ularda glutamat retseptorlari ko'p, metabolizm yuqori yoki (watershed) qon oqimi chegarada eng past.\n\n💡 USMLE: \"yurak to'xtashidan 10 daqiqa keyin reanimatsiya qilingan, endi yangi narsalarni eslab qololmaydi\" -> hippocampus CA1.\n\n🖼 Atlasda (yon qorinchalar ochilgan, yuqoridan): Hippocampus, Cornu inferius ventriculi lateralis, Fissura calcarina, Splenium corporis callosi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Watershed zones",
+          "bandlar": [
+            "Border zones between ACA-MCA and MCA-PCA territories",
+            "Damaged first in global hypoperfusion (shock, surgery)",
+            "ACA-MCA zone: proximal arm + thigh weakness ('man in a barrel')",
+            "MCA-PCA zone: higher visual processing problems"
+          ],
+          "izoh": "🌊 Watershed (chegara) sohalar - ikki katta arteriya hududining eng chekka uchrashadigan joylari. Bu yerda tomirlar eng ingichka va qon bosimi eng past.\n\n🔸 Ikkita asosiy chegara:\n• ACA - MCA chegarasi: frontal-parietal po'stloqda, yuqori konveksitet bo'ylab tasma;\n• MCA - PCA chegarasi: parieto-oksipital sohada.\n\n🔸 Qachon zararlanadi? Arteriya tiqilganda emas, balki BUTUN tanada qon bosimi tushganda: shok, yurak to'xtashi, yurak operatsiyalari (sun'iy qon aylanishi), og'ir gipotenziya. Bosim tushsa, qon eng uzoq \"suv ayirg'ich\"ga yetib bormaydi.\n\n🔸 Klinik belgi:\n• ACA-MCA infarkti -> ikkala yelka va son proksimal kuchsizligi, qo'l panjasi va yuz saqlanadi: \"bochkadagi odam\" (man in a barrel);\n• MCA-PCA -> murakkab ko'rish-fazoviy buzilishlar.\n\n💡 USMLE: \"aorta operatsiyasidan keyin ikki tomonlama proksimal qo'l kuchsizligi\" -> watershed infarkti. Ichakda ham shunday sohalar bor (taloq burchagi) - mantiq bir xil.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_04.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Stroke imaging: noncontrast CT first",
+          "bandlar": [
+            "First test in acute stroke: noncontrast head CT",
+            "Purpose: exclude hemorrhage before giving tPA",
+            "Blood is bright (hyperdense) on CT immediately",
+            "Early ischemic CT is often normal -> do not wait for changes"
+          ],
+          "izoh": "🩻 O'tkir insult shubhasida eng birinchi tekshiruv - KONTRASTSIZ bosh KT (noncontrast CT).\n\n🔸 Maqsadi - infarktni ko'rish EMAS, balki QON QUYILISHNI ISTISNO qilish. Sababi: ishemik insultni tromb eritadigan dori (tPA) bilan davolaymiz, gemorragik insultda esa bu dori qon ketishini kuchaytirib bemorni o'ldirishi mumkin.\n\n🔸 Nega kontrastsiz?\n• Yangi qon KTda darhol oq (giperdens) ko'rinadi;\n• kontrast ham oq bo'ladi va qon bilan adashtiradi.\n\n🔸 Ishemik insultning dastlabki soatlarida KT ko'pincha NORMAL. Bu tPA ga to'siq emas - aksincha, \"qon yo'q\" degan javob davolashga yo'l ochadi.\n\n🧭 Tartib: belgi boshlangan vaqtni aniqlash -> glyukozani tekshirish (gipoglikemiya insultga o'xshaydi) -> kontrastsiz KT -> qon yo'q bo'lsa va vaqt oynasi ichida bo'lsa - tPA.\n\n💡 USMLE: \"keyingi eng to'g'ri qadam?\" savolida o'tkir o'choqli belgi bo'lsa javob deyarli doim noncontrast CT.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CT vs diffusion-weighted MRI: timing",
+          "bandlar": [
+            "CT shows ischemic changes after ~6-24 hours",
+            "Diffusion-weighted MRI (DWI) detects ischemia in 3-30 min",
+            "DWI bright = restricted diffusion (cytotoxic edema)",
+            "TIA: DWI negative by definition"
+          ],
+          "izoh": "🧲 KT va MRT ishemiyani har xil tezlikda ko'rsatadi.\n\n🔸 KT: ishemik o'zgarishlar (gipodens soha, kulrang-oq modda chegarasining yo'qolishi) taxminan 6-24 soatdan keyin aniq ko'rinadi. Shuning uchun erta KT ko'pincha normal.\n\n🔸 Diffuziya-MRT (DWI): ishemiyani 3-30 daqiqa ichida ko'rsatadi - eng sezgir usul.\n• Mexanizm: ATP tugaydi -> Na+/K+ nasosi to'xtaydi -> suv hujayra ichiga kiradi (sitotoksik shish);\n• hujayra ichida suv molekulalari erkin harakatlana olmaydi -> \"diffuziya cheklangan\" -> DWI da yorqin dog'.\n\n🔸 Amaliy ma'no:\n• tPA qarori uchun KT yetarli (qon bormi-yo'qmi);\n• tashxisni tasdiqlash va kichik (lakunar, miya ustuni) infarktlarni ko'rish uchun DWI kerak - orqa chuqurchani KT yomon ko'rsatadi.\n\n💡 USMLE: TIA ta'rifi - belgilar o'tib ketgan va DWI da infarkt YO'Q. DWI musbat bo'lsa, bu endi TIA emas, insult.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Infarct histology 12-24 h: red neurons",
+          "bandlar": [
+            "First visible change at 12-24 h: 'red neurons'",
+            "Eosinophilic (pink-red) shrunken cytoplasm",
+            "Pyknotic (small, dark) nucleus; Nissl substance lost",
+            "Marker of irreversible neuronal injury"
+          ],
+          "izoh": "🔬 Ishemik insultdan keyin miya to'qimasi vaqt bo'yicha aniq ketma-ketlikda o'zgaradi. Bu USMLE da sevimli savol: \"biopsiya/autopsiyada shu ko'rinish - insultdan qancha vaqt o'tgan?\"\n\n🔸 12-24 soat - \"qizil neyronlar\" (red neurons):\n• sitoplazma eozinofil (qip-qizil), hujayra kichrayadi va burchakli bo'lib qoladi;\n• yadro piknotik - kichik, to'q, zich;\n• Nissl moddasi yo'qoladi.\n\n🧭 Nega qizil? Hujayra o'layotganda ribosomalar (Nissl, bazofil) parchalanadi va oqsillar denaturatsiyalanadi - natijada sitoplazma eozinni ko'proq oladi. Yurak infarktida ham 4-12 soatdan keyin shunga o'xshash eozinofiliya bor.\n\n🔸 Bu bosqichgacha (birinchi soatlarda) mikroskopda deyarli o'zgarish ko'rinmaydi, garchi hujayra allaqachon qaytmas shikastlangan bo'lsa ham.\n\n💡 USMLE: \"qizil neyronlar\" = qaytmas neyron shikastining ilk gistologik belgisi; global gipoksiyada ular avvalo hipokamp CA1 va Purkinje hujayralarida topiladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Infarct histology 1-5 days: neutrophils, then microglia",
+          "bandlar": [
+            "24-72 h: necrosis + neutrophil infiltration",
+            "3-5 days: macrophages (microglia) arrive",
+            "Microglia eat myelin debris -> foamy 'gitter cells'",
+            "Neutrophils come first, then macrophages (as in MI)"
+          ],
+          "izoh": "🔬 Qizil neyronlardan keyin yallig'lanish bosqichlari keladi.\n\n🔸 24-72 soat - nekroz + neytrofillar:\n• o'lik to'qimaga qon tomirlardan neytrofillar kirib keladi;\n• bu o'tkir yallig'lanish javobi - \"birinchi yordam guruhi\".\n\n🔸 3-5 kun - makrofaglar (mikroglia):\n• miyaning o'z makrofaglari - mikroglia (mezodermal kelib chiqishli) va qondan kelgan monotsitlar;\n• ular parchalangan miyelin va hujayra qoldiqlarini yutadi, sitoplazmasi lipid bilan to'lib ko'pikli bo'lib qoladi (\"gitter cells\");\n• shu bosqichdan boshlab to'qima yumshab, suyuqlana boshlaydi.\n\n🧭 Tartibni hikoya bilan eslang: neyronlar qizarib o'ladi -> neytrofillar yuguradi -> makrofaglar tozalaydi.\n\n💡 USMLE: \"insultdan 4 kun keyin o'lgan bemor autopsiyasida ko'p lipidli makrofaglar\" -> 3-5 kunlik bosqich. Neytrofil ustun bo'lsa - 1-3 kun.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_08.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Infarct histology 1-2 weeks and beyond: gliosis and scar",
+          "bandlar": [
+            "1-2 weeks: reactive gliosis (astrocytes) + new vessels",
+            "Astrocytes enlarge, make GFAP-rich processes",
+            ">2 weeks: glial scar around a fluid-filled cyst",
+            "Brain heals with glial scar, not fibrous (collagen) scar"
+          ],
+          "izoh": "🧱 Oxirgi bosqichlarda to'qima \"ta'mirlanadi\".\n\n🔸 1-2 hafta - reaktiv glioz + tomir proliferatsiyasi:\n• astrotsitlar kattalashadi (gemistotsitlar), ko'p o'simta chiqaradi, GFAP oqsilini ko'p ishlab chiqaradi;\n• nekroz chekkasida yangi kapillyarlar o'sadi.\n\n🔸 2 haftadan keyin - glial chandiq:\n• o'lgan to'qima makrofaglar tomonidan to'liq olib ketiladi va o'rnida suyuqlik bilan to'lgan bo'shliq (kista) qoladi;\n• kista devorini astrotsitlar o'simtalaridan iborat zich \"devor\" - glial chandiq o'rab turadi.\n\n🔸 Muhim farq: tananing boshqa a'zolarida chandiq fibroblastlar va kollagendan iborat; miyada esa chandiqni ASTROTSITLAR hosil qiladi.\n\n🧭 Butun ketma-ketlik: qizil neyronlar (12-24 s) -> neytrofillar (1-3 kun) -> makrofaglar (3-5 kun) -> glioz + tomirlar (1-2 hafta) -> glial chandiq (>2 hafta).\n\n💡 USMLE: \"eski insult o'rnida kista va GFAP-musbat hujayralar\" -> glial chandiq (astrotsitlar).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Liquefactive necrosis of the brain",
+          "bandlar": [
+            "Ischemia -> infarction -> liquefactive necrosis",
+            "Brain has little collagen, lots of lipid-rich myelin",
+            "Enzymes from microglia/neutrophils digest tissue to fluid",
+            "Contrast: heart/kidney infarcts = coagulative necrosis"
+          ],
+          "izoh": "💧 Miya infarktida nekroz turi - LIKVEFAKTIV (suyuqlanuvchi) nekroz. Bu boshqa a'zolardagi infarktdan farq qiladi.\n\n🔸 Ketma-ketlik: ishemiya -> infarkt -> likvefaktiv nekroz -> kista.\n\n🔸 Nega aynan suyuqlanadi?\n• Miya to'qimasida tayanch kollagen juda kam;\n• miyelin lipidlarga boy;\n• neytrofillar va mikroglia gidrolitik fermentlar chiqaradi va to'qimani to'liq hazm qiladi.\nNatija - to'qima yumshab, oxirida suyuqlik bilan to'lgan bo'shliqqa aylanadi.\n\n🔸 Taqqoslang:\n• Koagulyativ nekroz - yurak, buyrak, taloq infarkti: hujayra konturi bir necha kun saqlanadi;\n• Likvefaktiv nekroz - miya infarkti, abscess (bakterial infeksiya);\n• Kazeoz - sil; yog' nekrozi - pankreatit.\n\n💡 USMLE: \"qaysi nekroz turi?\" savolida a'zo ishemiyasi miyada bo'lsa - likvefaktiv, boshqa qattiq a'zolarda - koagulyativ.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ischemic stroke type 1: thrombotic",
+          "bandlar": [
+            "Clot forms AT the site of infarction",
+            "Usually on a ruptured atherosclerotic plaque",
+            "Most often in the MCA",
+            "Often stuttering onset; risk: HTN, DM, smoking, lipids"
+          ],
+          "izoh": "🧱 Ishemik insultning 3 turi bor: trombotik, embolik va gipoksik. Birinchisi - trombotik.\n\n🔸 Ta'rif: tromb aynan infarkt bo'layotgan joyda, shu arteriyaning o'zida hosil bo'ladi.\n\n🔸 Mexanizm:\n• arteriya devorida aterosklerotik pilakcha (blyashka) bor;\n• pilakcha yoriladi -> trombotsitlar yopishadi -> tromb o'sadi -> arteriya to'liq berkiladi;\n• eng ko'p uchraydigan joy - o'rta miya arteriyasi (MCA).\n\n🔸 Klinik xususiyat: belgilar ko'pincha asta-sekin yoki \"zinapoya\" kabi kuchayadi (pilakcha ustida tromb sekin o'sadi), ba'zan oldin TIA epizodlari bo'ladi.\n\n🔸 Xavf omillari - aterosklerozniki: gipertenziya, qandli diabet, giperlipidemiya, chekish, yosh, erkak jinsi.\n\n💡 USMLE: \"keksa diabetik, chekuvchi, belgilar bir necha soat ichida bosqichma-bosqich kuchaydi\" -> aterotrombotik insult. To'satdan, bir lahzada maksimal belgilar bilan boshlansa - embolik insultni o'ylang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ischemic stroke type 2: embolic",
+          "bandlar": [
+            "Embolus travels from elsewhere and lodges in a brain artery",
+            "Sudden onset, maximal deficit at once",
+            "Can hit MULTIPLE vascular territories",
+            "Sources: atrial fibrillation, carotid stenosis, endocarditis"
+          ],
+          "izoh": "🎯 Embolik insult - tromb (emboliya) boshqa joyda hosil bo'lib, qon bilan oqib kelib miya arteriyasini berkitadi.\n\n🔸 Klinik xususiyatlar:\n• belgilar TO'SATDAN, bir lahzada maksimal bo'ladi;\n• turli vaqtda turli arteriya hududlarida infarktlar (bir nechta hudud) - emboliya manbai yurak yoki yirik arteriyada ekanini ko'rsatadi;\n• MCA ko'p zararlanadi - u ICA ning bevosita davomi.\n\n🔸 Asosiy manbalar:\n• bo'lmachalar fibrillyatsiyasi (AF) - chap bo'lmacha qulog'ida tromb; eng ko'p sabab;\n• karotid arteriya stenozi - pilakchadan bo'lak uziladi (arteriyadan arteriyaga emboliya);\n• infektiv endokardit - qopqoqdagi vegetatsiya bo'laklari (septik emboliya);\n• chuqur vena trombozi + ochiq oval teshik - paradoksal emboliya (keyingi post).\n\n💡 USMLE: \"notekis yurak urishi bo'lgan 70 yoshli bemor to'satdan afaziya\" -> AF dan embolik insult; oldini olish - antikoagulyant (antiagregant emas).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Paradoxical embolism: DVT + patent foramen ovale",
+          "bandlar": [
+            "Venous clot (DVT) reaches the systemic arterial side",
+            "Needs a right-to-left shunt: patent foramen ovale (PFO)",
+            "Shunt opens when right atrial pressure rises (Valsalva)",
+            "Think of it in a young stroke patient with leg swelling"
+          ],
+          "izoh": "🔄 Paradoksal emboliya - VENA tizimidagi tromb ARTERIYA tizimiga o'tib, miyani berkitishi. \"Paradoksal\" - chunki odatda venadagi tromb faqat o'pkaga boradi.\n\n🔸 Yo'li:\noyoq venasi (DVT) -> pastki kovak vena -> o'ng bo'lmacha -> ochiq oval teshik (PFO) -> chap bo'lmacha -> chap qorincha -> aorta -> karotid -> miya.\n\n🔸 Shart: o'ngdan chapga shunt. PFO - embrional oval teshikning yopilmay qolishi (kattalarning ~25% ida). Odatda chap bo'lmacha bosimi yuqori bo'lgani uchun \"klapan\" yopiq turadi, lekin o'ng bo'lmacha bosimi oshganda (kuchanish, yo'tal, Valsalva, o'pka emboliyasi) ochiladi.\n\n🔸 Klinik kalit so'zlar: yosh bemor, insult, oyoq shishgan (DVT), uzoq parvoz yoki homiladorlik, ba'zan kuchanishdan keyin boshlangan.\n\n💡 USMLE: \"30 yoshli ayol, uzoq parvozdan keyin oyog'i shishgan, keyin to'satdan gemiparez\" -> paradoksal emboliya; tashxis - pufakchali (bubble) exokardiografiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ischemic stroke type 3: hypoxic (global hypoperfusion)",
+          "bandlar": [
+            "Cause: systemic hypoperfusion or hypoxemia",
+            "Common during cardiovascular surgery, shock, cardiac arrest",
+            "Targets watershed zones (bilateral)",
+            "Also kills vulnerable neurons: CA1, Purkinje, cortex"
+          ],
+          "izoh": "🫁 Gipoksik insult - bitta arteriya tiqilishidan emas, balki BUTUN tanada qon bosimi tushishi (gipoperfuziya) yoki qonda kislorod kamayishi (gipoksemiya) natijasida yuzaga keladi.\n\n🔸 Sabablar:\n• yurak-qon tomir operatsiyalari (sun'iy qon aylanishi apparati);\n• shok, yurak to'xtashi, og'ir aritmiya;\n• bo'g'ilish, cho'kish, CO bilan zaharlanish.\n\n🔸 Qaysi joy zararlanadi?\n• watershed sohalar (ACA-MCA, MCA-PCA chegaralari) - odatda IKKI TOMONLAMA va simmetrik;\n• global gipoksiyaga sezgir neyronlar: hipokamp CA1, neokorteks, Purkinje hujayralari.\n\n🔸 Klinik ko'rinish: ikki tomonlama proksimal qo'l kuchsizligi (\"bochkadagi odam\"), ko'rish-fazoviy buzilishlar, xotira buzilishi, og'ir holatda - koma, vegetativ holat.\n\n🧭 Farqlash: trombotik/embolik - bir arteriya hududi, bir tomon; gipoksik - chegaralar, ikki tomon.\n\n💡 USMLE: \"koronar shuntlashdan keyin uyg'ongan bemorda ikki tomonlama yelka kuchsizligi\" -> watershed gipoksik infarkt.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Acute treatment: tPA (alteplase)",
+          "bandlar": [
+            "tPA within 3-4.5 h of onset (last known well)",
+            "Only if hemorrhage excluded and no bleeding risk",
+            "Converts plasminogen -> plasmin -> dissolves fibrin clot",
+            "Main danger: intracranial hemorrhage"
+          ],
+          "izoh": "💉 Ishemik insultning o'tkir davosi - trombolitik tPA (to'qima plazminogen aktivatori, alteplaza).\n\n🔸 Mexanizm: tPA plazminogenni plazminga aylantiradi; plazmin trombdagi fibrinni parchalaydi -> arteriya qayta ochiladi -> penumbra qutqariladi.\n\n🔸 Shartlar:\n• belgi boshlanganidan (aniqrog'i, bemor oxirgi marta sog'lom ko'ringan vaqtdan) 3-4,5 soat ichida;\n• kontrastsiz KT da qon quyilish YO'Q;\n• qon ketish xavfi yo'q.\n\n🔸 Asosiy qarshi ko'rsatmalar (qon ketish xavfi): har qanday intrakranial qon quyilish tarixi, yaqinda bosh jarohati yoki miya operatsiyasi, faol ichki qon ketish, juda yuqori nazorat qilinmagan qon bosimi, past trombotsitlar yoki kuchli antikoagulyatsiya.\n\n🔸 Asosiy asorat - miya ichiga qon quyilish.\n\n💡 USMLE: \"uyqudan uyg'onganda belgilar bilan topilgan bemor\" - boshlanish vaqti noma'lum, oxirgi sog'lom vaqt - uxlashdan oldin; ko'pincha oyna o'tib ketgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Thrombectomy and secondary prevention",
+          "bandlar": [
+            "Mechanical thrombectomy: large artery occlusion (ICA, MCA M1)",
+            "Antiplatelets: aspirin, clopidogrel",
+            "Control BP, glucose, lipids (statin); stop smoking",
+            "Treat sources: AF (anticoagulate), carotid stenosis"
+          ],
+          "izoh": "🛠 tPA dan tashqari ikkinchi o'tkir usul va uzoq muddatli profilaktika.\n\n🔸 Mexanik trombektomiya:\n• katta arteriya tiqilganda (ICA, MCA ning proksimal qismi, basilar);\n• kateter orqali trombni tortib olish;\n• tPA bilan birga yoki tPA mumkin bo'lmaganda qo'llanadi; vaqt oynasi tPA nikidan kengroq.\n\n🔸 Qayta insultning oldini olish (ikkilamchi profilaktika):\n• antiagregantlar - aspirin, klopidogrel (aterotrombotik insultda);\n• qon bosimi, qand, lipidlarni optimal nazorat (statin);\n• chekishni tashlash;\n• xavfni oshiradigan holatlarni davolash: AF -> antikoagulyant (varfarin yoki to'g'ridan-to'g'ri oral antikoagulyant); simptomli og'ir karotid stenozi -> karotid endarterektomiya yoki stentlash.\n\n🧭 Qoida: emboliya manbai yurakda (AF) -> antikoagulyant; arteriyada (ateroskleroz) -> antiagregant + statin.\n\n💡 USMLE: \"AF li bemorda insultning oldini olish uchun aspirin\" - noto'g'ri javob; antikoagulyant kerak.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Transient ischemic attack (TIA)",
+          "bandlar": [
+            "Brief, reversible focal neurologic deficit",
+            "No acute infarction: DWI-MRI negative",
+            "Most episodes resolve in < 15 minutes",
+            "Warning sign: high short-term stroke risk -> urgent workup"
+          ],
+          "izoh": "⚠️ Tranzitor ishemik ataka (TIA) - qisqa, to'liq qaytadigan o'choqli nevrologik buzilish, o'tkir infarktsiz.\n\n🔸 Ta'rif kalitlari:\n• belgilar o'tib ketadi, ko'pchiligi 15 daqiqadan kam davom etadi;\n• MRT (DWI) da infarkt YO'Q - bu shart. Infarkt topilsa, bu kichik insult.\n\n🔸 Sabab - vaqtinchalik ishemiya: kichik emboliya (o'zi erib ketadi), mayda tomir stenozi, karotid pilakcha.\n\n🔸 Nega muhim? TIA - \"ogohlantiruvchi qo'ng'iroq\". Keyingi kunlarda haqiqiy insult xavfi yuqori. Shuning uchun darhol tekshiriladi:\n• karotid dupleks-UZI (stenoz);\n• EKG / monitoring (AF);\n• exokardiografiya, qand va lipidlar.\n\n🔸 Klinik turlari: bir tomonlama kuchsizlik yoki uvishish, nutq buzilishi, bir ko'zda ko'rishning vaqtincha yo'qolishi (amaurosis fugax - keyingi post).\n\n💡 USMLE: \"1 soat davom etib to'liq o'tgan o'ng qo'l kuchsizligi, MRT normal\" -> TIA; keyingi qadam - karotid dupleks va kardiak tekshiruv.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Amaurosis fugax",
+          "bandlar": [
+            "Transient monocular vision loss ('curtain coming down')",
+            "Emboli from carotid plaque -> ophthalmic -> retinal artery",
+            "Same side as the diseased internal carotid artery",
+            "A form of TIA: warning sign of carotid stenosis"
+          ],
+          "izoh": "👁 Amaurosis fugax - bir ko'zda vaqtinchalik ko'rishning yo'qolishi. Nomi: yunoncha \"amaurosis\" - qorong'ilik, lotincha \"fugax\" - qochib ketuvchi. Ya'ni \"qochib ketuvchi qorong'ilik\".\n\n🔸 Bemor tasviri: \"ko'zimning oldiga yuqoridan parda tushdi\", bir necha daqiqadan keyin o'tib ketdi.\n\n🔸 Mexanizm:\n• ICA dagi aterosklerotik pilakchadan mayda emboliya (ko'pincha xolesterin kristali) uziladi;\n• ICA ning birinchi shoxi - a. ophthalmica -> a. centralis retinae;\n• to'r parda vaqtincha ishemiyaga uchraydi.\nShuning uchun ko'rish yo'qolgan ko'z zararlangan karotid tomonda bo'ladi.\n\n🔸 Ko'z tubida ba'zan arteriola ichida yaltiroq sariq xolesterin emboliyasi (Hollenhorst pilakchasi) ko'rinadi.\n\n💡 USMLE: amaurosis fugax - karotid stenozining TIA ko'rinishi; keyingi qadam - karotid dupleks-UZI. Stenoz og'ir bo'lsa - endarterektomiya. Doimiy, og'riqsiz to'satdan ko'rlik - markaziy retinal arteriya okklyuziyasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neonatal intraventricular hemorrhage: germinal matrix",
+          "bandlar": [
+            "Bleeding into the ventricles of premature / low-birth-weight infants",
+            "Origin: germinal matrix (subventricular zone, over caudate head)",
+            "Fragile vessels with poor glial support",
+            "Impaired autoregulation of blood pressure in preterms"
+          ],
+          "izoh": "👶 Chaqaloqlarda qorincha ichiga qon quyilish (intraventricular hemorrhage, IVH) - asosan chala tug'ilgan va kam vaznli chaqaloqlar kasalligi.\n\n🔸 Qayerdan qon ketadi? Germinal matriksdan - qorinchalar yonidagi (subventrikulyar zona), nucleus caudatus boshchasi ustidagi juda qon tomirga boy qavat. Homila davrida bu yerda neyron va glia o'tmishdoshlari ko'payadi; bu qavat ~32-34 haftagacha bo'ladi, keyin yo'qoladi. Shuning uchun xavf chala tug'ilganlarda.\n\n🔸 Nega tomirlar yoriladi?\n• germinal matriks kapillyarlari ingichka, glial tolalar bilan kam tayanadi;\n• chala chaqaloqda miya qon oqimining avtoregulyatsiyasi sust - qon bosimi o'zgarishi (gipoksiya, ventilyatsiya, infuziya) bevosita tomirlarga uriladi.\n\n🔸 Qon germinal matriksdan yorilib, yon qorinchaga oqib tushadi.\n\n💡 USMLE: \"28 haftada tug'ilgan, 1 kg chaqaloq, birinchi kunlarda ahvoli yomonlashdi\" -> germinal matriks qon quyilishi; skrining - kraniyal UZI (liqildoq orqali).\n\n🖼 Atlasda (yuqoridan, yon qorinchalar ochilgan): Caput nuclei caudati, Cornu anterius ventriculi lateralis, Thalamus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_19.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Neonatal IVH: presentation and complications",
+          "bandlar": [
+            "Altered consciousness, bulging fontanelle",
+            "Hypotension, seizures, coma",
+            "Diagnosis: cranial ultrasound through the fontanelle",
+            "Late complication: posthemorrhagic hydrocephalus"
+          ],
+          "izoh": "🍼 Chaqaloqda qorincha ichiga qon quyilishning klinik ko'rinishi.\n\n🔸 Belgilar:\n• ong darajasining o'zgarishi (letargiya, sustlik);\n• bo'rtgan liqildoq - qorinchalarda qon va bosim oshadi;\n• gipotenziya, gematokrit tushishi (qon yo'qotish);\n• tutqanoqlar;\n• og'ir holatda - koma, apnoe.\nKo'p hollarda yengil IVH belgisiz kechadi - shuning uchun chala chaqaloqlarda muntazam UZI skriningi qilinadi.\n\n🔸 Tashxis - kraniyal UZI: ochiq oldingi liqildoq \"oyna\" bo'lib xizmat qiladi; qon qorinchada giperexogen (oq) ko'rinadi.\n\n🔸 Asoratlar:\n• qon qorinchalarda likvor so'rilishini buzadi -> posthemorragik gidrotsefaliya;\n• periventrikulyar oq modda shikasti -> keyinchalik spastik diplegiya (bolalar serebral falaji).\n\n🔸 Profilaktika: erta tug'ruq xavfida onaga kortikosteroid (betametazon) berish chaqaloqda IVH xavfini kamaytiradi.\n\n💡 USMLE: \"chala chaqaloq + bo'rtgan liqildoq + gematokrit tushdi\" -> IVH; birinchi tekshiruv - kraniyal UZI.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Circle of Willis: anterior meets posterior circulation",
+          "bandlar": [
+            "Anastomotic ring at the base of the brain",
+            "Anterior: ICA -> ACA, MCA; ACom joins both ACAs",
+            "Posterior: vertebrals -> basilar -> PCAs",
+            "PCom links ICA to PCA: collateral flow when one side blocks"
+          ],
+          "izoh": "⭕ Willis halqasi (circulus arteriosus cerebri) - miya asosidagi arteriyalar halqasi. U miyaning ikki qon ta'minot tizimini bog'laydi.\n\n🔸 Old (karotid) tizim - a. carotis interna dan:\n• a. cerebri anterior (ACA) - medial yuza;\n• a. cerebri media (MCA) - lateral yuza;\n• a. communicans anterior (ACom) - ikki ACA ni bog'laydi.\n\n🔸 Orqa (vertebrobazilyar) tizim:\n• aa. vertebrales -> a. basilaris -> aa. cerebri posteriores (PCA);\n• yo'lda: PICA (vertebral), AICA, SCA, pontin shoxlar (basilar), a. spinalis anterior.\n\n🔸 A. communicans posterior (PCom) - ICA ni PCA bilan bog'laydi.\n\n🔸 Insult nuqtai nazaridan ma'nosi: bitta arteriya asta-sekin torayganda halqa orqali qon boshqa tomondan kela oladi (kollateral). Lekin halqa ko'pchilikda to'liq emas, o'tkir tiqilishda esa kollateral yetarli bo'lmaydi.\n\n💡 USMLE: insult belgilarini avval \"old tizim (ACA, MCA, lentikulostriar)\" yoki \"orqa tizim (PCA, basilar, AICA, PICA, ASA)\" ga ajrating.\n\n🖼 Atlasda (bosh suyagi asosida, yuqoridan): A. carotis interna, A. cerebri anterior et media, A. communicans anterior et posterior, A. basilaris, A. cerebri posterior, A. cerebelli superior, A. auditiva interna.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_21.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Brainstem blood supply: medial vs lateral arteries",
+          "bandlar": [
+            "Paramedian branches (ASA, basilar pontine, PCA) -> MEDIAL",
+            "Circumferential branches (PICA, AICA, SCA) -> LATERAL",
+            "Medulla: ASA medial, PICA/vertebral lateral",
+            "Pons: basilar medial, AICA lateral; midbrain: PCA"
+          ],
+          "izoh": "🩸 Miya ustunining qon ta'minoti oddiy qoidaga bo'ysunadi: o'rta chiziqqa yaqin (medial) qismni PARAMEDIAN shoxlar, yon (lateral) qismni AYLANA (circumferential) arteriyalar ta'minlaydi.\n\n🔸 Qavatlar bo'yicha:\n• Uzunchoq miya (medulla): medial - a. spinalis anterior (ASA) va vertebral paramedian shoxlar; lateral - PICA (va vertebral arteriya).\n• Ko'prik (pons): medial - basilar arteriyaning paramedian (pontin) shoxlari; lateral - AICA (pastki pons), yuqorida SCA.\n• O'rta miya (mesencephalon): PCA shoxlari (paramedian - medial qism), SCA ham.\n\n🔸 Shuning uchun:\n• medial sindromlar (ASA, basilar paramedian, PCA paramedian) -> \"4 M\" tuzilmalari;\n• lateral sindromlar (PICA, AICA) -> \"4 S\" tuzilmalari.\n\n💡 USMLE: lezyon \"medial\" bo'lsa - paramedian arteriya; \"lateral\" bo'lsa - PICA (medulla) yoki AICA (pons).\n\n🖼 Atlasda (miya asosi, pastdan): A. basilaris, A. vertebralis, A. spinalis anterior, A. cerebelli inferior anterior et posterior, A. cerebelli superior, A. cerebri posterior, A. auditiva interna.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_22.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Localizing a brainstem lesion: two questions",
+          "bandlar": [
+            "Q1: Which long tracts? -> medial vs lateral",
+            "Q2: Which cranial nerve? -> midbrain, pons or medulla",
+            "Cranial nerve signs are IPSILATERAL",
+            "Long-tract signs are mostly CONTRALATERAL ('crossed' syndrome)"
+          ],
+          "izoh": "🧭 Miya ustuni insultini topish uchun ikkita savol beriladi.\n\n🔸 1-savol: qaysi uzun yo'llar buzilgan? -> MEDIAL yoki LATERAL lezyon.\n• Kortikospinal yo'l, medial lemniscus, MLF, motor yadro buzilgan -> medial;\n• spinotalamik yo'l, spinoserebellar yo'l, CN V sensor yadrosi, simpatik tolalar -> lateral.\n\n🔸 2-savol: qaysi kranial nerv buzilgan? -> QAYSI QAVAT.\n• CN III, IV -> o'rta miya;\n• CN V, VI, VII, VIII -> ko'prik;\n• CN IX, X, XI, XII -> uzunchoq miya.\n\n🔸 Tomonni aniqlash: kranial nerv yadrosi va uning tolalari o'sha tomonda zararlanadi -> nerv belgisi lezyon TOMONIDA. Uzun yo'llar (kortikospinal, medial lemniscus, spinotalamik) yuqorida kesishgan -> tana belgilari QARAMA-QARSHI tomonda.\n\n🔸 Natija - \"kesishgan\" (alternating) sindrom: bir tomonda kranial nerv, boshqa tomonda tana. Bu miya ustuni lezyonining eng ishonchli belgisi.\n\n💡 USMLE: yarim sharda (MCA) ham qarama-qarshi kuchsizlik bor, lekin kranial nerv yadroviy belgisi (masalan, til og'ishi LMN tipida) bo'lmaydi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Rule of 4s: cranial nerves by level",
+          "bandlar": [
+            "4 CNs above the pons: I, II, III, IV",
+            "4 CNs in the pons: V, VI, VII, VIII",
+            "4 CNs in the medulla: IX, X, XI, XII",
+            "Level of the CN deficit = level of the lesion"
+          ],
+          "izoh": "4️⃣ \"To'rtlik qoidasi\" (rule of 4s) miya ustuni lezyonini topishning eng qulay usuli. Uning birinchi qismi - kranial nervlar qavatlar bo'yicha.\n\n🔸 Ko'prikdan yuqorida - 4 ta: CN I (hid), II (ko'ruv), III (ko'z harakatlantiruvchi), IV (g'altak). Miya ustunida aslida III va IV bor (o'rta miya); I va II umuman miya ustunida emas.\n🔸 Ko'prikda - 4 ta: CN V (uchlik), VI (uzoqlashtiruvchi), VII (yuz), VIII (dahliz-chig'anoq).\n🔸 Uzunchoq miyada - 4 ta: CN IX (til-halqum), X (adashgan), XI (qo'shimcha), XII (til osti).\n\n🧭 Qoida: qaysi kranial nerv buzilgan bo'lsa - lezyon o'sha qavatda.\n• Ko'z pastga-tashqariga, midriaz (III) -> o'rta miya;\n• yuz falaji (VII) yoki ko'z ichkariga og'ishi (VI) -> pons;\n• ovoz xirillashi, yutish (IX, X) yoki til og'ishi (XII) -> medulla.\n\n💡 USMLE: \"4 + 4 + 4 = 12\". Bir nechta nerv bo'lsa, eng past va eng yuqori nervga qarab lezyon chegarasini aniqlang.\n\n🖼 Atlasda (miya asosi, pastdan): Pedunculus cerebri, N. oculomotorius, N. trochlearis, Pons, N. trigeminus, N. abducens, N. facialis, N. acusticus, Oliva, Pyramis, N. hypoglossus, Nn. glossopharyngeus et vagus, N. accessorius.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_24.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Rule of 4s: midline motor nuclei vs lateral nerves",
+          "bandlar": [
+            "4 CNs divide evenly into 12: III, IV, VI, XII -> motor nuclei MEDIAL",
+            "Other 4 (V, VII, IX, XI) do not divide 12 -> LATERAL",
+            "Medial lesion: III, IV, VI or XII palsy",
+            "Lateral lesion: V, VII, IX/X involvement"
+          ],
+          "izoh": "➗ \"To'rtlik qoidasi\"ning ikkinchi qismi: qaysi kranial nerv yadrolari o'rta chiziq yonida (medial) joylashgan.\n\n🔸 12 ga qoldiqsiz bo'linadigan 4 ta nerv: III, IV, VI, XII. Ularning motor yadrolari o'rta chiziqqa yaqin (medial). Ular sof ko'z va til harakatlarini boshqaradi.\n\n🔸 12 ga bo'linmaydigan 4 ta nerv: V, VII, IX, XI - lateral joylashgan (aralash yoki branxial nervlar). Qolgan I, II, VIII ham medial emas (I, II miya ustunida yo'q, VIII lateral).\n\n🔸 Klinik ma'no:\n• MEDIAL lezyon -> III, IV, VI yoki XII falaji (o'sha tomonda);\n• LATERAL lezyon -> V (yuz sezgisi), VII (yuz mushaklari - AICA), IX/X (yutish, ovoz - PICA) buziladi.\n\n🔸 Nega bunday? Rivojlanishda somatik motor ustun (III, IV, VI, XII) sulcus limitans ning eng medial qismida yotadi; branxial motor va sezgi ustunlari lateralroq.\n\n💡 USMLE: \"til og'ishi + qarama-qarshi gemiparez\" (XII, medial) -> medial medullar; \"yutish buzilishi + Horner\" (IX, X, lateral) -> lateral medullar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "The 4 M's: medial structures and their deficits",
+          "bandlar": [
+            "Motor pathway (corticospinal) -> CONTRALATERAL weakness",
+            "Medial lemniscus -> CONTRALATERAL vibration/proprioception loss",
+            "MLF -> IPSILATERAL internuclear ophthalmoplegia",
+            "Motor nucleus/nerve III, IV, VI, XII -> IPSILATERAL palsy"
+          ],
+          "izoh": "🅼 O'rta chiziq yonida (medial) yotgan 4 tuzilma - hammasi \"M\" harfi bilan boshlanadi.\n\n🔸 1. Motor pathway - kortikospinal yo'l: miya ustunining eng old (ventral) medial qismida. Hali kesishmagan (kesishma medulla pastida) -> lezyonda QARAMA-QARSHI tomonda qo'l-oyoq kuchsizligi (UMN).\n\n🔸 2. Medial lemniscus: nozik teginish, vibratsiya, proprioseptsiya. Pastki medullada allaqachon kesishgan -> QARAMA-QARSHI tomonda vibratsiya va holat sezgisi yo'qoladi.\n\n🔸 3. MLF (medial longitudinal fasciculus): VI yadrosi va III yadrosini bog'laydi. Lezyon -> o'sha tomonda internuklear oftalmoplegiya (INO): yon tomonga qaraganda o'sha ko'z ichkariga burilmaydi, qarama-qarshi ko'zda nistagm.\n\n🔸 4. Motor nucleus - III, IV, VI, XII yadrolari va ularning tolalari -> O'SHA tomonda falaj.\n\n🧭 Medial lezyon formulasi: qarama-qarshi gemiparez + o'sha tomon kranial nerv (III, VI yoki XII).\n\n💡 USMLE: medial sindromlarda og'riq-harorat sezgisi SAQLANADI (spinotalamik yo'l lateralda).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "The 4 S's: lateral (side) structures and their deficits",
+          "bandlar": [
+            "Spinocerebellar pathway -> IPSILATERAL ataxia",
+            "Spinothalamic tract -> CONTRALATERAL body pain/temp loss",
+            "Sensory nucleus of CN V -> IPSILATERAL face pain/temp loss",
+            "Sympathetic pathway -> IPSILATERAL Horner syndrome"
+          ],
+          "izoh": "🆂 Yon tomonda (lateral, \"side\") yotgan 4 tuzilma - hammasi \"S\" harfi bilan boshlanadi.\n\n🔸 1. Spinocerebellar yo'llar (va miyacha oyoqchalari): miyachaga kiruvchi tolalar. Lezyon -> O'SHA tomonda ataksiya, dismetriya (miyacha o'z tomonini boshqaradi).\n\n🔸 2. Spinothalamic yo'l: og'riq va harorat. Orqa miyada allaqachon kesishgan -> QARAMA-QARSHI tanada og'riq-harorat yo'qoladi.\n\n🔸 3. Sensory nucleus of CN V (spinal trigeminal yadro va yo'l): yuzdan kelgan og'riq-harorat tolalari hali kesishmagan -> O'SHA tomon yuzida og'riq-harorat yo'qoladi.\n\n🔸 4. Sympathetic - gipotalamusdan pastga tushuvchi simpatik tolalar: lezyon -> O'SHA tomonda Horner sindromi (ptoz, mioz, angidroz).\n\n🧭 Lateral lezyon formulasi: o'sha tomonda yuz + qarama-qarshi tanada og'riq-harorat (\"kesishgan sezgi\") + o'sha tomonda ataksiya va Horner.\n\n💡 USMLE: lateral sindromlarda kuchsizlik YO'Q (kortikospinal yo'l medialda). Bemor kuchli, lekin chayqaladi va Horneri bor -> lateral (PICA yoki AICA).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "ACA stroke: the leg and the bladder",
+          "bandlar": [
+            "ACA supplies medial frontal/parietal surface",
+            "Motor + sensory cortex of the LOWER LIMB",
+            "Contralateral leg paralysis and sensory loss",
+            "Urinary incontinence (medial frontal micturition center)"
+          ],
+          "izoh": "🦵 A. cerebri anterior (ACA) yarim sharning MEDIAL yuzasini ta'minlaydi: frontal va parietal bo'laklarning ichki yuzasi, lobulus paracentralis.\n\n🔸 Gomunkulusda oyoq va tos a'zolari aynan medial yuzada joylashgan. Shuning uchun ACA insultida:\n• QARAMA-QARSHI oyoqda falaj (motor po'stloq, oyoq sohasi);\n• QARAMA-QARSHI oyoqda sezgi yo'qolishi (sezgi po'stloq, oyoq sohasi);\n• qo'l va yuz deyarli saqlanadi (ular MCA hududida).\n\n🔸 Siydik tutolmaslik: medial frontal yuzada (paratsentral bo'lakcha) siydik chiqarishni ixtiyoriy nazorat qiluvchi markaz bor. Shikastlanganda bemor siydikni ushlab tura olmaydi.\n\n🔸 Kengroq frontal shikastda: abuliya (iroda susayishi), xulq o'zgarishi, primitiv reflekslar.\n\n🧭 Eslab qoling: \"ACA - Ayoq (oyoq) va Siydik\".\n\n💡 USMLE: \"o'ng oyoqda kuchsizlik va sezgi pasayishi, qo'l normal, siydik tutolmaslik\" -> chap ACA insulti. Ikkala ACA bitta ACom atrofidan chiqqani uchun ba'zan ikki tomonlama bo'ladi -> paraparez (orqa miya lezyoniga o'xshaydi!).\n\n🖼 Atlasda (o'ng yarim sharning medial yuzasi): A. cerebri anterior, A. communicans anterior, A. carotis interna, A. cerebri posterior, Corpus callosum, Fissura calcarina, Cuneus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_28.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "MCA stroke: face and arm",
+          "bandlar": [
+            "MCA supplies lateral convexity: face + upper limb cortex",
+            "Contralateral paralysis + sensory loss: lower face, arm > leg",
+            "Most common site of ischemic stroke",
+            "Also gaze deviation toward lesion, visual field loss"
+          ],
+          "izoh": "💪 A. cerebri media (MCA) - ICA ning davomi va eng ko'p insult beradigan arteriya. U yarim sharning LATERAL (tashqi) yuzasini ta'minlaydi.\n\n🔸 Gomunkulusning lateral qismi - yuz, qo'l panjasi, yelka. Shuning uchun MCA insultida:\n• QARAMA-QARSHI tomonda yuzning PASTKI qismi va qo'lning falaji (oyoq kamroq zararlanadi);\n• o'sha joylarda sezgi yo'qolishi.\n\n🔸 Nega faqat yuzning pastki qismi? Peshona mushaklarini boshqaruvchi CN VII yadrosi qismi ikki yarim shardan signal oladi. Shuning uchun po'stloq (UMN) lezyonida peshona saqlanadi - bu markaziy yuz falaji.\n\n🔸 Boshqa belgilar:\n• ko'zlar lezyon tomonga qaraydi (frontal ko'z maydoni, area 8, zararlangan);\n• radiatio optica zararlansa - qarama-qarshi gomonim gemianopsiya;\n• dominant yoki nodominant yarim sharga qarab - afaziya yoki neglect (keyingi post).\n\n💡 USMLE: \"qo'l va yuz > oyoq\" = MCA; \"oyoq > qo'l\" = ACA.\n\n🖼 Atlasda (o'ng yarim shar, pastdan; chakka va ensa bo'laklari olingan): A. cerebri media, A. chorioidea, A. carotis interna, A. communicans posterior, A. basilaris, A. cerebri posterior, Insula, Tractus opticus.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_29.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "MCA stroke: aphasia or hemineglect",
+          "bandlar": [
+            "Dominant (usually LEFT) hemisphere -> aphasia",
+            "Broca area (frontal) and Wernicke area (temporal) are MCA",
+            "Nondominant (usually RIGHT) -> hemineglect of left space",
+            "Dominance: ~95% of right-handers are left-dominant for language"
+          ],
+          "izoh": "🗣 MCA insultining eng xarakterli \"kortikal\" belgisi qaysi yarim shar zararlanganiga bog'liq.\n\n🔸 Dominant (odatda CHAP) yarim shar -> AFAZIYA:\n• Broca markazi (gyrus frontalis inferior, frontal bo'lak) -> ravon bo'lmagan, qiynalib gapirish, tushunish saqlangan (MCA yuqori shoxi);\n• Wernicke markazi (gyrus temporalis superior orqa qismi) -> ravon, lekin ma'nosiz nutq, tushunish buzilgan (MCA pastki shoxi);\n• ikkalasi + fasciculus arcuatus -> global afaziya (proksimal MCA).\n\n🔸 Nodominant (odatda O'NG) yarim shar -> GEMINEGLECT:\n• o'ng parietal bo'lak zararlanganda bemor chap fazoni \"sezmaydi\": tarelkaning chap yarmidagi ovqatni yemaydi, soatning chap tomonini chizmaydi, chap qo'lini o'ziniki deb tan olmasligi mumkin;\n• ko'pincha anozognoziya - kasalligini inkor qilish.\n\n🧭 O'naqaylarning ~95% ida, chapaqaylarning ham ko'pchiligida nutq chap yarim sharda.\n\n💡 USMLE: \"o'ng gemiparez + afaziya\" -> chap MCA; \"chap gemiparez + neglect\" -> o'ng MCA.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wernicke aphasia with a superior quadrantanopia",
+          "bandlar": [
+            "Wernicke area lies in the temporal lobe (MCA inferior division)",
+            "Meyer loop of optic radiation passes through the temporal lobe",
+            "Left temporal lesion -> RIGHT superior quadrantanopia",
+            "'Pie in the sky' + fluent aphasia = left temporal lesion"
+          ],
+          "izoh": "👁‍🗨 Wernicke afaziyasi ko'pincha o'ng yuqori kvadrant ko'rish defekti bilan birga keladi. Nega?\n\n🔸 Radiatio optica (ko'ruv nurlanishi) lateral tizzasimon tanadan ensa po'stlog'iga ikki yo'l bilan boradi:\n• Meyer halqasi (Meyer's loop) - pastki tolalar, chakka bo'lagi ichidan aylanib o'tadi; ular retinaning pastki qismidan keladi, ya'ni ko'rish maydonining YUQORI qismini tashiydi;\n• Baum halqasi - yuqori tolalar, parietal bo'lak orqali o'tadi (pastki maydon).\n\n🔸 Chap chakka bo'lagi zararlansa (MCA pastki shoxi):\n• Wernicke markazi -> ravon, ma'nosiz nutq, tushunish buzilgan;\n• chap Meyer halqasi -> ikkala ko'zda O'NG YUQORI kvadrant ko'rmaydi - \"pie in the sky\" (osmondagi pirog bo'lagi).\n\n🔸 Ikki belgi birgalikda bitta joyni aniq ko'rsatadi: chap chakka bo'lagi.\n\n💡 USMLE: \"so'zlari ravon, lekin ma'nosiz, buyruqni bajarmaydi; perimetriyada o'ng yuqori kvadrant yo'q\" -> chap MCA pastki shoxi (temporal). Parietal (Baum) lezyon esa pastki kvadrant beradi - \"pie on the floor\".",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Lenticulostriate arteries: pure motor lacunar stroke",
+          "bandlar": [
+            "Small deep MCA branches -> striatum + internal capsule",
+            "Posterior limb of internal capsule: corticospinal fibers",
+            "Contralateral face, arm AND leg weakness, equally",
+            "NO cortical signs: no aphasia, neglect or field loss"
+          ],
+          "izoh": "🎯 Aa. lenticulostriatae - MCA ning boshlang'ich qismidan to'g'ri burchak ostida chiqadigan ingichka chuqur shoxlar. Ular striatum (putamen, nucleus caudatus) va capsula interna ni ta'minlaydi.\n\n🔸 Capsula interna ning orqa oyoqchasida kortikospinal va kortikobulbar tolalar juda zich joylashgan. Kichik bir infarkt ham ularning hammasini kesadi:\n• QARAMA-QARSHI tomonda yuz, qo'l VA oyoqning bir xil darajadagi kuchsizligi;\n• sezgi, nutq, ko'rish normal.\n\n🔸 Bu - \"sof motor insult\" (pure motor stroke), eng ko'p uchraydigan lakunar sindrom.\n\n🔸 Kortikal belgilarning YO'QLIGI muhim kalit: afaziya, neglect, ko'rish maydoni defekti, ko'z og'ishi bo'lmaydi - chunki po'stloq zararlanmagan.\n\n🧭 Taqqoslang: MCA po'stloq insulti - yuz va qo'l > oyoq + kortikal belgilar; ichki kapsula lakunasi - yuz = qo'l = oyoq, kortikal belgilarsiz.\n\n💡 USMLE: \"uzoq yillik nazoratsiz gipertenziya, chap yuz-qo'l-oyoq bir xil kuchsiz, nutq va sezgi normal\" -> o'ng ichki kapsula lakunar infarkti.\n\n🖼 Atlasda (uchinchi qorincha orqali frontal kesim): Capsula interna, Nucleus lentiformis, Thalamus, Cauda nuclei caudati, Hypothalamus, Pedunculus cerebri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_32.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Lacunar infarcts: lipohyalinosis from hypertension",
+          "bandlar": [
+            "Small (<15 mm) deep infarcts -> 'lacunae' (little lakes)",
+            "Cause: unmanaged chronic hypertension (also diabetes)",
+            "Microatheroma + hyaline arteriolosclerosis (lipohyalinosis)",
+            "Sites: internal capsule, basal ganglia, thalamus, pons"
+          ],
+          "izoh": "🏞 Lakunar infarkt - chuqur joylashgan, 15 mm dan kichik infarkt. Infarkt o'rni suyuqlanib, kichik \"ko'lcha\" (lakuna) qoldiradi.\n\n🔸 Sabab - nazorat qilinmagan uzoq muddatli GIPERTENZIYA (diabet ham).\n\n🔸 Mexanizm:\n• lentikulostriar va boshqa penetrlovchi arteriyalar ingichka va katta arteriyadan to'g'ri burchak ostida, yuqori bosim bilan chiqadi;\n• doimiy yuqori bosim devorni shikastlaydi: plazma oqsillari devorga sizib, gialin moddasi to'planadi - gialin arterioloskleroz;\n• devorda lipid va fibrinoid o'zgarishlar - lipogialinoz; boshlanish joyida mikroateroma;\n• teshik torayadi -> kichik tomir tiqiladi -> kichik chuqur infarkt.\n\n🔸 Eng ko'p joylar: capsula interna, bazal yadrolar (putamen), talamus, pons.\n\n🔸 Shu ingichka tomirlarda gipertenziya Charcot-Bouchard mikroanevrizmalarini ham hosil qiladi -> gipertenziv qon quyilish (ko'pincha putamen).\n\n💡 USMLE: \"lakunar infarkt\" ko'rsangiz - birinchi xavf omili gipertenziya; tomir devorida gialin arterioloskleroz.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "PCA stroke: hemianopia with macular sparing",
+          "bandlar": [
+            "PCA supplies the occipital lobe (visual cortex)",
+            "Contralateral homonymous hemianopia",
+            "Macula is SPARED: occipital pole has dual (MCA) supply",
+            "Patient often aware of the defect (unlike neglect)"
+          ],
+          "izoh": "👀 A. cerebri posterior (PCA) - basilar arteriyaning oxirgi shoxi. U ensa bo'lagini (birlamchi ko'ruv po'stlog'i - fissura calcarina atrofi), chakka bo'lagining pastki-medial yuzasini va talamusni ta'minlaydi.\n\n🔸 Asosiy belgi - QARAMA-QARSHI gomonim gemianopsiya: chap PCA insultida ikkala ko'zda o'ng ko'rish maydoni yo'qoladi.\n\n🔸 Makula saqlanishi (macular sparing): ko'rish maydonining markazi (makula) ko'pincha saqlanadi. Sabab:\n• makulaga mos po'stloq ensa qutbida (polus occipitalis) joylashgan;\n• bu qutb ikki tomondan qon oladi - PCA va MCA ning uchki shoxlaridan;\n• PCA tiqilganda MCA qutbni \"qutqaradi\".\n\n🔸 Bemor ko'pincha defektni sezadi (\"o'ng tomonda hech narsa ko'rmayapman\"), neglectdan farqli.\n\n🧭 Optik yo'l (traktus) yoki ichki kapsula lezyonida ham gemianopsiya bor, lekin makula saqlanmaydi va boshqa belgilar qo'shiladi.\n\n💡 USMLE: \"faqat o'ng tomon ko'rish maydoni yo'q, markaziy ko'rish saqlangan, kuchsizlik yo'q\" -> chap PCA insulti.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_34.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "PCA stroke: alexia without agraphia",
+          "bandlar": [
+            "Dominant (left) PCA + splenium of corpus callosum",
+            "Patient can WRITE but cannot READ (even own writing)",
+            "Left visual cortex blind; right visual input can't cross",
+            "Speech and comprehension of spoken words intact"
+          ],
+          "izoh": "📖 Aleksiya agrafiyasiz (alexia without agraphia) - bemor YOZA oladi, lekin O'QIY olmaydi, hatto o'zi bir daqiqa oldin yozgan matnni ham.\n\n🔸 Lezyon: dominant (chap) PCA insulti, u corpus callosum ning orqa qismi - splenium gacha yetadi (splenium ham PCA dan qon oladi).\n\n🔸 Mexanizm (\"uzilish\" sindromi):\n• chap ko'ruv po'stlog'i o'lgan -> o'ng ko'rish maydoni yo'q (o'ng gemianopsiya);\n• chap ko'rish maydonini o'ng ko'ruv po'stlog'i normal ko'radi;\n• lekin bu ma'lumot chap yarim shardagi til markazlariga (gyrus angularis) faqat splenium orqali o'tadi - u esa kesilgan;\n• natijada so'zlar ko'riladi, lekin \"o'qilmaydi\".\n\n🔸 Yozish saqlanadi - chunki chap yarim shardagi til markazlari va ulardan motor po'stloqqa yo'l butun. Nutq va eshitib tushunish ham normal.\n\n💡 USMLE: \"o'ng gemianopsiya + yoza oladi, lekin o'qiy olmaydi\" -> chap PCA + splenium. Agar bemor ham o'qiy, ham yoza olmasa - chap gyrus angularis (MCA, Gerstmann bilan).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "PCA stroke: prosopagnosia",
+          "bandlar": [
+            "Inability to recognize familiar faces",
+            "Nondominant (right) or bilateral inferior occipitotemporal cortex",
+            "Fusiform gyrus = 'face area' (PCA territory)",
+            "Recognizes people by voice, gait or clothes instead"
+          ],
+          "izoh": "🙂 Prozopagnoziya - tanish yuzlarni taniy olmaslik. Bemor ko'radi, yuzning qismlarini (ko'z, burun) tasvirlay oladi, lekin bu kimning yuzi ekanini aniqlay olmaydi - hatto o'z oilasi yoki ko'zgudagi o'zini ham.\n\n🔸 Lezyon: nodominant (o'ng) yarim sharning yoki ikki tomonlama ensa-chakka bo'lagi pastki yuzasi - gyrus fusiformis (\"yuz sohasi\"). Bu soha PCA hududiga kiradi.\n\n🔸 Bemor odamlarni boshqa belgilar orqali taniydi: ovozi, yurishi, kiyimi, soch turmagi. Bu muhim klinik kalit - ko'rish o'zi yetarli, faqat \"yuzni tanish\" moduli ishlamaydi.\n\n🧭 PCA belgilarini yarim sharlar bo'yicha ajrating:\n• ikkala tomonda - qarama-qarshi gemianopsiya (makula saqlangan);\n• dominant (chap) - aleksiya agrafiyasiz;\n• nodominant (o'ng) - prozopagnoziya.\n\n💡 USMLE: \"turmush o'rtog'ini faqat ovozidan taniydi, ko'rish o'tkirligi normal\" -> o'ng (nodominant) PCA, gyrus fusiformis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Basilar artery occlusion: locked-in syndrome",
+          "bandlar": [
+            "Infarct of ventral pons (basilar paramedian branches)",
+            "Corticospinal + corticobulbar tracts -> quadriplegia",
+            "No voluntary face, mouth, tongue movement; no speech",
+            "Consciousness preserved if RAS (dorsal tegmentum) spared"
+          ],
+          "izoh": "🔒 A. basilaris tiqilishi ko'prikning ventral (old) qismini o'ldiradi - \"qamalib qolish\" sindromi (locked-in syndrome). PDF dagi mnemonika: \"locked in the basement\" - basilar = podval.\n\n🔸 Ventral ponsda nima bor?\n• kortikospinal yo'llar -> ikkala tomon qo'l-oyoq falaji (tetraplegiya, kvadriplegiya);\n• kortikobulbar yo'llar -> yuz, og'iz, til, halqum ixtiyoriy harakati yo'q: gapira olmaydi, yuta olmaydi;\n• abducens yadrolari va PPRF -> gorizontal ko'z harakati yo'q.\n\n🔸 Saqlanadi:\n• ong - agar RAS (pons tegmentumining dorsal qismi) zararlanmasa bemor to'liq hushida, hamma narsani tushunadi va eshitadi;\n• ko'z qirpish va vertikal ko'z harakatlari (keyingi post).\n\n🔸 Bemor faqat ko'zini yuqori-pastga harakatlantirish va qirpish orqali muloqot qiladi.\n\n💡 USMLE: \"to'liq falaj, gapirmaydi, lekin buyruq bo'yicha ko'zini yuqoriga ko'taradi, EEG normal\" -> basilar arteriya okklyuziyasi, ventral pons infarkti. Koma yoki vegetativ holat bilan adashtirmang - bemor HUSHIDA.\n\n🖼 Atlasda (o'ng bosh suyagi yarmi, chap tomondan): A. basilaris, Ramus ad pontem, A. vertebralis, A. cerebelli inferior anterior, A. spinalis anterior.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_37.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Locked-in syndrome: what is spared and why",
+          "bandlar": [
+            "Vertical eye movements + blinking: midbrain centers spared",
+            "Loss of horizontal gaze: abducens nucleus + PPRF in pons",
+            "Sensation often preserved (lemnisci more dorsal)",
+            "Awake and aware: reticular activating system intact"
+          ],
+          "izoh": "👁 Locked-in sindromida nima saqlanadi va nima uchun?\n\n🔸 Vertikal ko'z harakatlari va qovoqni ko'tarish/qirpish:\n• vertikal qarash markazi (riMLF) va CN III, IV yadrolari O'RTA MIYADA - basilar ventral pons infarktidan yuqorida;\n• m. levator palpebrae (CN III) ishlaydi -> ko'z ochiq, qirpish mumkin.\n\n🔸 Gorizontal ko'z harakati YO'Q:\n• gorizontal qarash markazi - PPRF (paramedian pontine reticular formation) va CN VI yadrosi PONSDA;\n• basilar paramedian shoxlar ularni ham ta'minlaydi.\n\n🔸 Ong saqlanadi: retikulyar faollashtiruvchi tizim (RAS) pons tegmentumining dorsal qismida va o'rta miyada. Infarkt faqat ventral qismda bo'lsa - bemor hushyor. Basilar cho'qqisi tiqilsa (o'rta miya, talamus) esa koma bo'ladi.\n\n🔸 Sezgi ko'pincha saqlanadi - lemniscus medialis ventral pons infarktidan biroz dorsalroq.\n\n🧭 Eslab qoling: \"gorizontal - pons, vertikal - o'rta miya\".\n\n💡 USMLE: muloqotni \"yuqoriga qarasang - ha, pastga - yo'q\" tizimi bilan o'rnatish mumkin; bu bemorni koma deb noto'g'ri baholamaslik uchun eng muhim belgi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "AICA: lateral pontine syndrome and the facial nucleus",
+          "bandlar": [
+            "AICA supplies the lateral caudal pons",
+            "Facial nucleus -> ipsilateral LMN facial paralysis (forehead too)",
+            "Also decreased lacrimation, salivation, taste (ant. 2/3 tongue)",
+            "Facial nucleus effects are SPECIFIC to AICA (vs PICA)"
+          ],
+          "izoh": "👂 A. cerebelli inferior anterior (AICA) - basilar arteriyaning pastki shoxi. U ko'prikning pastki LATERAL qismini, miyacha oyoqchalari va miyachaning old-pastki yuzasini ta'minlaydi. Tiqilishi - lateral pontin sindrom.\n\n🔸 AICA ga XOS belgi - yuz nervi (CN VII) yadrosi shikasti:\n• O'SHA tomonda yuzning TO'LIQ falaji - peshona ham (LMN tipi). Bu po'stloq insultidagi (UMN) falajdan farqi: u yerda peshona saqlanadi;\n• ko'z yoshi kamayadi (n. petrosus major, nucleus salivatorius superior);\n• so'lak kamayadi (submandibulyar, til osti bezlari);\n• tilning oldingi 2/3 qismida ta'm sezgisi kamayadi (chorda tympani).\n\n🔸 Nega bu PICA da yo'q? Yuz nervi yadrosi PONSDA yotadi, PICA esa medullani ta'minlaydi.\n\n🧭 Eslab qoling: \"Facial droop means AICA's pooped\" - yuz osilsa, AICA.\n\n💡 USMLE: \"o'ng yuz to'liq falaj (peshona ham), o'ngda kar, vertigo, o'ng ataksiya, chap tanada og'riq yo'q\" -> o'ng AICA. Bell falajida ham peshona zararlanadi, lekin miya ustuni belgilari bo'lmaydi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "AICA and the inner ear: labyrinthine artery",
+          "bandlar": [
+            "Labyrinthine (internal auditory) artery = branch of AICA",
+            "Supplies cochlea and vestibular apparatus",
+            "AICA occlusion -> ipsilateral sensorineural deafness",
+            "Plus vertigo, nystagmus, vomiting (vestibular)"
+          ],
+          "izoh": "🦻 A. labyrinthi (a. auditiva interna, ichki eshitish arteriyasi) ko'pincha AICA ning shoxi. U n. vestibulocochlearis bilan birga meatus acusticus internus orqali ichki quloqqa kiradi.\n\n🔸 Ichki quloq - \"uchki\" a'zo: ichki eshitish arteriyasi uchki arteriya, kollaterali deyarli yo'q.\n\n🔸 AICA tiqilishida ichki quloq ishemiyasi:\n• O'SHA tomonda sensonevral karlik (chig'anoq) - to'satdan, bir tomonlama;\n• vertigo, nistagm, qusish (dahliz apparati va vestibular yadrolar).\n\n🔸 Shuning uchun AICA sindromining PICA dan ikkinchi farqi - KARLIK. Vertigo ikkalasida bor (vestibular yadrolar ikkala hududda), lekin eshitish faqat AICA da yo'qoladi.\n\n🧭 AICA ning o'ziga xos 2 belgisi: yuz falaji (CN VII yadrosi) + karlik (labirint arteriyasi). PICA ning o'ziga xos belgisi: nucleus ambiguus (yutish, ovoz).\n\n💡 USMLE: \"to'satdan bir quloqda karlik + vertigo + o'sha tomonda yuz falaji\" -> AICA insulti. Faqat to'satdan karlik + vertigo (boshqa belgisiz) - ichki eshitish arteriyasi okklyuziyasi yoki labirintit.\n\n🖼 Atlasda (miya asosi, pastdan, kesim): A. auditiva interna, A. cerebelli inferior anterior, A. vertebralis, A. spinalis anterior, A. basilaris.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_40.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Lateral brainstem signs shared by AICA and PICA",
+          "bandlar": [
+            "Vestibular nuclei -> vomiting, vertigo, nystagmus",
+            "Spinothalamic tract -> contralateral body pain/temp loss",
+            "Spinal trigeminal nucleus -> ipsilateral face pain/temp loss",
+            "Sympathetics -> ipsilateral Horner; cerebellar peduncles -> ataxia"
+          ],
+          "izoh": "🔁 AICA (lateral pons) va PICA (lateral medulla) sindromlarining katta qismi BIR XIL, chunki bir qator tuzilmalar ikkala qavatda ham lateral yotadi.\n\n🔸 Umumiy belgilar:\n• vestibular yadrolar -> qusish, vertigo (bosh aylanishi), nistagm;\n• lateral spinothalamic yo'l -> QARAMA-QARSHI tanada og'riq va harorat sezgisi yo'qoladi;\n• spinal trigeminal yadro va yo'l -> O'SHA tomon yuzida og'riq va harorat yo'qoladi;\n• pastga tushuvchi simpatik tolalar -> O'SHA tomonda Horner sindromi;\n• miyacha oyoqchalari (AICA - o'rta va pastki, PICA - pastki) -> O'SHA tomonda ataksiya, dismetriya.\n\n🔸 Farqni beradigan \"imzo\" belgilar:\n• AICA -> CN VII yadrosi (yuz falaji, ta'm, ko'z yoshi, so'lak) + ichki quloq (karlik);\n• PICA -> nucleus ambiguus (disfagiya, xirillash, qusish refleksi yo'q, hiqichoq).\n\n🧭 Algoritm: lateral belgilar to'plami bor -> yuz falaji/karlik bormi? -> AICA. Yutish/ovoz bormi? -> PICA.\n\n💡 USMLE: ikkala sindromda ham kuchsizlik YO'Q - kortikospinal yo'l medial.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "PICA: lateral medullary (Wallenberg) syndrome",
+          "bandlar": [
+            "PICA (or vertebral artery) -> lateral medulla",
+            "Nucleus ambiguus (IX, X, XI) is SPECIFIC to PICA",
+            "Dysphagia, hoarseness, decreased gag reflex, hiccups",
+            "Plus vertigo, crossed pain/temp loss, Horner, ataxia"
+          ],
+          "izoh": "🐎 A. cerebelli inferior posterior (PICA) - vertebral arteriyaning eng katta shoxi. U uzunchoq miyaning LATERAL qismini va miyachaning pastki yuzasini ta'minlaydi. Tiqilishi - lateral medullar (Wallenberg) sindromi. Ko'pincha sabab vertebral arteriyaning o'zi tiqilishi (yoki disseksiyasi).\n\n🔸 PICA ga XOS belgi - nucleus ambiguus shikasti (CN IX, X, XI ning motor yadrosi: halqum, hiqildoq, yumshoq tanglay mushaklari):\n• disfagiya - yuta olmaslik (aspiratsiya xavfi!);\n• xirillagan ovoz (hiqildoq mushaklari, n. laryngeus recurrens tolalari);\n• qusish (gag) refleksi kamayadi;\n• hiqichoq (singultus).\n\n🔸 Qo'shimcha (AICA bilan umumiy) belgilar: vertigo, nistagm, qusish; o'sha yuz + qarama-qarshi tanada og'riq-harorat yo'qolishi; o'sha tomonda Horner; o'sha tomonda ataksiya (pastki miyacha oyoqchasi).\n\n🧭 PDF mnemonikasi: \"Don't pick a (PICA) lame (lateral medullary) horse (hoarseness) that can't eat (dysphagia)\".\n\n💡 USMLE: \"yuta olmaydi, ovozi xirillagan, chap ko'zda ptoz va mioz, chap yuz va o'ng tanada og'riq sezmaydi\" -> chap PICA. Kuchsizlik yo'q!",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Wallenberg: why face and body sensory loss are on opposite sides",
+          "bandlar": [
+            "Spinal trigeminal tract: UNCROSSED face fibers -> ipsilateral face",
+            "Lateral spinothalamic: already CROSSED in cord -> contralateral body",
+            "Both lie laterally in the medulla, side by side",
+            "'Crossed' pain/temp loss = hallmark of lateral medulla"
+          ],
+          "izoh": "↔️ Wallenberg sindromining eng mashhur belgisi - \"kesishgan\" sezgi buzilishi: og'riq va harorat O'SHA tomon YUZIDA va QARAMA-QARSHI tomon TANASIDA yo'qoladi. Nega?\n\n🔸 Yuz (trigeminal) yo'li:\n• yuzdan og'riq-harorat tolalari CN V orqali ponsga kiradi, keyin KESISHMASDAN pastga - tractus spinalis n. trigemini sifatida medullaga va orqa miyaning yuqori segmentlariga tushadi;\n• nucleus spinalis n. trigemini da sinaps qiladi, kesishish undan keyin bo'ladi;\n• lateral medullada bu yo'l hali O'SHA tomonda -> o'sha yuz.\n\n🔸 Tana (spinothalamic) yo'li:\n• tanadan og'riq-harorat tolalari orqa miyaga kiradi va 1-2 segment ichida kesishadi;\n• qarama-qarshi tomonda yuqoriga chiqadi;\n• lateral medullada bu yo'l allaqachon QARAMA-QARSHI tanadan kelgan -> qarama-qarshi tana.\n\n🔸 Ikkala yo'l lateral medullada yonma-yon yotadi, shuning uchun bitta infarkt ikkalasini birga uzadi.\n\n💡 USMLE: \"o'ng yuz va chap tanada og'riq-harorat yo'q\" -> o'ng lateral miya ustuni (PICA yoki AICA). Yarim shar yoki talamus lezyonida yuz va tana BIR tomonda bo'ladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Horner syndrome in lateral brainstem stroke",
+          "bandlar": [
+            "Descending hypothalamospinal (sympathetic) fibers run laterally",
+            "Ptosis (mild): superior tarsal (Muller) muscle",
+            "Miosis: unopposed sphincter pupillae; anhidrosis of face",
+            "Always IPSILATERAL to the lesion (PICA or AICA)"
+          ],
+          "izoh": "👁 Horner sindromi - simpatik innervatsiyaning bir tomonlama yo'qolishi. Miya ustuni insultida u lateral lezyonning muhim belgisi.\n\n🔸 Simpatik yo'l 3 neyronli:\n• 1-neyron: gipotalamus -> miya ustunining LATERAL qismi orqali (kesishmasdan) pastga -> orqa miya C8-T2 (centrum ciliospinale);\n• 2-neyron: preganglionar tola -> yuqori bo'yin simpatik tuguni;\n• 3-neyron: postganglionar tola -> ICA bo'ylab ko'z va yuzga.\nPICA va AICA insultida 1-neyron tolalari uziladi (markaziy Horner).\n\n🔸 Belgilar (\"PAM\"):\n• Ptoz - yengil, m. tarsalis superior (Müller) ishlamaydi;\n• Angidroz - yuzda terlash yo'qoladi (markaziy va preganglionar lezyonda);\n• Mioz - qorachiqni kengaytiruvchi mushak ishlamaydi, ayniqsa qorong'ida farq kattalashadi.\nBa'zan enoftalm ko'rinishi.\n\n🔸 Yo'l kesishmagani uchun Horner har doim lezyon bilan BIR tomonda.\n\n🧭 Horner beradigan boshqa lezyonlar: Pancoast o'smasi (2-neyron), karotid disseksiya (3-neyron, og'riq bilan), orqa miya T1 dan yuqori shikasti (Brown-Séquard).\n\n💡 USMLE: insult + ptoz + mioz -> lateral miya ustuni; ptoz + MIDRIAZ -> CN III (Weber yoki kompressiya).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "ASA: medial medullary syndrome",
+          "bandlar": [
+            "Infarct of paramedian branches of ASA and/or vertebral artery",
+            "Pyramid (corticospinal) -> contralateral arm + leg paralysis",
+            "Medial lemniscus -> contralateral proprioception/vibration loss",
+            "Hypoglossal nucleus/nerve -> tongue deviates to lesion side"
+          ],
+          "izoh": "🐜 Medial medullar sindrom - a. spinalis anterior (ASA) va/yoki vertebral arteriyaning paramedian shoxlari tiqilishi. PDF mnemonikasi: \"Ants love M&M's\" - ASA -> Medial Medulla.\n\n🔸 Medullaning medial qismida 3 tuzilma (4 M dan):\n• Pyramis - kortikospinal yo'l (hali kesishmagan) -> QARAMA-QARSHI qo'l va oyoq falaji (UMN, keyin spastik);\n• Lemniscus medialis - allaqachon kesishgan -> QARAMA-QARSHI tomonda vibratsiya va proprioseptsiya yo'qoladi (og'riq-harorat saqlanadi!);\n• N. hypoglossus yadrosi va tolalari (kaudal medulla) -> O'SHA tomonda til mushaklari falaji va atrofiyasi; chiqarilganda til LEZYON tomonga og'adi.\n\n🔸 Yuz odatda saqlanadi (kortikobulbar tolalar CN VII yadrosiga ponsda tarqalib bo'lgan).\n\n🧭 Formulasi: \"o'sha tomonda XII + qarama-qarshi gemiparez + qarama-qarshi propriosepsiya ↓\".\n\n💡 USMLE: \"chap qo'l-oyoq falaji, chapda vibratsiya sezmaydi, til o'ngga og'adi\" -> o'ng medial medullar sindrom (ASA). Bu darsdagi 1-klinik misol.\n\n🖼 Atlasda (miya asosi, pastdan): Pyramis medullae oblongatae, Decussatio pyramidum, Oliva, N. hypoglossus, Nn. glossopharyngeus et vagus, N. accessorius.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_45.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Tongue deviation: it 'licks' the lesion",
+          "bandlar": [
+            "Genioglossus pushes the tongue forward and to the opposite side",
+            "Weak genioglossus on one side -> healthy side pushes it over",
+            "LMN (XII nucleus/nerve): deviates TOWARD lesion + atrophy",
+            "Contrast: uvula deviates AWAY from a CN X lesion"
+          ],
+          "izoh": "👅 Til chiqarilganda qaysi tomonga og'adi - bu medial medullar sindromning asosiy klinik belgisi.\n\n🔸 Mexanizm:\n• m. genioglossus tilni oldinga va qarama-qarshi tomonga itaradi;\n• chap va o'ng genioglossus birga ishlasa - til to'g'ri chiqadi;\n• bir tomon (masalan, o'ng) falaj bo'lsa, sog'lom chap mushak tilni oldinga va O'NGGA itaradi -> til zararlangan tomonga og'adi.\nMnemonika: til lezyonni \"yalaydi\" (lick the lesion).\n\n🔸 LMN lezyon (XII yadrosi yoki nervi - medial medullar sindrom): til lezyon tomonga og'adi + o'sha yarmida atrofiya va fassikulyatsiya.\n\n🔸 UMN lezyon (po'stloq yoki ichki kapsula): til qarama-qarshi tomonga og'adi (gemiparez tomoniga), atrofiya yo'q.\n\n🔸 Taqqoslang:\n• til (XII) -> LEZYONGA og'adi;\n• jag' (V motor) -> LEZYONGA og'adi;\n• uvula (X) -> lezyondan UZOQQA (sog'lom tomonga) og'adi.\n\n💡 USMLE: \"til o'ngga og'adi + chap gemiparez\" -> o'ng medulla, medial (ASA).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_46.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Weber syndrome: medial midbrain (PCA branches)",
+          "bandlar": [
+            "Paramedian branches of PCA -> ventromedial midbrain",
+            "CN III fascicles -> ipsilateral 'down and out' eye, dilated pupil, ptosis",
+            "Cerebral peduncle (corticospinal) -> contralateral hemiparesis",
+            "Contralateral lower-face weakness (corticobulbar)"
+          ],
+          "izoh": "🧿 Weber sindromi - o'rta miyaning ventromedial qismi infarkti. Sabab - PCA ning paramedian (o'rta miyaga kiruvchi) shoxlari tiqilishi.\n\n🔸 Zararlangan tuzilmalar:\n• N. oculomotorius tolalari (o'rta miyadan chiqayotganda pedunculus cerebri orasidan o'tadi) -> O'SHA tomonda:\n  – ko'z \"pastga va tashqariga\" qaraydi (faqat LR - VI va SO - IV ishlaydi);\n  – qorachiq kengaygan (parasimpatik tolalar), ptoz (m. levator palpebrae);\n• Pedunculus cerebri (crus cerebri) - kortikospinal va kortikobulbar tolalar -> QARAMA-QARSHI qo'l-oyoq falaji va yuzning pastki qismi kuchsizligi.\n\n🔸 Bu - eng klassik \"kesishgan\" sindrom: o'sha tomonda CN III, qarama-qarshi tomonda gemiparez.\n\n🧭 4 lar qoidasi bilan: CN III -> o'rta miya; motor yo'l -> medial. Demak, medial o'rta miya.\n\n💡 USMLE: \"chap ko'z pastga-tashqariga, chap qorachiq keng, o'ng gemiparez\" -> chap Weber sindromi (chap PCA paramedian shoxlari). Bu darsning 2-klinik misoli.\n\n🖼 Atlasda (miya asosi, pastdan): Pedunculus cerebri, N. oculomotorius, Fossa interpeduncularis, Corpus mamillare, Pons, N. trochlearis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_47.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Central poststroke pain syndrome",
+          "bandlar": [
+            "Neuropathic pain after a THALAMIC (VPL/VPM) stroke",
+            "First paresthesias, then weeks-months later allodynia + dysesthesia",
+            "On the CONTRALATERAL side of the body",
+            "Occurs in ~10% of stroke patients (Dejerine-Roussy)"
+          ],
+          "izoh": "🔥 Markaziy insultdan keyingi og'riq sindromi (Dejerine-Roussy sindromi) - talamus lezyonidan keyin paydo bo'ladigan neyropatik og'riq.\n\n🔸 Joy: talamusning sezgi yadrolari - VPL (tana) va VPM (yuz). Ular PCA ning talamik shoxlaridan qon oladi (lakunar infarkt ham bo'lishi mumkin).\n\n🔸 Vaqt bo'yicha kechishi:\n• avval - QARAMA-QARSHI tomonda sezgi yo'qolishi va paresteziyalar (chumoli yurishi, uvishish);\n• haftalar-oylar o'tib - kuchli, yonuvchi og'riq:\n  – allodiniya: odatda og'riqsiz ta'sir (kiyim tegishi, yengil teginish, salqin havo) og'riq beradi;\n  – dizesteziya: sezgining noxush, g'alati o'zgarishi.\n\n🔸 Uchrashi: insult o'tkazgan bemorlarning taxminan 10% ida.\n\n🔸 Oddiy og'riq qoldiruvchilar yomon yordam beradi; neyropatik og'riq dorilari (amitriptilin, gabapentin/pregabalin) qo'llanadi.\n\n💡 USMLE: \"chap tanada sezgi yo'qolgan insultdan 2 oy o'tib, o'sha tomonda kiyim tegsa ham kuchli yonuvchi og'riq\" -> o'ng talamus (VPL) lezyoni, markaziy insultdan keyingi og'riq.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_48.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Clinical case 1: right medial medullary syndrome",
+          "bandlar": [
+            "Left arm + leg paralysis, face normal, no ophthalmoplegia",
+            "Left vibration loss -> right medial lemniscus",
+            "Tongue deviates RIGHT -> right CN XII (medulla)",
+            "Answer: right medial medullary syndrome -> ASA"
+          ],
+          "izoh": "🩺 1-klinik misol (o'z so'zlarimiz bilan): 75 yoshli erkak 2 soat oldin to'satdan chap qo'li va oyog'ini qimirlata olmay qolgan. Nutq normal, yuz mushaklari normal, ko'z harakatlari to'liq. Til chiqarilganda o'ngga og'adi. Chap qo'l va oyoqda vibratsiyani sezmaydi.\n\n🔸 Yechim 4 lar qoidasi bilan:\n1) Qo'l VA oyoq to'liq falaj, yuz normal, kortikal belgilar yo'q -> bu MCA yoki ACA emas (MCA da yuz+qo'l, ACA da oyoq ustun).\n2) Qaysi yo'llar? Motor yo'l (chap kuchsiz -> o'ng yo'l) + medial lemniscus (chapda vibratsiya ↓ -> o'ng). Ikkalasi MEDIAL tuzilmalar -> o'ng medial lezyon.\n3) Qaysi kranial nerv? Til o'ngga og'adi -> o'ng CN XII (LMN: til lezyonni yalaydi) -> UZUNCHOQ MIYA.\n4) Og'riq-harorat haqida gap yo'q -> lateral tuzilmalar saqlangan.\n\n✅ Javob: o'ng medial medullar sindrom -> o'ng a. spinalis anterior (yoki vertebral paramedian shoxlar).\n\n💡 USMLE tuzog'i: \"til o'ngga og'adi\" ni ko'rib chap yarim shar deb o'ylamang - qarama-qarshi gemiparez bilan birga LMN til belgisi doimo miya ustunini ko'rsatadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_49.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Clinical case 2: Weber syndrome",
+          "bandlar": [
+            "Right-sided weakness -> left motor pathway (medial)",
+            "Left eye down and out, dilated pupil -> left CN III",
+            "CN III -> midbrain; motor pathway -> medial",
+            "Answer: left medial midbrain (Weber) -> PCA branches"
+          ],
+          "izoh": "🩺 2-klinik misol: bemorda o'ng tomonda kuchsizlik; chap ko'z pastga va tashqariga qaragan, chap qorachiq kengaygan.\n\n🔸 Yechim:\n1) O'ng qo'l-oyoq to'liq kuchsiz, kortikal belgilar yo'q -> MCA, ACA emas; motor yo'l -> MEDIAL tuzilma; o'ng tomon kuchsiz -> CHAP motor yo'l.\n2) Kranial nerv: chap ko'z \"pastga-tashqariga\" + midriaz -> chap CN III (ko'z faqat LR va SO ta'sirida qoladi; parasimpatik tolalar zararlangan).\n3) CN III -> O'RTA MIYA. Tomoni - chap (nerv belgisi lezyon tomonida).\n4) Xulosa: chap medial o'rta miya - Weber sindromi.\n\n✅ Javob: chap Weber sindromi -> chap PCA ning paramedian shoxlari.\n\n🔸 Farqlash:\n• PCom anevrizmasi ham CN III ni bosadi (midriaz bilan), lekin gemiparez bermaydi;\n• unkal churrasi - CN III + ko'pincha o'sha tomonda gemiparez (Kernohan) va ong buzilishi;\n• diabetik CN III ishemiyasi - qorachiq saqlanadi.\n\n💡 USMLE: CN III falaji + qarama-qarshi gemiparez = Weber. CN III + qarama-qarshi ataksiya/tremor (nucleus ruber) = Benedikt sindromi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_50.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Clinical case 3: left Wallenberg (PICA) syndrome",
+          "bandlar": [
+            "Left limb ataxia -> left spinocerebellar/ICP",
+            "Left face + right body pain/temp loss -> left CN V nucleus + left STT",
+            "Left ptosis + miosis -> left sympathetics (Horner)",
+            "Hoarse voice, left gag loss -> left CN IX, X (n. ambiguus) -> PICA"
+          ],
+          "izoh": "🩺 3-klinik misol: chap qo'l bilan barmoq-burun sinamasini bajara olmaydi; chap yuzda og'riq-harorat yo'q; chap qovoq tushgan, qorachiq kichik; o'ng qo'l-oyoqda og'riq-harorat yo'q; ovozi xirillagan; chap tomonda qusish refleksi yo'q; \"aaa\" deganda tanglay o'ng tomonga ko'tariladi.\n\n🔸 Har belgini tuzilmaga bog'laymiz:\n• chap ataksiya -> chap spinoserebellar yo'l / pastki miyacha oyoqchasi (S);\n• chap yuz og'riq-harorat ↓ -> chap CN V spinal yadrosi (S);\n• chap ptoz + mioz -> chap simpatik tolalar, Horner (S);\n• o'ng tana og'riq-harorat ↓ -> chap spinotalamik yo'l (S);\n• xirillash, qusish refleksi ↓, tanglay o'ngga -> chap CN IX, X (nucleus ambiguus).\n\n🔸 Hamma belgilar LATERAL (\"4 S\"), kranial nervlar IX-X -> UZUNCHOQ MIYA. Kuchsizlik yo'q -> medial saqlangan.\n\n✅ Javob: chap lateral medullar (Wallenberg) sindromi -> chap PICA (yoki chap vertebral arteriya) insulti.\n\n💡 USMLE: shu to'plamga yuz falaji va karlik qo'shilsa - AICA (lateral pons) bo'lardi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_51.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Palate and uvula sign in CN X lesions",
+          "bandlar": [
+            "Say 'aah': healthy levator veli palatini lifts its side",
+            "Paralyzed side droops; palate pulled UP to the healthy side",
+            "Uvula deviates AWAY from the lesion",
+            "Case 3: palate rises to the right -> left CN X lesion"
+          ],
+          "izoh": "👄 3-misoldagi \"tanglay o'ng tomonga ko'tariladi\" belgisi CN X (n. vagus) lezyonini qaysi tomonda ekanini ko'rsatadi.\n\n🔸 Mexanizm:\n• \"Aaa\" deganda ikkala m. levator veli palatini yumshoq tanglayni yuqoriga tortadi (CN X, nucleus ambiguus);\n• bir tomon falaj bo'lsa - o'sha tomon tanglay ravog'i pastda osilib qoladi;\n• sog'lom tomon mushagi tanglayni va uvulani O'Z tomoniga tortadi.\n\n🔸 Natija: uvula LEZYONDAN UZOQQA, sog'lom tomonga og'adi. 3-misolda tanglay o'ngga ko'tariladi -> o'ng mushak ishlaydi -> CHAP CN X zararlangan.\n\n🔸 Qusish (gag) refleksi: afferent - CN IX, efferent - CN X. Chap tomonda refleks yo'q -> chap IX/X.\n\n🔸 Shu bilan birga nucleus ambiguus lezyonida: disfagiya, xirillagan ovoz (o'sha tomondagi ovoz boylami falaji), hiqichoq.\n\n🧭 Og'ish qoidalari jadvali:\n• til (XII) va jag' (V) -> lezyon TOMONGA;\n• uvula (X) -> lezyondan UZOQQA.\n\n💡 USMLE: \"uvula chapga og'gan\" -> o'ng CN X lezyoni (masalan, o'ng PICA).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d21_52.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 58-year-old man is resuscitated after a 9-minute cardiac arrest. Over the next weeks his motor and language function recover, but he cannot remember anything new for more than a few minutes. Older memories are intact.",
+          "savol": "Which neurons were most likely injured?",
+          "javoblar": [
+            "Pyramidal neurons of hippocampal CA1",
+            "Purkinje cells of the cerebellum",
+            "Neurons of the primary motor cortex",
+            "Neurons of the lateral geniculate body",
+            "Neurons of the caudate nucleus"
+          ],
+          "togri": 0,
+          "izoh": "Global gipoksiyaga eng sezgir - hipokamp CA1 (Sommer) neyronlari. Natija - anterograd amneziya. 'Vulnerable hippos need pure water'.",
+          "vinyetka_uz": "58 yoshli erkak 9 daqiqalik yurak to'xtashidan keyin reanimatsiya qilingan. Keyingi haftalarda harakat va nutq tiklandi, lekin yangi narsani bir necha daqiqadan ortiq eslab qololmaydi. Eski xotiralari saqlangan.",
+          "savol_uz": "Qaysi neyronlar ko'proq zararlangan?",
+          "javoblar_uz": [
+            "hipokamp CA1 piramidal neyronlari",
+            "miyacha Purkinje hujayralari",
+            "birlamchi motor po'stloq neyronlari",
+            "lateral tizzasimon tana neyronlari",
+            "nucleus caudatus neyronlari"
+          ]
+        },
+        {
+          "vinyetka": "A 70-year-old woman presents 40 minutes after sudden right arm weakness and slurred speech. Glucose is normal. Blood pressure is 165/90 mm Hg.",
+          "savol": "What is the most appropriate next step?",
+          "javoblar": [
+            "Noncontrast head CT",
+            "Diffusion-weighted MRI before any treatment",
+            "Intravenous alteplase immediately",
+            "Contrast-enhanced head CT",
+            "Lumbar puncture"
+          ],
+          "togri": 0,
+          "izoh": "Birinchi - kontrastsiz KT: qon quyilishni istisno qilish. Qon bo'lmasa va 4,5 soat ichida bo'lsa - tPA beriladi.",
+          "vinyetka_uz": "70 yoshli ayol o'ng qo'lda to'satdan kuchsizlik va nutq buzilishi boshlanganidan 40 daqiqa keyin keldi. Glyukoza normal. Qon bosimi 165/90 mm sim. ust.",
+          "savol_uz": "Keyingi eng to'g'ri qadam qaysi?",
+          "javoblar_uz": [
+            "kontrastsiz bosh KT",
+            "davolashdan oldin diffuziya-MRT",
+            "darhol vena ichiga alteplaza",
+            "kontrastli bosh KT",
+            "lyumbal punksiya"
+          ]
+        },
+        {
+          "vinyetka": "A man dies 4 days after a large ischemic stroke. Autopsy of the infarcted area shows softened tissue with many lipid-laden phagocytic cells.",
+          "savol": "These phagocytic cells are best described as:",
+          "javoblar": [
+            "Microglia/macrophages (3-5 days)",
+            "Neutrophils (24-72 hours)",
+            "Reactive astrocytes (1-2 weeks)",
+            "Red neurons (12-24 hours)",
+            "Fibroblasts forming collagen scar"
+          ],
+          "togri": 0,
+          "izoh": "3-5 kun - makrofaglar (mikroglia) miyelin qoldiqlarini yutadi. Neytrofillar 1-3 kun, glioz 1-2 hafta, glial chandiq >2 hafta.",
+          "vinyetka_uz": "Erkak katta ishemik insultdan 4 kun keyin vafot etdi. Autopsiyada infarkt sohasi yumshagan, unda lipid bilan to'lgan ko'p fagotsitlar bor.",
+          "savol_uz": "Bu fagotsitlar qaysilar?",
+          "javoblar_uz": [
+            "mikroglia/makrofaglar (3-5 kun)",
+            "neytrofillar (24-72 soat)",
+            "reaktiv astrotsitlar (1-2 hafta)",
+            "qizil neyronlar (12-24 soat)",
+            "kollagen chandiq hosil qiluvchi fibroblastlar"
+          ]
+        },
+        {
+          "vinyetka": "A 32-year-old woman develops sudden left hemiparesis after a 12-hour flight. Her right calf is swollen and tender. ECG shows sinus rhythm. Echocardiography with agitated saline shows bubbles in the left atrium.",
+          "savol": "What is the mechanism of her stroke?",
+          "javoblar": [
+            "Paradoxical embolism through a patent foramen ovale",
+            "Left atrial appendage thrombus from atrial fibrillation",
+            "Lacunar infarction from lipohyalinosis",
+            "Watershed infarction from hypotension",
+            "Septic emboli from endocarditis"
+          ],
+          "togri": 0,
+          "izoh": "DVT + o'ngdan chapga shunt (PFO) -> paradoksal emboliya: venadagi tromb chap yurakka o'tib miyaga boradi.",
+          "vinyetka_uz": "32 yoshli ayolda 12 soatlik parvozdan keyin to'satdan chap gemiparez. O'ng boldiri shishgan va og'riqli. EKG - sinus ritm. Ko'pikli fiziologik eritma bilan exokardiografiyada chap bo'lmachada pufakchalar ko'rindi.",
+          "savol_uz": "Insult mexanizmi qanday?",
+          "javoblar_uz": [
+            "ochiq oval teshik orqali paradoksal emboliya",
+            "AF da chap bo'lmacha qulog'idagi tromb",
+            "lipogialinozdan lakunar infarkt",
+            "gipotenziyadan watershed infarkt",
+            "endokarditdan septik emboliya"
+          ]
+        },
+        {
+          "vinyetka": "A 66-year-old man awakens after coronary bypass surgery, during which he had prolonged hypotension. He has weakness of both shoulders and hips, while his hands, face and speech are normal.",
+          "savol": "Where is the most likely injury?",
+          "javoblar": [
+            "Bilateral ACA-MCA border zones",
+            "Bilateral internal capsule",
+            "Ventral pons",
+            "Cervical spinal cord anterior horns",
+            "Left MCA territory"
+          ],
+          "togri": 0,
+          "izoh": "Gipotenziya -> watershed (ACA-MCA chegarasi) infarkti ikki tomonda: proksimal qo'l-oyoq kuchsiz, qo'l panjasi va yuz saqlangan.",
+          "vinyetka_uz": "66 yoshli erkak koronar shuntlash operatsiyasidan keyin uyg'ondi; operatsiya vaqtida uzoq gipotenziya bo'lgan. Ikkala yelka va son kuchsiz, qo'l panjalari, yuz va nutq normal.",
+          "savol_uz": "Shikast qayerda bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "ikki tomonlama ACA-MCA chegara sohalari",
+            "ikki tomonlama ichki kapsula",
+            "ventral pons",
+            "bo'yin orqa miyasi old shoxlari",
+            "chap MCA hududi"
+          ]
+        },
+        {
+          "vinyetka": "A 68-year-old man had 3 episodes of painless, transient loss of vision in his right eye, described as 'a curtain coming down', each lasting 5 minutes. A bruit is heard over the right neck.",
+          "savol": "What is the most likely source?",
+          "javoblar": [
+            "Emboli from right internal carotid plaque",
+            "Right optic neuritis",
+            "Left occipital lobe ischemia",
+            "Right retinal detachment",
+            "Giant cell arteritis of left temporal artery"
+          ],
+          "togri": 0,
+          "izoh": "Amaurosis fugax: o'ng ICA pilakchasidan emboliya -> a. ophthalmica -> to'r parda. TIA ko'rinishi; keyingi qadam - karotid dupleks.",
+          "vinyetka_uz": "68 yoshli erkakda o'ng ko'zda 3 marta og'riqsiz, vaqtinchalik ko'rish yo'qolishi bo'lgan ('parda tushdi'), har biri 5 daqiqa. O'ng bo'yinda shovqin eshitiladi.",
+          "savol_uz": "Eng ehtimolli manba qaysi?",
+          "javoblar_uz": [
+            "o'ng ICA pilakchasidan emboliya",
+            "o'ng optik nevrit",
+            "chap ensa bo'lagi ishemiyasi",
+            "o'ng to'r parda ko'chishi",
+            "chap chakka arteriyasi gigant hujayrali arteriiti"
+          ]
+        },
+        {
+          "vinyetka": "A neonate born at 27 weeks, weighing 900 g, becomes lethargic on day 2 with apnea, a bulging anterior fontanelle, hypotension and a falling hematocrit.",
+          "savol": "The bleeding most likely originated from:",
+          "javoblar": [
+            "Germinal matrix",
+            "Middle meningeal artery",
+            "Bridging veins",
+            "Berry aneurysm of the circle of Willis",
+            "Choroid plexus of the 4th ventricle"
+          ],
+          "togri": 0,
+          "izoh": "Chala chaqaloqda IVH germinal matriksdan boshlanadi: tomirlar mo'rt, glial tayanch kam, avtoregulyatsiya sust. Tashxis - kraniyal UZI.",
+          "vinyetka_uz": "27 haftada 900 g bilan tug'ilgan chaqaloq 2-kuni sust bo'lib qoldi: apnoe, bo'rtgan oldingi liqildoq, gipotenziya va gematokrit tushishi.",
+          "savol_uz": "Qon ketish qayerdan boshlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "germinal matriks",
+            "o'rta meningeal arteriya",
+            "ko'prik venalar",
+            "Willis halqasi mayda anevrizmasi",
+            "4-qorincha tomir chigali"
+          ]
+        },
+        {
+          "vinyetka": "A 61-year-old woman has sudden weakness and numbness of the right leg, with the right arm and face spared. She is also incontinent of urine.",
+          "savol": "Which artery is occluded?",
+          "javoblar": [
+            "Left anterior cerebral artery",
+            "Left middle cerebral artery",
+            "Right anterior cerebral artery",
+            "Left posterior cerebral artery",
+            "Left lenticulostriate arteries"
+          ],
+          "togri": 0,
+          "izoh": "Oyoq va siydik - medial yuza: ACA. O'ng oyoq -> CHAP ACA (qarama-qarshi). MCA da yuz va qo'l ustun bo'lardi.",
+          "vinyetka_uz": "61 yoshli ayolda to'satdan o'ng oyoqda kuchsizlik va uvishish, o'ng qo'l va yuz saqlangan. Siydikni ham tuta olmaydi.",
+          "savol_uz": "Qaysi arteriya tiqilgan?",
+          "javoblar_uz": [
+            "chap oldingi miya arteriyasi",
+            "chap o'rta miya arteriyasi",
+            "o'ng oldingi miya arteriyasi",
+            "chap orqa miya arteriyasi",
+            "chap lentikulostriar arteriyalar"
+          ]
+        },
+        {
+          "vinyetka": "A 72-year-old right-handed man suddenly cannot move his left arm and the lower left face. He ignores people standing on his left, eats only the right half of his plate and denies that anything is wrong.",
+          "savol": "Which artery is most likely affected?",
+          "javoblar": [
+            "Right middle cerebral artery",
+            "Left middle cerebral artery",
+            "Right anterior cerebral artery",
+            "Right posterior cerebral artery",
+            "Basilar artery"
+          ],
+          "togri": 0,
+          "izoh": "Chap yuz-qo'l falaji + chap gemineglect + anozognoziya -> o'ng (nodominant) parietal: o'ng MCA.",
+          "vinyetka_uz": "72 yoshli o'naqay erkak to'satdan chap qo'lini va yuzining chap pastki qismini qimirlata olmaydi. Chap tomonda turgan odamlarni sezmaydi, tarelkaning faqat o'ng yarmini yeydi va kasalligini inkor qiladi.",
+          "savol_uz": "Qaysi arteriya zararlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "o'ng o'rta miya arteriyasi",
+            "chap o'rta miya arteriyasi",
+            "o'ng oldingi miya arteriyasi",
+            "o'ng orqa miya arteriyasi",
+            "basilar arteriya"
+          ]
+        },
+        {
+          "vinyetka": "A 65-year-old man with long-standing untreated hypertension has equal weakness of the left face, arm and leg. Sensation, speech, vision and attention are normal.",
+          "savol": "What vascular change most likely caused this?",
+          "javoblar": [
+            "Hyaline arteriolosclerosis of lenticulostriates",
+            "Cardioembolism from atrial fibrillation",
+            "Atheroma of the ACA",
+            "Vasculitis of medium arteries",
+            "Dissection of the vertebral artery"
+          ],
+          "togri": 0,
+          "izoh": "Sof motor lakunar insult: ichki kapsula; gipertenziyadan lipogialinoz/gialin arterioloskleroz. Kortikal belgilar yo'q.",
+          "vinyetka_uz": "65 yoshli, uzoq yillar davolanmagan gipertenziyali erkakda chap yuz, qo'l va oyoq bir xil kuchsiz. Sezgi, nutq, ko'rish va diqqat normal.",
+          "savol_uz": "Buni qaysi tomir o'zgarishi keltirib chiqargan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "lentikulostriar gialin arterioloskleroz",
+            "AF dan kardioemboliya",
+            "ACA ateromasi",
+            "o'rta arteriyalar vaskuliti",
+            "vertebral arteriya disseksiyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 63-year-old right-handed woman can write a letter but cannot read it back a minute later. Speech and comprehension of spoken language are normal. She has a right homonymous hemianopia.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Left occipital cortex + splenium",
+            "Left angular gyrus",
+            "Right occipital cortex",
+            "Left inferior frontal gyrus",
+            "Genu of corpus callosum"
+          ],
+          "togri": 0,
+          "izoh": "Aleksiya agrafiyasiz: chap PCA (chap ko'ruv po'stlog'i) + splenium. O'ng po'stloq ko'rgan so'z chap til markaziga o'ta olmaydi.",
+          "vinyetka_uz": "63 yoshli o'naqay ayol xat yoza oladi, lekin bir daqiqadan keyin uni o'qiy olmaydi. Nutq va eshitib tushunish normal. O'ng gomonim gemianopsiya bor.",
+          "savol_uz": "Lezyon qayerda?",
+          "javoblar_uz": [
+            "chap ensa po'stlog'i + splenium",
+            "chap gyrus angularis",
+            "o'ng ensa po'stlog'i",
+            "chap pastki peshona pushtasi",
+            "corpus callosum tizzasi"
+          ]
+        },
+        {
+          "vinyetka": "A 59-year-old man is found unable to move any limb or speak. He opens his eyes, blinks and looks up and down on command, but cannot look to either side. EEG shows normal wakefulness.",
+          "savol": "Occlusion of which artery is most likely?",
+          "javoblar": [
+            "Basilar artery",
+            "Both anterior cerebral arteries",
+            "Left posterior inferior cerebellar artery",
+            "Anterior spinal artery",
+            "Both middle cerebral arteries"
+          ],
+          "togri": 0,
+          "izoh": "Locked-in: basilar -> ventral pons (kortikospinal, kortikobulbar, PPRF/VI). Vertikal qarash (o'rta miya) va ong (RAS) saqlangan.",
+          "vinyetka_uz": "59 yoshli erkak hech bir qo'l-oyog'ini qimirlata olmaydi va gapira olmaydi. Buyruq bo'yicha ko'zini ochadi, qirpiydi, yuqori-pastga qaraydi, lekin yonga qaray olmaydi. EEG - normal hushyorlik.",
+          "savol_uz": "Qaysi arteriya tiqilgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "basilar arteriya",
+            "ikkala oldingi miya arteriyasi",
+            "chap PICA",
+            "oldingi spinal arteriya",
+            "ikkala o'rta miya arteriyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 67-year-old man has sudden vertigo and vomiting. He has complete right facial weakness including the forehead, right hearing loss, right limb ataxia, right Horner syndrome, and loss of pain and temperature on the left body and right face.",
+          "savol": "Which artery is occluded?",
+          "javoblar": [
+            "Right anterior inferior cerebellar artery",
+            "Right posterior inferior cerebellar artery",
+            "Right superior cerebellar artery",
+            "Left anterior inferior cerebellar artery",
+            "Basilar artery paramedian branches"
+          ],
+          "togri": 0,
+          "izoh": "Lateral belgilar + yuz LMN falaji (CN VII yadrosi) + karlik (labirint arteriyasi) -> AICA, lateral pons. Hammasi o'ng tomonda -> o'ng AICA.",
+          "vinyetka_uz": "67 yoshli erkakda to'satdan vertigo va qusish. O'ng yuz to'liq kuchsiz (peshona ham), o'ng quloqda karlik, o'ng qo'l-oyoq ataksiyasi, o'ngda Horner, chap tanada va o'ng yuzda og'riq-harorat sezgisi yo'q.",
+          "savol_uz": "Qaysi arteriya tiqilgan?",
+          "javoblar_uz": [
+            "o'ng AICA",
+            "o'ng PICA",
+            "o'ng yuqori miyacha arteriyasi",
+            "chap AICA",
+            "basilar paramedian shoxlar"
+          ]
+        },
+        {
+          "vinyetka": "A 54-year-old man with neck pain after chiropractic manipulation develops vertigo, hoarseness, difficulty swallowing and hiccups. On exam: left ptosis and miosis, left limb ataxia, decreased pain on the left face and right body. Strength is normal.",
+          "savol": "Which structure explains his hoarseness and dysphagia?",
+          "javoblar": [
+            "Left nucleus ambiguus",
+            "Left hypoglossal nucleus",
+            "Left facial nucleus",
+            "Left nucleus solitarius",
+            "Left dorsal motor nucleus of vagus"
+          ],
+          "togri": 0,
+          "izoh": "Wallenberg (chap PICA/vertebral disseksiya): xirillash, disfagiya, hiqichoq - nucleus ambiguus (IX, X). Bu PICA ga xos.",
+          "vinyetka_uz": "54 yoshli erkakda manual terapiyadan keyin bo'yin og'rig'i, so'ng vertigo, xirillagan ovoz, yutish qiyinligi va hiqichoq boshlandi. Ko'rikda: chapda ptoz va mioz, chap qo'l-oyoq ataksiyasi, chap yuz va o'ng tanada og'riq sezgisi pasaygan. Kuch normal.",
+          "savol_uz": "Xirillash va disfagiyani qaysi tuzilma tushuntiradi?",
+          "javoblar_uz": [
+            "chap nucleus ambiguus",
+            "chap til osti nervi yadrosi",
+            "chap yuz nervi yadrosi",
+            "chap nucleus solitarius",
+            "chap vagusning dorsal motor yadrosi"
+          ]
+        },
+        {
+          "vinyetka": "A 71-year-old woman has weakness of the left arm and leg and loss of vibration and position sense on the left. Pain and temperature are normal. When she protrudes her tongue it deviates to the right, and the right half of the tongue is atrophic.",
+          "savol": "Which artery is occluded?",
+          "javoblar": [
+            "Right anterior spinal artery (paramedian branches)",
+            "Left anterior spinal artery",
+            "Right posterior inferior cerebellar artery",
+            "Right middle cerebral artery",
+            "Right posterior cerebral artery"
+          ],
+          "togri": 0,
+          "izoh": "Medial medullar: o'ng XII (til o'ngga) + o'ng piramida (chap falaj) + o'ng lemniscus medialis (chap vibratsiya ↓) -> o'ng ASA.",
+          "vinyetka_uz": "71 yoshli ayolda chap qo'l va oyoq kuchsiz, chapda vibratsiya va holat sezgisi yo'q. Og'riq va harorat normal. Til chiqarilganda o'ngga og'adi, tilning o'ng yarmi atrofik.",
+          "savol_uz": "Qaysi arteriya tiqilgan?",
+          "javoblar_uz": [
+            "o'ng ASA (paramedian shoxlar)",
+            "chap oldingi spinal arteriya",
+            "o'ng PICA",
+            "o'ng o'rta miya arteriyasi",
+            "o'ng orqa miya arteriyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 64-year-old man has right hemiparesis including the lower right face. His left eye rests 'down and out', with ptosis and a dilated, nonreactive left pupil.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Left ventromedial midbrain",
+            "Right ventromedial midbrain",
+            "Left dorsal midbrain",
+            "Left basal pons",
+            "Left internal capsule"
+          ],
+          "togri": 0,
+          "izoh": "Weber: chap CN III tolalari + chap pedunculus cerebri -> o'ng gemiparez. PCA paramedian shoxlari tiqilishi.",
+          "vinyetka_uz": "64 yoshli erkakda o'ng gemiparez, yuzning o'ng pastki qismi ham kuchsiz. Chap ko'z 'pastga va tashqariga' qaragan, ptoz bor, chap qorachiq keng va yorug'likka javob bermaydi.",
+          "savol_uz": "Lezyon qayerda?",
+          "javoblar_uz": [
+            "chap ventromedial o'rta miya",
+            "o'ng ventromedial o'rta miya",
+            "chap dorsal o'rta miya",
+            "chap ko'prik asosi",
+            "chap ichki kapsula"
+          ]
+        },
+        {
+          "vinyetka": "Two months after a stroke that caused numbness of her left body, a 69-year-old woman develops severe burning pain on the left side. Light touch of clothing on the left arm is intolerable.",
+          "savol": "Damage to which structure most likely explains this?",
+          "javoblar": [
+            "Right ventral posterolateral thalamic nucleus",
+            "Left ventral posterolateral thalamic nucleus",
+            "Right postcentral gyrus",
+            "Right internal capsule anterior limb",
+            "Right dorsal column of spinal cord"
+          ],
+          "togri": 0,
+          "izoh": "Markaziy insultdan keyingi og'riq (Dejerine-Roussy): talamus VPL lezyoni; qarama-qarshi tomonda allodiniya va dizesteziya. Chap tana -> o'ng talamus.",
+          "vinyetka_uz": "Chap tanasida uvishish qoldirgan insultdan 2 oy o'tib, 69 yoshli ayolda chap tomonda kuchli yonuvchi og'riq paydo bo'ldi. Chap qo'liga kiyim tegishiga ham chiday olmaydi.",
+          "savol_uz": "Buni qaysi tuzilma shikasti tushuntiradi?",
+          "javoblar_uz": [
+            "o'ng talamus VPL yadrosi",
+            "chap talamus VPL yadrosi",
+            "o'ng gyrus postcentralis",
+            "o'ng ichki kapsula oldingi oyoqchasi",
+            "o'ng orqa miya orqa ustuni"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Gipoksiyadan necha daqiqada neyronlarda qaytmas shikast boshlanadi?",
+          "javob": "~5 daqiqa"
+        },
+        {
+          "savol": "Global gipoksiyaga eng sezgir 4 joy?",
+          "javob": "Hippocampus CA1, neocortex, Purkinje hujayralari, watershed sohalar ('vulnerable hippos need pure water')"
+        },
+        {
+          "savol": "O'tkir insultda birinchi tekshiruv va uning maqsadi?",
+          "javob": "Kontrastsiz KT - qon quyilishni istisno qilish (tPA dan oldin)"
+        },
+        {
+          "savol": "Ishemiyani eng erta (3-30 daqiqada) ko'rsatadigan usul?",
+          "javob": "Diffuziya-MRT (DWI)"
+        },
+        {
+          "savol": "Insultdan 12-24 soat keyin gistologiyada nima ko'rinadi?",
+          "javob": "'Qizil neyronlar' - eozinofil sitoplazma, piknotik yadro"
+        },
+        {
+          "savol": "Miya infarktida nekroz turi?",
+          "javob": "Likvefaktiv (suyuqlanuvchi) nekroz -> kista + glial chandiq"
+        },
+        {
+          "savol": "tPA beriladigan vaqt oynasi?",
+          "javob": "Boshlanganidan 3-4,5 soat ichida, qon quyilish yo'q bo'lsa"
+        },
+        {
+          "savol": "Bir ko'zda vaqtinchalik 'parda tushishi' nima va sababi?",
+          "javob": "Amaurosis fugax - ICA pilakchasidan to'r parda arteriyasiga emboliya"
+        },
+        {
+          "savol": "Chala chaqaloqda IVH qayerdan boshlanadi?",
+          "javob": "Germinal matriks (subventrikulyar zona, nucleus caudatus ustida)"
+        },
+        {
+          "savol": "Aleksiya agrafiyasiz - qaysi lezyon?",
+          "javob": "Chap (dominant) PCA + splenium corporis callosi"
+        },
+        {
+          "savol": "AICA ni PICA dan ajratuvchi 2 belgi?",
+          "javob": "Yuz LMN falaji (nucleus n. facialis) + karlik (a. labyrinthi)"
+        },
+        {
+          "savol": "PICA ga xos belgilar qaysi yadrodan?",
+          "javob": "Nucleus ambiguus (IX, X, XI) - disfagiya, xirillash, gag ↓, hiqichoq"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t21_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain",
+          "savol": "Miya asosi pastdan. '?' bilan belgilangan, ikki vertebral arteriya qo'shilib hosil bo'ladigan va ko'prik bo'ylab yuqoriga ketadigan toq arteriya qaysi? Uning tiqilishi locked-in sindromini beradi.",
+          "javoblar": [
+            "A. basilaris - asosiy arteriya",
+            "A. vertebralis - umurtqa arteriyasi",
+            "A. cerebelli superior - yuqori miyacha arteriyasi",
+            "A. cerebri posterior - orqa miya arteriyasi"
+          ],
+          "togri": 0,
+          "izoh": "A. basilaris paramedian shoxlari ventral ponsni ta'minlaydi: tiqilsa tetraplegiya, gorizontal qarash yo'q, vertikal qarash va ong saqlanadi (locked-in)."
+        },
+        {
+          "fayl": "usmle_rasmlar/t21_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Uzunchoq miya old tomondan. '?' bilan belgilangan, fissura mediana anterior yonidagi va ichida kortikospinal tolalar o'tadigan bo'rtma qaysi? Uni a. spinalis anterior ta'minlaydi.",
+          "javoblar": [
+            "Pyramis - piramida",
+            "Oliva - zaytunsimon tana",
+            "Pedunculus cerebellaris inferior - pastki oyoqcha",
+            "Tuberculum gracile - nozik do'mboqcha"
+          ],
+          "togri": 0,
+          "izoh": "Pyramis da kortikospinal yo'l (hali kesishmagan). ASA infarkti: qarama-qarshi gemiparez + qarama-qarshi propriosepsiya ↓ + til lezyonga og'adi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t21_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain",
+          "savol": "O'ng yarim shar pastdan (chakka va ensa bo'laklari olingan). '?' bilan belgilangan, ICA dan chiqib yon egat (Sylvius) tomon ketadigan va lentikulostriar shoxlarni beradigan arteriya qaysi?",
+          "javoblar": [
+            "A. cerebri media - o'rta miya arteriyasi",
+            "A. cerebri anterior - oldingi miya arteriyasi",
+            "A. chorioidea anterior - tomir chigali arteriyasi",
+            "A. communicans posterior - orqa biriktiruvchi"
+          ],
+          "togri": 0,
+          "izoh": "MCA - eng ko'p insult beradigan arteriya: qarama-qarshi yuz va qo'l falaji, afaziya yoki neglect; chuqur lentikulostriar shoxlari - lakunar infarkt."
+        }
+      ],
+      "xulosa": [
+        "Neyronlar ~5 daqiqalik gipoksiyadan keyin qaytmas shikastlanadi; eng sezgir - hipokamp CA1, neokorteks, Purkinje, watershed ('vulnerable hippos need pure water').",
+        "O'tkir insultda avval kontrastsiz KT - qonni istisno qilish; KT ishemiyani 6-24 soatda, DW-MRT esa 3-30 daqiqada ko'rsatadi.",
+        "Gistologiya: 12-24 s qizil neyronlar -> 1-3 kun neytrofillar -> 3-5 kun mikroglia -> 1-2 hafta glioz -> >2 hafta glial chandiq; nekroz likvefaktiv.",
+        "Ishemik insult: trombotik (pilakcha ustida, ko'pincha MCA), embolik (AF, karotid, paradoksal PFO, endokardit), gipoksik (watershed).",
+        "Davolash: tPA 3-4,5 soat ichida (qon yo'q bo'lsa), katta arteriyada trombektomiya; profilaktika - antiagregant, BP/qand/lipid, AF da antikoagulyant.",
+        "TIA - qaytar, MRT manfiy, ko'pincha <15 daqiqa; amaurosis fugax - karotid emboliya. Chala chaqaloq IVH - germinal matriks.",
+        "ACA - qarama-qarshi oyoq + siydik tutolmaslik; MCA - yuz + qo'l, dominantda afaziya, nodominantda neglect; Wernicke + o'ng yuqori kvadrant.",
+        "Lentikulostriar - sof motor lakunar insult (gipertenziya, lipogialinoz), kortikal belgilarsiz. PCA - gemianopsiya makula saqlangan, aleksiya agrafiyasiz, prozopagnoziya.",
+        "Basilar - locked-in: tetraplegiya, gorizontal qarash yo'q, vertikal va ong saqlanadi. 4 lar qoidasi: medial 4 M, lateral 4 S, qavat - kranial nerv bo'yicha.",
+        "AICA - yuz falaji + karlik; PICA (Wallenberg) - nucleus ambiguus; ASA - til lezyonga + qarama-qarshi falaj; Weber - CN III + qarama-qarshi falaj; talamus - poststroke og'riq."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [

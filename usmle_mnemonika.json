@@ -9308,5 +9308,1597 @@
     "Vermis va yarim shar belgilarini adashtirish"
    ]
   }
+ ],
+ "21": [
+  {
+   "fayl": "usmle_rasmlar/m21_01.jpg",
+   "sarlavha": "Hypoxia pool: vulnerable hippos and the 5-minute clock",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#b3e5fc",
+     "#e1f5fe"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.05,
+       0.55,
+       0.5,
+       0.95
+      ],
+      "rang": "#4fc3f7",
+      "chet": "#0277bd",
+      "en": 4
+     },
+     {
+      "chiziq": [
+       [
+        0.55,
+        0.62
+       ],
+       [
+        0.97,
+        0.62
+       ]
+      ],
+      "rang": "#8d6e63",
+      "en": 10
+     },
+     {
+      "rect": [
+       0.55,
+       0.66,
+       0.97,
+       0.98
+      ],
+      "rang": "#fff8e1",
+      "chet": "#8d6e63",
+      "en": 3,
+      "r": 12
+     },
+     {
+      "matn": "Hippocampus CA1",
+      "xy": [
+       0.2,
+       0.5
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Cerebellum: Purkinje",
+      "xy": [
+       0.4,
+       0.17
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Zona limitrophe",
+      "xy": [
+       0.33,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "12-24 h",
+      "xy": [
+       0.6,
+       0.7
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "1-3 d",
+      "xy": [
+       0.7,
+       0.7
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "3-5 d",
+      "xy": [
+       0.8,
+       0.7
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "1-2 hebd.",
+      "xy": [
+       0.91,
+       0.7
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Necrosis liquefactiva",
+      "xy": [
+       0.76,
+       0.57
+      ],
+      "olcham": 18,
+      "rang": "#b71c1c",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "⏱️",
+      "xy": [
+       0.1,
+       0.25
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "🦛",
+      "xy": [
+       0.2,
+       0.72
+      ],
+      "s": 140,
+      "n": 2
+     },
+     {
+      "e": "🌳",
+      "xy": [
+       0.4,
+       0.33
+      ],
+      "s": 140,
+      "n": 3
+     },
+     {
+      "e": "💧",
+      "xy": [
+       0.4,
+       0.8
+      ],
+      "s": 90,
+      "n": 4
+     },
+     {
+      "e": "🍅",
+      "xy": [
+       0.6,
+       0.85
+      ],
+      "s": 90,
+      "n": 5
+     },
+     {
+      "e": "🚑",
+      "xy": [
+       0.7,
+       0.85
+      ],
+      "s": 90,
+      "n": 6
+     },
+     {
+      "e": "🧹",
+      "xy": [
+       0.8,
+       0.85
+      ],
+      "s": 90,
+      "n": 7
+     },
+     {
+      "e": "🧱",
+      "xy": [
+       0.91,
+       0.85
+      ],
+      "s": 90,
+      "n": 8
+     },
+     {
+      "e": "📚",
+      "xy": [
+       0.12,
+       0.45
+      ],
+      "s": 70
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Sekundomer (5 daqiqa)",
+     "manosi": "Neyronlar ~5 daqiqalik gipoksiyadan keyin qaytmas shikastlanadi",
+     "mexanizm": "ATP tugaydi -> Na+/K+ nasosi to'xtaydi -> glutamat, Ca2+ kiradi (eksitotoksiklik)",
+     "usmle": "Yurak to'xtashi, cho'kish, CO zaharlanishi - vaqt hal qiladi",
+     "adashtirma": "Penumbra hali tirik - uni tez davolash qutqaradi"
+    },
+    {
+     "obraz": "Hovuzdagi begemot (hippo)",
+     "manosi": "Hippocampus CA1 - global gipoksiyaga eng sezgir",
+     "mexanizm": "Glutamat retseptorlari ko'p, eksitotoksiklikka moyil",
+     "usmle": "Reanimatsiyadan keyin anterograd amneziya",
+     "adashtirma": "Yonidagi kitoblar - neokorteks (laminar nekroz) ham sezgir"
+    },
+    {
+     "obraz": "Daraxt (Purkinje dendritlari)",
+     "manosi": "Purkinje hujayralari - 'pure'",
+     "mexanizm": "Miyacha po'stlog'ining katta, faol neyronlari",
+     "usmle": "Gipoksiyadan keyin ataksiya",
+     "adashtirma": "Purkinje - miyachada, hipokampda emas"
+    },
+    {
+     "obraz": "Chegaradagi suv tomchisi",
+     "manosi": "Watershed - ikki arteriya chegarasi ('water')",
+     "mexanizm": "Bosim tushsa qon eng chekka sohaga yetmaydi",
+     "usmle": "Shok/yurak operatsiyasidan keyin ikki tomonlama proksimal kuchsizlik",
+     "adashtirma": "Bitta arteriya tiqilishi watershed bermaydi"
+    },
+    {
+     "obraz": "Qizil pomidor",
+     "manosi": "12-24 soat: 'qizil neyronlar'",
+     "mexanizm": "Eozinofil sitoplazma, piknotik yadro, Nissl yo'qoladi",
+     "usmle": "Qaytmas neyron shikastining ilk belgisi",
+     "adashtirma": "Birinchi soatlarda mikroskop normal"
+    },
+    {
+     "obraz": "Tez yordam mashinasi",
+     "manosi": "24-72 soat: nekroz + neytrofillar",
+     "mexanizm": "O'tkir yallig'lanish - birinchi keluvchilar",
+     "usmle": "Neytrofil ustun bo'lsa - 1-3 kun",
+     "adashtirma": "Makrofaglar keyin keladi"
+    },
+    {
+     "obraz": "Supurgi",
+     "manosi": "3-5 kun: makrofaglar (mikroglia) tozalaydi",
+     "mexanizm": "Miyelin qoldiqlarini yutadi -> ko'pikli hujayralar",
+     "usmle": "Lipidli makrofaglar = 3-5 kunlik infarkt",
+     "adashtirma": "Mikroglia mezodermal, boshqa glialar ektodermal"
+    },
+    {
+     "obraz": "G'isht devor",
+     "manosi": "1-2 hafta glioz, >2 hafta glial chandiq",
+     "mexanizm": "Astrotsitlar (GFAP) kista atrofida devor quradi",
+     "usmle": "Miya nekrozi likvefaktiv -> kista",
+     "adashtirma": "Miyada chandiq kollagendan emas, astrotsitdan"
+    }
+   ],
+   "formula": "5 daqiqa soat chiqillaydi -> hovuzdagi begemot (CA1), kitoblar (neokorteks), daraxt (Purkinje), chegaradagi tomchi (watershed); keyin pomidor qizaradi, tez yordam keladi, supurgi tozalaydi, g'isht devor quriladi.",
+   "faktlar": [
+    "~5 daqiqa gipoksiya -> qaytmas shikast",
+    "Eng sezgir: CA1, neokorteks, Purkinje, watershed",
+    "Qizil neyronlar 12-24 s, neytrofil 1-3 kun, mikroglia 3-5 kun",
+    "Glioz 1-2 hafta, glial chandiq >2 hafta",
+    "Miya infarkti - likvefaktiv nekroz"
+   ],
+   "xatolar": [
+    "Miya nekrozini koagulyativ deb aytish",
+    "Neytrofil va makrofag bosqichlari tartibini almashtirish",
+    "Watershed infarktini bitta arteriya tiqilishi deb o'ylash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m21_02.jpg",
+   "sarlavha": "Clot traffic: thrombus, embolus, paradox door and the tPA rescue",
+   "sahna": {
+    "ufq": 0.45,
+    "osmon": [
+     "#ffe0b2",
+     "#fff3e0"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.02,
+        0.7
+       ],
+       [
+        0.98,
+        0.7
+       ]
+      ],
+      "rang": "#c62828",
+      "en": 40
+     },
+     {
+      "rect": [
+       0.62,
+       0.12,
+       0.98,
+       0.42
+      ],
+      "rang": "#ffffff",
+      "chet": "#5d4037",
+      "en": 4,
+      "r": 14
+     },
+     {
+      "matn": "Arteria cerebri media",
+      "xy": [
+       0.25,
+       0.79
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Atrium sinistrum",
+      "xy": [
+       0.3,
+       0.17
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Foramen ovale",
+      "xy": [
+       0.53,
+       0.5
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "CT sine contrastu",
+      "xy": [
+       0.7,
+       0.46
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "< 4,5 h",
+      "xy": [
+       0.88,
+       0.46
+      ],
+      "olcham": 20,
+      "rang": "#b71c1c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Arteria carotis",
+      "xy": [
+       0.1,
+       0.48
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🚧",
+      "xy": [
+       0.18,
+       0.66
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🫀",
+      "xy": [
+       0.3,
+       0.3
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🚪",
+      "xy": [
+       0.52,
+       0.3
+      ],
+      "s": 120,
+      "n": 3
+     },
+     {
+      "e": "📉",
+      "xy": [
+       0.45,
+       0.85
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "📸",
+      "xy": [
+       0.7,
+       0.27
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "💉",
+      "xy": [
+       0.88,
+       0.27
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🪝",
+      "xy": [
+       0.65,
+       0.84
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🕶️",
+      "xy": [
+       0.1,
+       0.27
+      ],
+      "s": 100,
+      "n": 8
+     },
+     {
+      "e": "🦵",
+      "xy": [
+       0.42,
+       0.33
+      ],
+      "s": 80
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Yo'ldagi to'siq (shu joyda)",
+     "manosi": "Trombotik insult - tromb aynan shu arteriyada",
+     "mexanizm": "Yorilgan aterosklerotik pilakcha ustida tromb o'sadi",
+     "usmle": "Ko'pincha MCA; belgilar bosqichma-bosqich",
+     "adashtirma": "Embolik insult to'satdan, maksimal boshlanadi"
+    },
+    {
+     "obraz": "Notekis urayotgan yurak",
+     "manosi": "Embolik insult - AF eng ko'p manba",
+     "mexanizm": "Chap bo'lmacha qulog'idagi tromb miyaga uchadi",
+     "usmle": "Bir nechta hududda infarkt -> emboliya; AF da antikoagulyant",
+     "adashtirma": "Aspirin AF profilaktikasiga yetarli emas"
+    },
+    {
+     "obraz": "Ochiq eshik + oyoq",
+     "manosi": "Paradoksal emboliya: DVT + PFO",
+     "mexanizm": "O'ng bo'lmacha bosimi oshsa (Valsalva) tromb chapga o'tadi",
+     "usmle": "Yosh bemor, oyoq shishgan, parvozdan keyin insult",
+     "adashtirma": "Odatda vena trombi faqat o'pkaga boradi"
+    },
+    {
+     "obraz": "Tushayotgan grafik",
+     "manosi": "Gipoksik insult - tizimli gipoperfuziya",
+     "mexanizm": "Bosim tushsa watershed sohalar zararlanadi",
+     "usmle": "Yurak operatsiyasidan keyin ikki tomonlama 'bochkadagi odam'",
+     "adashtirma": "Bir tomonlama emas, simmetrik"
+    },
+    {
+     "obraz": "Fotoapparat",
+     "manosi": "Avval kontrastsiz KT - qonni istisno qilish",
+     "mexanizm": "Yangi qon darhol oq; erta ishemiya ko'rinmaydi",
+     "usmle": "DWI 3-30 daqiqada, KT 6-24 soatda ko'rsatadi",
+     "adashtirma": "Kontrastli KT qon bilan adashtiradi"
+    },
+    {
+     "obraz": "Shprits",
+     "manosi": "tPA - 3-4,5 soat ichida",
+     "mexanizm": "Plazminogen -> plazmin -> fibrin eriydi",
+     "usmle": "Qon quyilish yo'q va qon ketish xavfi yo'q bo'lsa",
+     "adashtirma": "Asosiy asorat - miyaga qon quyilish"
+    },
+    {
+     "obraz": "Ilmoq",
+     "manosi": "Mexanik trombektomiya - katta arteriya tiqilsa",
+     "mexanizm": "Kateter bilan trombni tortib olish",
+     "usmle": "ICA, MCA M1, basilar okklyuziyasi",
+     "adashtirma": "Mayda (lakunar) tomirga qo'llanmaydi"
+    },
+    {
+     "obraz": "Qora ko'zoynak (parda tushdi)",
+     "manosi": "TIA va amaurosis fugax",
+     "mexanizm": "Karotid pilakchadan emboliya -> a. ophthalmica -> to'r parda",
+     "usmle": "MRT manfiy, <15 daqiqa; keyingi qadam - karotid dupleks",
+     "adashtirma": "Doimiy ko'rlik - markaziy retinal arteriya okklyuziyasi"
+    }
+   ],
+   "formula": "Yo'lda to'siq (trombotik), yurak tosh otadi (embolik), oyoqdan eshik orqali tosh o'tadi (paradoksal), grafik tushadi (gipoksik); fotoapparat avval suratga oladi (KT), keyin shprits (tPA) yoki ilmoq (trombektomiya); qora ko'zoynak - vaqtinchalik parda (TIA).",
+   "faktlar": [
+    "Trombotik - pilakcha ustida, ko'pincha MCA",
+    "Embolik - AF, karotid, endokardit, paradoksal (PFO)",
+    "Gipoksik - watershed, ikki tomonlama",
+    "Avval kontrastsiz KT; tPA 3-4,5 soat ichida",
+    "TIA - MRT manfiy; amaurosis fugax - karotid emboliya"
+   ],
+   "xatolar": [
+    "tPA ni KT dan oldin berish",
+    "AF da insult profilaktikasi uchun aspirin tanlash",
+    "DWI musbat bo'lsa ham TIA deb atash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m21_03.jpg",
+   "sarlavha": "Anterior circulation house: leg room, talk room and the little lake",
+   "sahna": {
+    "ufq": 0.62,
+    "osmon": [
+     "#c5cae9",
+     "#e8eaf6"
+    ],
+    "yer": "#a5d6a7",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.15,
+       0.32,
+       0.6
+      ],
+      "rang": "#bbdefb",
+      "chet": "#1565c0",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "rect": [
+       0.35,
+       0.15,
+       0.72,
+       0.6
+      ],
+      "rang": "#ffcdd2",
+      "chet": "#c62828",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "ellipse": [
+       0.76,
+       0.66,
+       0.98,
+       0.95
+      ],
+      "rang": "#81d4fa",
+      "chet": "#0277bd",
+      "en": 3
+     },
+     {
+      "matn": "A. cerebri anterior",
+      "xy": [
+       0.185,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "A. cerebri media",
+      "xy": [
+       0.535,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Aa. lenticulostriatae",
+      "xy": [
+       0.87,
+       0.62
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Capsula interna",
+      "xy": [
+       0.6,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hemisphaerium sinistrum",
+      "xy": [
+       0.45,
+       0.56
+      ],
+      "olcham": 16,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "dextrum",
+      "xy": [
+       0.65,
+       0.56
+      ],
+      "olcham": 16,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🦵",
+      "xy": [
+       0.12,
+       0.35
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🚽",
+      "xy": [
+       0.25,
+       0.42
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "💪",
+      "xy": [
+       0.42,
+       0.3
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🗣️",
+      "xy": [
+       0.52,
+       0.43
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🙈",
+      "xy": [
+       0.66,
+       0.3
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🥧",
+      "xy": [
+       0.86,
+       0.25
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🏞️",
+      "xy": [
+       0.87,
+       0.82
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🤖",
+      "xy": [
+       0.6,
+       0.8
+      ],
+      "s": 110,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Katta oyoq (medial xona)",
+     "manosi": "ACA - qarama-qarshi oyoqda falaj va sezgi yo'qolishi",
+     "mexanizm": "Gomunkulusda oyoq medial yuzada - ACA hududi",
+     "usmle": "'Oyoq > qo'l' = ACA",
+     "adashtirma": "MCA da yuz va qo'l ustun"
+    },
+    {
+     "obraz": "Unitaz",
+     "manosi": "ACA - siydik tutolmaslik",
+     "mexanizm": "Medial frontal yuzadagi siydik chiqarish nazorat markazi",
+     "usmle": "Oyoq kuchsizligi + inkontinensiya -> ACA",
+     "adashtirma": "Ikki tomonlama ACA paraparez beradi - orqa miya bilan adashmasin"
+    },
+    {
+     "obraz": "Bilak (qizil xona)",
+     "manosi": "MCA - qarama-qarshi yuz (pastki) va qo'l",
+     "mexanizm": "Lateral konveksitet: yuz-qo'l gomunkulusi",
+     "usmle": "Eng ko'p insult beradigan arteriya",
+     "adashtirma": "Peshona saqlanadi (UMN yuz falaji)"
+    },
+    {
+     "obraz": "Gapirayotgan bosh (chap tomonda)",
+     "manosi": "Dominant (chap) MCA - afaziya",
+     "mexanizm": "Broca (frontal) va Wernicke (temporal) MCA hududida",
+     "usmle": "O'ng gemiparez + afaziya -> chap MCA",
+     "adashtirma": "Dizartriya - afaziya emas"
+    },
+    {
+     "obraz": "Ko'zini yopgan maymun (o'ng tomonda)",
+     "manosi": "Nodominant (o'ng) MCA - chap gemineglect",
+     "mexanizm": "O'ng parietal bo'lak fazoviy diqqatni boshqaradi",
+     "usmle": "Tarelkaning chap yarmini yemaydi, anozognoziya",
+     "adashtirma": "Neglect - ko'rlik emas, diqqat yo'qligi"
+    },
+    {
+     "obraz": "Osmondagi pirog",
+     "manosi": "Wernicke + o'ng yuqori kvadrantanopiya",
+     "mexanizm": "Chap temporal: Wernicke va Meyer halqasi birga",
+     "usmle": "'Pie in the sky' + ravon ma'nosiz nutq = chap temporal",
+     "adashtirma": "Parietal (Baum) - pastki kvadrant"
+    },
+    {
+     "obraz": "Kichik ko'l (lakuna)",
+     "manosi": "Lakunar infarkt - gipertenziya, lipogialinoz",
+     "mexanizm": "Ingichka penetrlovchi tomirlar gialin arterioloskleroz bilan tiqiladi",
+     "usmle": "Ichki kapsula, putamen, talamus, pons",
+     "adashtirma": "Lakuna <15 mm, chuqur joylashgan"
+    },
+    {
+     "obraz": "Robot (faqat harakat)",
+     "manosi": "Sof motor insult - ichki kapsula orqa oyoqchasi",
+     "mexanizm": "CST zich joylashgan: yuz = qo'l = oyoq",
+     "usmle": "Kortikal belgilar YO'Q: afaziya, neglect, ko'rish defekti yo'q",
+     "adashtirma": "MCA po'stloq insultida kortikal belgilar bor"
+    }
+   ],
+   "formula": "Ko'k xonada katta oyoq va unitaz (ACA), qizil xonada bilak, chapda gapiradigan bosh, o'ngda ko'zini yopgan maymun (MCA), tomda pirog osilgan (Meyer); hovlidagi ko'lcha yonida robot faqat yuradi (lakunar sof motor).",
+   "faktlar": [
+    "ACA - qarama-qarshi oyoq + siydik tutolmaslik",
+    "MCA - yuz va qo'l > oyoq",
+    "Dominant MCA - afaziya, nodominant - neglect",
+    "Wernicke + o'ng yuqori kvadrantanopiya = chap temporal",
+    "Lentikulostriar - sof motor lakunar insult, gipertenziya"
+   ],
+   "xatolar": [
+    "ACA va MCA da qaysi a'zo ustunligini almashtirish",
+    "Lakunar insultda afaziya bo'ladi deb o'ylash",
+    "Neglectni dominant yarim sharga bog'lash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m21_04.jpg",
+   "sarlavha": "Posterior circulation cinema: half a screen and the locked basement",
+   "sahna": {
+    "ufq": 0.58,
+    "osmon": [
+     "#263238",
+     "#455a64"
+    ],
+    "yer": "#6d4c41",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.14,
+       0.55,
+       0.52
+      ],
+      "rang": "#fffde7",
+      "chet": "#ffb300",
+      "en": 5,
+      "r": 8
+     },
+     {
+      "rect": [
+       0.3,
+       0.14,
+       0.55,
+       0.52
+      ],
+      "rang": "#212121"
+     },
+     {
+      "rect": [
+       0.6,
+       0.66,
+       0.98,
+       0.98
+      ],
+      "rang": "#8d6e63",
+      "chet": "#3e2723",
+      "en": 4,
+      "r": 6
+     },
+     {
+      "matn": "A. cerebri posterior",
+      "xy": [
+       0.3,
+       0.56
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Lobus occipitalis",
+      "xy": [
+       0.3,
+       0.1
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Splenium",
+      "xy": [
+       0.73,
+       0.33
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "A. basilaris (pons ventralis)",
+      "xy": [
+       0.79,
+       0.62
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Thalamus",
+      "xy": [
+       0.38,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🎬",
+      "xy": [
+       0.17,
+       0.3
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🎯",
+      "xy": [
+       0.3,
+       0.42
+      ],
+      "s": 70,
+      "n": 2
+     },
+     {
+      "e": "✍️",
+      "xy": [
+       0.66,
+       0.2
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🌉",
+      "xy": [
+       0.82,
+       0.22
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🎭",
+      "xy": [
+       0.1,
+       0.8
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🔒",
+      "xy": [
+       0.7,
+       0.84
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "↕️",
+      "xy": [
+       0.88,
+       0.84
+      ],
+      "s": 90,
+      "n": 7
+     },
+     {
+      "e": "🔥",
+      "xy": [
+       0.38,
+       0.82
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Yarmi qora kino ekrani",
+     "manosi": "PCA - qarama-qarshi gomonim gemianopsiya",
+     "mexanizm": "Ensa bo'lagidagi ko'ruv po'stlog'i o'ladi",
+     "usmle": "Chap PCA -> o'ng maydon yo'q; bemor defektni sezadi",
+     "adashtirma": "Neglectda bemor defektni sezmaydi"
+    },
+    {
+     "obraz": "Markazdagi nishon",
+     "manosi": "Makula saqlanishi",
+     "mexanizm": "Ensa qutbi PCA va MCA dan ikki tomonlama qon oladi",
+     "usmle": "Markaziy ko'rish saqlangan gemianopsiya -> PCA",
+     "adashtirma": "Optik trakt lezyonida makula saqlanmaydi"
+    },
+    {
+     "obraz": "Yozayotgan qo'l",
+     "manosi": "Aleksiya agrafiyasiz - yozadi, o'qiy olmaydi",
+     "mexanizm": "Til markazlari va motor yo'l butun",
+     "usmle": "Dominant (chap) PCA + splenium",
+     "adashtirma": "Gyrus angularis lezyonida yozish ham buziladi"
+    },
+    {
+     "obraz": "Uzilgan ko'prik",
+     "manosi": "Corpus callosum spleniumi kesilgan",
+     "mexanizm": "O'ng ko'ruv po'stlog'idagi so'z chap til markaziga o'tmaydi",
+     "usmle": "O'ng gemianopsiya + o'qiy olmaslik",
+     "adashtirma": "Splenium ham PCA dan qon oladi"
+    },
+    {
+     "obraz": "Niqoblar",
+     "manosi": "Prozopagnoziya - yuzlarni tanimaydi",
+     "mexanizm": "Gyrus fusiformis (nodominant yoki ikki tomonlama)",
+     "usmle": "Odamlarni ovozi, yurishidan taniydi",
+     "adashtirma": "Ko'rish o'tkirligi normal"
+    },
+    {
+     "obraz": "Qulf (podvalda)",
+     "manosi": "Basilar okklyuziyasi - locked-in",
+     "mexanizm": "Ventral pons: CST + kortikobulbar yo'llar",
+     "usmle": "Tetraplegiya, gapira olmaydi, lekin hushida",
+     "adashtirma": "Koma emas - RAS saqlangan"
+    },
+    {
+     "obraz": "Yuqori-pastga strelka",
+     "manosi": "Vertikal ko'z harakati va qirpish saqlanadi",
+     "mexanizm": "Vertikal qarash markazi o'rta miyada; gorizontal (PPRF, VI) ponsda",
+     "usmle": "Muloqot ko'z bilan: yuqoriga - ha",
+     "adashtirma": "Gorizontal qarash YO'Q"
+    },
+    {
+     "obraz": "Olov",
+     "manosi": "Talamik insultdan keyingi og'riq (Dejerine-Roussy)",
+     "mexanizm": "VPL/VPM lezyoni (PCA talamik shoxlari)",
+     "usmle": "Qarama-qarshi allodiniya, ~10% bemorlarda",
+     "adashtirma": "Oddiy analgetiklar yomon yordam beradi"
+    }
+   ],
+   "formula": "Kinoda ekranning yarmi qora, markazda nishon qolgan (PCA, makula); yozuvchi yozadi, lekin ko'prik uzilgan (aleksiya, splenium); zalda niqoblar (prozopagnoziya); podvalda qulflangan odam faqat yuqori-pastga qaraydi (basilar); pastda talamus yonadi.",
+   "faktlar": [
+    "PCA - qarama-qarshi gemianopsiya, makula saqlangan",
+    "Aleksiya agrafiyasiz - chap PCA + splenium",
+    "Prozopagnoziya - nodominant PCA (gyrus fusiformis)",
+    "Basilar - locked-in: vertikal qarash va ong saqlanadi",
+    "Talamus lezyoni - markaziy insultdan keyingi og'riq"
+   ],
+   "xatolar": [
+    "Locked-in bemorni komada deb hisoblash",
+    "Aleksiya agrafiyasizda yozish ham buziladi deb o'ylash",
+    "Gorizontal va vertikal qarash markazlarini almashtirish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m21_05.jpg",
+   "sarlavha": "Rule of 4s street: the Main road (M) and the Side alleys (S)",
+   "sahna": {
+    "ufq": 0.2,
+    "osmon": [
+     "#90caf9",
+     "#e3f2fd"
+    ],
+    "yer": "#e0e0e0",
+    "shakllar": [
+     {
+      "rect": [
+       0.35,
+       0.2,
+       0.65,
+       1.0
+      ],
+      "rang": "#9e9e9e"
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.2
+       ],
+       [
+        0.5,
+        1.0
+       ]
+      ],
+      "rang": "#ffeb3b",
+      "en": 6,
+      "uzuk": true
+     },
+     {
+      "rect": [
+       0.0,
+       0.2,
+       0.2,
+       1.0
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "rect": [
+       0.8,
+       0.2,
+       1.0,
+       1.0
+      ],
+      "rang": "#bcaaa4"
+     },
+     {
+      "ellipse": [
+       0.37,
+       0.37,
+       0.47,
+       0.53
+      ],
+      "rang": "#ffffff",
+      "chet": "#757575",
+      "en": 2
+     },
+     {
+      "matn": "MEDIALIS (M)",
+      "xy": [
+       0.5,
+       0.24
+      ],
+      "olcham": 22,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "LATERALIS (S)",
+      "xy": [
+       0.1,
+       0.24
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "LATERALIS (S)",
+      "xy": [
+       0.9,
+       0.24
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Mesencephalon: III, IV",
+      "xy": [
+       0.5,
+       0.06
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Pons: V, VI, VII, VIII",
+      "xy": [
+       0.5,
+       0.11
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Medulla: IX, X, XI, XII",
+      "xy": [
+       0.5,
+       0.16
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Tractus corticospinalis",
+      "xy": [
+       0.5,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Lemniscus medialis",
+      "xy": [
+       0.5,
+       0.6
+      ],
+      "olcham": 16,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "👑",
+      "xy": [
+       0.42,
+       0.85
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🎻",
+      "xy": [
+       0.58,
+       0.7
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🔗",
+      "xy": [
+       0.42,
+       0.45
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🧮",
+      "xy": [
+       0.58,
+       0.38
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🌶️",
+      "xy": [
+       0.1,
+       0.8
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🧊",
+      "xy": [
+       0.1,
+       0.48
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "😪",
+      "xy": [
+       0.9,
+       0.48
+      ],
+      "s": 100,
+      "n": 7
+     },
+     {
+      "e": "🥴",
+      "xy": [
+       0.9,
+       0.8
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Toj (shoh)",
+     "manosi": "Motor yo'l (CST) - medial",
+     "mexanizm": "Hali kesishmagan -> lezyonda QARAMA-QARSHI kuchsizlik",
+     "usmle": "Medial sindromlarning hammasida gemiparez",
+     "adashtirma": "Lateral sindromlarda kuchsizlik yo'q"
+    },
+    {
+     "obraz": "Skripka",
+     "manosi": "Medial lemniscus - vibratsiya, propriosepsiya",
+     "mexanizm": "Medulla pastida allaqachon kesishgan -> QARAMA-QARSHI",
+     "usmle": "ASA insultida vibratsiya yo'q, og'riq saqlangan",
+     "adashtirma": "Og'riq-harorat lateral (spinotalamik)"
+    },
+    {
+     "obraz": "Zanjir (ikki ko'zni bog'lagan)",
+     "manosi": "MLF - VI va III yadrolarni bog'laydi",
+     "mexanizm": "Lezyon -> o'sha tomonda INO",
+     "usmle": "Adduksiya yo'q, qarama-qarshi ko'zda nistagm",
+     "adashtirma": "Konvergensiya saqlanadi"
+    },
+    {
+     "obraz": "Cho't (12 ga bo'linadi)",
+     "manosi": "Motor yadrolar III, IV, VI, XII - medial",
+     "mexanizm": "12 ni qoldiqsiz bo'ladigan nervlar o'rta chiziqda",
+     "usmle": "Medial lezyonda shu nervlardan biri o'sha tomonda falaj",
+     "adashtirma": "V, VII, IX, XI - lateral"
+    },
+    {
+     "obraz": "Achchiq qalampir",
+     "manosi": "Spinotalamik yo'l - og'riq/harorat",
+     "mexanizm": "Orqa miyada kesishgan -> QARAMA-QARSHI tanada",
+     "usmle": "PICA/AICA da qarama-qarshi tana og'riq sezmaydi",
+     "adashtirma": "Yuz esa o'sha tomonda"
+    },
+    {
+     "obraz": "Yuzga qo'yilgan muz",
+     "manosi": "CN V spinal (sensor) yadrosi",
+     "mexanizm": "Yuz tolalari kesishmagan -> O'SHA tomon yuzida og'riq/harorat yo'q",
+     "usmle": "'Kesishgan' sezgi = lateral miya ustuni",
+     "adashtirma": "Yarim sharda yuz va tana bir tomonda"
+    },
+    {
+     "obraz": "Qovog'i tushgan uyquchi yuz",
+     "manosi": "Simpatik tolalar -> o'sha tomonda Horner",
+     "mexanizm": "Gipotalamusdan pastga tushuvchi tolalar lateralda",
+     "usmle": "Ptoz + mioz + angidroz",
+     "adashtirma": "Ptoz + midriaz - CN III"
+    },
+    {
+     "obraz": "Mast yuz",
+     "manosi": "Spinoserebellar yo'l / oyoqchalar -> o'sha tomonda ataksiya",
+     "mexanizm": "Miyacha o'z tomonini boshqaradi",
+     "usmle": "Barmoq-burun sinamasi buzilgan",
+     "adashtirma": "Kuchsizlik bilan adashtirmang"
+    }
+   ],
+   "formula": "Katta yo'lning o'rtasida shoh (CST), skripkachi (ML), zanjir (MLF) va cho't (III, IV, VI, XII) yuradi; yon ko'chalarda qalampir (STT), muz (V), uyquchi (Horner) va mast (ataksiya). Tepadagi qavat yozuvi: 4 + 4 + 4 nerv.",
+   "faktlar": [
+    "Medial 4 M: motor yo'l, medial lemniscus, MLF, motor yadro",
+    "Lateral 4 S: spinocerebellar, spinotalamik, sensor V, simpatik",
+    "III, IV - o'rta miya; V-VIII - pons; IX-XII - medulla",
+    "Kranial nerv o'sha tomonda, uzun yo'llar qarama-qarshi",
+    "Medial -> kuchsizlik; lateral -> kuchsizlik yo'q"
+   ],
+   "xatolar": [
+    "Medial lemniscus lezyonida og'riq ham yo'qoladi deb o'ylash",
+    "Yuz og'riq sezgisini qarama-qarshi deb aytish",
+    "CN VII ni medial yadro deb hisoblash"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m21_06.jpg",
+   "sarlavha": "Brainstem stroke gallery: lame horse, melting face, ants and the down-out eye",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#d1c4e9",
+     "#ede7f6"
+    ],
+    "yer": "#bcaaa4",
+    "shakllar": [
+     {
+      "rect": [
+       0.02,
+       0.13,
+       0.32,
+       0.53
+      ],
+      "rang": "#ffffff",
+      "chet": "#4527a0",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "rect": [
+       0.35,
+       0.13,
+       0.65,
+       0.53
+      ],
+      "rang": "#ffffff",
+      "chet": "#4527a0",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "rect": [
+       0.68,
+       0.13,
+       0.98,
+       0.53
+      ],
+      "rang": "#ffffff",
+      "chet": "#4527a0",
+      "en": 4,
+      "r": 10
+     },
+     {
+      "matn": "PICA: medulla lateralis",
+      "xy": [
+       0.17,
+       0.57
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "AICA: pons lateralis",
+      "xy": [
+       0.5,
+       0.57
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "ASA: medulla medialis",
+      "xy": [
+       0.83,
+       0.57
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "PCA: mesencephalon (Weber)",
+      "xy": [
+       0.3,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nucleus ambiguus",
+      "xy": [
+       0.17,
+       0.1
+      ],
+      "olcham": 16,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. hypoglossus",
+      "xy": [
+       0.83,
+       0.1
+      ],
+      "olcham": 16,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Uvula (N. vagus)",
+      "xy": [
+       0.72,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🐴",
+      "xy": [
+       0.1,
+       0.33
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🎤",
+      "xy": [
+       0.25,
+       0.33
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🫠",
+      "xy": [
+       0.43,
+       0.33
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "👂",
+      "xy": [
+       0.58,
+       0.33
+      ],
+      "s": 90,
+      "n": 4
+     },
+     {
+      "e": "🐜",
+      "xy": [
+       0.76,
+       0.33
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "👅",
+      "xy": [
+       0.91,
+       0.33
+      ],
+      "s": 90,
+      "n": 6
+     },
+     {
+      "e": "👁️",
+      "xy": [
+       0.3,
+       0.8
+      ],
+      "s": 110,
+      "n": 7
+     },
+     {
+      "e": "🔔",
+      "xy": [
+       0.72,
+       0.8
+      ],
+      "s": 110,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Oqsoq ot",
+     "manosi": "PICA - lateral medullar (Wallenberg) sindromi",
+     "mexanizm": "Vertebral/PICA tiqilishi -> lateral medulla",
+     "usmle": "'Don't PICA lame horse that can't eat' - kuchsizlik yo'q",
+     "adashtirma": "AICA - lateral pons"
+    },
+    {
+     "obraz": "Xirillagan mikrofon",
+     "manosi": "Nucleus ambiguus (IX, X) - faqat PICA",
+     "mexanizm": "Halqum va hiqildoq mushaklari falaji",
+     "usmle": "Disfagiya, xirillash, gag refleksi yo'q, hiqichoq",
+     "adashtirma": "Til (XII) zararlanmaydi"
+    },
+    {
+     "obraz": "Eriyotgan yuz",
+     "manosi": "AICA - CN VII yadrosi: yuzning TO'LIQ falaji (LMN)",
+     "mexanizm": "Yuz nervi yadrosi ponsda",
+     "usmle": "Peshona ham, ko'z yoshi, so'lak, ta'm ham kamayadi",
+     "adashtirma": "Po'stloq insultida peshona saqlanadi"
+    },
+    {
+     "obraz": "Quloq",
+     "manosi": "AICA - labirint arteriyasi -> karlik",
+     "mexanizm": "Ichki quloq uchki arteriyadan qon oladi",
+     "usmle": "To'satdan bir tomonlama karlik + vertigo -> AICA",
+     "adashtirma": "PICA da karlik yo'q"
+    },
+    {
+     "obraz": "Chumoli (M&M yeydi)",
+     "manosi": "ASA - medial medullar sindrom ('Ants love M&M's')",
+     "mexanizm": "Piramida + medial lemniscus + CN XII",
+     "usmle": "Qarama-qarshi gemiparez va propriosepsiya yo'qligi",
+     "adashtirma": "Og'riq-harorat saqlanadi"
+    },
+    {
+     "obraz": "Til (lezyonni yalaydi)",
+     "manosi": "Til lezyon tomonga og'adi (LMN XII)",
+     "mexanizm": "Sog'lom genioglossus tilni zararlangan tomonga itaradi",
+     "usmle": "Til o'ngga -> o'ng medulla; atrofiya bilan",
+     "adashtirma": "UMN lezyonida til qarama-qarshi tomonga"
+    },
+    {
+     "obraz": "Ko'z (pastga-tashqariga)",
+     "manosi": "Weber - CN III + qarama-qarshi gemiparez",
+     "mexanizm": "PCA paramedian shoxlari: CN III tolalari + pedunculus cerebri",
+     "usmle": "Midriaz, ptoz, ko'z pastga-tashqariga + qarama-qarshi falaj",
+     "adashtirma": "PCom anevrizmasi gemiparez bermaydi"
+    },
+    {
+     "obraz": "Qo'ng'iroq (tili chetga og'gan)",
+     "manosi": "Uvula lezyondan UZOQQA og'adi (CN X)",
+     "mexanizm": "Sog'lom tomon m. levator veli palatini tanglayni o'ziga tortadi",
+     "usmle": "Tanglay o'ngga ko'tarilsa - chap CN X",
+     "adashtirma": "Til va jag' esa lezyon tomonga"
+    }
+   ],
+   "formula": "Birinchi xonada oqsoq ot xirillab qo'shiq aytadi (PICA, ambiguus), ikkinchisida eriyotgan yuz quloq tutadi (AICA: VII + karlik), uchinchisida chumoli M&M yeydi va til lezyonni yalaydi (ASA); hovlida ko'z pastga-tashqariga qaraydi (Weber), qo'ng'iroq tili uzoqqa og'adi (uvula).",
+   "faktlar": [
+    "PICA - nucleus ambiguus: disfagiya, xirillash",
+    "AICA - yuz LMN falaji + karlik",
+    "ASA - qarama-qarshi gemiparez + propriosepsiya ↓ + til lezyonga",
+    "Weber - CN III + qarama-qarshi gemiparez (PCA)",
+    "Uvula lezyondan uzoqqa, til lezyonga"
+   ],
+   "xatolar": [
+    "AICA va PICA ning o'ziga xos belgilarini almashtirish",
+    "Til og'ish tomonini teskari aytish",
+    "Wallenbergda kuchsizlik bor deb o'ylash"
+   ]
+  }
  ]
 }
