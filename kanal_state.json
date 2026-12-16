@@ -391,7 +391,8 @@
     "yt:Nr88QY81XCA",
     "yt:uOvbV8fOm3E",
     "https://daryo.uz/2026/12/14/manchester-yunayted-egalari-klubni-qaysi-holatda-sotishi-mumkinligi-malum-qilindi/",
-    "https://daryo.uz/2026/12/14/messi-sobiq-klubiga-qaytishi-mumkin-oav/"
+    "https://daryo.uz/2026/12/14/messi-sobiq-klubiga-qaytishi-mumkin-oav/",
+    "yt:wZnAm7lYJUM"
   ],
   "used_quiz": [
     23,
@@ -497,9 +498,9 @@
     "“Manchester Yunayted” egalari klubni qaysi holatda sotishi mumkinligi ma’lum qilindi",
     "Messi sobiq klubiga qaytishi mumkin — OAV"
   ],
-  "last_slot": "2026-12-15 8:00",
+  "last_slot": "2026-12-16 19:00",
   "scorers_idx": 2,
-  "last_video_source": "Serie A",
+  "last_video_source": "LaLiga",
   "table_idx": 2,
   "live": {
     "401915295": {
@@ -1569,7 +1570,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 985,
+    "last_id": 986,
     "strikes": {},
     "reset_day": "2026-12-14"
   },
