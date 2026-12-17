@@ -10900,5 +10900,1342 @@
     "Wallenbergda kuchsizlik bor deb o'ylash"
    ]
   }
+ ],
+ "22": [
+  {
+   "fayl": "usmle_rasmlar/m22_01.jpg",
+   "sarlavha": "Epidural: a fountain at the pterion crossroads",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#bbdefb",
+     "#e3f2fd"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.05,
+        0.75
+       ],
+       [
+        0.95,
+        0.75
+       ]
+      ],
+      "rang": "#8d6e63",
+      "en": 18
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.56
+       ],
+       [
+        0.5,
+        0.98
+       ]
+      ],
+      "rang": "#8d6e63",
+      "en": 18
+     },
+     {
+      "ellipse": [
+       0.58,
+       0.6,
+       0.9,
+       0.72
+      ],
+      "rang": "#c62828",
+      "chet": "#4e342e",
+      "en": 3
+     },
+     {
+      "matn": "Pterion",
+      "xy": [
+       0.5,
+       0.52
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "A. meningea media",
+      "xy": [
+       0.24,
+       0.34
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Sutura",
+      "xy": [
+       0.88,
+       0.8
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. III",
+      "xy": [
+       0.86,
+       0.22
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Lens hyperdensa",
+      "xy": [
+       0.74,
+       0.56
+      ],
+      "olcham": 18,
+      "rang": "#b71c1c",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "⚾",
+      "xy": [
+       0.1,
+       0.62
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "⛲",
+      "xy": [
+       0.3,
+       0.6
+      ],
+      "s": 140,
+      "n": 2
+     },
+     {
+      "e": "🍋",
+      "xy": [
+       0.74,
+       0.86
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "💡",
+      "xy": [
+       0.36,
+       0.22
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🧵",
+      "xy": [
+       0.92,
+       0.66
+      ],
+      "s": 80,
+      "n": 5
+     },
+     {
+      "e": "👁️",
+      "xy": [
+       0.7,
+       0.24
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "⏰",
+      "xy": [
+       0.12,
+       0.27
+      ],
+      "s": 90,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Chakkaga tekkan beysbol to'pi",
+     "manosi": "Chakka sohasiga zarba -> pterion sinishi",
+     "mexanizm": "Pterion - 4 suyak uchrashgan eng yupqa joy",
+     "usmle": "Sport/mushtlashuvdan keyingi yosh bemor",
+     "adashtirma": "Ensaga zarba - boshqa ssenariy"
+    },
+    {
+     "obraz": "Chorrahadagi favvora",
+     "manosi": "A. meningea media yirtiladi - arterial qon otiladi",
+     "mexanizm": "A. maxillaris shoxi, foramen spinosum orqali kiradi",
+     "usmle": "Epidural = ARTERIYA",
+     "adashtirma": "Ko'prik venalar - subduralniki"
+    },
+    {
+     "obraz": "Limon (linza)",
+     "manosi": "KT da ikki tomonlama qavariq linza, giperdens",
+     "mexanizm": "Qon durani suyakdan ko'chiradi",
+     "usmle": "Rasmda linza -> epidural",
+     "adashtirma": "Yarim oy - subdural"
+    },
+    {
+     "obraz": "Yonib-o'chuvchi lampa",
+     "manosi": "Lucid interval: hushdan ketish -> o'ziga kelish -> yomonlashish",
+     "mexanizm": "Chayqalish o'tadi, gematoma o'sishda davom etadi",
+     "usmle": "'2 soat yaxshi edi, keyin hushsiz'",
+     "adashtirma": "Har bir bemorda bo'lmaydi"
+    },
+    {
+     "obraz": "Chokdagi ip",
+     "manosi": "Choklardan o'tmaydi",
+     "mexanizm": "Dura choklarda suyakka mahkam yopishgan",
+     "usmle": "Linza chok chizig'ida to'xtaydi",
+     "adashtirma": "Subdural choklardan o'tadi"
+    },
+    {
+     "obraz": "Katta ko'z",
+     "manosi": "O'sha tomonda kengaygan qorachiq",
+     "mexanizm": "Uncal gerniatsiya CN III ni bosadi",
+     "usmle": "Qorachiq + hushning pasayishi = shoshilinch kraniotomiya",
+     "adashtirma": "Diabetik CN III falajida qorachiq saqlanadi"
+    },
+    {
+     "obraz": "Budilnik",
+     "manosi": "Tez o'sadi - vaqt hal qiladi",
+     "mexanizm": "Arterial bosim ostida yig'iladi",
+     "usmle": "Neyroxirurgik shoshilinch holat",
+     "adashtirma": "Surunkali subdural haftalar davomida"
+    }
+   ],
+   "formula": "To'p chakkaga tegdi (pterion) -> chorrahada favvora otildi (a. meningea media) -> limon shaklida ko'lmak (linza), chok ipi to'xtatadi; lampa yonib-o'chadi (lucid), budilnik chalinadi, katta ko'z ochiladi (CN III).",
+   "faktlar": [
+    "Manba - a. meningea media (a. maxillaris shoxi)",
+    "Pterion sinishi - eng tipik sabab",
+    "Lucid interval, keyin tez yomonlashish",
+    "KT: linza, giperdens, choklardan o'tmaydi",
+    "Uncal gerniatsiya -> o'sha tomonda kengaygan qorachiq"
+   ],
+   "xatolar": [
+    "Epiduralni ko'prik venalar bilan bog'lash",
+    "Lucid interval bo'lmasa epiduralni istisno qilish",
+    "Linza va yarim oyni chalkashtirish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m22_02.jpg",
+   "sarlavha": "Subdural: the old bridge under a crescent moon",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#283593",
+     "#5c6bc0"
+    ],
+    "yer": "#90a4ae",
+    "shakllar": [
+     {
+      "rect": [
+       0.0,
+       0.62,
+       1.0,
+       1.0
+      ],
+      "rang": "#4fc3f7"
+     },
+     {
+      "chiziq": [
+       [
+        0.15,
+        0.62
+       ],
+       [
+        0.35,
+        0.48
+       ],
+       [
+        0.55,
+        0.48
+       ],
+       [
+        0.75,
+        0.62
+       ]
+      ],
+      "rang": "#5d4037",
+      "en": 14
+     },
+     {
+      "chiziq": [
+       [
+        0.25,
+        0.55
+       ],
+       [
+        0.25,
+        0.7
+       ]
+      ],
+      "rang": "#1565c0",
+      "en": 8
+     },
+     {
+      "chiziq": [
+       [
+        0.45,
+        0.48
+       ],
+       [
+        0.45,
+        0.7
+       ]
+      ],
+      "rang": "#1565c0",
+      "en": 8
+     },
+     {
+      "chiziq": [
+       [
+        0.65,
+        0.55
+       ],
+       [
+        0.65,
+        0.7
+       ]
+      ],
+      "rang": "#1565c0",
+      "en": 8
+     },
+     {
+      "matn": "Venae pontis",
+      "xy": [
+       0.45,
+       0.42
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Sinus sagittalis superior",
+      "xy": [
+       0.45,
+       0.76
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Atrophia",
+      "xy": [
+       0.12,
+       0.42
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hypodensum > 3 hebd.",
+      "xy": [
+       0.85,
+       0.42
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🌉",
+      "xy": [
+       0.45,
+       0.3
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "👴",
+      "xy": [
+       0.12,
+       0.6
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🍺",
+      "xy": [
+       0.24,
+       0.88
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🌙",
+      "xy": [
+       0.85,
+       0.24
+      ],
+      "s": 120,
+      "n": 4
+     },
+     {
+      "e": "👶",
+      "xy": [
+       0.62,
+       0.88
+      ],
+      "s": 90,
+      "n": 5
+     },
+     {
+      "e": "🐢",
+      "xy": [
+       0.88,
+       0.62
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "📅",
+      "xy": [
+       0.92,
+       0.88
+      ],
+      "s": 80,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Eski ko'prik",
+     "manosi": "Ko'prik venalar - subdural gematoma manbai",
+     "mexanizm": "Miya yuzasidan dura sinuslariga o'tadi, subdural bo'shliqni kesadi",
+     "usmle": "Subdural = VENA",
+     "adashtirma": "A. meningea media - epiduralniki"
+    },
+    {
+     "obraz": "Qariya",
+     "manosi": "Keksalikda miya atrofiyasi",
+     "mexanizm": "Miya kichrayadi -> ko'prik venalar tarang",
+     "usmle": "Yengil yiqilish ham yetarli",
+     "adashtirma": "Bemor travmani eslamasligi mumkin"
+    },
+    {
+     "obraz": "Pivo krujkasi",
+     "manosi": "Surunkali alkogolizm ham atrofiya beradi",
+     "mexanizm": "Atrofiya + tez-tez yiqilish + koagulopatiya",
+     "usmle": "Alkogolikda asta chalkashlik",
+     "adashtirma": "Wernicke ensefalopatiyasi bilan adashtirmang"
+    },
+    {
+     "obraz": "Yarim oy",
+     "manosi": "KT da yarim oy, choklardan o'tadi",
+     "mexanizm": "Subdural bo'shliqda yopishish yo'q, qon yoyiladi",
+     "usmle": "Falx va tentoriumdan o'tmaydi",
+     "adashtirma": "Linza - epidural"
+    },
+    {
+     "obraz": "Chaqaloq",
+     "manosi": "Silkitilgan chaqaloq sindromi",
+     "mexanizm": "Tezlanish-sekinlashish ko'prik venalarni uzadi",
+     "usmle": "+ retinal qon quyilish -> zo'ravonlik",
+     "adashtirma": "Germinal matriks qon quyilishi - chala tug'ilganlarda"
+    },
+    {
+     "obraz": "Toshbaqa",
+     "manosi": "Sekin kurs (venoz qon)",
+     "mexanizm": "Past bosimli qon asta yig'iladi",
+     "usmle": "Haftalar davomida chalkashlik - 'davolanadigan demensiya'",
+     "adashtirma": "Epidural - tez"
+    },
+    {
+     "obraz": "Kalendar",
+     "manosi": "Zichlik vaqt bilan o'zgaradi",
+     "mexanizm": "0-3 kun oq, ~1-3 hafta izodens, >3 hafta qoramtir",
+     "usmle": "Aralash zichlik = acute-on-chronic",
+     "adashtirma": "Izodens bosqichni o'tkazib yubormang"
+    }
+   ],
+   "formula": "Oy ostidagi eski ko'prikdan (ko'prik venalar) qariya va pivo ichgan odam o'tadi (atrofiya), chaqaloq silkitiladi (shaken baby); toshbaqa sekin suzadi (venoz, sekin), kalendar varaqlanadi (oq -> kulrang -> qora).",
+   "faktlar": [
+    "Manba - ko'prik venalar",
+    "O'tkir - kuchli travma, giperdens",
+    "Surunkali - keksalar, alkogoliklar, gipodens",
+    "Yarim oy, choklardan o'tadi, falxdan o'tmaydi",
+    "Silkitilgan chaqaloqda ham uchraydi"
+   ],
+   "xatolar": [
+    "Surunkali subduralni demensiya deb qo'yish",
+    "Subdural falxdan o'tadi deb o'ylash",
+    "Izodens gematomani normal KT deb o'qish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m22_03.jpg",
+   "sarlavha": "SAH: thunder over the berry bush",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#455a64",
+     "#90a4ae"
+    ],
+    "yer": "#a5d6a7",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.05,
+       0.55,
+       0.4,
+       0.9
+      ],
+      "rang": "#66bb6a",
+      "chet": "#2e7d32",
+      "en": 4
+     },
+     {
+      "rect": [
+       0.48,
+       0.58,
+       0.58,
+       0.95
+      ],
+      "rang": "#fff59d",
+      "chet": "#5d4037",
+      "en": 3,
+      "r": 10
+     },
+     {
+      "matn": "A. communicans anterior",
+      "xy": [
+       0.22,
+       0.95
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Xanthochromia",
+      "xy": [
+       0.53,
+       0.53
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "3-10 d",
+      "xy": [
+       0.74,
+       0.53
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Granulationes arachnoideales",
+      "xy": [
+       0.82,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "⚡",
+      "xy": [
+       0.22,
+       0.22
+      ],
+      "s": 130,
+      "n": 1
+     },
+     {
+      "e": "🫐",
+      "xy": [
+       0.22,
+       0.72
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🕸️",
+      "xy": [
+       0.42,
+       0.3
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🧪",
+      "xy": [
+       0.53,
+       0.75
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🐍",
+      "xy": [
+       0.73,
+       0.72
+      ],
+      "s": 120,
+      "n": 5
+     },
+     {
+      "e": "💊",
+      "xy": [
+       0.75,
+       0.3
+      ],
+      "s": 90,
+      "n": 6
+     },
+     {
+      "e": "🚰",
+      "xy": [
+       0.92,
+       0.74
+      ],
+      "s": 100,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Momaqaldiroq",
+     "manosi": "Thunderclap: 'hayotimdagi eng kuchli bosh og'rig'i'",
+     "mexanizm": "Arterial qon likvorga otiladi, bosim keskin oshadi",
+     "usmle": "Soniyalarda boshlanadi + ensa qotishi",
+     "adashtirma": "Meningit - isitma, sekin boshlanish"
+    },
+    {
+     "obraz": "Ko'k rezavorlar butasi",
+     "manosi": "Berry (sakkulyar) anevrizma - spontan SAH ning asosiy sababi",
+     "mexanizm": "Willis halqasi shoxlanish joyida devor zaif",
+     "usmle": "Eng ko'p - ACom; PCom -> CN III falaji (qorachiq keng)",
+     "adashtirma": "Charcot-Bouchard - IPH sababi"
+    },
+    {
+     "obraz": "O'rgimchak to'ri",
+     "manosi": "AVM - ikkinchi sabab",
+     "mexanizm": "Arteriya kapillyarsiz venaga ulanadi",
+     "usmle": "Yoshlarda qon quyilish + tutqanoq",
+     "adashtirma": "To'r - araxnoid (o'rgimchak) bo'shlig'ini ham eslatadi"
+    },
+    {
+     "obraz": "Sariq probirka",
+     "manosi": "Ksantoxromiya - sariq likvor",
+     "mexanizm": "Eritrotsit -> gemoglobin -> bilirubin (soatlar)",
+     "usmle": "KT manfiy bo'lsa punksiya",
+     "adashtirma": "Travmatik punksiyada qon kamayadi, sariqlik yo'q"
+    },
+    {
+     "obraz": "Siqib o'raluvchi ilon",
+     "manosi": "Vazospazm 3-10 kunda",
+     "mexanizm": "Qon parchalari arteriyalarni toraytiradi -> infarkt",
+     "usmle": "Yaxshilanayotgan bemorda yangi o'choqli belgi",
+     "adashtirma": "Qayta qon ketish - eng ko'p birinchi kunlarda"
+    },
+    {
+     "obraz": "Tabletka",
+     "manosi": "Nimodipin vazospazmning oldini oladi",
+     "mexanizm": "Kalsiy kanal blokatori",
+     "usmle": "'Nimodipine nips vasospasm'",
+     "adashtirma": "tPA SAH da qo'llanmaydi"
+    },
+    {
+     "obraz": "Toshgan jo'mrak",
+     "manosi": "Gidrotsefaliya",
+     "mexanizm": "Qon granulyatsiyalarni tiqadi (kommunikatsiyalanuvchi) yoki laxta oqimni to'sadi",
+     "usmle": "Uyquchanlik + qorinchalar kattalashadi",
+     "adashtirma": "Obstruktiv va kommunikatsiyalanuvchi - ikkalasi ham mumkin"
+    }
+   ],
+   "formula": "Momaqaldiroq rezavor butasini uradi (thunderclap, berry anevrizma), o'rgimchak to'ri yirtiladi (AVM); sariq probirkada likvor (ksantoxromiya); 3-10 kunda ilon tomirni siqadi (vazospazm) - tabletka beramiz (nimodipin); jo'mrak toshadi (gidrotsefaliya).",
+   "faktlar": [
+    "Spontan SAH - berry anevrizma, eng ko'p ACom",
+    "ADPKD, Ehlers-Danlos, Marfan - anevrizma xavfi",
+    "Thunderclap bosh og'rig'i + meningizm",
+    "Ksantoxromiya - bilirubin",
+    "Vazospazm 3-10 kun -> nimodipin; gidrotsefaliya"
+   ],
+   "xatolar": [
+    "Ksantoxromiyani travmatik punksiya deb o'ylash",
+    "Vazospazm va qayta qon ketish vaqtini chalkashtirish",
+    "Qorachiq kengaygan CN III falajini diabetga yozish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m22_04.jpg",
+   "sarlavha": "Intraparenchymal: the pressure-cooker kitchen",
+   "sahna": {
+    "ufq": 0.45,
+    "osmon": [
+     "#ffe0b2",
+     "#fff3e0"
+    ],
+    "yer": "#bcaaa4",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.55,
+       0.5,
+       0.95
+      ],
+      "rang": "#efebe9",
+      "chet": "#5d4037",
+      "en": 4,
+      "r": 14
+     },
+     {
+      "matn": "Aa. lenticulostriatae",
+      "xy": [
+       0.27,
+       0.5
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Putamen",
+      "xy": [
+       0.1,
+       0.92
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Haemorrhagia lobaris",
+      "xy": [
+       0.72,
+       0.32
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Congo: viride-pomi",
+      "xy": [
+       0.62,
+       0.92
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "♨️",
+      "xy": [
+       0.15,
+       0.25
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🎈",
+      "xy": [
+       0.33,
+       0.27
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🌰",
+      "xy": [
+       0.15,
+       0.73
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🍏",
+      "xy": [
+       0.62,
+       0.72
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🕸️",
+      "xy": [
+       0.82,
+       0.62
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🦀",
+      "xy": [
+       0.9,
+       0.86
+      ],
+      "s": 90,
+      "n": 6
+     },
+     {
+      "e": "🔥",
+      "xy": [
+       0.4,
+       0.75
+      ],
+      "s": 90,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Bug' chiqayotgan qozon",
+     "manosi": "Gipertenziya - asosiy sabab",
+     "mexanizm": "Surunkali bosim mayda tomirlarni zaiflashtiradi",
+     "usmle": "Nazoratsiz gipertenziya + to'satdan gemiparez",
+     "adashtirma": "Ishemik insultdan klinik ajratib bo'lmaydi - KT"
+    },
+    {
+     "obraz": "Kichik sharchalar",
+     "manosi": "Charcot-Bouchard mikroanevrizmalari",
+     "mexanizm": "Lipogialinoz -> devor bo'rtadi -> yoriladi",
+     "usmle": "Lentikulostriar arteriyalarda",
+     "adashtirma": "Berry anevrizma - SAH, Willis halqasi"
+    },
+    {
+     "obraz": "Kashtan (linzasimon yadro)",
+     "manosi": "Eng ko'p joy - putamen",
+     "mexanizm": "Lentikulostriar tomirlar putamen/globus pallidusni ta'minlaydi",
+     "usmle": "Keyin ichki kapsula, talamus, pons, miyacha",
+     "adashtirma": "Lobar - amiloidga xos"
+    },
+    {
+     "obraz": "Yashil olma",
+     "manosi": "Amiloid angiopatiya: olma-yashil nur sindirish",
+     "mexanizm": "Beta-amiloid po'stloq tomirlari devorida",
+     "usmle": "Keksada takroriy LOBAR qon quyilish, Alzheimer",
+     "adashtirma": "Gipertenziv - chuqur"
+    },
+    {
+     "obraz": "O'rgimchak to'ri",
+     "manosi": "AVM",
+     "mexanizm": "Kapillyarsiz arteriya-vena shunti",
+     "usmle": "Yosh normotenzivda lobar qon quyilish",
+     "adashtirma": "Kavernoz angioma bilan adashtirmang"
+    },
+    {
+     "obraz": "Qisqichbaqa",
+     "manosi": "O'sma (neoplazma)",
+     "mexanizm": "O'sma tomirlari mo'rt",
+     "usmle": "Metastaz, glioblastoma qon ketadi",
+     "adashtirma": "Gematoma ostidagi o'smani unutmang"
+    },
+    {
+     "obraz": "Olov",
+     "manosi": "Vaskulit va reperfuziya",
+     "mexanizm": "Yallig'langan devor; insultdan keyin qon oqimi tiklanishi",
+     "usmle": "tPA dan keyin gemorragik transformatsiya",
+     "adashtirma": "Har qanday IPH gipertenziya emas"
+    }
+   ],
+   "formula": "Oshxonada qozon bug'lanadi (gipertenziya), quvurlarda sharchalar shishadi (Charcot-Bouchard), kashtan yonadi (putamen); deraza ortida yashil olma (amiloid, lobar), o'rgimchak to'ri (AVM), qisqichbaqa (o'sma) va olov (vaskulit/reperfuziya).",
+   "faktlar": [
+    "Asosiy sabab - gipertenziya",
+    "Charcot-Bouchard - lentikulostriar tomirlarda",
+    "Putamen > ichki kapsula > talamus > pons > miyacha",
+    "Amiloid angiopatiya - keksalarda lobar, takroriy",
+    "AVM, vaskulit, o'sma, reperfuziya - boshqa sabablar"
+   ],
+   "xatolar": [
+    "Charcot-Bouchard ni berry anevrizma bilan adashtirish",
+    "Keksadagi lobar qon quyilishni gipertenziyaga yozish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m22_05.jpg",
+   "sarlavha": "Herniation house: belt, elevator and the bottle cork",
+   "sahna": {
+    "ufq": 0.4,
+    "osmon": [
+     "#e1f5fe",
+     "#ffffff"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.2,
+       0.95,
+       0.97
+      ],
+      "rang": "#fffde7",
+      "chet": "#5d4037",
+      "en": 6,
+      "r": 20
+     },
+     {
+      "chiziq": [
+       [
+        0.3,
+        0.2
+       ],
+       [
+        0.3,
+        0.5
+       ]
+      ],
+      "rang": "#5d4037",
+      "en": 10
+     },
+     {
+      "chiziq": [
+       [
+        0.05,
+        0.62
+       ],
+       [
+        0.45,
+        0.62
+       ]
+      ],
+      "rang": "#5d4037",
+      "en": 10
+     },
+     {
+      "chiziq": [
+       [
+        0.55,
+        0.62
+       ],
+       [
+        0.95,
+        0.62
+       ]
+      ],
+      "rang": "#5d4037",
+      "en": 10
+     },
+     {
+      "matn": "Falx cerebri",
+      "xy": [
+       0.3,
+       0.17
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Tentorium cerebelli",
+      "xy": [
+       0.75,
+       0.58
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Foramen magnum",
+      "xy": [
+       0.5,
+       0.94
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "A. cerebri anterior",
+      "xy": [
+       0.17,
+       0.53
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "📦",
+      "xy": [
+       0.85,
+       0.3
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🎗️",
+      "xy": [
+       0.2,
+       0.36
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🦵",
+      "xy": [
+       0.42,
+       0.38
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🛗",
+      "xy": [
+       0.5,
+       0.75
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🩸",
+      "xy": [
+       0.68,
+       0.78
+      ],
+      "s": 80,
+      "n": 5
+     },
+     {
+      "e": "🍾",
+      "xy": [
+       0.3,
+       0.8
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "🫁",
+      "xy": [
+       0.15,
+       0.8
+      ],
+      "s": 90,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Yopiq quti",
+     "manosi": "Bosh suyagi - yopiq quti (Monro-Kellie)",
+     "mexanizm": "Miya + qon + likvor = doimiy hajm",
+     "usmle": "Massa o'ssa bosim oshadi -> gerniatsiya",
+     "adashtirma": "Cushing triadasi: gipertenziya, bradikardiya, nafas buzilishi"
+    },
+    {
+     "obraz": "Belbog' lentasi",
+     "manosi": "Cingulum = belbog': gyrus cinguli falx ostidan o'tadi",
+     "mexanizm": "Bir tomonlama massa uni qarshi tomonga suradi",
+     "usmle": "Subfalcine - eng ko'p uchraydigan gerniatsiya",
+     "adashtirma": "Falx - vertikal, tentorium - gorizontal"
+    },
+    {
+     "obraz": "Oyoq",
+     "manosi": "ACA bosiladi -> qarama-qarshi oyoq kuchsizligi",
+     "mexanizm": "ACA medial yuzani (oyoq sohasi) ta'minlaydi",
+     "usmle": "Frontal o'sma + yangi oyoq kuchsizligi",
+     "adashtirma": "MCA - yuz va qo'l"
+    },
+    {
+     "obraz": "Pastga tushayotgan lift",
+     "manosi": "Markaziy (pastga) transtentorial gerniatsiya",
+     "mexanizm": "Diffuz shish ustunni pastga suradi",
+     "usmle": "Odatda o'lim bilan tugaydi",
+     "adashtirma": "Uncal - lateral massa"
+    },
+    {
+     "obraz": "Qon tomchisi",
+     "manosi": "Duret qon quyilishlari",
+     "mexanizm": "Basilar arteriya qotgan, paramedian shoxlari cho'zilib yoriladi",
+     "usmle": "O'rta miya va yuqori pons o'rta chizig'ida qon",
+     "adashtirma": "Birlamchi ustun travmasi emas - ikkilamchi"
+    },
+    {
+     "obraz": "Shisha bo'g'zidagi tiqin",
+     "manosi": "Tonsillar gerniatsiya - foramen magnum",
+     "mexanizm": "Miyacha bodomchalari pastga siqiladi",
+     "usmle": "Bosim yuqori bo'lsa punksiya xavfli",
+     "adashtirma": "Chiari malformatsiyasi bilan adashtirmang"
+    },
+    {
+     "obraz": "O'pkalar",
+     "manosi": "Medulla bosiladi -> nafas to'xtaydi",
+     "mexanizm": "Nafas va yurak markazlari uzunchoq miyada",
+     "usmle": "Koma + to'satdan apnoe = o'lim",
+     "adashtirma": "Uncal birinchi bo'lib qorachiqni beradi"
+    }
+   ],
+   "formula": "Yopiq qutili uyda (Monro-Kellie) belbog' parda ostidan sirg'aladi va oyoqqa tushadi (subfalcine -> ACA -> oyoq); lift pastga tushadi va qon tomizadi (markaziy -> Duret); podvalda shisha tiqini bo'g'izga qisiladi, o'pka nafas ololmaydi (tonsillar).",
+   "faktlar": [
+    "Monro-Kellie: miya + qon + likvor doimiy",
+    "Subfalcine -> ACA -> qarama-qarshi oyoq",
+    "Markaziy -> Duret qon quyilishlari",
+    "Tonsillar -> foramen magnum -> medulla",
+    "Ordo: falx -> tentorium -> foramen magnum"
+   ],
+   "xatolar": [
+    "Subfalcine gerniatsiyani MCA bilan bog'lash",
+    "Bosim yuqoriligida punksiyani KT siz bajarish"
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m22_06.jpg",
+   "sarlavha": "Uncal herniation: the hook over the tent edge",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#c5e1a5",
+     "#f1f8e9"
+    ],
+    "yer": "#a1887f",
+    "shakllar": [
+     {
+      "poly": [
+       [
+        0.3,
+        0.6
+       ],
+       [
+        0.5,
+        0.25
+       ],
+       [
+        0.7,
+        0.6
+       ]
+      ],
+      "rang": "#ffcc80",
+      "chet": "#5d4037"
+     },
+     {
+      "matn": "Uncus",
+      "xy": [
+       0.2,
+       0.52
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Incisura tentorii",
+      "xy": [
+       0.5,
+       0.65
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. III",
+      "xy": [
+       0.62,
+       0.21
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Pedunculus cerebri",
+      "xy": [
+       0.36,
+       0.94
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Incisura Kernohan",
+      "xy": [
+       0.82,
+       0.94
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🪝",
+      "xy": [
+       0.2,
+       0.32
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "👁️",
+      "xy": [
+       0.72,
+       0.36
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🍊",
+      "xy": [
+       0.9,
+       0.24
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🍬",
+      "xy": [
+       0.9,
+       0.5
+      ],
+      "s": 80,
+      "n": 4
+     },
+     {
+      "e": "🦾",
+      "xy": [
+       0.18,
+       0.8
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🪞",
+      "xy": [
+       0.78,
+       0.8
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🕶️",
+      "xy": [
+       0.5,
+       0.8
+      ],
+      "s": 90,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Ilmoq (uncus - ilmoq)",
+     "manosi": "Uncus tentorium chetidan oshadi",
+     "mexanizm": "Chakka massasi medial chakka qismini suradi",
+     "usmle": "Epidural gematoma, chakka o'smasi",
+     "adashtirma": "Markaziy gerniatsiya - diffuz shish"
+    },
+    {
+     "obraz": "Katta ko'z",
+     "manosi": "O'sha tomonda kengaygan, qotgan qorachiq",
+     "mexanizm": "CN III tentorium chetida eziladi",
+     "usmle": "Erta va ishonchli lokalizatsiya belgisi",
+     "adashtirma": "Kernohan da ham qorachiq massa tomonda"
+    },
+    {
+     "obraz": "Apelsin po'sti",
+     "manosi": "Parasimpatik tolalar CN III yuzasida",
+     "mexanizm": "Tashqi bosim avval po'stni (yuzani) ezadi",
+     "usmle": "Kompressiyada qorachiq birinchi",
+     "adashtirma": "Markazdagi somatik tolalar keyinroq"
+    },
+    {
+     "obraz": "Konfet (diabet)",
+     "manosi": "Diabetik CN III falajida qorachiq saqlanadi",
+     "mexanizm": "Vasa nervorum ishemiyasi markazni zararlaydi",
+     "usmle": "Ptoz + 'pastga-tashqariga', qorachiq normal",
+     "adashtirma": "Kengaygan qorachiq = anevrizma/gerniatsiya"
+    },
+    {
+     "obraz": "Protez qo'l (o'z kuchi yo'q)",
+     "manosi": "Qarama-qarshi gemiparez",
+     "mexanizm": "O'sha tomon pedunkul (CST) bosiladi; kesishish pastda",
+     "usmle": "O'ng massa -> chap gemiparez",
+     "adashtirma": "Kesishish - decussatio pyramidum (medulla)"
+    },
+    {
+     "obraz": "Ko'zgu",
+     "manosi": "Kernohan fenomeni - aldovchi belgi",
+     "mexanizm": "Qarshi pedunkul tentoriumga qisiladi",
+     "usmle": "Gemiparez massa bilan bir tomonda",
+     "adashtirma": "Lezyon tomonini qorachiq bo'yicha aniqlang"
+    },
+    {
+     "obraz": "Yarim qora ko'zoynak",
+     "manosi": "PCA bosilishi -> qarama-qarshi gomonim gemianopiya",
+     "mexanizm": "PCA tentorium cheti yonidan o'tadi",
+     "usmle": "Oksipital infarkt gerniatsiyadan keyin",
+     "adashtirma": "ACA - subfalcine"
+    }
+   ],
+   "formula": "Ilmoq chodir chetidan oshadi (uncus, tentorium): avval apelsin po'sti eziladi - katta ko'z (qorachiq o'sha tomonda), qarshi qo'l kuchsizlanadi; ko'zguda hammasi teskari (Kernohan); qora ko'zoynak (PCA); konfetli diabetikda qorachiq omon.",
+   "faktlar": [
+    "Uncus - chakka bo'lagi medial qismi",
+    "Erta: o'sha tomonda qorachiq + qarshi gemiparez",
+    "Parasimpatik tolalar CN III yuzasida",
+    "Kernohan: massa tomonida gemiparez (aldovchi)",
+    "PCA bosilishi -> qarshi gomonim gemianopiya"
+   ],
+   "xatolar": [
+    "Kernohanda lezyonni gemiparez tomoniga qo'yish",
+    "Qorachiq kengaygan CN III falajini diabetik deb hisoblash",
+    "Gemiparez massa tomonida doim bo'ladi deb o'ylash"
+   ]
+  }
  ]
 }

@@ -21330,6 +21330,1010 @@
         "Basilar - locked-in: tetraplegiya, gorizontal qarash yo'q, vertikal va ong saqlanadi. 4 lar qoidasi: medial 4 M, lateral 4 S, qavat - kranial nerv bo'yicha.",
         "AICA - yuz falaji + karlik; PICA (Wallenberg) - nucleus ambiguus; ASA - til lezyonga + qarama-qarshi falaj; Weber - CN III + qarama-qarshi falaj; talamus - poststroke og'riq."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 10-dars: bosh suyagi ichidagi qon quyilishlar (epidural, subdural, subaraxnoid, intraparenximal) va gerniatsiya sindromlari",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/10-lesson_Intracranial_hemorrhage__Eye_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Intracranial hemorrhage: four locations",
+          "bandlar": [
+            "Named by where blood sits relative to the meninges",
+            "Epidural: between skull and dura (artery)",
+            "Subdural: between dura and arachnoid (bridging veins)",
+            "Subarachnoid: in CSF; intraparenchymal: inside the brain"
+          ],
+          "izoh": "🧠 Bosh suyagi ichidagi qon quyilishlarning nomi bitta savolga javob beradi: qon qaysi pardaga nisbatan joylashgan?\n\n🔸 Miya pardalari tashqaridan ichkariga: Dura - Arachnoidea - Pia (\"D-A-P\").\n\n🔸 4 xil qon quyilish:\n• Epidural - suyak bilan dura orasida; manba - arteriya (a. meningea media);\n• Subdural - dura bilan araxnoid orasida; manba - ko'prik venalar;\n• Subaraxnoid - araxnoid bilan pia orasida, likvorga; manba - anevrizma, AVM, travma;\n• Intraparenximal - miya to'qimasining o'zida; asosiy sabab - gipertenziya.\n\n🧭 Darsning yo'li: 1) epidural; 2) subdural; 3) subaraxnoid va asoratlari; 4) intraparenximal; 5) gerniatsiya sindromlari.\n\n💡 USMLE: har vinyetkada 3 ta kalit izlang - manba (arteriya/vena), vaqt kursi (tez/sekin) va KT dagi shakl (linza/yarim oy).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_01.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meninges and the spaces between them",
+          "bandlar": [
+            "Epidural and subdural spaces are only potential spaces",
+            "Subarachnoid space is real: filled with CSF and large arteries",
+            "Arachnoid granulations drain CSF into the superior sagittal sinus",
+            "Falx cerebri: dural fold between the hemispheres"
+          ],
+          "izoh": "🧠 Pardalar orasidagi bo'shliqlarni bilish - qon qayerga yig'ilishini tushunishning kaliti.\n\n🔸 Epidural bo'shliq - normada YO'Q (potensial): kattalarda dura suyakka, ayniqsa choklarda, mahkam yopishgan. Uni faqat bosim ostidagi arterial qon ochadi.\n🔸 Subdural bo'shliq ham potensial: dura va araxnoid orasidagi juda yupqa qavat. Ko'prik venalar aynan shu sohani kesib o'tadi.\n🔸 Subaraxnoid bo'shliq - HAQIQIY bo'shliq: likvor (LCR) va miyaning yirik arteriyalari (Willis halqasi) shu yerda yotadi. Shuning uchun anevrizma yorilsa, qon likvorga quyiladi.\n🔸 Pia mater miya yuzasiga yopishib, egatlarga kiradi.\n\n🔸 Araxnoid granulyatsiyalar (Pacchioni) likvorni sinus sagittalis superior ga o'tkazadi - SAH dan keyingi gidrotsefaliyada muhim (20-post).\n\n🖼 Atlasda (frontal kesim): Dura mater, Arachnoidea, Pia mater, Cavum subarachnoideale, Cavum subdurale, Falx cerebri, Granulatio arachnoidealis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_02.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Epidural hematoma: middle meningeal artery",
+          "bandlar": [
+            "Source: middle meningeal artery (branch of maxillary artery)",
+            "Enters the skull through foramen spinosum",
+            "Usually torn by a temporal bone fracture",
+            "Arterial blood -> fast expansion"
+          ],
+          "izoh": "🩸 Epidural gematomaning klassik manbai - a. meningea media.\n\n🔸 Anatomiyasi: a. carotis externa -> a. maxillaris -> a. meningea media. U bosh suyagiga foramen spinosum orqali kiradi va suyakning ichki yuzasidagi egatlarda (sulci arteriosi) dura bilan suyak orasida tarmoqlanadi.\n\n🔸 Mexanizm: chakka sohasiga zarba -> suyak sinadi -> suyak bo'lagi arteriyani yirtadi -> arterial qon durani suyakdan ko'chirib, epidural bo'shliqni \"ochadi\".\n\n🔸 Nega tez? Qon ARTERIAL bosim ostida oqadi - gematoma daqiqalar-soatlar ichida kattalashadi.\n\n💡 USMLE: \"a. maxillaris shoxi\" deb so'rashsa ham, javob - a. meningea media. Venoz epidural gematoma (sinus yorilishi) kam uchraydi.\n\n🖼 Atlasda (bosh suyagi ichidan): A. meningea media, A. maxillaris interna, A. carotis interna, A. meningea anterior.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Pterion: the thinnest part of the lateral skull",
+          "bandlar": [
+            "H-shaped junction of frontal, parietal, temporal, sphenoid bones",
+            "Thinnest area of the lateral skull",
+            "Anterior branch of the middle meningeal artery runs just inside",
+            "Fracture here -> classic epidural hematoma"
+          ],
+          "izoh": "🦴 Pterion - bosh suyagi yon tomonidagi eng yupqa joy.\n\n🔸 Bu yerda 4 ta suyak uchrashadi: os frontale, os parietale, os temporale (squama) va os sphenoidale (ala magna). Choklar \"H\" harfiga o'xshash shakl hosil qiladi.\n\n🔸 Nega xavfli? Pterionning aynan ichki yuzasida a. meningea media ning oldingi shoxi yotadi. Yupqa suyak oson sinadi va sinish chizig'i arteriyani yirtadi.\n\n🔸 Klinik ssenariy: beysbol to'pi, mushtlashuv yoki yiqilishda chakkaga zarba -> pterion sinishi -> epidural gematoma.\n\n💡 USMLE: \"chakka sohasiga zarbadan keyin\" + \"lucid interval\" = pterion sinishi va a. meningea media.\n\n🖼 Atlasda (fossa temporalis, tashqi tomondan): Angulus sphenoidalis ossis parietalis, Facies temporalis alae magnae ossis sphenoidalis, Facies temporalis ossis frontalis, Squama temporalis - pterion shu burchaklar uchrashgan joyda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_04.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie I (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Epidural hematoma: the lucid interval",
+          "bandlar": [
+            "Brief loss of consciousness at impact",
+            "Recovery: patient talks and seems well ('lucid interval')",
+            "Then rapid deterioration as the hematoma expands",
+            "Not present in every case, but classic on exams"
+          ],
+          "izoh": "⏳ \"Lucid interval\" (yorug' oraliq) - epidural gematomaning eng mashhur belgisi.\n\n🔸 Uch bosqich:\n1) Zarba paytida qisqa hushdan ketish (miya chayqalishi);\n2) Bemor o'ziga keladi, gapiradi, \"yaxshiman\" deydi - lucid interval (bir necha daqiqadan bir necha soatgacha);\n3) Arteriya oqishda davom etadi -> gematoma o'sadi -> bosh og'rig'i, qusish, uyquchanlik -> koma.\n\n🔸 Nega shunday? Dastlabki hushdan ketish - chayqalishdan; keyingi yomonlashuv - o'sib borayotgan massadan. Oraliqda bosim hali kompensatsiyalangan.\n\n⚠️ Lucid interval faqat bir qism bemorlarda bo'ladi; uning yo'qligi epidural gematomani istisno qilmaydi.\n\n💡 USMLE: \"travmadan keyin yaxshi edi, 2 soatdan keyin hushsiz topildi\" -> epidural gematoma, shoshilinch KT va kraniotomiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Epidural hematoma: rapid expansion and herniation",
+          "bandlar": [
+            "Expands under systemic arterial pressure",
+            "Scalp hematoma often marks the fracture site",
+            "Mass effect -> transtentorial (uncal) herniation",
+            "Ipsilateral CN III palsy: dilated, unreactive pupil"
+          ],
+          "izoh": "⚡ Epidural gematoma - neyroxirurgik shoshilinch holat, chunki u juda tez o'sadi.\n\n🔸 Qon arterial bosim ostida yig'iladi -> massa effekti -> o'rta chiziq siljiydi -> chakka bo'lagining medial qismi (uncus) tentorium chetidan pastga suriladi - transtentorial (uncal) gerniatsiya.\n\n🔸 Birinchi belgi - o'sha tomonda CN III bosilishi: qorachiq kengayadi va yorug'likka javob bermaydi (\"blown pupil\"); keyin ptoz, ko'z \"pastga va tashqariga\".\n\n🔸 Boshning tashqi yuzasida ko'pincha subgaleal (teri osti) gematoma bo'ladi - u sinish joyini ko'rsatadi.\n\n💡 USMLE: \"chakkada shish + kengaygan bir tomonlama qorachiq + hushning pasayishi\" -> epidural gematoma, gerniatsiya boshlangan; davolash - zudlik bilan gematomani olib tashlash.\n\n🧭 Gerniatsiya turlari darsning oxirida batafsil (26-36-postlar).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Epidural hematoma on CT: biconvex, stops at sutures",
+          "bandlar": [
+            "Biconvex (lentiform), hyperdense collection",
+            "Does NOT cross suture lines (dura fixed at sutures)",
+            "Can cross the midline/falx (unlike subdural)",
+            "Often with an overlying skull fracture"
+          ],
+          "izoh": "🖥 KT dagi shakl - epidural va subduralni ajratishning eng ishonchli yo'li.\n\n🔸 Epidural gematoma - ikki tomonlama qavariq, LINZA (limon) shaklida, giperdens (oq).\n\n🔸 Nega linza? Dura choklar sohasida suyakka mahkam yopishgan. Qon durani suyakdan ajratadi, lekin chokka yetganda to'xtaydi -> qon yon tomonga yoyilolmay, ichkariga \"bo'rtib\" chiqadi.\n\n🔸 Qoida: epidural gematoma CHOKLARDAN O'TMAYDI. Ammo dura falx bilan birga suyakdan ko'chishi mumkin bo'lgani uchun u o'rta chiziqdan o'tishi mumkin - subdural esa falxdan o'tmaydi.\n\n🔸 Ko'pincha ustida suyak sinishi ko'rinadi.\n\n💡 USMLE eslatma: \"Linza - Lucid - Arteriya\" (epidural); \"Luna - Leksa (keksalar) - Vena\" (subdural).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Subdural hematoma: rupture of bridging veins",
+          "bandlar": [
+            "Bridging veins: cortex surface -> dural venous sinuses",
+            "Cross the subdural space -> torn by shearing forces",
+            "Venous, low-pressure bleed -> slower course",
+            "Main drainage target: superior sagittal sinus"
+          ],
+          "izoh": "🩸 Subdural gematomaning manbai - ko'prik venalar (bridging veins).\n\n🔸 Anatomiya: miya yuzasidagi venalar (vv. cerebri superiores) subdural bo'shliqni kesib o'tib, dura sinuslariga - asosan sinus sagittalis superior ga quyiladi. Ular \"ko'prik\" kabi miyani dura bilan bog'laydi.\n\n🔸 Mexanizm: tezlanish-sekinlashish (acceleration-deceleration) paytida miya bosh suyagi ichida siljiydi, dura esa joyida qoladi -> ko'prik venalar tortilib uziladi.\n\n🔸 Qon VENOZ, bosimi past -> gematoma sekinroq yig'iladi: o'tkir holda soatlar, surunkali holda kunlar-haftalar.\n\n💡 USMLE: \"arteriya\" deb o'ylamang - subdural = vena, epidural = arteriya.\n\n🖼 Atlasda (sagittal kesim): Sinus sagittalis superior, Sinus sagittalis inferior, Falx cerebri, Sinus rectus, V. cerebri magna, Sinus transversus - ko'prik venalar shu sinuslarga quyiladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_08.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Acute subdural hematoma",
+          "bandlar": [
+            "Follows high-energy trauma (falls, car crashes)",
+            "Hyperdense (bright) crescent on CT",
+            "Often with underlying brain contusion -> high mortality",
+            "Anticoagulation increases the risk"
+          ],
+          "izoh": "⚡ O'tkir subdural gematoma - kuchli travmadan keyin.\n\n🔸 Sabab: yuqori energiyali zarba - avtohalokat, balanddan yiqilish, kuchli zarba. Ko'prik venalar ko'plab uziladi.\n\n🔸 KT: yarim oy shaklidagi GIPERDENS (oq) qon, miya yuzasi bo'ylab yoyilgan.\n\n🔸 Klinika: travmadan keyin hush darhol yoki tez pasayadi, o'choqli belgilar, bosh og'rig'i. Ko'pincha ostidagi miya to'qimasi ham ezilgan (kontuziya) - shuning uchun o'lim darajasi epiduraldan ham yuqori bo'lishi mumkin.\n\n🔸 Antikoagulyant (varfarin va b.) qabul qiluvchilarda kichik zarba ham katta gematoma beradi.\n\n💡 USMLE: o'tkir subdural - giperdens yarim oy; surunkali - gipodens yarim oy (keyingi post).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Chronic subdural hematoma: atrophy stretches the veins",
+          "bandlar": [
+            "Elderly, chronic alcohol use: brain atrophy",
+            "Atrophy stretches bridging veins -> torn by minor trauma",
+            "Hypodense (dark) crescent on CT",
+            "Slow onset: confusion, headache, 'dementia-like' picture"
+          ],
+          "izoh": "🧓 Surunkali subdural gematoma - keksalar va alkogoliklar kasalligi.\n\n🔸 Nega aynan ular? Miya atrofiyasi (kichrayishi) -> miya bilan dura orasidagi masofa ortadi -> ko'prik venalar tarang tortiladi (\"taranglashgan ko'prik\"). Endi yengil zarba, hatto boshni keskin burish ham ularni uzadi. Ko'pincha bemor travmani eslamaydi.\n\n🔸 Venoz qon sekin yig'iladi -> belgilar kunlar-haftalar davomida paydo bo'ladi: bosh og'rig'i, chalkashlik, xotira pasayishi, yurish buzilishi. Bu ko'pincha demensiya yoki insult deb adashtiriladi.\n\n🔸 KT: GIPODENS (qoramtir) yarim oy - eski qon parchalangan.\n\n💡 USMLE: \"80 yoshli, bir necha hafta ichida asta chalkashlik kuchaygan, bir necha marta yiqilgan\" -> surunkali subdural gematoma. Bu demensiyaning davolanadigan sababi!",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Shaken baby syndrome",
+          "bandlar": [
+            "Violent shaking -> acceleration-deceleration of the head",
+            "Bridging veins tear -> subdural hematoma",
+            "Classic triad: subdural hematoma, retinal hemorrhages, encephalopathy",
+            "Look for rib/long-bone fractures: suspect child abuse"
+          ],
+          "izoh": "👶 \"Silkitilgan chaqaloq\" sindromi - bolalarda subdural gematomaning muhim sababi.\n\n🔸 Mexanizm: chaqaloqning boshi tanasiga nisbatan katta va og'ir, bo'yin mushaklari kuchsiz. Kuchli silkitishda bosh oldinga-orqaga \"qamchidek\" harakatlanadi -> ko'prik venalar uziladi -> subdural gematoma.\n\n🔸 Klassik uchlik: subdural gematoma + retinal qon quyilishlar + ensefalopatiya (uyquchanlik, tutqanoq, qusish). Ko'pincha qovurg'a sinishlari ham topiladi.\n\n🔸 Tashqi jarohat belgilari bo'lmasligi mumkin - shuning uchun bu tashxis oson o'tkazib yuboriladi.\n\n💡 USMLE: \"tushuntirib bo'lmaydigan subdural gematoma + retinal qon quyilish\" bo'lgan go'dak -> bolaga nisbatan zo'ravonlik (abuse) ga shubha; xabar berish shart.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Subdural hematoma on CT: crescent that crosses sutures",
+          "bandlar": [
+            "Crescent-shaped (concave inner border)",
+            "Crosses suture lines",
+            "Does NOT cross the falx or tentorium",
+            "Midline shift is common"
+          ],
+          "izoh": "🖥 Subdural gematomaning KT dagi shakli - YARIM OY (o'roq).\n\n🔸 Nega yarim oy? Subdural bo'shliqda choklarga yopishish yo'q. Qon miya yuzasi bo'ylab erkin yoyiladi va yarim shar ustini \"qoplaydi\" - ichki chegarasi miya yuzasiga mos ravishda botiq.\n\n🔸 Qoidalar:\n• CHOKLARDAN O'TADI (epiduraldan farqi);\n• falx va tentoriumdan O'TMAYDI - chunki ular dura burmalari, subdural bo'shliq ularning ikki tomonida alohida;\n• o'rta chiziq siljishi (midline shift) tez-tez uchraydi: falx va qorinchalar qarama-qarshi tomonga suriladi.\n\n🔸 Yupqa gematoma ham katta siljish bersa, ostidagi miya shishgan bo'ladi.\n\n💡 USMLE: rasm savollarida avval shaklga qarang: linza -> epidural; yarim oy -> subdural.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "'Acute on chronic' subdural hematoma",
+          "bandlar": [
+            "Blood density changes with time on CT",
+            "0-3 days hyperdense; ~1-3 weeks isodense; >3 weeks hypodense",
+            "Fresh bleed into an old collection -> mixed density",
+            "Isodense stage is easy to miss on CT"
+          ],
+          "izoh": "🔁 \"Surunkali ustiga o'tkir\" - eski subdural gematoma ichiga yangi qon quyilishi.\n\n🔸 Qonning KT dagi rangi vaqt bilan o'zgaradi:\n• 0-3 kun - giperdens (oq), gemoglobin zich;\n• ~1-3 hafta - izodens (miya bilan bir xil), shuning uchun osonlik bilan o'tkazib yuboriladi;\n• 3 haftadan keyin - gipodens (qoramtir), qon parchalanib suyuqlanadi.\n\n🔸 Surunkali gematoma ichida mo'rt yangi tomirlar (membranalar) bo'ladi -> kichik zarba yoki o'z-o'zidan qayta qon ketadi. KT da: qoramtir eski qon fonida oq yangi qon qatlami (aralash zichlik).\n\n🔸 Klinika: asta yomonlashib borayotgan keksa bemorda to'satdan keskin yomonlashuv.\n\n💡 USMLE: aralash zichlikdagi yarim oy = acute-on-chronic subdural gematoma; xavf omillari - keksalik, alkogolizm, antikoagulyantlar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Epidural vs subdural: side-by-side",
+          "bandlar": [
+            "Epidural: artery, lens, lucid interval, stops at sutures",
+            "Subdural: veins, crescent, crosses sutures",
+            "Epidural: young, temporal fracture; subdural: elderly, alcoholics",
+            "Both can cause midline shift and herniation"
+          ],
+          "izoh": "⚖️ Imtihonda eng ko'p solishtiriladigan juftlik.\n\n🔸 EPIDURAL:\n• joyi - suyak va dura orasida;\n• manba - a. meningea media (arteriya);\n• sabab - chakka suyagi (pterion) sinishi;\n• KT - ikki tomonlama qavariq linza, choklardan o'tmaydi;\n• kurs - tez, lucid interval.\n\n🔸 SUBDURAL:\n• joyi - dura va araxnoid orasida;\n• manba - ko'prik venalar;\n• sabab - tezlanish-sekinlashish; keksalar, alkogoliklar, silkitilgan chaqaloq;\n• KT - yarim oy, choklardan o'tadi, falxdan o'tmaydi;\n• kurs - sekinroq (surunkali shakli haftalar).\n\n🧠 Eslatma: \"Arteriya - tez, linza; vena - sekin, oy\".\n\n💡 USMLE: ikkalasi ham massa effekti va gerniatsiya beradi - farqni manba va shakl hal qiladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Subarachnoid hemorrhage: causes",
+          "bandlar": [
+            "Blood in the CSF between arachnoid and pia",
+            "Trauma: most common cause overall",
+            "Ruptured saccular (berry) aneurysm: most common non-traumatic cause",
+            "Also arteriovenous malformation (AVM)"
+          ],
+          "izoh": "🩸 Subaraxnoid qon ketish (SAH) - qon likvor to'la bo'shliqqa, egat va sisternalarga quyiladi.\n\n🔸 Sabablar:\n• Travma - umuman olganda eng ko'p sabab;\n• Sakkulyar (\"berry\" - rezavor) anevrizma yorilishi - travmasiz (spontan) SAH ning eng ko'p sababi;\n• Arteriovenoz malformatsiya (AVM) - ayniqsa yoshlarda.\n\n🔸 Nega aynan subaraxnoid bo'shliq? Willis halqasi va uning shoxlari shu bo'shliqda yotadi. Anevrizma yorilsa, arterial qon to'g'ridan-to'g'ri likvorga otiladi.\n\n🔸 Berry anevrizma xavf omillari: autosom-dominant polikistoz buyrak kasalligi (ADPKD), Ehlers-Danlos, Marfan sindromi, gipertenziya, chekish, keksalik.\n\n💡 USMLE: \"ADPKD bilan bemor + to'satdan kuchli bosh og'rig'i\" -> berry anevrizma yorilishi, SAH.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Berry aneurysms: where they form",
+          "bandlar": [
+            "Form at arterial branch points of the circle of Willis",
+            "Most common: anterior communicating artery (ACom)",
+            "ACom aneurysm may compress the optic chiasm -> bitemporal hemianopia",
+            "PCom aneurysm -> CN III palsy with a dilated pupil"
+          ],
+          "izoh": "📍 Sakkulyar anevrizmalar Willis halqasining shoxlanish joylarida - tomir devorining media qavati eng zaif joyda paydo bo'ladi.\n\n🔸 Eng ko'p joy - a. communicans anterior (ACA bilan tutashgan joy). Yorilmagan katta ACom anevrizmasi chiasma opticum ni bosib, bitemporal gemianopiya berishi mumkin.\n\n🔸 A. communicans posterior (ICA bilan tutashgan joy) anevrizmasi yonidan o'tuvchi N. oculomotorius ni bosadi -> ptoz, ko'z \"pastga va tashqariga\", KENGAYGAN qorachiq (tashqi bosim parasimpatik tolalarni birinchi zararlaydi - 32-post).\n\n🔸 Boshqa joylar: MCA bifurkatsiyasi, basilar arteriya uchi.\n\n💡 USMLE: \"qorachiq kengaygan CN III falaji + bosh og'rig'i\" -> PCom anevrizmasi; \"qorachiq saqlangan CN III falaji\" -> diabetik (ishemik) neyropatiya.\n\n🖼 Atlasda (yuqoridan, miya olingan): A. communicans anterior, A. cerebri anterior, A. carotis interna, A. communicans posterior, A. cerebri media, A. basilaris.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_16.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Subarachnoid hemorrhage: 'worst headache of my life'",
+          "bandlar": [
+            "Sudden 'thunderclap' headache, maximal within seconds",
+            "Neck stiffness (meningismus), nausea, vomiting",
+            "Possible brief loss of consciousness or seizure",
+            "First test: noncontrast head CT"
+          ],
+          "izoh": "⚡ SAH ning klassik shikoyati: \"hayotimdagi eng kuchli bosh og'rig'i\".\n\n🔸 Xususiyatlari: juda TEZ boshlanadi - bir necha soniyada eng yuqori darajaga yetadi (\"thunderclap\", momaqaldiroq kabi). Ko'pincha zo'riqish, jinsiy aloqa yoki og'ir ko'tarish paytida.\n\n🔸 Qo'shimcha belgilar:\n• ensa mushaklari rigidligi - likvordagi qon pardalarni ta'sirlaydi (meningizm);\n• ko'ngil aynishi, qusish, fotofobiya;\n• qisqa hushdan ketish yoki tutqanoq;\n• o'choqli belgilar ko'pincha bo'lmaydi.\n\n🔸 Tekshiruv: birinchi - kontrastsiz KT (egat va sisternalarda qon). KT manfiy bo'lsa, lekin shubha kuchli - lyumbal punksiya.\n\n💡 USMLE: \"to'satdan eng kuchli bosh og'rig'i + ensa qotishi, isitma yo'q\" -> SAH; isitma bilan sekin boshlansa - meningit haqida o'ylang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Lumbar puncture in SAH: bloody or xanthochromic",
+          "bandlar": [
+            "CSF is bloody in all tubes (does not clear)",
+            "Xanthochromia: yellow supernatant from bilirubin",
+            "Appears several hours (~12 h) after the bleed",
+            "Traumatic tap: blood decreases tube 1 -> 4, no xanthochromia"
+          ],
+          "izoh": "🧪 KT da qon ko'rinmasa, lyumbal punksiya SAH ni tasdiqlaydi.\n\n🔸 SAH da likvor:\n• qonli - eritrotsitlar 1-probirkadan 4-probirkagacha deyarli kamaymaydi;\n• ksantoxromik - sentrifugadan keyin ustki suyuqlik SARIQ. \"Ksanto\" - yunoncha sariq. Eritrotsitlar parchalanadi -> gemoglobin -> bilirubin. Bu jarayon bir necha soat (taxminan 12 soat) oladi.\n\n🔸 Travmatik punksiya (igna tomirga tegsa): qon 1-probirkadan 4-ga qarab kamayadi va ksantoxromiya bo'lmaydi.\n\n🔸 Shuning uchun ksantoxromiya - qon igna bilan emas, oldinroq likvorga tushganining isboti.\n\n💡 USMLE: \"likvor sariq, eritrotsitlar barcha probirkalarda bir xil\" -> SAH. Lekin bosh ichi bosimi yuqori bo'lsa va massa bo'lsa, punksiyadan oldin KT shart (gerniatsiya xavfi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "SAH complications: vasospasm and rebleeding",
+          "bandlar": [
+            "Vasospasm 3-10 days after the bleed -> ischemic infarct",
+            "Caused by blood breakdown products around arteries",
+            "Nimodipine (Ca2+ channel blocker) prevents/reduces vasospasm",
+            "Rebleeding risk is highest early: secure the aneurysm (clip/coil)"
+          ],
+          "izoh": "⏱ SAH dan keyingi ikki xavfli asorat.\n\n🔸 1) VAZOSPAZM:\n• qon parchalanish mahsulotlari (oksigemoglobin va b.) subaraxnoid bo'shliqdagi arteriyalarni toraytiradi;\n• odatda 3-10 kunda (cho'qqisi ~7-kun) boshlanadi;\n• oqibat - kechikkan ishemik infarkt: bemor yaxshilanayotgan edi, keyin yangi o'choqli belgi paydo bo'ladi;\n• profilaktika - nimodipin (kalsiy kanal blokatori).\n\n🔸 2) QAYTA QON KETISH:\n• yopilmagan anevrizma yana yoriladi; xavf eng ko'p birinchi kunlarda (ayniqsa birinchi 24 soat), o'lim darajasi juda yuqori;\n• oldini olish - anevrizmani tezda yopish (kliplash yoki endovaskulyar koil).\n\n🧠 \"Nimodipine nips vasospasm\" - nimodipin spazmni \"chimchilab\" to'xtatadi.\n\n💡 USMLE: \"SAH dan 6 kun keyin yangi gemiparez\" -> vazospazm.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_19.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "SAH complication: hydrocephalus",
+          "bandlar": [
+            "Communicating: blood blocks arachnoid granulations",
+            "Obstructive: clot blocks ventricular outflow (aqueduct, 4th ventricle)",
+            "Presents with drowsiness, headache, enlarging ventricles",
+            "Treatment: CSF drainage (external ventricular drain/shunt)"
+          ],
+          "izoh": "💧 SAH gidrotsefaliya xavfini oshiradi - likvor aylanishi buziladi.\n\n🔸 Likvor yo'li: qorinchalar -> Silviy suv yo'li -> IV qorincha -> subaraxnoid bo'shliq -> araxnoid granulyatsiyalar -> sinus sagittalis superior (vena qoni).\n\n🔸 Ikki turi:\n• Kommunikatsiyalanuvchi - qon va fibrin araxnoid granulyatsiyalarni \"tiqib\" qo'yadi, likvor so'rilmaydi; qorinchalar bir-biri bilan aloqada qoladi;\n• Obstruktiv (nokommunikatsiyalanuvchi) - qon laxtasi qorinchalar ichida oqimni to'sadi (masalan, suv yo'li yoki IV qorincha teshiklari).\n\n🔸 Belgilar: uyquchanlik, bosh og'rig'i kuchayishi, KT da qorinchalar kattalashuvi. O'tkir yoki haftalar o'tib rivojlanishi mumkin.\n\n🔸 Davolash - likvorni chiqarish (tashqi ventrikulyar drenaj, keyin shunt).\n\n🖼 Atlasda: Granulatio arachnoidealis [Pacchioni], Sinus sagittalis superior, Cavum subarachnoideale, Dura mater encephali.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_20.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Intraparenchymal hemorrhage: causes",
+          "bandlar": [
+            "Main cause: systemic hypertension",
+            "Others: amyloid angiopathy, AVM, vasculitis, neoplasm",
+            "Can follow reperfusion of an ischemic stroke",
+            "Sudden focal deficit + headache, vomiting, ↓ consciousness"
+          ],
+          "izoh": "🧠 Intraparenximal qon quyilish - qon miya to'qimasining o'ziga quyiladi (gemorragik insult).\n\n🔸 Asosiy sabab - surunkali GIPERTENZIYA.\n\n🔸 Boshqa sabablar:\n• serebral amiloid angiopatiya - keksalarda takroriy \"bo'lak\" (lobar) qon quyilishlar;\n• arteriovenoz malformatsiya (AVM);\n• vaskulit;\n• o'sma (neoplazma);\n• ishemik insultdan keyingi reperfuziya - gemorragik transformatsiya.\n\n🔸 Klinika: to'satdan o'choqli belgi (masalan, gemiparez) + bosh og'rig'i, qusish, hushning pasayishi - bular bosh ichi bosimi oshganini ko'rsatadi. Ishemik insultdan klinik jihatdan ajratib bo'lmaydi - KT kerak.\n\n💡 USMLE: \"uzoq yillik nazoratsiz gipertenziya + to'satdan gemiparez + qusish\" -> gipertenziv intraparenximal qon quyilish (putamen).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Charcot-Bouchard microaneurysms",
+          "bandlar": [
+            "Chronic hypertension damages small penetrating arteries",
+            "Lipohyalinosis -> weak wall -> microaneurysm -> rupture",
+            "Lenticulostriate arteries (from MCA) are most affected",
+            "Same vessels cause lacunar infarcts when they occlude"
+          ],
+          "izoh": "🎈 Charcot-Bouchard mikroanevrizmalari - gipertenziv qon quyilishning mexanizmi.\n\n🔸 Qaysi tomirlar? Mayda, chuqur kiruvchi (penetrating) arteriyalar, ayniqsa a. cerebri media dan to'g'ri burchak ostida chiquvchi aa. lenticulostriatae. Ular katta arteriyadan to'g'ridan-to'g'ri yuqori bosimni oladi.\n\n🔸 Mexanizm: surunkali gipertenziya -> tomir devorida lipogialinoz (devor qalinlashib, mo'rtlashadi) -> devor zaif joyda bo'rtib chiqadi (mikroanevrizma, diametri <1 mm) -> yorilish -> qon quyilish.\n\n🔸 Bir xil tomirlar - ikki xil oqibat:\n• tiqilsa -> lakunar infarkt (sof motor insult);\n• yorilsa -> intraparenximal qon quyilish.\n\n💡 USMLE: Charcot-Bouchard (gipertenziya, mayda tomirlar, qon quyilish) ni berry anevrizma (Willis halqasi, SAH) bilan adashtirmang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypertensive hemorrhage: typical locations",
+          "bandlar": [
+            "Most common: putamen / globus pallidus (lenticulostriate)",
+            "Then internal capsule, thalamus, pons, cerebellum",
+            "Putamen/internal capsule bleed -> contralateral hemiparesis",
+            "Cerebellar bleed: ataxia, vomiting; may need surgery"
+          ],
+          "izoh": "📍 Gipertenziv qon quyilishning sevimli joylari - chuqur tuzilmalar.\n\n🔸 Tartib (eng ko'pidan):\n1) Putamen / globus pallidus (bazal yadrolar) - aa. lenticulostriatae;\n2) Ichki kapsula;\n3) Talamus;\n4) Pons;\n5) Miyacha.\n\n🔸 Klinik farqlar:\n• Putamen + ichki kapsula -> qarama-qarshi gemiparez, gemianesteziya;\n• Talamus -> qarama-qarshi sezgi yo'qolishi;\n• Pons -> koma, \"nuqtasimon\" qorachiqlar, tetraplegiya;\n• Miyacha -> ataksiya, bosh aylanishi, qusish; IV qorinchani bosib, gidrotsefaliya va ustun bosilishi mumkin.\n\n💡 USMLE: \"chuqur\" qon quyilish -> gipertenziya; \"yuzaki, bo'lak\" qon quyilish keksada -> amiloid angiopatiya.\n\n🖼 Atlasda (frontal kesim): Putamen, Globus pallidus, Capsula interna, Caput nuclei caudati, Claustrum, Insula.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_23.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Cerebral amyloid angiopathy",
+          "bandlar": [
+            "Beta-amyloid deposits in cortical/leptomeningeal vessel walls",
+            "Recurrent LOBAR hemorrhages in older adults",
+            "Congo red: apple-green birefringence",
+            "Associated with Alzheimer disease"
+          ],
+          "izoh": "🧓 Serebral amiloid angiopatiya (CAA) - keksalarda gipertenziyasiz qon quyilishning muhim sababi.\n\n🔸 Mexanizm: beta-amiloid oqsili po'stloq va leptomeningeal (yuzaki) mayda arteriyalar devoriga cho'kadi -> devor mo'rt bo'ladi -> yoriladi.\n\n🔸 Xususiyat: qon quyilish LOBAR - miya bo'laklarining yuzasida (po'stloq, po'stloq osti), chuqur yadrolarda emas. Tez-tez qaytalanadi, turli bo'laklarda.\n\n🔸 Gistologiya: Kongo qizil bo'yog'i bilan qutblangan nurda \"olma-yashil\" nur sindirish.\n\n🔸 Alzheimer kasalligi bilan bog'liq (bir xil beta-amiloid).\n\n💡 USMLE: \"75 yoshli, normotenziv, oldin ham boshqa bo'lakda qon quyilgan, endi oksipital bo'lakda yangi gematoma\" -> amiloid angiopatiya. Gipertenziya - chuqur (putamen); amiloid - yuzaki (lobar).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Other causes of intraparenchymal hemorrhage",
+          "bandlar": [
+            "AVM: direct artery-to-vein shunt, bleeds in young people",
+            "Vasculitis: inflamed, weakened vessel walls",
+            "Neoplasm: fragile tumor vessels (metastases, glioblastoma)",
+            "Reperfusion: hemorrhagic transformation of ischemic stroke"
+          ],
+          "izoh": "🔎 Gipertenziya va amiloiddan tashqari sabablar - ayniqsa yosh, normotenziv bemorda.\n\n🔸 Arteriovenoz malformatsiya (AVM): arteriyalar kapillyar to'rsiz to'g'ridan-to'g'ri venalarga ulanadi. Venalar arterial bosimga moslashmagan -> yoriladi. Yoshlarda spontan qon quyilish va tutqanoqning muhim sababi.\n\n🔸 Vaskulit: tomir devori yallig'lanib zaiflashadi.\n\n🔸 O'sma: o'smaning yangi hosil bo'lgan tomirlari mo'rt; metastazlar (melanoma, buyrak, o'pka raki) va glioblastoma ko'proq qon ketadi.\n\n🔸 Reperfuziya shikasti: ishemik insultdan keyin qon oqimi tiklansa, shikastlangan tomirlardan qon sizadi - gemorragik transformatsiya (tPA dan keyin xavf ortadi).\n\n💡 USMLE: \"25 yoshli normotenziv, lobar qon quyilish\" -> AVM ni qidiring (angiografiya).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Herniation: the skull is a closed box",
+          "bandlar": [
+            "Fixed skull volume: brain + blood + CSF (Monro-Kellie)",
+            "A growing mass raises ICP and pushes brain through openings",
+            "Rigid dural partitions: falx cerebri, tentorium cerebelli",
+            "Exits: under the falx, through tentorial notch, foramen magnum"
+          ],
+          "izoh": "📦 Gerniatsiya - miya to'qimasining bosim ostida bir bo'linmadan ikkinchisiga siqib chiqarilishi.\n\n🔸 Bosh suyagi - yopiq quti. Ichida 3 komponent: miya, qon, likvor (Monro-Kellie qoidasi). Biri (gematoma, o'sma, shish) kattalashsa, boshqalari biroz siqiladi; zaxira tugagach, bosim keskin oshadi.\n\n🔸 Dura burmalari \"devor\" vazifasini bajaradi:\n• falx cerebri - ikki yarim shar orasida;\n• tentorium cerebelli - katta miya va miyacha orasida, o'rtasida incisura tentorii (miya ustuni o'tadigan teshik).\n\n🔸 4 asosiy gerniatsiya: 1) subfalcine (cingulate); 2) markaziy (pastga) transtentorial; 3) uncal transtentorial; 4) tonsillar (foramen magnum).\n\n💡 USMLE: gerniatsiya belgilariga Cushing triadasi ham qo'shiladi - gipertenziya, bradikardiya, nafasning buzilishi.\n\n🖼 Atlasda: Tentorium cerebelli, Incisura tentorii, Falx cerebri, N. oculomotorius, Fossa cranii media.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_26.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Subfalcine (cingulate) herniation",
+          "bandlar": [
+            "Cingulate gyrus pushed under the falx cerebri",
+            "Can compress the anterior cerebral artery (ACA)",
+            "ACA infarct -> contralateral leg weakness",
+            "Most common herniation; often seen as midline shift"
+          ],
+          "izoh": "↔️ Subfalcine (cingulate) gerniatsiya - eng ko'p uchraydigan turi.\n\n🔸 Nima bo'ladi? Bir yarim shardagi massa (gematoma, o'sma) gyrus cinguli ni falx cerebri ning pastki erkin chetidan qarama-qarshi tomonga suradi. KT da bu o'rta chiziq siljishi sifatida ko'rinadi.\n\n🔸 Asorat: falx ostidan o'tuvchi a. cerebri anterior (ACA) bosilib qolishi mumkin -> ACA hududida infarkt.\n\n🔸 Klinika: ACA yarim sharning medial yuzasini ta'minlaydi - u yerda homunkulusning OYOQ sohasi joylashgan. Natija: qarama-qarshi oyoqda kuchsizlik (va sezgi buzilishi), ba'zan siydik tuta olmaslik.\n\n💡 USMLE: \"katta frontal o'sma, keyin qarama-qarshi oyoqda kuchsizlik paydo bo'ldi\" -> subfalcine gerniatsiya, ACA bosilishi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Central (downward) transtentorial herniation",
+          "bandlar": [
+            "Both hemispheres push the diencephalon and brainstem down",
+            "Brainstem descends; basilar artery is relatively fixed",
+            "Paramedian basilar branches stretch and tear",
+            "Result: Duret hemorrhages - usually fatal"
+          ],
+          "izoh": "⬇️ Markaziy (pastga) transtentorial gerniatsiya - diffuz yoki ikki tomonlama bosim oshganda.\n\n🔸 Mexanizm: ikkala yarim shar ham shishganda (diffuz miya shishi, katta gematoma) oraliq miya va miya ustuni incisura tentorii orqali kaudal (pastga) suriladi.\n\n🔸 A. basilaris o'z joyida nisbatan qotib turadi (Willis halqasiga bog'langan), miya ustuni esa pastga tushadi -> basilar arteriyaning paramedian shoxlari taranglashib yoriladi -> o'rta miya va pons o'rta chizig'ida qon quyilishlar (Duret qon quyilishlari).\n\n🔸 Klinika: hushning chuqur pasayishi, qorachiqlar avval kichik, keyin o'rtacha qotgan, deserebratsion holat, nafas buzilishi. Odatda o'lim bilan tugaydi.\n\n💡 USMLE: \"travmadan keyin pastga gerniatsiya + o'rta miya/pons o'rta chizig'ida qon\" -> Duret qon quyilishlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_28.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Duret hemorrhages: secondary brainstem bleeding",
+          "bandlar": [
+            "Small hemorrhages in the midbrain and upper pons",
+            "From traumatic downward displacement of the brainstem",
+            "Also called secondary brainstem hemorrhage",
+            "Sign of terminal herniation; usually fatal"
+          ],
+          "izoh": "🔴 Duret qon quyilishlari - miya ustunidagi ikkilamchi qon quyilish.\n\n🔸 Joyi: o'rta miya (mesencephalon) va pons ning yuqori qismi, odatda o'rta chiziq yaqinida (paramedian), kichik o'choqlar ko'rinishida.\n\n🔸 Nega \"ikkilamchi\"? Birlamchi shikast boshqa joyda (supratentorial gematoma yoki shish). Ustun pastga siljiganda uni ta'minlovchi paramedian perforant arteriyalar cho'zilib yirtiladi - qon quyilish shu siljishning natijasi.\n\n🔸 Kam uchraydi, lekin gerniatsiyaning so'nggi bosqichini ko'rsatadi: koma, nafas va yurak faoliyati buzilishi. Ko'pincha o'lim bilan tugaydi.\n\n💡 USMLE: \"miya ustunida qon, lekin ustunning o'zida birlamchi travma yo'q, supratentorial katta massa bor\" -> Duret.\n\n🖼 Atlasda (median kesim): Pons [Varoli], Aquaeductus cerebri, Lamina quadrigemina, Corpus mamillare, Fossa interpeduncularis, Nervus oculomotorius.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_29.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Uncal herniation: the uncus and the tentorial notch",
+          "bandlar": [
+            "Uncus = medial part of the temporal lobe (parahippocampal gyrus)",
+            "Lateral mass pushes the uncus over the tentorial edge",
+            "Uncus compresses CN III, cerebral peduncle, PCA",
+            "Typical of epidural hematoma and temporal masses"
+          ],
+          "izoh": "🧠 Uncal (transtentorial) gerniatsiya - imtihonda eng ko'p so'raladigan tur.\n\n🔸 Uncus - chakka bo'lagi medial yuzasidagi gyrus parahippocampalis ning oldingi ilmoqsimon uchi. U tentorium cerebelli ning erkin cheti (incisura tentorii) yonida turadi.\n\n🔸 Chakka sohasidagi massa (epidural gematoma, o'sma) uncusni medial va pastga, tentorium cheti ustidan suradi. Bu joyda yonma-yon:\n• N. oculomotorius (CN III) - o'rta miyadan chiqib, tentorium cheti yonidan o'tadi;\n• pedunculus cerebri (kortikospinal yo'l);\n• a. cerebri posterior (PCA) - bosilsa, qarama-qarshi gomonim gemianopiya.\n\n💡 USMLE: uncal gerniatsiyani lateral massa beradi, markaziy gerniatsiyani diffuz shish.\n\n🖼 Atlasda (miya asosi pastdan): Uncus [gyri hippocampi], Gyrus hippocampi, Pedunculus cerebri, N. oculomotorius, Fossa interpeduncularis, Corpus mamillare.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_30.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CN III at the tentorial edge",
+          "bandlar": [
+            "CN III exits the midbrain between PCA and superior cerebellar artery",
+            "Runs along the free edge of the tentorium",
+            "Herniating uncus compresses it first",
+            "Early sign: ipsilateral fixed, dilated pupil"
+          ],
+          "izoh": "👁 Nega uncal gerniatsiyaning birinchi belgisi - qorachiq?\n\n🔸 N. oculomotorius o'rta miyaning old yuzasidan (fossa interpeduncularis) chiqadi, a. cerebri posterior va a. cerebelli superior orasidan o'tib, tentorium cerebelli ning erkin cheti bo'ylab oldinga - sinus cavernosus tomon ketadi.\n\n🔸 Uncus aynan shu chetdan oshib tushganda, birinchi bo'lib CN III ni ezadi.\n\n🔸 Ketma-ketlik:\n1) qorachiq kengayadi, yorug'likka sust/yo'q reaksiya (parasimpatik tolalar);\n2) keyin ptoz;\n3) ko'z \"pastga va tashqariga\" (faqat CN IV va CN VI ishlaydi).\n\n🔸 Qorachiq - o'sha (ipsilateral) tomonda: massa qaysi tomonda bo'lsa, o'sha tomondagi CN III bosiladi.\n\n💡 USMLE: hushsiz bemorda bir tomonlama kengaygan qotgan qorachiq - shu tomonda massa va gerniatsiya, deb o'ylang.\n\n🖼 Atlasda (dura yuqoridan): N. oculomotorius, N. trochlearis, N. trigeminus, N. abducens, Tentorium cerebelli, Chiasma opticum.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_31.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Why the pupil goes first: parasympathetic fibers on the outside",
+          "bandlar": [
+            "Pupillomotor parasympathetic fibers run on the surface of CN III",
+            "External compression (uncus, PCom aneurysm) hits them first",
+            "-> dilated pupil precedes ptosis and 'down and out' eye",
+            "Diabetic (ischemic) CN III palsy spares the pupil"
+          ],
+          "izoh": "🎯 CN III ichidagi tolalar joylashuvi - klassik USMLE tushunchasi.\n\n🔸 Nerv ichida:\n• parasimpatik tolalar (Edinger-Westphal yadrosidan -> m. sphincter pupillae) - nervning YUZASIDA (periferiyasida);\n• somatik motor tolalar (ko'z mushaklari, levator) - nervning MARKAZIDA.\n\n🔸 Tashqi bosim (uncal gerniatsiya, PCom anevrizmasi) avval yuzadagi tolalarni ezadi -> qorachiq kengayadi (\"blown pupil\"), keyin ptoz va ko'z harakati buziladi.\n\n🔸 Ichki ishemiya (diabet, gipertenziya - vasa nervorum zararlanadi) avval markazdagi tolalarni zararlaydi, yuzadagilar atrofdagi tomirlardan qon oladi -> ptoz va \"pastga-tashqariga\" ko'z, lekin qorachiq NORMAL.\n\n💡 USMLE: \"CN III falaji + kengaygan qorachiq\" -> kompressiya (shoshilinch!); \"CN III falaji + qorachiq saqlangan, diabet\" -> mikrovaskulyar ishemiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Uncal herniation: early signs",
+          "bandlar": [
+            "Ipsilateral 'blown' pupil (CN III compression)",
+            "Contralateral hemiparesis (ipsilateral peduncle compressed)",
+            "Corticospinal tract decussates below, in the medulla",
+            "PCA compression -> contralateral homonymous hemianopia"
+          ],
+          "izoh": "🚨 Erta uncal gerniatsiya - ikki belgi, ikki tomon.\n\n🔸 1) O'sha tomonda (ipsilateral) kengaygan qorachiq - uncus o'z tomonidagi CN III ni bosadi.\n\n🔸 2) Qarama-qarshi tomonda gemiparez - uncus o'z tomonidagi pedunculus cerebri ni bosadi. Kortikospinal yo'l o'rta miyada hali kesishmagan (kesishish uzunchoq miya pastida - decussatio pyramidum), shuning uchun kuchsizlik qarama-qarshi tanada.\n\n🔸 Qo'shimcha: a. cerebri posterior bosilsa - oksipital infarkt, qarama-qarshi gomonim gemianopiya.\n\n🧠 Eslatma: \"Qorachiq - o'sha tomonda, falaj - qarshi tomonda\".\n\n📌 Misol: o'ng chakka epidural gematoma -> o'ng qorachiq keng + chap gemiparez.\n\n💡 USMLE: bu klassik juftlik lezyon tomonini to'g'ri ko'rsatadi; keyingi postdagi Kernohan fenomeni esa aldaydi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Late uncal herniation: coma and Kernohan phenomenon",
+          "bandlar": [
+            "Late: coma from midbrain compression",
+            "Brainstem shifted to the opposite side",
+            "Contralateral peduncle pressed against the tentorial edge (Kernohan notch)",
+            "-> hemiparesis on the SAME side as the mass (false localizing)"
+          ],
+          "izoh": "🎭 Kernohan fenomeni - \"aldovchi\" lokalizatsiya belgisi.\n\n🔸 Kech uncal gerniatsiyada massa miya ustunini butunlay qarama-qarshi tomonga suradi. Endi QARAMA-QARSHI tomondagi pedunculus cerebri tentoriumning qarama-qarshi chetiga qisiladi. Peduncle dagi bu iz - \"Kernohan notch\" (Kernohan o'yig'i).\n\n🔸 Natija: shu (qarama-qarshi) pedunkuldagi kortikospinal yo'l zararlanadi -> gemiparez MASSA BILAN BIR TOMONDA (ipsilateral) paydo bo'ladi.\n\n🔸 Masalan: o'ng gematoma -> o'ng qorachiq keng + O'NG gemiparez. Faqat falajga qarab \"lezyon chapda\" deb noto'g'ri xulosa qilish mumkin.\n\n🔸 Kech bosqichda koma (o'rta miyadagi retikulyar formatsiya bosiladi), ba'zan ikkinchi qorachiq ham kengayadi.\n\n💡 USMLE: qorachiq tomoni odatda massa tomonini to'g'riroq ko'rsatadi; gemiparez tomoni Kernohan tufayli adashtirishi mumkin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_34.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cerebellar tonsillar herniation",
+          "bandlar": [
+            "Cerebellar tonsils pushed down through the foramen magnum",
+            "Compress the medulla (cardiorespiratory centers)",
+            "Coma, respiratory arrest, death",
+            "Lumbar puncture with raised ICP can precipitate it"
+          ],
+          "izoh": "⬇️ Tonsillar gerniatsiya - eng xavfli, \"oxirgi eshik\".\n\n🔸 Mexanizm: orqa chuqurchadagi (fossa cranii posterior) bosim oshganda (miyacha gematomasi, o'smasi, shishi) yoki yuqoridan kelgan bosim davom etganda, miyacha bodomchalari (tonsillae cerebelli) foramen magnum orqali pastga siqiladi.\n\n🔸 Ular uzunchoq miyani (medulla oblongata) eza boshlaydi. Medullada nafas va yurak-qon tomir markazlari joylashgan -> nafas to'xtashi, yurak ritmi buzilishi, koma, o'lim.\n\n🔸 Erta belgilar: ensa og'rig'i, bo'yin qotishi, boshni bir tomonga qiyshaytirish; keyin bradikardiya, gipertenziya, nafas buzilishi.\n\n⚠️ Bosh ichi bosimi yuqori bo'lsa (ayniqsa orqa chuqurchada massa), lyumbal punksiya pastdan bosimni tushirib, gerniatsiyani qo'zg'atishi mumkin - avval KT.\n\n💡 USMLE: \"to'satdan nafas to'xtashi + miyacha massasi\" -> tonsillar gerniatsiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Herniation syndromes: summary",
+          "bandlar": [
+            "Subfalcine: cingulate under falx -> ACA -> contralateral leg",
+            "Central: brainstem down -> Duret hemorrhages",
+            "Uncal: ipsilateral CN III + contralateral hemiparesis",
+            "Tonsillar: foramen magnum -> medulla -> respiratory arrest"
+          ],
+          "izoh": "📋 To'rt gerniatsiyani bitta jadvalda eslang (yuqoridan pastga: falx -> tentorium -> foramen magnum).\n\n🔸 1) Subfalcine (cingulate): gyrus cinguli falx ostidan qarama-qarshi tomonga -> ACA bosilishi -> qarama-qarshi oyoq kuchsizligi.\n\n🔸 2) Markaziy (pastga) transtentorial: miya ustuni pastga -> basilar paramedian shoxlar yoriladi -> Duret qon quyilishlari, odatda o'lim.\n\n🔸 3) Uncal transtentorial: uncus tentorium chetidan -> erta: o'sha tomonda kengaygan qorachiq + qarama-qarshi gemiparez; kech: koma, Kernohan fenomeni (o'sha tomonda gemiparez).\n\n🔸 4) Tonsillar: miyacha bodomchalari foramen magnum ga -> medulla bosiladi -> koma, nafas to'xtashi, o'lim.\n\n💡 USMLE: savolda massa joyi (lateral, diffuz, orqa chuqurcha) va birinchi belgi (oyoq, qorachiq, nafas) gerniatsiya turini aytib beradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Intracranial hemorrhage: summary",
+          "bandlar": [
+            "Epidural: MMA, lens, lucid interval; subdural: bridging veins, crescent",
+            "SAH: berry aneurysm/AVM, thunderclap headache, xanthochromia",
+            "SAH: vasospasm 3-10 d (nimodipine), hydrocephalus",
+            "IPH: hypertension (putamen), amyloid angiopathy (lobar)"
+          ],
+          "izoh": "📋 Butun dars bitta postda.\n\n🔸 Epidural: a. meningea media (a. maxillaris shoxi), pterion sinishi; lucid interval; linza, choklardan o'tmaydi; tez o'sadi -> uncal gerniatsiya, CN III falaji.\n\n🔸 Subdural: ko'prik venalar; o'tkir - kuchli travma, giperdens; surunkali - keksalar, alkogoliklar, atrofiya, gipodens; silkitilgan chaqaloq; yarim oy, choklardan o'tadi, o'rta chiziq siljiydi.\n\n🔸 Subaraxnoid: travma, berry anevrizma (ACom eng ko'p), AVM; \"eng kuchli bosh og'rig'i\"; qonli/ksantoxromik likvor; vazospazm 3-10 kun -> nimodipin; gidrotsefaliya.\n\n🔸 Intraparenximal: gipertenziya -> Charcot-Bouchard, putamen > ichki kapsula > talamus > pons > miyacha; amiloid angiopatiya - keksalarda lobar; AVM, vaskulit, o'sma, reperfuziya.\n\n💡 USMLE: manba + vaqt + KT shakli = tashxis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d22_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 19-year-old man is struck on the side of the head by a baseball. He loses consciousness briefly, then wakes up and talks normally. Two hours later he becomes drowsy and his right pupil is dilated. CT shows a biconvex hyperdense collection that does not cross suture lines.",
+          "savol": "Which vessel is the most likely source of bleeding?",
+          "javoblar": [
+            "Middle meningeal artery",
+            "Bridging veins",
+            "Anterior communicating artery",
+            "Lenticulostriate arteries",
+            "Superior sagittal sinus"
+          ],
+          "togri": 0,
+          "izoh": "Chakkaga zarba + lucid interval + linza shakli = epidural gematoma; manba - a. meningea media (a. maxillaris shoxi).",
+          "vinyetka_uz": "19 yoshli yigitning boshining yon tomoniga beysbol to'pi tegdi. U qisqa hushdan ketdi, keyin o'ziga kelib, normal gaplashdi. Ikki soatdan keyin uyquchan bo'lib qoldi, o'ng qorachig'i kengaygan. KT: choklardan o'tmaydigan ikki tomonlama qavariq giperdens to'plam.",
+          "savol_uz": "Qon ketishning eng ehtimoliy manbai qaysi?",
+          "javoblar_uz": [
+            "a. meningea media",
+            "ko'prik venalar",
+            "a. communicans anterior",
+            "lentikulostriar arteriyalar",
+            "yuqori sagittal sinus"
+          ]
+        },
+        {
+          "vinyetka": "A man sustains a skull fracture at the thinnest part of the lateral skull, where the frontal, parietal, temporal and sphenoid bones meet. He develops an epidural hematoma.",
+          "savol": "The injured artery is a direct branch of which vessel?",
+          "javoblar": [
+            "Maxillary artery",
+            "Internal carotid artery",
+            "Superficial temporal artery",
+            "Ophthalmic artery",
+            "Vertebral artery"
+          ],
+          "togri": 0,
+          "izoh": "Pterion ostida a. meningea media yotadi; u a. maxillaris shoxi bo'lib, foramen spinosum orqali kiradi.",
+          "vinyetka_uz": "Erkakda bosh suyagi yon tomonining eng yupqa joyida - peshona, tepa, chakka va ponasimon suyaklar uchrashgan joyda sinish bor. Unda epidural gematoma rivojlandi.",
+          "savol_uz": "Shikastlangan arteriya qaysi tomirning bevosita shoxi?",
+          "javoblar_uz": [
+            "a. maxillaris",
+            "ichki uyqu arteriyasi",
+            "yuza chakka arteriyasi",
+            "a. ophthalmica",
+            "umurtqa arteriyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 78-year-old man with chronic alcohol use is brought by his daughter for 3 weeks of progressive confusion, headache and unsteady gait. He has fallen several times but recalls no major injury. CT shows a crescent-shaped hypodense collection over the left hemisphere that crosses suture lines.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Chronic subdural hematoma",
+            "Epidural hematoma",
+            "Subarachnoid hemorrhage",
+            "Hypertensive putaminal hemorrhage",
+            "Alzheimer disease"
+          ],
+          "togri": 0,
+          "izoh": "Keksa, alkogolik, atrofiya -> ko'prik venalar taranglashgan; haftalar davomida belgilar, gipodens yarim oy = surunkali subdural.",
+          "vinyetka_uz": "Surunkali alkogol iste'mol qiluvchi 78 yoshli erkakni qizi olib keldi: 3 hafta davomida chalkashlik kuchaygan, bosh og'riydi, yurishi beqaror. Bir necha bor yiqilgan, lekin katta jarohatni eslamaydi. KT: chap yarim shar ustida choklardan o'tuvchi yarim oy shaklidagi gipodens to'plam.",
+          "savol_uz": "Eng ehtimoliy tashxis qaysi?",
+          "javoblar_uz": [
+            "surunkali subdural gematoma",
+            "epidural gematoma",
+            "subaraxnoid qon ketish",
+            "gipertenziv putamen qon quyilishi",
+            "Alzheimer kasalligi"
+          ]
+        },
+        {
+          "vinyetka": "A 3-month-old infant is brought in for lethargy and vomiting. There are no external signs of trauma. CT shows bilateral crescent-shaped subdural collections, and fundoscopy reveals extensive retinal hemorrhages. Skeletal survey shows healing posterior rib fractures.",
+          "savol": "Rupture of which structures caused the intracranial bleeding?",
+          "javoblar": [
+            "Bridging veins",
+            "Middle meningeal artery",
+            "Lenticulostriate arteries",
+            "Berry aneurysm",
+            "Germinal matrix vessels"
+          ],
+          "togri": 0,
+          "izoh": "Silkitilgan chaqaloq: tezlanish-sekinlashish ko'prik venalarni uzadi -> subdural gematoma + retinal qon quyilish; zo'ravonlikka shubha.",
+          "vinyetka_uz": "3 oylik go'dakni holsizlik va qusish bilan olib kelishdi. Tashqi jarohat belgilari yo'q. KT: ikki tomonlama yarim oy shaklidagi subdural to'plamlar; ko'z tubida keng retinal qon quyilishlar. Skelet tekshiruvida orqa qovurg'alarning bitayotgan sinishlari.",
+          "savol_uz": "Bosh ichidagi qon ketish qaysi tuzilmalar yorilishidan?",
+          "javoblar_uz": [
+            "ko'prik venalar",
+            "a. meningea media",
+            "lentikulostriar arteriyalar",
+            "berry anevrizma",
+            "germinal matriks tomirlari"
+          ]
+        },
+        {
+          "vinyetka": "A 70-year-old woman on warfarin falls. CT shows a collection over the right convexity that crosses the coronal suture but stops at the falx cerebri, with leftward midline shift.",
+          "savol": "Between which layers is the blood located?",
+          "javoblar": [
+            "Dura mater and arachnoid",
+            "Skull and dura mater",
+            "Arachnoid and pia mater",
+            "Within the brain parenchyma",
+            "Within the lateral ventricle"
+          ],
+          "togri": 0,
+          "izoh": "Choklardan o'tadi, falxdan o'tmaydi, yarim oy -> subdural: dura va araxnoid orasida, manba - ko'prik venalar.",
+          "vinyetka_uz": "Varfarin qabul qiluvchi 70 yoshli ayol yiqildi. KT: o'ng qavariq yuza ustida toj chokidan o'tuvchi, lekin falx cerebri da to'xtaydigan to'plam, o'rta chiziq chapga siljigan.",
+          "savol_uz": "Qon qaysi qavatlar orasida joylashgan?",
+          "javoblar_uz": [
+            "dura va araxnoid orasida",
+            "suyak va dura orasida",
+            "araxnoid va pia orasida",
+            "miya to'qimasi ichida",
+            "yon qorincha ichida"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old woman with autosomal dominant polycystic kidney disease develops a sudden, severe headache during exercise, which she calls the worst of her life. She vomits and has neck stiffness. Temperature is normal.",
+          "savol": "What is the most likely cause of her symptoms?",
+          "javoblar": [
+            "Ruptured saccular aneurysm",
+            "Bacterial meningitis",
+            "Migraine with aura",
+            "Rupture of bridging veins",
+            "Charcot-Bouchard microaneurysm rupture"
+          ],
+          "togri": 0,
+          "izoh": "ADPKD berry anevrizma xavfini oshiradi; to'satdan 'eng kuchli bosh og'rig'i' + meningizm = SAH.",
+          "vinyetka_uz": "Autosom-dominant polikistoz buyrak kasalligi bo'lgan 45 yoshli ayolda mashq paytida to'satdan juda kuchli bosh og'rig'i boshlandi - 'hayotimdagi eng kuchlisi', deydi. Qusdi, ensasi qotgan. Harorat normal.",
+          "savol_uz": "Belgilarning eng ehtimoliy sababi nima?",
+          "javoblar_uz": [
+            "yorilgan sakkulyar anevrizma",
+            "bakterial meningit",
+            "aurali migren",
+            "ko'prik venalar yorilishi",
+            "Charcot-Bouchard yorilishi"
+          ]
+        },
+        {
+          "vinyetka": "A 38-year-old man has a sudden severe headache. Noncontrast CT 14 hours later is normal. Lumbar puncture shows a high red cell count that does not decrease from tube 1 to tube 4, and the supernatant is yellow after centrifugation.",
+          "savol": "The yellow color of the CSF is mainly due to which substance?",
+          "javoblar": [
+            "Bilirubin",
+            "Methemoglobin only",
+            "Protein from bacteria",
+            "Myelin breakdown products",
+            "Glucose"
+          ],
+          "togri": 0,
+          "izoh": "Ksantoxromiya - eritrotsitlar parchalanib gemoglobin bilirubinga aylanishidan (bir necha soat, ~12 soat). Travmatik punksiyada bo'lmaydi.",
+          "vinyetka_uz": "38 yoshli erkakda to'satdan kuchli bosh og'rig'i. 14 soatdan keyingi kontrastsiz KT normal. Lyumbal punksiya: eritrotsitlar ko'p, 1-probirkadan 4-probirkagacha kamaymaydi; sentrifugadan keyin ustki suyuqlik sariq.",
+          "savol_uz": "Likvorning sariq rangi asosan qaysi moddaga bog'liq?",
+          "javoblar_uz": [
+            "bilirubin",
+            "faqat methemoglobin",
+            "bakteriya oqsili",
+            "miyelin parchalari",
+            "glyukoza"
+          ]
+        },
+        {
+          "vinyetka": "A 52-year-old woman had a clipped anterior communicating artery aneurysm after a subarachnoid hemorrhage. She was improving, but on day 6 she develops new right arm weakness and aphasia. Repeat CT shows no new blood.",
+          "savol": "Which drug is used to prevent this complication?",
+          "javoblar": [
+            "Nimodipine",
+            "Alteplase",
+            "Heparin",
+            "Mannitol",
+            "Phenytoin"
+          ],
+          "togri": 0,
+          "izoh": "SAH dan 3-10 kun keyin vazospazm -> kechikkan ishemik infarkt. Profilaktika - nimodipin (Ca2+ kanal blokatori).",
+          "vinyetka_uz": "52 yoshli ayolda SAH dan keyin a. communicans anterior anevrizmasi kliplangan. U yaxshilanayotgan edi, ammo 6-kuni o'ng qo'lda yangi kuchsizlik va afaziya paydo bo'ldi. Takroriy KT da yangi qon yo'q.",
+          "savol_uz": "Bu asoratning oldini olish uchun qaysi dori ishlatiladi?",
+          "javoblar_uz": [
+            "nimodipin",
+            "alteplaza",
+            "geparin",
+            "mannitol",
+            "fenitoin"
+          ]
+        },
+        {
+          "vinyetka": "Ten days after a subarachnoid hemorrhage, a patient becomes increasingly drowsy and complains of worsening headache. CT shows symmetric enlargement of all ventricles without an obstructing mass.",
+          "savol": "What is the most likely mechanism?",
+          "javoblar": [
+            "Impaired CSF absorption at arachnoid granulations",
+            "Overproduction of CSF by choroid plexus",
+            "Aqueductal stenosis from birth",
+            "Vasospasm of the basilar artery",
+            "Rebleeding into the subdural space"
+          ],
+          "togri": 0,
+          "izoh": "SAH qoni araxnoid granulyatsiyalarni tiqadi -> likvor so'rilmaydi -> kommunikatsiyalanuvchi gidrotsefaliya; barcha qorinchalar kattalashadi.",
+          "vinyetka_uz": "SAH dan 10 kun keyin bemor tobora uyquchan bo'lib, bosh og'rig'i kuchayganini aytmoqda. KT: barcha qorinchalar simmetrik kattalashgan, to'sib turgan massa yo'q.",
+          "savol_uz": "Eng ehtimoliy mexanizm qaysi?",
+          "javoblar_uz": [
+            "granulyatsiyalarda likvor so'rilishi buzilgan",
+            "tomir chigali ortiqcha likvor ishlab chiqaradi",
+            "tug'ma suv yo'li torayishi",
+            "basilar arteriya vazospazmi",
+            "subdural bo'shliqqa qayta qon ketish"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old man has a sudden headache, ptosis of the left eyelid, and a left eye that is deviated down and out with a dilated, unreactive pupil. He has no diabetes.",
+          "savol": "Which lesion is most likely?",
+          "javoblar": [
+            "Aneurysm of the posterior communicating artery",
+            "Diabetic microvascular CN III ischemia",
+            "Lesion of the left abducens nucleus",
+            "Lateral medullary infarct",
+            "Horner syndrome"
+          ],
+          "togri": 0,
+          "izoh": "Qorachiq kengaygan CN III falaji = tashqi bosim. PCom anevrizmasi nervning yuzasidagi parasimpatik tolalarni birinchi ezadi.",
+          "vinyetka_uz": "45 yoshli erkakda to'satdan bosh og'rig'i, chap qovoq osilgan, chap ko'z pastga va tashqariga og'gan, qorachig'i kengaygan va yorug'likka javob bermaydi. Diabeti yo'q.",
+          "savol_uz": "Qaysi lezyon eng ehtimoliy?",
+          "javoblar_uz": [
+            "a. communicans posterior anevrizmasi",
+            "diabetik ishemik CN III neyropatiyasi",
+            "chap abdutsens yadrosi lezyoni",
+            "lateral medulla infarkti",
+            "Horner sindromi"
+          ]
+        },
+        {
+          "vinyetka": "A 68-year-old man with long-standing poorly controlled hypertension suddenly develops left hemiparesis, headache and vomiting. CT shows a hyperdense hematoma in the right basal ganglia.",
+          "savol": "Which pathologic change in which vessels caused this?",
+          "javoblar": [
+            "Charcot-Bouchard microaneurysms of lenticulostriate arteries",
+            "Saccular aneurysm of the anterior communicating artery",
+            "Amyloid deposition in cortical arterioles",
+            "Tearing of bridging veins",
+            "Atherosclerotic plaque in the basilar artery"
+          ],
+          "togri": 0,
+          "izoh": "Gipertenziya -> lentikulostriar arteriyalarda lipogialinoz va Charcot-Bouchard mikroanevrizmalari -> putamen qon quyilishi.",
+          "vinyetka_uz": "Uzoq yillik yomon nazorat qilingan gipertenziyasi bor 68 yoshli erkakda to'satdan chap gemiparez, bosh og'rig'i va qusish boshlandi. KT: o'ng bazal yadrolarda giperdens gematoma.",
+          "savol_uz": "Bunga qaysi tomirlardagi qanday o'zgarish sabab bo'lgan?",
+          "javoblar_uz": [
+            "lentikulostriar mikroanevrizmalar",
+            "ACom sakkulyar anevrizmasi",
+            "po'stloq arteriolalarida amiloid",
+            "ko'prik venalar uzilishi",
+            "basilar arteriya pilakchasi"
+          ]
+        },
+        {
+          "vinyetka": "A 79-year-old normotensive woman with progressive memory loss has a hemorrhage in the right occipital lobe. A year ago she had a hemorrhage in the left parietal lobe. A biopsy of a vessel wall would stain with Congo red.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Cerebral amyloid angiopathy",
+            "Hypertensive hemorrhage",
+            "Arteriovenous malformation",
+            "Ruptured berry aneurysm",
+            "Glioblastoma"
+          ],
+          "togri": 0,
+          "izoh": "Keksa, normotenziv, takroriy LOBAR qon quyilishlar, demensiya, Kongo qizil -> serebral amiloid angiopatiya.",
+          "vinyetka_uz": "Xotirasi asta pasayib borayotgan 79 yoshli normotenziv ayolda o'ng oksipital bo'lakda qon quyilish. Bir yil oldin chap tepa bo'lagida ham qon quyilgan edi. Tomir devori biopsiyasi Kongo qizil bilan bo'yaladi.",
+          "savol_uz": "Eng ehtimoliy tashxis qaysi?",
+          "javoblar_uz": [
+            "serebral amiloid angiopatiya",
+            "gipertenziv qon quyilish",
+            "arteriovenoz malformatsiya",
+            "yorilgan berry anevrizma",
+            "glioblastoma"
+          ]
+        },
+        {
+          "vinyetka": "A 24-year-old normotensive man has a first-time seizure and a headache. CT shows a lobar hemorrhage in the right frontal lobe. Angiography shows a tangle of vessels with early venous filling.",
+          "savol": "What is the underlying lesion?",
+          "javoblar": [
+            "Arteriovenous malformation",
+            "Charcot-Bouchard microaneurysm",
+            "Cerebral amyloid angiopathy",
+            "Chronic subdural hematoma",
+            "Cavernous sinus thrombosis"
+          ],
+          "togri": 0,
+          "izoh": "Yosh, normotenziv, lobar qon quyilish + tutqanoq; angiografiyada tomirlar chigali va erta vena to'lishi -> AVM (kapillyarsiz shunt).",
+          "vinyetka_uz": "24 yoshli normotenziv erkakda birinchi marta tutqanoq va bosh og'rig'i. KT: o'ng peshona bo'lagida lobar qon quyilish. Angiografiya: tomirlar chigali va venalarning erta to'lishi.",
+          "savol_uz": "Asosidagi lezyon nima?",
+          "javoblar_uz": [
+            "arteriovenoz malformatsiya",
+            "Charcot-Bouchard mikroanevrizmasi",
+            "serebral amiloid angiopatiya",
+            "surunkali subdural gematoma",
+            "kavernoz sinus trombozi"
+          ]
+        },
+        {
+          "vinyetka": "A patient with a large left frontal tumor develops new weakness of the right leg; the arm and face are spared. CT shows the left cingulate gyrus displaced under the falx cerebri.",
+          "savol": "Compression of which artery explains the new deficit?",
+          "javoblar": [
+            "Anterior cerebral artery",
+            "Middle cerebral artery",
+            "Posterior cerebral artery",
+            "Basilar artery",
+            "Anterior spinal artery"
+          ],
+          "togri": 0,
+          "izoh": "Subfalcine gerniatsiya falx ostida ACA ni bosadi -> medial yuzadagi oyoq sohasi -> qarama-qarshi oyoq kuchsizligi.",
+          "vinyetka_uz": "Chap peshona bo'lagida katta o'smasi bor bemorda o'ng oyoqda yangi kuchsizlik paydo bo'ldi; qo'l va yuz saqlangan. KT: chap gyrus cinguli falx cerebri ostiga siljigan.",
+          "savol_uz": "Qaysi arteriyaning bosilishi yangi belgini tushuntiradi?",
+          "javoblar_uz": [
+            "oldingi miya arteriyasi (ACA)",
+            "o'rta miya arteriyasi (MCA)",
+            "orqa miya arteriyasi (PCA)",
+            "basilar arteriya",
+            "oldingi spinal arteriya"
+          ]
+        },
+        {
+          "vinyetka": "A man with a large right temporal epidural hematoma becomes unresponsive. His right pupil is dilated and unreactive, and he has weakness of the left arm and leg.",
+          "savol": "Which structure compressed by the herniating tissue causes the hemiparesis?",
+          "javoblar": [
+            "Right cerebral peduncle",
+            "Left cerebral peduncle",
+            "Right oculomotor nerve",
+            "Medullary pyramids",
+            "Left internal capsule"
+          ],
+          "togri": 0,
+          "izoh": "Uncal gerniatsiya: o'ng uncus o'ng CN III (o'ng qorachiq) va o'ng pedunkulni bosadi; CST hali kesishmagan -> chap gemiparez.",
+          "vinyetka_uz": "O'ng chakkasida katta epidural gematomasi bor erkak javob bermay qoldi. O'ng qorachig'i kengaygan va qotgan, chap qo'l-oyog'ida kuchsizlik bor.",
+          "savol_uz": "Gemiparezga qaysi bosilgan tuzilma sabab?",
+          "javoblar_uz": [
+            "o'ng miya oyoqchasi",
+            "chap miya oyoqchasi",
+            "o'ng ko'zni harakatlantiruvchi nerv",
+            "uzunchoq miya piramidalari",
+            "chap ichki kapsula"
+          ]
+        },
+        {
+          "vinyetka": "A patient with a large right hemispheric hematoma has a dilated right pupil and weakness of the RIGHT arm and leg. MRI shows the midbrain shifted to the left with an indentation of the left cerebral peduncle against the tentorium.",
+          "savol": "What explains the side of the hemiparesis?",
+          "javoblar": [
+            "Kernohan phenomenon",
+            "Duret hemorrhage",
+            "Subfalcine herniation compressing the ACA",
+            "Tonsillar herniation",
+            "Lesion of the right pyramidal decussation"
+          ],
+          "togri": 0,
+          "izoh": "Kernohan: ustun siljib, qarama-qarshi (chap) pedunkul tentorium chetiga qisiladi -> massa bilan bir tomonda gemiparez (aldovchi belgi).",
+          "vinyetka_uz": "O'ng yarim sharda katta gematomasi bor bemorda o'ng qorachiq kengaygan va O'NG qo'l-oyoqda kuchsizlik bor. MRT: o'rta miya chapga siljigan, chap miya oyoqchasida tentoriumga qisilgan o'yiq.",
+          "savol_uz": "Gemiparez tomonini nima tushuntiradi?",
+          "javoblar_uz": [
+            "Kernohan fenomeni",
+            "Duret qon quyilishi",
+            "ACA ni bosuvchi subfalcine gerniatsiya",
+            "tonsillar gerniatsiya",
+            "o'ng piramida kesishmasi lezyoni"
+          ]
+        },
+        {
+          "vinyetka": "A patient with a large cerebellar hemorrhage becomes comatose and suddenly stops breathing. Autopsy shows the cerebellar tonsils impacted in the foramen magnum.",
+          "savol": "Compression of which structure directly caused respiratory arrest?",
+          "javoblar": [
+            "Medulla oblongata",
+            "Midbrain tectum",
+            "Hypothalamus",
+            "Cingulate gyrus",
+            "Oculomotor nerve"
+          ],
+          "togri": 0,
+          "izoh": "Tonsillar gerniatsiya: bodomchalar foramen magnum ga tushib, uzunchoq miyadagi nafas va yurak markazlarini ezadi -> nafas to'xtashi.",
+          "vinyetka_uz": "Miyachasida katta qon quyilishi bo'lgan bemor komaga tushdi va to'satdan nafasi to'xtadi. Autopsiyada miyacha bodomchalari foramen magnum ga qisilgan.",
+          "savol_uz": "Qaysi tuzilmaning bosilishi nafas to'xtashiga bevosita sabab bo'ldi?",
+          "javoblar_uz": [
+            "uzunchoq miya",
+            "o'rta miya qopqog'i",
+            "gipotalamus",
+            "belbog' burma",
+            "ko'zni harakatlantiruvchi nerv"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Epidural gematomaning manbai qaysi arteriya?",
+          "javob": "A. meningea media (a. maxillaris shoxi, foramen spinosum orqali kiradi)"
+        },
+        {
+          "savol": "Pterionda qaysi 4 suyak uchrashadi?",
+          "javob": "Os frontale, os parietale, os temporale, os sphenoidale (ala magna)"
+        },
+        {
+          "savol": "Epidural va subdural gematoma KT da qanday shaklda?",
+          "javob": "Epidural - linza, choklardan o'tmaydi; subdural - yarim oy, choklardan o'tadi"
+        },
+        {
+          "savol": "Subdural gematomaning manbai?",
+          "javob": "Ko'prik venalar (vv. cerebri superiores -> sinus sagittalis superior)"
+        },
+        {
+          "savol": "Surunkali subdural gematoma kimlarda ko'p va nega?",
+          "javob": "Keksalar, alkogoliklar: miya atrofiyasi ko'prik venalarni taranglaydi"
+        },
+        {
+          "savol": "Spontan SAH ning eng ko'p sababi va eng ko'p joyi?",
+          "javob": "Berry (sakkulyar) anevrizma; eng ko'p - a. communicans anterior"
+        },
+        {
+          "savol": "Ksantoxromiya nima?",
+          "javob": "Likvorning sariq rangi - gemoglobindan hosil bo'lgan bilirubin (SAH dan bir necha soat keyin)"
+        },
+        {
+          "savol": "SAH dan keyin vazospazm qachon va nima bilan oldi olinadi?",
+          "javob": "3-10 kun; nimodipin (Ca2+ kanal blokatori)"
+        },
+        {
+          "savol": "Gipertenziv qon quyilishning eng ko'p joyi va tomiri?",
+          "javob": "Putamen; aa. lenticulostriatae (Charcot-Bouchard mikroanevrizmalari)"
+        },
+        {
+          "savol": "Keksalarda takroriy lobar qon quyilish sababi?",
+          "javob": "Serebral amiloid angiopatiya (beta-amiloid, Kongo qizil - olma-yashil)"
+        },
+        {
+          "savol": "Uncal gerniatsiyaning erta belgilari?",
+          "javob": "O'sha tomonda kengaygan qorachiq (CN III) + qarama-qarshi gemiparez"
+        },
+        {
+          "savol": "Kernohan fenomeni nima?",
+          "javob": "Qarama-qarshi pedunkul tentoriumga qisilib, massa tomonida gemiparez beradi (aldovchi belgi)"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t22_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain",
+          "savol": "Bosh suyagi bo'shlig'i ichkaridan (sagittal kesim). '?' bilan belgilangan, a. maxillaris dan chiqib bosh suyagi ichki yuzasida tarmoqlanuvchi arteriya qaysi? Pterion sinishida u yirtilib epidural gematoma beradi.",
+          "javoblar": [
+            "A. meningea media - o'rta parda arteriyasi",
+            "A. meningea anterior - oldingi parda arteriyasi",
+            "A. temporalis superficialis - yuza chakka arteriyasi",
+            "A. carotis interna - ichki uyqu arteriyasi"
+          ],
+          "togri": 0,
+          "izoh": "A. meningea media foramen spinosum orqali kiradi va dura bilan suyak orasida yotadi; yirtilsa - linzasimon epidural gematoma, lucid interval."
+        },
+        {
+          "fayl": "usmle_rasmlar/t22_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie II (1921), public domain",
+          "savol": "Miya olingan, bosh suyagi asosi yuqoridan, Willis halqasi qizil. '?' bilan belgilangan, ikki oldingi miya arteriyasini tutashtiruvchi kalta arteriya qaysi? Berry anevrizma eng ko'p shu yerda.",
+          "javoblar": [
+            "A. communicans anterior - oldingi tutashtiruvchi arteriya",
+            "A. communicans posterior - orqa tutashtiruvchi arteriya",
+            "A. ophthalmica - ko'z arteriyasi",
+            "A. basilaris - asosiy arteriya"
+          ],
+          "togri": 0,
+          "izoh": "ACom anevrizmasi - eng ko'p uchraydigan berry anevrizma; yorilsa SAH, katta bo'lsa chiasmani bosib bitemporal gemianopiya berishi mumkin."
+        },
+        {
+          "fayl": "usmle_rasmlar/t22_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Dura mater yuqoridan, chap tomonda tentorium olib tashlangan. '?' bilan belgilangan, o'rta miyadan chiqib tentorium cheti bo'ylab oldinga ketuvchi nerv qaysi? Uncal gerniatsiyada birinchi bosiladi.",
+          "javoblar": [
+            "N. oculomotorius - ko'zni harakatlantiruvchi nerv (III)",
+            "N. trochlearis - g'altak nervi (IV)",
+            "N. abducens - uzoqlashtiruvchi nerv (VI)",
+            "N. opticus - ko'ruv nervi (II)"
+          ],
+          "togri": 0,
+          "izoh": "Uncus tentorium chetidan oshganda CN III ni ezadi: yuzadagi parasimpatik tolalar tufayli avval o'sha tomonda qorachiq kengayadi."
+        }
+      ],
+      "xulosa": [
+        "Qon quyilish nomi pardaga nisbatan joyini aytadi: Dura - Arachnoidea - Pia; epidural, subdural, subaraxnoid, intraparenximal.",
+        "Epidural gematoma: a. meningea media (a. maxillaris shoxi), pterion sinishi, lucid interval, tez o'sish.",
+        "Epidural KT da linza shaklida, choklardan o'tmaydi; subdural - yarim oy, choklardan o'tadi, falxdan o'tmaydi.",
+        "Subdural: ko'prik venalar; o'tkir - kuchli travma, giperdens; surunkali - keksalar, alkogoliklar, gipodens.",
+        "Silkitilgan chaqaloq: subdural gematoma + retinal qon quyilishlar -> zo'ravonlikka shubha.",
+        "SAH: travma, berry anevrizma (ACom eng ko'p), AVM; 'hayotimdagi eng kuchli bosh og'rig'i'; ksantoxromik likvor.",
+        "SAH asoratlari: vazospazm 3-10 kun (nimodipin), qayta qon ketish, gidrotsefaliya.",
+        "Intraparenximal: gipertenziya -> Charcot-Bouchard; putamen > ichki kapsula > talamus > pons > miyacha.",
+        "Keksada takroriy lobar qon quyilish - amiloid angiopatiya; yosh normotenzivda - AVM.",
+        "Gerniatsiya: subfalcine -> ACA; markaziy -> Duret; uncal -> o'sha tomonda qorachiq + qarshi falaj (Kernohan - aksincha); tonsillar -> nafas to'xtashi."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [
