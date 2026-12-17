@@ -12237,5 +12237,1436 @@
     "Gemiparez massa tomonida doim bo'ladi deb o'ylash"
    ]
   }
+ ],
+ "23": [
+  {
+   "fayl": "usmle_rasmlar/m23_01.jpg",
+   "sarlavha": "Pupil wiring: the short road and the long road",
+   "sahna": {
+    "ufq": 0.6,
+    "osmon": [
+     "#e3f2fd",
+     "#fff8e1"
+    ],
+    "yer": "#c8e6c9",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.08,
+        0.35
+       ],
+       [
+        0.3,
+        0.35
+       ],
+       [
+        0.45,
+        0.5
+       ]
+      ],
+      "rang": "#1565c0",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.55,
+        0.15
+       ],
+       [
+        0.55,
+        0.85
+       ],
+       [
+        0.75,
+        0.85
+       ],
+       [
+        0.9,
+        0.45
+       ]
+      ],
+      "rang": "#c62828",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "matn": "EW -> CN III -> Ggl. ciliare",
+      "xy": [
+       0.22,
+       0.27
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hypothalamus -> C8-T2 -> T1",
+      "xy": [
+       0.7,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "A. carotis interna",
+      "xy": [
+       0.83,
+       0.62
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Apex pulmonis",
+      "xy": [
+       0.62,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🚌",
+      "xy": [
+       0.12,
+       0.45
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "✂️",
+      "xy": [
+       0.36,
+       0.58
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🎈",
+      "xy": [
+       0.46,
+       0.25
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🫁",
+      "xy": [
+       0.66,
+       0.75
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "😴",
+      "xy": [
+       0.9,
+       0.25
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🏜️",
+      "xy": [
+       0.9,
+       0.78
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "❄️",
+      "xy": [
+       0.27,
+       0.82
+      ],
+      "s": 90,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Qisqa marshrutli avtobus",
+     "manosi": "Parasimpatik yo'l - 2 neyron, qisqa",
+     "mexanizm": "EW -> CN III -> ganglion ciliare -> nn. ciliares breves",
+     "usmle": "M3, sfinkter -> miosis",
+     "adashtirma": "Simpatik yo'l - 3 neyron, uzun"
+    },
+    {
+     "obraz": "Qaychi (qisqartiradi)",
+     "manosi": "\"Short ciliary nerves shorten the pupil\"",
+     "mexanizm": "Qisqa kiprikli nervlar sfinkterni qisqartiradi",
+     "usmle": "Ganglion ciliare shikasti -> Adie pupili",
+     "adashtirma": "Uzun kiprikli nervlar - simpatik, dilatator"
+    },
+    {
+     "obraz": "Sirtda uchayotgan shar",
+     "manosi": "CN III da qorachiq tolalari SIRTDA",
+     "mexanizm": "Tashqi bosim (PCom anevrizma) avval ularni ezadi",
+     "usmle": "Kengaygan qorachiq + bosh og'rig'i -> anevrizma",
+     "adashtirma": "Diabetda markaz zararlanadi - qorachiq saqlanadi"
+    },
+    {
+     "obraz": "O'pka (o'pka cho'qqisi)",
+     "manosi": "2-neyron o'pka cho'qqisi ustidan o'tadi",
+     "mexanizm": "T1 -> apikal plevra -> yuqori bo'yin tuguni",
+     "usmle": "Pancoast o'smasi -> Horner",
+     "adashtirma": "Karotid disseksiyasi - 3-neyron"
+    },
+    {
+     "obraz": "Uyquchi, ko'zi yumuq",
+     "manosi": "Horner: ptoz + miosis + anhidrosis",
+     "mexanizm": "M. tarsalis superior, dilatator, ter bezlari ishlamaydi",
+     "usmle": "Ptoz ENGIL, qorachiq KICHIK",
+     "adashtirma": "CN III: ptoz kuchli, qorachiq katta"
+    },
+    {
+     "obraz": "Quruq cho'l",
+     "manosi": "Anhidrosis - yuz quruq",
+     "mexanizm": "Ter tolalari a. carotis externa bilan",
+     "usmle": "3-neyron (karotid) shikastida ter saqlanadi",
+     "adashtirma": "1-2-neyron shikastida anhidrosis bor"
+    },
+    {
+     "obraz": "Muz (kokain - 'oq qor')",
+     "manosi": "Kokain testi",
+     "mexanizm": "Kokain NE qayta so'rilishini to'sadi",
+     "usmle": "Horner ko'zi kengaymaydi - tasdiq",
+     "adashtirma": "Normal ko'z kengayadi"
+    }
+   ],
+   "formula": "Qisqa avtobus qaychi bilan qorachiqni qisqartiradi; uzun yo'l o'pka ustidan o'tadi, buzilsa uyquchi cho'lda qoladi, qor (kokain) ham uyg'ota olmaydi.",
+   "faktlar": [
+    "Parasimpatik: EW -> CN III -> ganglion ciliare -> nn. ciliares breves -> sfinkter (M3).",
+    "Simpatik: gipotalamus -> C8-T2 -> T1 -> yuqori bo'yin tuguni -> a. carotis interna -> dilatator (alfa-1).",
+    "CN III da qorachiq tolalari sirtda: bosim -> midriaz; ishemiya -> qorachiq saqlanadi.",
+    "Horner: engil ptoz, miosis, anhidrosis; Pancoast, Wallenberg, karotid disseksiyasi.",
+    "Kokain testida Horner ko'zi kengaymaydi."
+   ],
+   "xatolar": [
+    "Horner ptozini CN III ptozi bilan adashtirish (qorachiq kattaligiga qarang).",
+    "Karotid disseksiyasida ham anhidrosis bo'ladi deb o'ylash.",
+    "Diabetik CN III falajida qorachiq kengayadi deb javob berish."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m23_02.jpg",
+   "sarlavha": "Reflex theater: light, near and the broken switches",
+   "sahna": {
+    "ufq": 0.62,
+    "osmon": [
+     "#1a237e",
+     "#3949ab"
+    ],
+    "yer": "#5d4037",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.62,
+       0.95,
+       0.7
+      ],
+      "rang": "#8d6e63",
+      "r": 10
+     },
+     {
+      "matn": "Nucleus pretectalis",
+      "xy": [
+       0.5,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "EW bilateralis",
+      "xy": [
+       0.5,
+       0.2
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. opticus",
+      "xy": [
+       0.2,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Ganglion ciliare",
+      "xy": [
+       0.82,
+       0.9
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🔦",
+      "xy": [
+       0.12,
+       0.4
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "👯",
+      "xy": [
+       0.32,
+       0.45
+      ],
+      "s": 120,
+      "n": 2
+     },
+     {
+      "e": "🧯",
+      "xy": [
+       0.5,
+       0.45
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "💃",
+      "xy": [
+       0.68,
+       0.45
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🐢",
+      "xy": [
+       0.86,
+       0.45
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "📖",
+      "xy": [
+       0.3,
+       0.82
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🚦",
+      "xy": [
+       0.6,
+       0.82
+      ],
+      "s": 100,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Sahnadagi fonar",
+     "manosi": "Yorug'lik refleksi: CN II -> pretektal -> ikkala EW -> CN III",
+     "mexanizm": "Po'stloq ishtirok etmaydi",
+     "usmle": "Bitta ko'zni yoritsak ikkalasi torayadi",
+     "adashtirma": "Akkomodatsiya refleksida po'stloq bor"
+    },
+    {
+     "obraz": "Egizak raqqosalar",
+     "manosi": "Direct + consensual javob",
+     "mexanizm": "Pretektal yadro ikkala EW ga yuboradi",
+     "usmle": "Efferent (CN III) shikasti: kasal ko'z umuman torayamaydi",
+     "adashtirma": "Afferent shikasti - RAPD"
+    },
+    {
+     "obraz": "O'chirilgan o't o'chirgich (kuchsiz)",
+     "manosi": "RAPD (Marcus Gunn)",
+     "mexanizm": "Kasal N. opticus signalni kuchsiz o'tkazadi",
+     "usmle": "Swinging flashlight: kasal ko'zga o'tganda ikkalasi kengayadi",
+     "adashtirma": "Ikkala nerv bir xil zararlansa RAPD yo'q"
+    },
+    {
+     "obraz": "Yaqin o'ynayotgan 'fohisha' raqqosa",
+     "manosi": "Argyll Robertson: yaqinga bor, yorug'likka yo'q",
+     "mexanizm": "Pretektal soha shikastlangan",
+     "usmle": "Neyrosifilis, tabes dorsalis",
+     "adashtirma": "Adie ham light-near dissotsiatsiya, ammo bir tomonlama va keng"
+    },
+    {
+     "obraz": "Toshbaqa",
+     "manosi": "Adie tonik pupili - sekin",
+     "mexanizm": "Ganglion ciliare shikasti",
+     "usmle": "Yosh ayol, keng qorachiq, yaqinga sekin torayadi",
+     "adashtirma": "CN III falajida ptoz va ko'z harakati buzilgan"
+    },
+    {
+     "obraz": "Kitob (yaqin)",
+     "manosi": "Yaqin refleksi triadasi",
+     "mexanizm": "Konvergensiya + akkomodatsiya + miosis",
+     "usmle": "Po'stloq ishtirok etadi",
+     "adashtirma": "Yorug'lik refleksi bilan bir yo'l emas"
+    },
+    {
+     "obraz": "Svetofor: hammasi yashil",
+     "manosi": "PERRLA",
+     "mexanizm": "Teng, dumaloq, yorug'lik va akkomodatsiyaga javob",
+     "usmle": "Normal qorachiq tekshiruvi yozuvi",
+     "adashtirma": "Anizokoriya - teng emas"
+    }
+   ],
+   "formula": "Fonar egizaklarni birga raqsga tushiradi; o'chgan o't o'chirgich - RAPD; yaqin raqqosa yorug'likni sezmaydi (Argyll Robertson); toshbaqa - Adie; kitob - yaqin triadasi; svetofor yashil - PERRLA.",
+   "faktlar": [
+    "Yorug'lik refleksi: CN II afferent, CN III efferent, pretektal yadro va ikkala EW.",
+    "RAPD - afferent (retina/N. opticus) defekt, ko'pincha optik nevrit.",
+    "Argyll Robertson - kichik, notekis, ikki tomonlama; yaqinga torayadi; neyrosifilis.",
+    "Adie - ganglion ciliare, keng qorachiq, tonik javob.",
+    "Yaqin refleksi: konvergensiya, akkomodatsiya, miosis."
+   ],
+   "xatolar": [
+    "RAPD ni CN III shikasti deb o'ylash.",
+    "Argyll Robertsonda qorachiq keng deb javob berish (aslida kichik)."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m23_03.jpg",
+   "sarlavha": "The lens workshop: focus points and cloudy glass",
+   "sahna": {
+    "ufq": 0.58,
+    "osmon": [
+     "#fff3e0",
+     "#ffe0b2"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.35,
+       0.25,
+       0.65,
+       0.55
+      ],
+      "rang": "#e3f2fd",
+      "chet": "#455a64",
+      "en": 4
+     },
+     {
+      "matn": "Lens crystallina",
+      "xy": [
+       0.5,
+       0.2
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Zonula ciliaris",
+      "xy": [
+       0.5,
+       0.6
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Retina",
+      "xy": [
+       0.9,
+       0.15
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🥖",
+      "xy": [
+       0.12,
+       0.3
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🥚",
+      "xy": [
+       0.86,
+       0.38
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🏉",
+      "xy": [
+       0.5,
+       0.4
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "👴",
+      "xy": [
+       0.12,
+       0.78
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🦒",
+      "xy": [
+       0.35,
+       0.8
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "🍬",
+      "xy": [
+       0.62,
+       0.8
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🥛",
+      "xy": [
+       0.86,
+       0.8
+      ],
+      "s": 100,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Uzun non",
+     "manosi": "Miopiya - ko'z UZUN",
+     "mexanizm": "Fokus to'r parda oldida",
+     "usmle": "Botiq (minus) linza; doskani ko'rmaydi",
+     "adashtirma": "Gipermetropiya - qisqa ko'z"
+    },
+    {
+     "obraz": "Kalta tuxum",
+     "manosi": "Gipermetropiya - ko'z QISQA",
+     "mexanizm": "Fokus to'r parda orqasida",
+     "usmle": "Qavariq (plyus) linza",
+     "adashtirma": "Presbiopiya - yosh bilan gavhar qotadi"
+    },
+    {
+     "obraz": "Regbi to'pi",
+     "manosi": "Astigmatizm - shox parda notekis",
+     "mexanizm": "Bir nechta fokus",
+     "usmle": "Silindrik linza",
+     "adashtirma": "Bitta fokus surilishi - miopiya/gipermetropiya"
+    },
+    {
+     "obraz": "Gazetani uzoq tutgan chol",
+     "manosi": "Presbiopiya",
+     "mexanizm": "Gavhar elastikligi kamayadi",
+     "usmle": "~45 yosh, o'qish ko'zoynagi",
+     "adashtirma": "Gipermetropiya har yoshda bo'ladi"
+    },
+    {
+     "obraz": "Boshi baland jirafa",
+     "manosi": "Marfan: gavhar YUQORIGA/tashqariga",
+     "mexanizm": "Fibrillin-1, zonula zaif",
+     "usmle": "Baland bo'y, aorta kengayishi",
+     "adashtirma": "Gomotsistinuriya - pastga/ichkariga"
+    },
+    {
+     "obraz": "Qand",
+     "manosi": "Diabetik katarakta - sorbitol",
+     "mexanizm": "Aldoza reduktaza; sorbitol degidrogenaza kam",
+     "usmle": "Osmotik shish -> xiralashish",
+     "adashtirma": "Galaktozemiyada galaktitol"
+    },
+    {
+     "obraz": "Sut",
+     "manosi": "Galaktozemiya -> galaktitol -> katarakta",
+     "mexanizm": "GALT - og'ir; galaktokinaza - yengil",
+     "usmle": "Chaqaloq: qusish, sariqlik, katarakta",
+     "adashtirma": "Tug'ma qizilcha ham katarakta beradi"
+    }
+   ],
+   "formula": "Uzun nonga minus, kalta tuxumga plyus; regbi to'pi silindr talab qiladi; chol gazetani uzoq tutadi; jirafa gavharni yuqoriga ko'taradi; qand va sut gavharni xiralashtiradi.",
+   "faktlar": [
+    "Shox parda - sinishning ~2/3, gavhar - sozlanadigan qism.",
+    "Akkomodatsiya: m. ciliaris qisqaradi -> zonula bo'shaydi -> gavhar dumaloq.",
+    "Miopiya - botiq, gipermetropiya - qavariq, astigmatizm - silindrik linza.",
+    "Gavhar kapsulasi IV tip kollagen; avaskulyar; anaerob glikoliz.",
+    "Katarakta: og'riqsiz, qizil refleks yo'q; jarrohlik."
+   ],
+   "xatolar": [
+    "Akkomodatsiyada zonula taranglashadi deb o'ylash.",
+    "Miopiyaga plyus linza berish."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m23_04.jpg",
+   "sarlavha": "The red-eye market: who made the eye red?",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#ffebee",
+     "#ffffff"
+    ],
+    "yer": "#efebe9",
+    "shakllar": [
+     {
+      "rect": [
+       0.05,
+       0.55,
+       0.95,
+       0.6
+      ],
+      "rang": "#a1887f",
+      "r": 8
+     },
+     {
+      "matn": "Conjunctiva",
+      "xy": [
+       0.18,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Cornea",
+      "xy": [
+       0.5,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Sclera",
+      "xy": [
+       0.82,
+       0.13
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Uvea",
+      "xy": [
+       0.5,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🤧",
+      "xy": [
+       0.1,
+       0.35
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🍯",
+      "xy": [
+       0.3,
+       0.35
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🏊",
+      "xy": [
+       0.5,
+       0.35
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🌳",
+      "xy": [
+       0.7,
+       0.35
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🔩",
+      "xy": [
+       0.9,
+       0.35
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🤸",
+      "xy": [
+       0.15,
+       0.78
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🥛",
+      "xy": [
+       0.4,
+       0.78
+      ],
+      "s": 90,
+      "n": 7
+     },
+     {
+      "e": "🍕",
+      "xy": [
+       0.65,
+       0.78
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Aksirayotgan odam",
+     "manosi": "Allergik kon'yunktivit - QICHISHISH",
+     "mexanizm": "I tip, IgE, gistamin",
+     "usmle": "Ikki tomonlama, suvli; antigistamin",
+     "adashtirma": "Virusli - quloq oldi tuguni"
+    },
+    {
+     "obraz": "Asal (yopishqoq)",
+     "manosi": "Bakterial - yiring, qovoq yopishadi",
+     "mexanizm": "S. aureus, S. pneumo, H. influenzae",
+     "usmle": "Chaqaloq 2-5 kun - gonokokk, 5-14 - xlamidiya",
+     "adashtirma": "Virusli - suvli ajralma"
+    },
+    {
+     "obraz": "Basseyndagi suzuvchi",
+     "manosi": "Adenovirus - suvli, yuqumli",
+     "mexanizm": "Qobiqsiz DNK virus, yuzalarda yashaydi",
+     "usmle": "Faringokon'yunktival isitma",
+     "adashtirma": "Qizamiq - 3C + Koplik"
+    },
+    {
+     "obraz": "Shoxlangan daraxt",
+     "manosi": "HSV dendritik yara",
+     "mexanizm": "Ganglion trigeminaleda latent, retsidiv",
+     "usmle": "Fluorestseinda daraxtsimon",
+     "adashtirma": "Abraziya - yamoqsimon dog'"
+    },
+    {
+     "obraz": "Burg'u (vint)",
+     "manosi": "Sklerit - burg'ulovchi og'riq",
+     "mexanizm": "Chuqur yallig'lanish, ~50% tizimli",
+     "usmle": "Revmatoid artrit",
+     "adashtirma": "Episklerit - og'riqsiz, sektorli"
+    },
+    {
+     "obraz": "Egilgan akrobat (bel)",
+     "manosi": "Oldingi uveit - HLA-B27",
+     "mexanizm": "Iris/kiprikli tana yallig'lanishi",
+     "usmle": "Ankilozlovchi spondilit + og'riqli qizil ko'z",
+     "adashtirma": "Orqa uveit - og'riqsiz floaters"
+    },
+    {
+     "obraz": "Stakandagi cho'kkan sut",
+     "manosi": "Gipopion - old kamerada oq qatlam",
+     "mexanizm": "Leykotsitlar cho'kadi",
+     "usmle": "Endoftalmit (operatsiyadan keyin)",
+     "adashtirma": "Steril bo'lishi ham mumkin"
+    },
+    {
+     "obraz": "Pizza",
+     "manosi": "CMV retiniti - 'pizza pie' fundus",
+     "mexanizm": "Oq nekroz + qon quyilish",
+     "usmle": "AIDS, CD4 < 50; gansiklovir",
+     "adashtirma": "Toksoplazma - orqa uveit"
+    }
+   ],
+   "formula": "Aksiruvchi qichiydi, asal yopishadi, suzuvchi suv sachratadi; daraxt shoxi - HSV, burg'u - sklerit; bel egilgan akrobat - uveit; stakanda sut cho'kadi; pizza - CMV.",
+   "faktlar": [
+    "Kon'yunktivit: qichishish - allergik, yiring - bakterial, suvli + tugun - virusli.",
+    "Kontakt linza + keratit -> Pseudomonas, siprofloksatsin.",
+    "Sklerit og'ir (RA), episklerit yengil.",
+    "Oldingi uveit - og'riq, fotofobiya; HLA-B27 kasalliklari, sarkoidoz.",
+    "Reaktiv artrit: artrit + kon'yunktivit + uretrit."
+   ],
+   "xatolar": [
+    "Og'riqli, ko'rish pasaygan qizil ko'zni kon'yunktivit deb o'ylash.",
+    "Episkleritni sklerit bilan adashtirish.",
+    "Chaqaloqda xlamidiya va gonokokk boshlanish kunlarini almashtirish."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m23_05.jpg",
+   "sarlavha": "The visual highway: where did the picture go dark?",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#e8f5e9",
+     "#f1f8e9"
+    ],
+    "yer": "#cfd8dc",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.15,
+        0.2
+       ],
+       [
+        0.5,
+        0.45
+       ],
+       [
+        0.85,
+        0.2
+       ]
+      ],
+      "rang": "#546e7a",
+      "en": 12
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.45
+       ],
+       [
+        0.35,
+        0.95
+       ]
+      ],
+      "rang": "#546e7a",
+      "en": 12
+     },
+     {
+      "chiziq": [
+       [
+        0.5,
+        0.45
+       ],
+       [
+        0.65,
+        0.95
+       ]
+      ],
+      "rang": "#546e7a",
+      "en": 12
+     },
+     {
+      "matn": "Chiasma opticum",
+      "xy": [
+       0.5,
+       0.36
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Tractus opticus",
+      "xy": [
+       0.68,
+       0.62
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Lobus temporalis",
+      "xy": [
+       0.15,
+       0.68
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Lobus parietalis",
+      "xy": [
+       0.85,
+       0.68
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🌑",
+      "xy": [
+       0.12,
+       0.18
+      ],
+      "s": 90,
+      "n": 1
+     },
+     {
+      "e": "👑",
+      "xy": [
+       0.5,
+       0.55
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🌗",
+      "xy": [
+       0.75,
+       0.48
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🥧",
+      "xy": [
+       0.15,
+       0.85
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🍰",
+      "xy": [
+       0.85,
+       0.85
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🎯",
+      "xy": [
+       0.5,
+       0.88
+      ],
+      "s": 90,
+      "n": 6
+     },
+     {
+      "e": "🎭",
+      "xy": [
+       0.88,
+       0.18
+      ],
+      "s": 90,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Qora oy (bitta ko'z)",
+     "manosi": "N. opticus/retina -> bir ko'z ko'r",
+     "mexanizm": "Xiazmadan oldin",
+     "usmle": "Optik nevrit, a. centralis retinae okklyuziyasi",
+     "adashtirma": "Gomonim - ikkala ko'z"
+    },
+    {
+     "obraz": "Toj (gipofiz shohi) xiazmada",
+     "manosi": "Bitemporal gemianopiya",
+     "mexanizm": "Nazal kesishuvchi tolalar eziladi",
+     "usmle": "Gipofiz adenomasi, kraniofaringioma",
+     "adashtirma": "Bitta ko'z - nerv"
+    },
+    {
+     "obraz": "Yarim oy",
+     "manosi": "Gomonim gemianopiya",
+     "mexanizm": "Trakt/radiatsiya/po'stloq - qarama-qarshi",
+     "usmle": "O'ng trakt -> chap maydon",
+     "adashtirma": "Bitemporal - xiazma"
+    },
+    {
+     "obraz": "Osmondagi pirog",
+     "manosi": "Meyer - 'pie in the sky'",
+     "mexanizm": "Pastki retina tolalari chakka bo'lagida",
+     "usmle": "Qarama-qarshi yuqori kvadrant",
+     "adashtirma": "Baum - pastki kvadrant"
+    },
+    {
+     "obraz": "Poldagi tort",
+     "manosi": "Baum - 'pie on the floor'",
+     "mexanizm": "Yuqori retina tolalari tepa bo'lagida",
+     "usmle": "Qarama-qarshi pastki kvadrant",
+     "adashtirma": "Meyer - yuqori"
+    },
+    {
+     "obraz": "Nishon markazi saqlangan",
+     "manosi": "PCA insulti - makula saqlanadi",
+     "mexanizm": "Ensa qutbiga MCA kollaterali",
+     "usmle": "Gomonim gemianopiya + markaziy ko'rish bor",
+     "adashtirma": "Makula degeneratsiyasi - markaziy skotoma"
+    },
+    {
+     "obraz": "Teatr pardasi",
+     "manosi": "Amaurosis fugax - parda tushadi",
+     "mexanizm": "Karotid embolus -> retina ishemiyasi (TIA)",
+     "usmle": "Karotid UTT, insult xavfi",
+     "adashtirma": "Optik nevrit - og'riqli, kunlab"
+    }
+   ],
+   "formula": "Qora oy - bitta nerv; xiazmadagi toj ikki chakkani o'chiradi; yarim oy - traktdan keyin; osmondagi pirog chakkada, poldagi tort tepada; nishon markazi PCA da saqlanadi; teatr pardasi - amaurosis fugax.",
+   "faktlar": [
+    "Nazal tolalar xiazmada kesishadi; nazal retina temporal maydonni ko'radi.",
+    "Gipofiz o'smasi -> bitemporal (avval yuqori temporal).",
+    "Meyer (chakka) - yuqori, Baum (tepa) - pastki kvadrant; qarama-qarshi.",
+    "PCA insulti - makula saqlangan gomonim gemianopiya.",
+    "Optik nevrit - ko'z harakatida og'riq, RAPD, MS."
+   ],
+   "xatolar": [
+    "Meyer va Baum kvadrantlarini almashtirish (PITS).",
+    "Gomonim gemianopiyani o'choq tomonida deb o'ylash."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m23_06.jpg",
+   "sarlavha": "Gaze control room: PPRF, MLF and the frontal captain",
+   "sahna": {
+    "ufq": 0.6,
+    "osmon": [
+     "#ede7f6",
+     "#f3e5f5"
+    ],
+    "yer": "#b0bec5",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.3,
+        0.5
+       ],
+       [
+        0.7,
+        0.5
+       ]
+      ],
+      "rang": "#7b1fa2",
+      "en": 12,
+      "strelka": true
+     },
+     {
+      "matn": "PPRF (pons)",
+      "xy": [
+       0.2,
+       0.62
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "FLM / MLF",
+      "xy": [
+       0.5,
+       0.42
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. III",
+      "xy": [
+       0.8,
+       0.62
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Area 8 (FEF)",
+      "xy": [
+       0.5,
+       0.12
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🔌",
+      "xy": [
+       0.5,
+       0.55
+      ],
+      "s": 90,
+      "n": 1
+     },
+     {
+      "e": "🧲",
+      "xy": [
+       0.18,
+       0.4
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🦩",
+      "xy": [
+       0.12,
+       0.85
+      ],
+      "s": 110,
+      "n": 3
+     },
+     {
+      "e": "🧭",
+      "xy": [
+       0.5,
+       0.25
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "⬇️",
+      "xy": [
+       0.35,
+       0.85
+      ],
+      "s": 80,
+      "n": 5
+     },
+     {
+      "e": "🎢",
+      "xy": [
+       0.62,
+       0.85
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🔥",
+      "xy": [
+       0.85,
+       0.3
+      ],
+      "s": 90,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Uzilgan kabel",
+     "manosi": "MLF shikasti = INO",
+     "mexanizm": "Adduksiya yo'q, qarshi ko'zda nistagm",
+     "usmle": "Konvergensiya saqlanadi; MS",
+     "adashtirma": "CN III falajida konvergensiya ham yo'q"
+    },
+    {
+     "obraz": "Magnit (o'ziga tortadi)",
+     "manosi": "PPRF o'z tomoniga qarashni boshlaydi",
+     "mexanizm": "PPRF -> VI yadrosi -> LR + MLF orqali qarshi MR",
+     "usmle": "PPRF shikasti -> o'sha tomonga qarash yo'q",
+     "adashtirma": "FEF - qarama-qarshi PPRF ni boshqaradi"
+    },
+    {
+     "obraz": "Bir oyoqda turgan flamingo",
+     "manosi": "Bir yarim sindrom",
+     "mexanizm": "PPRF + o'sha tomondagi MLF",
+     "usmle": "Faqat qarshi ko'z tashqariga boradi",
+     "adashtirma": "Faqat INO - 'yarim'"
+    },
+    {
+     "obraz": "Kompas",
+     "manosi": "FEF shikasti -> ko'zlar o'choqqa",
+     "mexanizm": "Qarshi FEF qarshiliksiz itaradi",
+     "usmle": "Insultda ko'zlar o'choqqa; tutqanoqda uzoqqa",
+     "adashtirma": "Ko'prik insultida aksincha"
+    },
+    {
+     "obraz": "Pastga strelka",
+     "manosi": "CN IV - zinadan tusha olmaydi",
+     "mexanizm": "SO: intorsiya, adduksiyada pastga",
+     "usmle": "Ko'z yuqorida, bosh sog' tomonga egilgan",
+     "adashtirma": "CN VI - gorizontal diplopiya"
+    },
+    {
+     "obraz": "Pastga-tashqariga ketgan rollercoaster",
+     "manosi": "CN III: 'down and out', ptoz",
+     "mexanizm": "Faqat LR6 va SO4 ishlaydi",
+     "usmle": "Qorachiqni tekshiring: anevrizma yoki diabet",
+     "adashtirma": "Horner - engil ptoz"
+    },
+    {
+     "obraz": "Olov (bosim)",
+     "manosi": "Bosh ichi bosimi -> CN VI falaji",
+     "mexanizm": "CN VI uzun yo'l, clivus bo'ylab",
+     "usmle": "Pseudotumor cerebri: semiz ayol, papilloedema",
+     "adashtirma": "Ezotropiya - ko'z ichkariga"
+    }
+   ],
+   "formula": "Uzilgan kabel - INO; magnit PPRF o'ziga tortadi; flamingo bir yarim oyoqda; kompas FEF o'choqqa qaratadi; strelka pastga - IV; rollercoaster pastga-tashqariga - III; olov - VI ni bosadi.",
+   "faktlar": [
+    "LR6 SO4 R3.",
+    "INO: medial bormaydigan ko'z = MLF tomoni; MS.",
+    "PPRF shikasti - o'sha tomonga konyugat qarash yo'q.",
+    "Bir yarim: faqat qarshi ko'zning abduksiyasi qoladi.",
+    "CN VI falaji - ezotropiya; bosh ichi bosimining 'yolg'on' belgisi."
+   ],
+   "xatolar": [
+    "INO tomonini nistagmli ko'zga qarab aniqlash.",
+    "FEF shikastida ko'zlar o'choqdan uzoqqa qaraydi deb o'ylash."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m23_07.jpg",
+   "sarlavha": "The aqueous fountain: open drains, blocked drains and the drug crew",
+   "sahna": {
+    "ufq": 0.6,
+    "osmon": [
+     "#e0f7fa",
+     "#e1f5fe"
+    ],
+    "yer": "#a5d6a7",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.2,
+        0.75
+       ],
+       [
+        0.4,
+        0.45
+       ],
+       [
+        0.75,
+        0.45
+       ],
+       [
+        0.88,
+        0.7
+       ]
+      ],
+      "rang": "#0277bd",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "matn": "Corpus ciliare",
+      "xy": [
+       0.15,
+       0.88
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Camera anterior",
+      "xy": [
+       0.55,
+       0.36
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Canalis Schlemmi",
+      "xy": [
+       0.85,
+       0.82
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "⛲",
+      "xy": [
+       0.2,
+       0.62
+      ],
+      "s": 110,
+      "n": 1
+     },
+     {
+      "e": "🕳️",
+      "xy": [
+       0.88,
+       0.58
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🪨",
+      "xy": [
+       0.5,
+       0.2
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🌈",
+      "xy": [
+       0.75,
+       0.2
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🌚",
+      "xy": [
+       0.28,
+       0.2
+      ],
+      "s": 90,
+      "n": 5
+     },
+     {
+      "e": "🧹",
+      "xy": [
+       0.45,
+       0.82
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🟤",
+      "xy": [
+       0.68,
+       0.82
+      ],
+      "s": 80,
+      "n": 7
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Favvora",
+     "manosi": "Kiprikli tana suyuqlik chiqaradi (beta)",
+     "mexanizm": "Orqa kamera -> qorachiq -> old kamera",
+     "usmle": "Beta-blokator, alfa-2, CAI - favvorani kamaytiradi",
+     "adashtirma": "Chiqish yo'li alohida"
+    },
+    {
+     "obraz": "Teshik (drenaj)",
+     "manosi": "Trabekulyar to'r -> Schlemm kanali",
+     "mexanizm": "Burchak ochiq/yopiq",
+     "usmle": "Ochiq burchak: qarshilik oshgan, belgisiz",
+     "adashtirma": "Yopiq burchak: iris to'sadi"
+    },
+    {
+     "obraz": "Tosh kabi qattiq",
+     "manosi": "O'tkir yopiq burchak - ko'z qattiq",
+     "mexanizm": "Pupillyar blok, iris bombe",
+     "usmle": "Shoshilinch: atsetazolamid, mannitol, timolol, pilokarpin",
+     "adashtirma": "Ochiq burchak - og'riqsiz"
+    },
+    {
+     "obraz": "Kamalak halqa",
+     "manosi": "Chiroq atrofida halos",
+     "mexanizm": "Shox parda shishi",
+     "usmle": "Bosh og'rig'i, qusish, o'rtacha keng qotgan qorachiq",
+     "adashtirma": "Katarakta glare - og'riqsiz"
+    },
+    {
+     "obraz": "Qorong'i oy",
+     "manosi": "Qorong'ilik/atropin -> midriaz -> xuruj",
+     "mexanizm": "Keng qorachiqda iris burchakni yopadi",
+     "usmle": "Atropin, epinefrin mumkin emas",
+     "adashtirma": "Pilokarpin - foydali"
+    },
+    {
+     "obraz": "Supurgi",
+     "manosi": "Pilokarpin/karbaxol - drenajni tozalaydi",
+     "mexanizm": "M3: m. ciliaris qisqaradi, to'r ochiladi",
+     "usmle": "Miosis ham beradi",
+     "adashtirma": "PG - uveoskleral yo'l"
+    },
+    {
+     "obraz": "Jigarrang tugma",
+     "manosi": "Latanoprost - iris qorayadi",
+     "mexanizm": "Uveoskleral oqim oshadi",
+     "usmle": "Kipriklar uzayadi",
+     "adashtirma": "Timolol rangga ta'sir qilmaydi"
+    }
+   ],
+   "formula": "Favvora (kiprikli tana) suv chiqaradi, teshik (Schlemm) yutadi; teshik yopilsa ko'z toshdek qotadi, kamalak ko'rinadi; qorong'i oy (atropin) xavfli; supurgi (pilokarpin) tozalaydi; jigarrang tugma - latanoprost.",
+   "faktlar": [
+    "Humor aquosus: kiprikli tana -> orqa kamera -> qorachiq -> old kamera -> trabekulyar to'r -> Schlemm.",
+    "Glaukoma: disk chuqurlashishi, avval periferik ko'rish yo'qoladi.",
+    "Ochiq burchak - eng ko'p, belgisiz; xavf: yosh, oila, qora tanlilar, diabet.",
+    "O'tkir yopiq burchak: og'riq, halos, qusish, qattiq ko'z; midriatiklar mumkin emas.",
+    "Dorilar: beta-blokator, alfa-2, CAI - kam ishlab chiqarish; M3, PG - ko'p chiqarish."
+   ],
+   "xatolar": [
+    "Epinefrinni yopiq burchakda xavfsiz deb o'ylash.",
+    "Timolol qorachiqni toraytiradi deb javob berish."
+   ]
+  }
  ]
 }

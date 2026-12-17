@@ -22334,6 +22334,1768 @@
         "Keksada takroriy lobar qon quyilish - amiloid angiopatiya; yosh normotenzivda - AVM.",
         "Gerniatsiya: subfalcine -> ACA; markaziy -> Duret; uncal -> o'sha tomonda qorachiq + qarshi falaj (Kernohan - aksincha); tonsillar -> nafas to'xtashi."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 11-dars: ko'z neyroanatomiyasi - qorachiq yo'llari va reflekslari, gavhar va refraksiya, to'r parda, ko'zning struktur kasalliklari, ko'rish maydonlari, qarash falajlari va glaukoma",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/11-lesson._Eye_neuroanatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "Eye anatomy: the main structures",
+          "bandlar": [
+            "Pupil/iris, lens, conjunctiva, cornea, sclera, uvea, retina",
+            "Cornea + lens refract light onto the retina",
+            "Uvea = iris + ciliary body + choroid",
+            "Retina -> optic nerve -> visual pathway"
+          ],
+          "izoh": "👁 Ko'z - bu mini-kamera: yorug'lik oldin shox parda (cornea) va gavhar (lens) orqali sinadi, keyin to'r parda (retina) ga tushadi.\n\n🔸 Asosiy qismlar (rasmdagi lotincha nomlar bilan):\n• Cornea - oldingi shaffof \"oyna\", yorug'likni eng ko'p sindiradi.\n• Iris va pupilla - \"diafragma\", yorug'lik miqdorini boshqaradi.\n• Lens crystallina - fokusni sozlaydi (akkomodatsiya).\n• M. ciliaris va Zonula ciliaris - gavharni tortib turuvchi apparat.\n• Sclera - tashqi oq qobiq; Chorioidea - qon tomirli qavat; Retina - fotoretseptorlar.\n• Camera oculi anterior/posterior - suyuqlik (humor aquosus) bilan to'la kameralar; Sinus venosus sclerae (Schlemm kanali) - suyuqlik chiqadigan yo'l.\n\n🧭 Dars rejasi: pupil -> gavhar -> to'r parda -> ko'zning struktur kasalliklari -> ko'rish maydonlari -> qarash falajlari -> glaukoma.\n\n💡 USMLE: deyarli har bir ko'z savoli shu xaritadagi bitta joyga \"lesion\" qo'yadi - avval qayerda ekanini toping.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_01.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Pupil: miosis vs mydriasis",
+          "bandlar": [
+            "Pupil controls how much light enters the eye",
+            "Miosis = constriction; mydriasis = dilation",
+            "Both are under autonomic control",
+            "Parasympathetic -> miosis; sympathetic -> mydriasis"
+          ],
+          "izoh": "⚫ Qorachiq (pupilla) - rangdor parda (iris) dagi teshik. Uning vazifasi - ko'zga kiradigan yorug'lik miqdorini boshqarish.\n\n🔸 Miosis - qorachiqning torayishi (kichrayishi). Yorqin yorug'likda, yaqin narsaga qaraganda, uyquda va opioidlar ta'sirida.\n🔸 Mydriasis - qorachiqning kengayishi. Qorong'ida, qo'rquv/stressda (\"fight or flight\"), simpatomimetik yoki antixolinergik dorilardan keyin.\n\n🔸 Ikkalasi ham ixtiyorsiz - avtonom nerv tizimi nazoratida:\n• Parasimpatik -> m. sphincter pupillae (M3) -> miosis.\n• Simpatik -> m. dilator pupillae (alfa-1) -> mydriasis.\n\n🧠 Yodlash: Miosis = \"mini\" qorachiq; Mydriasis = \"maxi\" qorachiq.\n\n💡 USMLE: \"pinpoint pupils\" - opioid yoki organofosfat zaharlanishi; keng qorachiqlar - atropin, kokain, amfetamin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_02.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Iris: sphincter and dilator pupillae",
+          "bandlar": [
+            "Iris = contractile structure, mainly smooth muscle",
+            "Circular fibers: m. sphincter pupillae",
+            "Radial fibers: m. dilator pupillae",
+            "Two muscle groups set the pupil size"
+          ],
+          "izoh": "🌀 Iris (rangdor parda) - asosan silliq mushakdan iborat qisqaruvchi tuzilma; aynan u qorachiq kattaligini belgilaydi.\n\n🔸 Ikkita mushak guruhi bor:\n• M. sphincter pupillae - halqasimon (sirkulyar) tolalar, qorachiq chetida. Qisqarsa qorachiq torayadi (miosis). Innervatsiya - parasimpatik (CN III orqali), M3 retseptorlar.\n• M. dilator pupillae - radial (nursimon) tolalar, irisning orqa qismida. Qisqarsa qorachiq kengayadi (mydriasis). Innervatsiya - simpatik, alfa-1 retseptorlar.\n\n🔸 Atlas rasmida: Margo pupillaris iridis (qorachiq cheti), Margo ciliaris iridis (kiprikli tana bilan chegarasi), Annulus iridis minor/major (irisning halqalari) ko'rinadi.\n\n🧠 Tasavvur qiling: sfinkter - \"kamar\" kabi aylanib qisadi; dilatator - \"velosiped g'ildiragi spitsalari\" kabi tortib kengaytiradi.\n\n💡 USMLE: pilokarpin (M-agonist) sfinkterni qisqartiradi -> miosis; fenilefrin (alfa-1 agonist) dilatatorni qisqartiradi -> mydriasis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Parasympathetic pathway to the pupil",
+          "bandlar": [
+            "Two-neuron chain starting at the Edinger-Westphal nucleus",
+            "EW nucleus (midbrain) -> fibers travel with CN III",
+            "Synapse in the ciliary ganglion behind the eye",
+            "Short ciliary nerves -> sphincter pupillae (M3, ACh)"
+          ],
+          "izoh": "🔵 Qorachiqni toraytiruvchi (miosis) yo'l - ikki neyronli parasimpatik zanjir.\n\n🔸 1-neyron (preganglionar): Edinger-Westphal yadrosi - o'rta miyada (mesencephalon), CN III yadrosi yonida. Tolalar N. oculomotorius bilan birga orbitaga kiradi.\n🔸 Sinaps: Ganglion ciliare - ko'z olmasining orqasida, N. opticus yonida (atlas rasmida \"Radix brevis\" - CN III dan keluvchi parasimpatik ildiz).\n🔸 2-neyron (postganglionar): Nn. ciliares breves (qisqa kiprikli nervlar) -> m. sphincter pupillae va m. ciliaris. Mediator - ACh, retseptor - muskarinli M3.\n\n🧠 Yodlash: \"Short ciliary nerves SHORTEN the pupil\" - qisqa kiprikli nervlar qorachiqni \"qisqartiradi\".\n\n💡 USMLE: bu yo'lning istalgan joyi shikastlansa (CN III, ganglion ciliare) qorachiq kengayadi va yorug'likka sust javob beradi. Ganglion ciliare - Adie pupilining joyi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_04.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "CN III lesion: compression vs ischemia",
+          "bandlar": [
+            "Pupillary (parasympathetic) fibers run on the outside of CN III",
+            "Compression (PCom aneurysm) -> blown pupil first",
+            "Ischemia (diabetes) hits the core -> pupil spared",
+            "Both give ptosis and a 'down and out' eye"
+          ],
+          "izoh": "⚖️ CN III shikastlanganda qorachiq holati sababni aytib beradi.\n\n🔸 Anatomiya: parasimpatik (qorachiq) tolalari nervning TASHQI (periferik) qismida, harakat tolalari esa MARKAZIDA yotadi. Nervni oziqlantiruvchi tomirlar (vasa nervorum) ham tashqarida.\n\n🔸 Tashqi bosim (compression) - masalan, a. communicans posterior anevrizmasi yoki uncal gerniatsiya: avval sirtdagi tolalar eziladi -> qorachiq kengayadi va yorug'likka javob bermaydi (\"blown pupil\"), keyin ptoz va ko'z \"pastga-tashqariga\".\n\n🔸 Ishemiya - qandli diabet, gipertenziya: nerv markazi qon bilan yomon ta'minlanadi -> harakat tolalari zararlanadi, ammo sirtdagi qorachiq tolalari saqlanadi. Ptoz + \"down and out\" ko'z, lekin qorachiq NORMAL.\n\n💡 USMLE: \"Diabetik bemor + CN III falaji + normal qorachiq\" -> ishemik mononeyropatiya. \"To'satdan bosh og'rig'i + kengaygan qorachiq\" -> PCom anevrizmasi, shoshilinch angiografiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_05.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Adie tonic pupil",
+          "bandlar": [
+            "Dilated pupil from blocked parasympathetic input",
+            "Lesion: ciliary ganglion / short ciliary nerves",
+            "Poor light response; slow, tonic near constriction",
+            "Usually idiopathic; also tumor, inflammation, trauma"
+          ],
+          "izoh": "🐢 Adie pupili (tonik qorachiq) - bir tomonlama kengaygan qorachiq, sababi - postganglionar parasimpatik innervatsiyaning buzilishi.\n\n🔸 Joyi: Ganglion ciliare yoki Nn. ciliares breves. Natijada m. sphincter pupillae nervsiz qoladi.\n\n🔸 Belgilar:\n• Qorachiq keng, ko'pincha bitta ko'zda.\n• Yorug'likka juda sust yoki umuman javob yo'q.\n• Yaqin narsaga qaraganda sekin, \"tonik\" torayadi va sekin kengayadi.\n\n🔸 Sabablar: ko'pincha idiopatik (odatda yosh ayollar); shuningdek orbita kasalliklari, ganglion ciliare atrofidagi o'sma, yallig'lanish, travma, jarrohlik, infeksiya.\n\n💡 USMLE: \"yosh ayol, bir qorachiq katta, yorug'likka javob sust, yaqinga sekin torayadi\" -> Adie pupili. Uni CN III falajidan farqlash: Adieda ptoz ham, ko'z harakati buzilishi ham YO'Q.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Sympathetic pathway to the pupil: 3 neurons",
+          "bandlar": [
+            "1st: posterior hypothalamus -> ciliospinal center (C8-T2)",
+            "2nd: exits at T1, over the lung apex -> superior cervical gg.",
+            "3rd: along the internal carotid, through the cavernous sinus",
+            "Ends on dilator pupillae (alpha-1) and superior tarsal m."
+          ],
+          "izoh": "🔴 Qorachiqni kengaytiruvchi (mydriasis) yo'l - uzun, uch neyronli simpatik zanjir: miyadan orqa miyaga, u yerdan yana yuqoriga - ko'zga.\n\n🔸 1-neyron: gipotalamusning orqa qismi -> pastga tushib, orqa miyaning C8-T2 dagi siliospinal markaziga (centrum ciliospinale Budge) boradi.\n🔸 2-neyron (preganglionar): T1 ildizi bilan chiqadi, o'pka cho'qqisi (apical pleura) ustidan o'tadi, simpatik zanjir bo'ylab (a. subclavia yonida) yuqoriga ko'tarilib, ganglion cervicale superius da sinaps qiladi.\n🔸 3-neyron (postganglionar): a. carotis interna atrofidagi chigal bilan bosh suyagi ichiga kiradi, sinus cavernosus dan o'tadi, V1 shoxlari (nn. ciliares longi) bilan m. dilator pupillae ga yetadi.\n\n🔸 Ta'siri: dilatatorni qisqartiradi (alfa-1, noradrenalin) va sfinkterni tormozlaydi; m. tarsalis superior (qovoqni ko'taradi) va yuz ter bezlarini ham boshqaradi.\n\n💡 USMLE: yo'l qanchalik uzun bo'lsa, shikastlanish joylari shunchalik ko'p - bu Horner sindromining sabablari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Horner syndrome: the classic triad",
+          "bandlar": [
+            "Sympathetic denervation of one side of the face",
+            "Ptosis (mild) - superior tarsal muscle",
+            "Miosis - unopposed sphincter pupillae",
+            "Anhidrosis and no flushing on the affected side"
+          ],
+          "izoh": "🎯 Horner sindromi - yuzning bir tomonida simpatik innervatsiyaning yo'qolishi. Klassik triada:\n\n1️⃣ Ptosis - qovoqning ENGIL tushishi. Sababi: m. tarsalis superior (Müller mushagi, silliq mushak, simpatik) ishlamaydi. M. levator palpebrae (CN III) butun, shuning uchun ptoz kichik.\n2️⃣ Miosis - qorachiq kichik: dilatator ishlamaydi, sfinkterga qarshi kuch yo'q. Farq qorong'ida yaqqolroq.\n3️⃣ Anhidrosis - o'sha tomonda yuzda ter chiqmaydi va qizarish (flushing) bo'lmaydi.\n\n🔸 Ba'zan \"enoftalm\" (ko'z ichkariga botgandek) ko'rinadi - bu ptoz sabab bo'lgan illyuziya.\n\n🧠 Yodlash: \"PAM is Horny\" - Ptosis, Anhidrosis, Miosis.\n\n💡 USMLE: Horner'da ptoz engil va qorachiq KICHIK. CN III falajida esa ptoz kuchli va qorachiq KATTA. Shu ikkisini adashtirmang!",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_08.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Horner syndrome: where is the lesion?",
+          "bandlar": [
+            "1st neuron: pontine bleed, Wallenberg, cord above T1, syrinx",
+            "2nd neuron: Pancoast tumor compressing the stellate ganglion",
+            "3rd neuron: carotid dissection (painful)",
+            "3rd-neuron lesions usually spare facial sweating"
+          ],
+          "izoh": "🗺 Horner sindromi simpatik yo'lning istalgan joyidan kelib chiqishi mumkin. USMLE sababni klinikaga qarab topishni so'raydi.\n\n🔸 1-neyron (markaziy): ko'prik (pons) ga qon quyilishi, lateral medullyar sindrom (Wallenberg - PICA), T1 dan yuqoridagi orqa miya jarohati (masalan, Brown-Séquard), kechki siringomieliya. Bularda boshqa nevrologik belgilar ham bo'ladi.\n\n🔸 2-neyron (preganglionar): o'pka cho'qqisidagi Pancoast o'smasi ganglion stellatum ni bosadi. Bemor - chekuvchi, yelka og'rig'i, qo'l kuchsizligi (plexus brachialis).\n\n🔸 3-neyron (postganglionar): a. carotis interna disseksiyasi - bo'yin/yuz OG'RIG'I bilan. Bu yerda anhidrosis odatda YO'Q, chunki yuz ter bezlariga boradigan tolalar a. carotis externa bo'ylab ketadi.\n\n💡 USMLE: \"keksa chekuvchi + Horner + yelka og'rig'i\" -> Pancoast; \"yosh bemor, bo'yin travmasidan keyin og'riqli Horner\" -> karotid disseksiyasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cocaine test for Horner syndrome",
+          "bandlar": [
+            "Cocaine blocks norepinephrine reuptake",
+            "Normal eye: NE builds up -> pupil dilates",
+            "Horner eye: no NE released -> no dilation",
+            "No dilation after cocaine confirms Horner"
+          ],
+          "izoh": "🧪 Kokain testi - Horner sindromini tasdiqlash usuli.\n\n🔸 Mexanizm: kokain sinapsda noradrenalin (NE) ning qayta so'rilishini to'sadi. Natijada sinapsda NE ko'payadi va m. dilator pupillae qisqaradi.\n\n🔸 Normal ko'z: simpatik nerv doimo ozgina NE chiqarib turadi -> kokain uni to'playdi -> qorachiq KENGAYADI.\n🔸 Horner ko'zi: simpatik nerv ishlamaydi -> NE chiqmaydi -> to'playdigan narsa yo'q -> kokain ta'sir qilmaydi, qorachiq KENGAYMAYDI.\n\n🔸 Natija: tomizilgandan keyin qorachiqlar orasidagi farq (anizokoriya) kuchayadi - kichik qorachiq kichikligicha qoladi.\n\n💡 USMLE mantiqi: kokain - bilvosita simpatomimetik. U faqat \"o'zi NE chiqaradigan\" nerv ishlaganda ta'sir qiladi. Shuning uchun javob yo'qligi = simpatik denervatsiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Anisocoria",
+          "bandlar": [
+            "Unequal pupil sizes",
+            "Horner syndrome: the small pupil is abnormal",
+            "CN III palsy with pupil involvement: large pupil",
+            "Adie pupil: large pupil with tonic reaction"
+          ],
+          "izoh": "⚖️ Anizokoriya - ikki qorachiq kattaligining farqi. Asosiy savol: qaysi qorachiq kasal - kattasimi yoki kichigi?\n\n🔸 Horner sindromi: KICHIK qorachiq kasal (dilatator ishlamaydi). Farq qorong'ida kattalashadi (sog' qorachiq kengayadi, kasali yo'q). Yonida engil ptoz.\n\n🔸 CN III falaji (qorachiq ishtirokida): KATTA qorachiq kasal (sfinkter ishlamaydi). Farq yorug'da kattalashadi. Yonida kuchli ptoz va ko'z \"pastga-tashqariga\".\n\n🔸 Adie pupili: KATTA qorachiq, yorug'likka sust, yaqinga sekin (tonik) torayadi; ko'z harakati normal.\n\n🧠 Qoida: yorug'da farq ortsa - katta qorachiq kasal (parasimpatik muammo); qorong'ida farq ortsa - kichik qorachiq kasal (simpatik muammo).\n\n💡 USMLE: anizokoriya + ptoz -> Horner (kichik qorachiq) yoki CN III (katta qorachiq) - qaysi biri ekanini qorachiq kattaligi hal qiladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_11.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Pupillary light reflex",
+          "bandlar": [
+            "Light in one eye -> both pupils constrict",
+            "Direct (lit eye) + consensual (other eye) response",
+            "Afferent CN II -> pretectal nucleus -> both EW nuclei",
+            "Efferent CN III; no cortex involved"
+          ],
+          "izoh": "💡 Yorug'lik refleksi - sof nerv refleksi, bosh miya po'stlog'i ishtirok etmaydi.\n\n🔸 Yo'l:\n1. Yorug'lik -> retina -> N. opticus (CN II) - afferent qism.\n2. Tolalar LGN ga emas, o'rta miyadagi nucleus pretectalis ga boradi.\n3. Har bir pretektal yadro IKKALA Edinger-Westphal yadrosiga signal yuboradi (bir qismi kesishadi).\n4. EW -> N. oculomotorius (CN III) -> ganglion ciliare -> nn. ciliares breves -> m. sphincter pupillae - efferent qism.\n\n🔸 Natija: bitta ko'zga yorug'lik tushirsak, IKKALA qorachiq torayadi:\n• Direct (to'g'ridan-to'g'ri) javob - yoritilgan ko'zda.\n• Consensual (kelishilgan) javob - qarama-qarshi ko'zda.\n\n💡 USMLE: afferent (CN II) shikastlanganda - kasal ko'zga yorug'lik tushirilsa ikkalasi ham sust torayadi (RAPD). Efferent (CN III) shikastlanganda - kasal ko'z qaysi ko'z yoritilishidan qat'i nazar torayamaydi, sog' ko'z esa ikkala holatda torayadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_12.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Relative afferent pupillary defect (Marcus Gunn)",
+          "bandlar": [
+            "Unequal constriction when each eye is lit in turn",
+            "Lesion of the afferent limb: retina or optic nerve",
+            "Classic cause: optic neuritis (MS)",
+            "Swing to the affected eye -> both pupils dilate"
+          ],
+          "izoh": "🔦 RAPD (Marcus Gunn pupili) - yorug'likni navbatma-navbat har bir ko'zga tushirganda qorachiq torayishi turlicha bo'lishi.\n\n🔸 Sabab: refleksning AFFERENT qismi (retina yoki N. opticus) ning bir tomonlama yoki assimetrik shikastlanishi.\n🔸 Eng klassik sabab - optik nevrit: yallig'lanishli, demiyelinizatsiyalovchi kasallik, ko'pincha tarqoq skleroz (MS) bilan bog'liq.\n\n🔸 Nima ko'rinadi:\n• Sog' ko'zga yorug'lik -> ikkala qorachiq yaxshi torayadi (direct + consensual).\n• Yorug'likni kasal ko'zga o'tkazsak -> kasal nerv signalni kuchsiz o'tkazadi -> ikkala qorachiq torayish o'rniga KENGAYADI.\n\n🔸 Efferent yo'l (CN III) butun, shuning uchun kasal ko'z ham sog' ko'z yoritilganda yaxshi torayadi.\n\n💡 USMLE: \"yosh ayol, bir ko'zda og'riq, harakatda og'riq kuchayadi, ko'rish pasaygan, RAPD\" -> optik nevrit -> MRI (MS ni qidirish).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_13.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Swinging flashlight test",
+          "bandlar": [
+            "Shine light in one eye: both pupils constrict",
+            "Swing the light quickly to the other eye",
+            "Normal: constriction stays the same",
+            "Dilation when the light arrives = APD in that eye"
+          ],
+          "izoh": "🔁 \"Swinging flashlight\" testi - RAPD ni aniqlash usuli.\n\n🔸 Bajarish:\n1. Yorug'likni bitta ko'zga tushiramiz -> ikkala qorachiq torayadi.\n2. Yorug'likni tezda ikkinchi ko'zga o'tkazamiz.\n3. Qorachiqlarni kuzatamiz.\n\n🔸 Normal: yorug'lik qaysi ko'zda bo'lishidan qat'i nazar torayish bir xil qoladi - ikkala nerv bir xil signal beradi.\n🔸 Patologiya: yorug'lik kasal ko'zga o'tganda qorachiqlar torayish o'rniga KENGAYADI (torayish kamroq). Demak, shu ko'zdan keladigan signal kuchsiz - o'sha ko'zda afferent defekt.\n\n🧠 Mantiq: miya \"yorug'lik kamaydi\" deb o'ylaydi, chunki kasal nerv uni \"xira\" qilib uzatadi.\n\n💡 USMLE: test faqat afferent qismni baholaydi. Ikkala optik nerv bir xil zararlangan bo'lsa (simmetrik), RAPD bo'lmaydi - test nisbiy farqni ko'radi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Accommodation reflex and PERRLA",
+          "bandlar": [
+            "Near reflex triad: convergence, accommodation, miosis",
+            "Ciliary muscle contracts -> lens rounds -> focus kept",
+            "Miosis blocks divergent rays from a near object",
+            "Involves visual cortex; PERRLA = normal pupil exam"
+          ],
+          "izoh": "📖 Narsa ko'zga yaqinlashganda uchta javob birga yuz beradi (yaqin refleksi):\n\n1️⃣ Konvergensiya - ikkala ko'z ichkariga (burunga) buriladi, narsani kuzatish uchun (mm. recti mediales, CN III).\n2️⃣ Akkomodatsiya - m. ciliaris qisqaradi, gavhar yumaloqlashadi, fokus to'r pardada saqlanadi.\n3️⃣ Miosis - qorachiq torayadi: yaqin narsadan keladigan tarqoq (divergent) nurlarni to'sadi va keskinlikni oshiradi.\n\n🔸 Bu murakkab refleks - ko'rish po'stlog'i ham ishtirok etadi (yorug'lik refleksidan farqli). Shuning uchun ikki refleks alohida-alohida buzilishi mumkin (\"light-near dissociation\").\n\n🔸 PERRLA - normal qorachiq tekshiruvini yozish uchun qisqartma: Pupils Equal, Round, Reactive to Light and Accommodation (qorachiqlar teng, yumaloq, yorug'lik va akkomodatsiyaga javob beradi).\n\n💡 USMLE: yorug'likka javob yo'q, ammo yaqinga javob bor -> Argyll Robertson (yoki Adie, yoki o'rta miya dorsal sindromi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_15.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Argyll Robertson pupil",
+          "bandlar": [
+            "Strongly associated with tertiary neurosyphilis",
+            "Bilateral small, irregular pupils",
+            "No constriction to light, but constriction to near",
+            "'Light-near dissociation'; lesion near the pretectal nucleus"
+          ],
+          "izoh": "🕯 Argyll Robertson pupili - neyrosifilisning (uchlamchi sifilis) klassik belgisi.\n\n🔸 Belgilar:\n• Ikki tomonlama, kichik, notekis qorachiqlar.\n• Yorug'likka TORAYMAYDI.\n• Yaqin narsaga (akkomodatsiya/konvergensiya) TORAYADI.\n• Bu holat \"light-near dissociation\" deyiladi.\n\n🔸 Mexanizm: shikastlanish pretektal yadro sohasida deb hisoblanadi. Pretektal yadro yorug'lik refleksining qismi, lekin yaqin refleksi boshqa yo'l (po'stloq orqali) bilan EW ga yetadi - shuning uchun u saqlanadi.\n\n🧠 Yodlash: \"Prostitute's pupil\" - \"accommodates but does not react\" (moslashadi, lekin javob bermaydi). Shuningdek ARP = Accommodation Reflex Present, PRA = Pupillary Reflex Absent.\n\n💡 USMLE: Argyll Robertson + tabes dorsalis (propriosepsiya yo'qolishi, Romberg +) -> neyrosifilis -> serologiya, penitsillin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "How the eye focuses light",
+          "bandlar": [
+            "Light is bent (refracted) to a focal point on the retina",
+            "Cornea does most of the refraction - fixed",
+            "Lens adds a smaller, adjustable part",
+            "Changing lens shape focuses near and far objects"
+          ],
+          "izoh": "🔍 Ko'z - linzalar tizimi. Narsadan kelgan nurlar sinib, to'r parda ustida bitta nuqtada (fokusda) yig'ilishi kerak - shunda tasvir aniq bo'ladi.\n\n🔸 Ikkita \"linza\" bor:\n• Cornea (shox parda) - sinishning eng katta qismi (taxminan 2/3). Uning kuchi O'ZGARMAYDI (qat'iy).\n• Lens (gavhar) - kichikroq qism, lekin kuchi O'ZGARADI: shaklini o'zgartirib yaqin va uzoqni ko'rishni ta'minlaydi.\n\n🔸 Agar fokus to'r pardadan oldinga yoki orqaga tushsa - tasvir xira bo'ladi; bu refraksiya xatolari (myopia, hyperopia, astigmatism).\n\n🧠 Tasavvur qiling: shox parda - fotoapparatning qotirilgan obyektivi, gavhar - avtofokus.\n\n💡 USMLE: refraksion jarrohlik (LASIK) aynan shox parda egriligini o'zgartiradi, chunki sinishning asosiy qismi o'sha yerda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "The lens: structure and metabolism",
+          "bandlar": [
+            "Surrounded by a capsule of type IV collagen",
+            "Avascular - nutrients arrive by diffusion",
+            "Made of elongated fiber cells",
+            "Anaerobic glycolysis: glucose -> lactic acid"
+          ],
+          "izoh": "💎 Gavhar (Lens crystallina) - shaffof, ikki tomonlama qavariq tuzilma.\n\n🔸 Kapsula: gavharni o'rab turgan qobiq IV tip kollagendan iborat (bazal membrana kollageni). Unga zonula ciliaris (Zinn tolalari) yopishadi - atlas rasmida gavhar atrofida nursimon tolalar va Processus ciliares ko'rinadi.\n🔸 Qon tomiri YO'Q (avaskulyar) - oziqni atrofdagi suyuqlikdan (humor aquosus) diffuziya orqali oladi. Shuning uchun shaffof.\n🔸 Uzunchoq \"gavhar tolasi\" hujayralaridan tuzilgan; ular shaffoflik uchun yadro va mitoxondriyalarini yo'qotadi.\n🔸 Energiya: asosan anaerob glikoliz - glyukoza -> laktat.\n\n🧠 Bog'lanish: mitoxondriya yo'q -> faqat glikoliz -> glyukoza ko'p bo'lsa poliol yo'li ishlaydi -> diabetik katarakta (keyingi postlarda).\n\n💡 USMLE: IV tip kollagen - bazal membranalar (lens kapsulasi, glomerul, alveola). Alport sindromi (IV tip kollagen) -> ko'z (lentikonus/katarakta) + quloq + buyrak.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_18.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Accommodation: ciliary muscle and zonules",
+          "bandlar": [
+            "Ciliary muscle = circular smooth muscle in the ciliary body",
+            "Rest: muscle relaxed, zonules tight, lens flat -> far",
+            "Accommodation: muscle contracts, zonules relax",
+            "Lens rounds up -> more power -> near focus"
+          ],
+          "izoh": "🔄 Akkomodatsiya - gavhar shaklini o'zgartirib yaqindagi narsaga fokuslash. Mexanizm biroz \"teskari\" - shuning uchun tez-tez so'raladi.\n\n🔸 Ishtirokchilar: m. ciliaris - corpus ciliare ichidagi halqasimon silliq mushak; zonula ciliaris - mushak va gavhar kapsulasini bog'lovchi tolalar.\n\n🔸 Tinch holat (uzoqqa qarash):\n• M. ciliaris bo'shashgan -> halqa keng.\n• Zonula tarang -> gavharni chetga tortadi.\n• Gavhar yassi -> kuchi kam -> uzoqdagi narsa fokusda.\n\n🔸 Akkomodatsiya (yaqinga qarash):\n• M. ciliaris qisqaradi (parasimpatik, M3) -> halqa torayadi.\n• Zonula bo'shaydi.\n• Elastik gavhar o'z-o'zidan yumaloqlashadi -> kuchi ortadi -> yaqin narsa fokusda.\n\n🧠 Yodlash: \"Mushak qisqaradi - zonula bo'shaydi - gavhar dumaloq - yaqin\".\n\n💡 USMLE: atropin/skopolamin m. ciliaris ni falajlaydi (sikloplegiya) -> yaqinni ko'rish xira.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_19.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Presbyopia",
+          "bandlar": [
+            "Age-related loss of accommodation",
+            "Main cause: decreased lens elasticity",
+            "Near objects become blurry (~40-45 years)",
+            "Treated with reading glasses or magnifiers"
+          ],
+          "izoh": "👓 Presbiopiya - yoshga bog'liq akkomodatsiya pasayishi: yaqindagi narsaga fokuslash qiyinlashadi.\n\n🔸 Asosiy sabab: gavharning elastikligi kamayadi. M. ciliaris qisqarsa ham, \"qattiq\" gavhar yumaloqlasha olmaydi -> yaqin narsaning fokusi to'r pardaning orqasida qoladi.\n\n🔸 Klinika:\n• Odatda 40-45 yoshdan keyin boshlanadi.\n• Kitobni, telefonni uzoqroq ushlab o'qiydi (\"qo'lim kalta bo'lib qoldi\").\n• Kechqurun, xira yorug'likda qiyinroq.\n\n🔸 Davolash: o'qish uchun ko'zoynak (musbat, qavariq linza) yoki lupa.\n\n🧠 Farqlang: hyperopia - ko'z olmasi qisqa (tug'ma, har yoshda); presbyopia - gavhar qattiqlashadi (yoshga bog'liq).\n\n💡 USMLE: \"45 yoshli sog'lom odam, uzoqni yaxshi ko'radi, ammo kichik yozuvni o'qiy olmaydi\" -> presbiopiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Refractive errors: the principle",
+          "bandlar": [
+            "Corneal curvature and lens must match eye length",
+            "Mismatch -> abnormal focal point = refractive error",
+            "Hyperopia, myopia, astigmatism (+ presbyopia)",
+            "Most common cause of poor vision; fixed with glasses"
+          ],
+          "izoh": "📐 Refraksiya xatolari - ko'rish pasayishining eng ko'p uchraydigan va eng oson tuzatiladigan sababi.\n\n🔸 Mohiyati: shox parda va gavharning sindirish kuchi ko'z olmasining uzunligiga mos kelishi kerak. Mos kelmasa, nurlar to'r pardaning o'zida emas, oldida yoki orqasida yig'iladi.\n\n🔸 Uch asosiy tur (jadvalda):\n• Hyperopia (uzoqni ko'rish) - ko'z qisqa, fokus to'r parda ORQASIDA. Tuzatish: qavariq (+) linza.\n• Myopia (yaqinni ko'rish) - ko'z uzun, fokus to'r parda OLDIDA. Tuzatish: botiq (-) linza.\n• Astigmatism - shox parda egriligi notekis, bir nechta fokus. Tuzatish: silindrik linza.\n• Presbyopia - yoshga bog'liq akkomodatsiya pasayishi.\n\n🔸 Barchasi ko'zoynak yoki kontakt linza bilan yaxshilanadi.\n\n💡 USMLE: \"minus\" retsept (-1.75) = myopia; \"plyus\" retsept (+1.50) = hyperopia.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Myopia (nearsightedness)",
+          "bandlar": [
+            "Eye too long for the cornea and lens power",
+            "Light focuses in FRONT of the retina",
+            "Near vision good, distance vision blurry",
+            "Corrected with a concave (negative, diverging) lens"
+          ],
+          "izoh": "🔭 Miopiya (yaqinni ko'rish, \"nearsightedness\") - uzoqdagi narsalar xira, yaqindagilar aniq.\n\n🔸 Sabab: ko'z olmasi sindirish kuchiga nisbatan juda UZUN (yoki shox parda juda egik). Natijada uzoqdan kelgan parallel nurlar to'r pardaga yetmasdan, uning OLDIDA yig'iladi; to'r pardaga esa tarqalgan dog' tushadi.\n\n🔸 Yaqin narsalar yaxshi ko'rinadi, chunki ulardan keladigan nurlar tarqoq - ular orqaroqda yig'iladi va to'r pardaga to'g'ri tushadi.\n\n🔸 Tuzatish: botiq (konkav, \"minus\") linza - nurlarni oldindan biroz tarqatadi va fokusni orqaga, to'r pardaga suradi. Retseptda manfiy son, masalan -1.75.\n\n🧠 Yodlash: Myopia - \"My eye is too long\"; \"minus\" linza.\n\n💡 USMLE: maktab o'quvchisi doskani ko'ra olmaydi, kitobni yaxshi o'qiydi -> miopiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hyperopia (farsightedness)",
+          "bandlar": [
+            "Eye too short or cornea too flat",
+            "Light focuses BEHIND the retina",
+            "Near objects are hard to focus",
+            "Corrected with a convex (positive, converging) lens"
+          ],
+          "izoh": "🔬 Gipermetropiya (uzoqni ko'rish, \"farsightedness\") - yaqindagi narsalarga fokuslash qiyin.\n\n🔸 Sabab: ko'z olmasi juda QISQA yoki shox parda egriligi juda kam (yassi). Nurlar to'r pardaga yetib kelganda hali yig'ilmagan bo'ladi - fokus to'r pardaning ORQASIDA.\n\n🔸 Klinika: yaqin narsalar xira; uzoq narsalar odatda yaxshiroq (yoshlar akkomodatsiya bilan qisman o'zlari tuzatadi, ammo tez charchaydi, bosh og'riydi).\n\n🔸 Tuzatish: qavariq (konveks, \"plyus\") linza - nurlarni oldindan yig'ib, fokusni oldinga, to'r pardaga keltiradi. Retseptda musbat son, masalan +1.50.\n\n🧠 Yodlash: Hyperopia - \"short eye\"; \"plyus\" linza.\n\n💡 USMLE: gipermetropik ko'zda old kamera ko'pincha sayoz - burchak yopiq glaukomaga moyillik (dars oxiridagi glaukoma bo'limi bilan bog'lang).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Astigmatism",
+          "bandlar": [
+            "Uneven curvature of the cornea",
+            "Different refractive power along different axes",
+            "Multiple focal points -> objects blurry at all distances",
+            "Corrected with cylindrical lenses or surgery"
+          ],
+          "izoh": "🏉 Astigmatizm - shox parda sharsimon emas, \"regbi to'pi\" kabi: turli o'qlarda egriligi har xil.\n\n🔸 Natija: har bir o'q bo'yicha nurlar boshqa joyda yig'iladi - bitta fokus o'rniga bir nechta fokus. Tasvir har qanday masofada xira yoki \"cho'zilgan\" ko'rinadi.\n\n🔸 Belgilar: xira ko'rish, ko'z charchashi, bosh og'rig'i, chiziqlarning ba'zilari aniq, ba'zilari xira ko'rinishi.\n\n🔸 Tuzatish: silindrik linza (faqat bitta o'qda sindiradi) yoki refraksion jarrohlik.\n\n🧠 Farq: myopia/hyperopia - fokus oldinga yoki orqaga SURILGAN (bitta); astigmatism - fokus BO'LINGAN (bir nechta).\n\n💡 USMLE: \"silindrik linza\" yoki \"turli meridianlarda turlicha sinish\" so'zlarini ko'rsangiz - astigmatizm.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ectopia lentis",
+          "bandlar": [
+            "Dislocation of the lens - usually traumatic",
+            "Marfan (fibrillin, AD): upward and outward",
+            "Homocystinuria (CBS deficiency): downward and inward",
+            "Can be the eye sign of a systemic disease"
+          ],
+          "izoh": "🔀 Ectopia lentis - gavharning joyidan siljishi (dislokatsiyasi).\n\n🔸 Eng ko'p sababi - TRAVMA. Ammo ba'zan tizimli kasallikning ko'zdagi belgisi bo'ladi:\n\n🔸 Marfan sindromi (eng ko'p bog'langan tizimli holat):\n• Autosom-dominant, fibrillin (FBN1) defekti -> zonula tolalari zaif.\n• Baland bo'y, qo'l kerilishi bo'ydan uzun, aorta kengayishi.\n• 50-80% bemorda gavhar siljiydi, klassik yo'nalish - YUQORIGA va TASHQARIGA.\n\n🔸 Gomotsistinuriya:\n• Sistationin-beta-sintaza yetishmovchiligi -> gomotsistein juda yuqori.\n• Marfanoid gavda tuzilishi, aqliy zaiflik, tromboz.\n• Gavhar PASTGA va ICHKARIGA siljiydi.\n\n🧠 Yodlash: Marfan - \"boshini ko'tarib yuradi\" (yuqoriga); gomotsistinuriya - \"pastga tushadi\" (pastga, ichkariga).\n\n💡 USMLE: marfanoid bemor + aqliy zaiflik + tromboz -> gomotsistinuriya (Marfan emas).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cataract: definition and acquired risk factors",
+          "bandlar": [
+            "Painless, often bilateral opacification of the lens",
+            "Glare and decreased vision, worse at night",
+            "Loss of the red reflex",
+            "Risks: age, smoking, alcohol, sun, steroids, DM, trauma"
+          ],
+          "izoh": "☁️ Katarakta - gavharning xiralashishi (shaffofligini yo'qotishi).\n\n🔸 Klinika:\n• OG'RIQSIZ, sekin rivojlanadi, ko'pincha ikki tomonlama.\n• Ko'rish pasayadi, ayniqsa kechasi; yorug'lik chaqnashi (glare), faralar atrofida \"yorug' halqa\".\n• Qizil refleks (red reflex) yo'qoladi - qorachiq kulrang-oq ko'rinadi.\n\n🔸 Orttirilgan xavf omillari:\n• Keksalik (eng asosiy).\n• Chekish, spirtli ichimlik.\n• Ortiqcha quyosh nuri (UV).\n• Uzoq muddat glyukokortikoid qabul qilish.\n• Qandli diabet.\n• Travma, infeksiya.\n\n🔸 Davolash - jarrohlik: xira gavhar olib tashlanib, o'rniga sun'iy linza qo'yiladi.\n\n💡 USMLE: uzoq vaqt steroid ichgan bemorda ko'rish asta pasaysa -> posterior subkapsulyar katarakta. Og'riqli qizil ko'z bilan katarakta adashtirilmaydi - katarakta og'riqsiz.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Diabetic cataract: the polyol pathway",
+          "bandlar": [
+            "Aldose reductase: glucose -> sorbitol (uses NADPH)",
+            "Sorbitol dehydrogenase: sorbitol -> fructose",
+            "Lens has little sorbitol dehydrogenase -> sorbitol builds up",
+            "Raised lens osmolarity -> water influx -> cataract"
+          ],
+          "izoh": "🍬 Qandli diabet nima uchun katarakta beradi? Javob - poliol yo'li.\n\n🔸 Yo'l ikki bosqichli:\n1. Aldoza reduktaza: glyukoza -> sorbitol (NADPH sarflanadi).\n2. Sorbitol degidrogenaza: sorbitol -> fruktoza.\n\n🔸 Muammo: gavhar (shuningdek Schwann hujayralari, retina, buyrak) da sorbitol degidrogenaza KAM. Giperglikemiyada glyukoza ko'p -> sorbitol ko'p hosil bo'ladi, lekin chiqib keta olmaydi (membranadan yomon o'tadi).\n\n🔸 Oqibat: hujayra ichida sorbitol to'planadi -> osmolyarlik oshadi -> suv kiradi -> gavhar tolalari shishadi va shikastlanadi -> xiralashish (katarakta).\n\n🔸 Qo'shimcha: NADPH sarflanadi -> glutation tiklanishi kamayadi -> oksidativ stress.\n\n🧠 Yodlash: \"Aldose Reductase = Already Ruins\" - gavharni, nervni, retinani.\n\n💡 USMLE: diabetik katarakta, neyropatiya, retinopatiya - hammasi qisman sorbitol to'planishi bilan tushuntiriladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Galactose disorders and cataract",
+          "bandlar": [
+            "Aldose reductase also turns galactose into galactitol",
+            "Classic galactosemia (GALT): infant, liver failure, cataracts",
+            "Galactokinase deficiency: milder, mainly cataracts",
+            "Galactitol accumulates in the lens -> osmotic damage"
+          ],
+          "izoh": "🥛 Galaktoza almashinuvi buzilishlari ham katarakta beradi - mexanizm diabetdagiga o'xshaydi.\n\n🔸 Galaktoza to'plansa, aldoza reduktaza uni galaktitolga aylantiradi. Galaktitol gavhardan chiqmaydi -> osmotik shish -> katarakta.\n\n🔸 Klassik galaktozemiya (GALT - galaktoza-1-fosfat uridiltransferaza yetishmovchiligi):\n• Chaqaloqlikda, sut berila boshlagach.\n• Jigar yetishmovchiligi, sariqlik, qusish, rivojlanishdan orqada qolish, katarakta; E. coli sepsisi xavfi.\n• Galaktoza-1-fosfat ham to'planadi - shuning uchun og'ir.\n\n🔸 Galaktokinaza yetishmovchiligi:\n• Yengil shakl - galaktoza-1-fosfat to'planmaydi.\n• Asosiy muammo - bolalik yoki yoshlikdagi katarakta (bola ba'zan ob'ektni kuzatmaydi).\n\n💡 USMLE: \"chaqaloq sut ichgach qusadi, sariq, jigar kattalashgan, katarakta\" -> GALT. \"Sog'lom bola, faqat katarakta\" -> galaktokinaza. Davo: dietadan galaktoza/laktozani chiqarish.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_28.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Congenital cataract: causes",
+          "bandlar": [
+            "Metabolic: classic galactosemia, galactokinase deficiency",
+            "Genetic: trisomies 13/18/21, Marfan, Alport, NF-2",
+            "Myotonic dystrophy",
+            "TORCH infections - classically congenital rubella"
+          ],
+          "izoh": "👶 Tug'ma katarakta - yangi tug'ilgan chaqaloqda qizil refleks yo'qligi bilan aniqlanadi.\n\n🔸 Metabolik: klassik galaktozemiya, galaktokinaza yetishmovchiligi.\n🔸 Genetik: trisomiyalar (13, 18, 21), Marfan sindromi, Alport sindromi, miotonik distrofiya, neyrofibromatoz 2-tip (NF-2 - yosh bemorda posterior subkapsulyar katarakta).\n\n🔸 TORCH infeksiyalari katarakta berishi mumkin; klassik misol - tug'ma qizilcha (rubella) sindromi:\n• Katarakta.\n• Karlik (sensorinevral).\n• Yurak nuqsonlari (ochiq arterial yo'l - PDA, o'pka arteriyasi stenozi).\n• \"Blueberry muffin\" teri toshmasi - teridagi ekstramedullyar qon hosil bo'lish o'choqlari.\n\n🧠 Yodlash (rubella triadasi): \"I (ko'z) - ear (quloq) - heart (yurak)\".\n\n💡 USMLE: homiladorlikda emlanmagan ona, bolada katarakta + karlik + PDA -> tug'ma qizilcha.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Retina and macula",
+          "bandlar": [
+            "Retina: inner layer with rods and cones",
+            "Outer retina is nourished mainly by the choroid",
+            "Macula: oval central area containing the fovea",
+            "Fovea: highest cone density - sharp, color vision"
+          ],
+          "izoh": "🎯 To'r parda (retina) - ko'zning ichki qavati, unda yorug'likni sezuvchi hujayralar: tayoqchalar (rods) va kolbachalar (cones).\n\n🔸 Qon bilan ta'minlanish: fotoretseptorlar joylashgan tashqi qismi asosan chorioidea (tomirli parda) dan diffuziya orqali oziqlanadi; ichki qavatlar a. centralis retinae shoxlaridan.\n\n🔸 Macula lutea (sariq dog') - to'r parda markazidagi oval soha. Uning markazida fovea centralis - kolbachalar eng zich joylashgan chuqurcha.\n• Macula/fovea - eng aniq (yuqori ruxsatli) va rangli ko'rish.\n• Periferiya - asosan tayoqchalar: qorong'ida va harakatni ko'rish.\n\n🔸 Atlas rasmida ko'z olmasining orqa yarmi: Papilla n. optici (ko'rish nervi diski - fotoretseptorsiz, \"ko'r dog'\") medial tomonda, Macula lutea mit fovea centralis lateral tomonda.\n\n💡 USMLE: makula shikastlansa markaziy skotoma (yosh bilan bog'liq makula degeneratsiyasi); periferiya shikastlansa \"tunnel\" ko'rish (retinitis pigmentosa, glaukoma).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_30.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Fundoscopy",
+          "bandlar": [
+            "Fundus = back of the eye, opposite the lens",
+            "Includes retina, optic disc and macula",
+            "Fundoscopy = direct visual exam of the fundus",
+            "Shows vessels, disc margins and the dark fovea"
+          ],
+          "izoh": "🔦 Fundus - ko'zning orqa devori (gavharning qarshisida). Unga to'r parda, ko'rish nervi diski (papilla n. optici) va makula kiradi.\n\n🔸 Fundoskopiya (oftalmoskopiya) - fundusni oftalmoskop bilan bevosita ko'rish. Bu - tanadagi tomirlar va nerv to'qimasini \"ochiq\" ko'rish mumkin bo'lgan yagona joy.\n\n🔸 Normal fundus (atlas rasmida):\n• To'q-qizil-to'q sariq fon (chorioidea qoni).\n• Ko'rish nervi diski - och sariq-pushti, chegarasi aniq, markazida kichik \"chuqurcha\" (cup).\n• Diskdan tarqaluvchi arteriyalar (ingichka, och) va venalar (yo'g'onroq, to'q).\n• Disk lateralida - qoramtir makula va fovea.\n\n🔸 Nimalarni ko'rish mumkin: papilloedema (bosh ichi bosimi), disk chuqurchasining kattalashishi (glaukoma), suyak spikulalari (retinitis pigmentosa), qon quyilish va ekssudatlar (diabet, CMV), \"cherry-red spot\".\n\n💡 USMLE: savolda \"fundoskopik rasm\" berilsa - avval diskni, keyin tomirlarni, keyin makulani baholang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_31.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Retinitis pigmentosa",
+          "bandlar": [
+            "Inherited retinal disorder; loss of rods and cones",
+            "Night blindness first, then peripheral (tunnel) vision loss",
+            "Bone-spicule pigmentation where photoreceptors are lost",
+            "Begins in childhood; no cure, often legally blind by ~40"
+          ],
+          "izoh": "🌙 Retinitis pigmentosa - fotoretseptorlarning asta-sekin nobud bo'lishi bilan kechadigan irsiy to'r parda kasalligi.\n\n🔸 Klinika:\n• Bolalikda boshlanadi.\n• Birinchi belgi - tungi ko'rlik (avval tayoqchalar nobud bo'ladi).\n• Keyin periferik ko'rish asta yo'qoladi -> ko'rish maydoni toraygan, \"tunnel\" ko'rish.\n• Davosi yo'q; ko'p bemorlar ~40 yoshga borib qonuniy ko'r (legal blindness) bo'ladi.\n\n🔸 Fundoskopiya: to'r parda ichida \"suyak spikulasi\" shaklidagi qora pigment to'planishlari - ular aynan fotoretseptorlar yo'qolgan joyda (periferiyada) hosil bo'ladi. Shuningdek disk oqarishi, arteriolalarning ingichkalashi.\n\n🧠 Yodlash: \"Pigment spikes in the periphery, tunnel in the middle\".\n\n💡 USMLE: \"yosh bemor, qorong'ida ko'rmaydi, ko'rish maydoni torayib bormoqda, fundusda qora suyak-spikula pigmentlar\" -> retinitis pigmentosa. Abetalipoproteinemiya (A vitamini so'rilmasligi) ham shunday rasm berishi mumkin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CMV retinitis",
+          "bandlar": [
+            "Retinal edema and necrosis; floaters, decreased vision",
+            "Classic cause: cytomegalovirus",
+            "HIV/AIDS with CD4 < 50, or transplant immunosuppression",
+            "Fundus: white necrosis with hemorrhages"
+          ],
+          "izoh": "🦠 Retinit - to'r parda yallig'lanishi: shish va nekroz. Klassik sababi - sitomegalovirus (CMV).\n\n🔸 Kimda: chuqur immunodefitsit -\n• HIV/AIDS, CD4 < 50 hujayra/mkl.\n• Transplantatsiyadan keyin immunosupressiya olayotganlar.\n\n🔸 Klinika:\n• \"Floaters\" (ko'z oldida suzib yuruvchi dog'lar).\n• Ko'rishning og'riqsiz pasayishi, ko'rish maydonida \"teshiklar\".\n• Ko'pincha avval bir ko'zda.\n\n🔸 Fundoskopiya: tomirlar bo'ylab oq-sarg'ish nekroz zonalari va qon quyilishlar (\"pizza pie\" yoki \"pishloq va ketchup\" ko'rinishi).\n\n🔸 Davosiz qolsa - to'r parda ko'chishi va ko'rlik.\n\n💡 USMLE: \"AIDS bemori, CD4 30, floaters + ko'rish pasayishi\" -> CMV retiniti -> gansiklovir/valgansiklovir (rezistentlikda foskarnet). CD4 < 50 da CMV profilaktik kuzatuv muhim.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_33.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Sclera",
+          "bandlar": [
+            "Composed of collagen - rigid, stabilizes the eyeball",
+            "Insertion site of the extraocular muscles",
+            "Avascular",
+            "Nourished from the episclera and choroid"
+          ],
+          "izoh": "⚪ Sklera - ko'z olmasining tashqi oq fibroz qobig'i (\"ko'zning oqi\").\n\n🔸 Tuzilishi: zich kollagen tolalardan iborat - qattiq, ko'z olmasini shaklda ushlaydi va ichki bosimga bardosh beradi.\n🔸 Ko'z tashqi mushaklari (mm. recti, mm. obliqui) aynan skleraga yopishadi - rasmdagi mushak tasmasi.\n🔸 Skleraning o'zida tomir deyarli yo'q (avaskulyar). Oziq ikki tomondan keladi:\n• Tashqaridan - episklera (sklera ustidagi yupqa tomirli qavat).\n• Ichkaridan - chorioidea.\n\n🔸 Qavatlar tartibi (tashqaridan ichkariga): episklera -> sklera -> chorioidea -> retina.\n\n🧠 Klinik bog'lanish: qaysi qavat yallig'langanini bilish og'irlikni belgilaydi - episklerit (yuza, engil) va sklerit (chuqur, og'ir). Keyingi ikki post shu haqida.\n\n💡 USMLE: osteogenesis imperfecta (I tip kollagen) da sklera yupqa -> ostidagi chorioidea ko'rinib turadi -> \"ko'k sklera\".",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_34.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Scleritis",
+          "bandlar": [
+            "Inflammation of the sclera - potentially blinding",
+            "Dark red/violaceous eye",
+            "Severe 'boring' pain, worse with eye movement",
+            "~50% have systemic disease - rheumatoid arthritis most common"
+          ],
+          "izoh": "🔥 Sklerit - skleraning chuqur yallig'lanishi; ko'rishni yo'qotishga olib kelishi mumkin.\n\n🔸 Belgilar:\n• Ko'z to'q qizil, binafsharang tusda (chuqur tomirlar kengaygan).\n• Kuchli, \"burg'ulovchi\" (boring) og'riq; ko'z harakatida kuchayadi, kechasi bemorni uyg'otishi mumkin.\n• Ko'zni bosganda og'riqli.\n\n🔸 Bemorlarning ~50% ida tizimli kasallik bor:\n• Revmatoid artrit - eng ko'p.\n• Shuningdek vaskulitlar (granulomatoz bilan poliangiit) va boshqalar.\n\n🔸 Asoratlar: sklera yupqalashishi, teshilishi, ko'rish yo'qolishi -> shoshilinch oftalmolog.\n\n🧠 Episkleritdan farqi: sklerit - CHUQUR, og'riq KUCHLI, ko'pincha tizimli kasallik bilan; episklerit - yuza, og'riq yo'q yoki engil, o'tib ketadi.\n\n💡 USMLE: \"revmatoid artritli ayol + qizil ko'z + kechasi uyg'otadigan kuchli og'riq\" -> sklerit.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Episcleritis",
+          "bandlar": [
+            "Acute inflammation of the episclera only",
+            "Usually idiopathic; also linked with rheumatoid arthritis",
+            "Localized (sectoral) redness and tearing",
+            "Mild or no pain; usually self-limited"
+          ],
+          "izoh": "🌸 Episklerit - faqat episkleraning (sklera ustidagi yupqa tomirli qavat) o'tkir yallig'lanishi.\n\n🔸 Belgilar:\n• Ko'zning bir qismida (sektorda) mahalliy qizarish - butun ko'z emas.\n• Ko'z yoshlanishi.\n• Og'riq yo'q yoki engil noqulaylik.\n• Ko'rish o'zgarmaydi.\n\n🔸 Sabab: ko'pincha idiopatik; ba'zan revmatoid artrit va boshqa autoimmun kasalliklar bilan.\n\n🔸 Kechishi: odatda o'z-o'zidan o'tib ketadi (self-limited) - bir necha haftada.\n\n🧠 Farqlash jadvali:\n• Episklerit: yuza, mahalliy, og'riqsiz, xavfsiz.\n• Sklerit: chuqur, binafsha, kuchli og'riq, ko'rishga xavf.\n\n💡 USMLE: \"yosh odam, ko'zning bir chekkasi qizargan, og'riq deyarli yo'q, ko'rish normal\" -> episklerit, faqat kuzatish yoki sun'iy yosh tomchilari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Keratitis",
+          "bandlar": [
+            "Inflammation of the cornea - bacterial, viral or fungal",
+            "High risk in contact lens wearers",
+            "Pain, photophobia, red eye, foreign body sensation",
+            "Sight-threatening disorder"
+          ],
+          "izoh": "🩹 Keratit - shox parda (cornea) yallig'lanishi; ko'rishga tahdid soluvchi holat.\n\n🔸 Sabablar: bakteriyalar, viruslar (HSV), zamburug'lar (ayniqsa o'simlik bilan travmadan keyin).\n🔸 Asosiy xavf guruhi - kontakt linza taqadiganlar (ayniqsa linza bilan uxlasa, gigiyena buzilsa): Pseudomonas aeruginosa; suv/hovuz bilan bog'liq bo'lsa - Acanthamoeba.\n\n🔸 Belgilar:\n• Og'riq (shox pardada nerv uchlari juda ko'p).\n• Fotofobiya - yorug'likdan qo'rqish.\n• Qizil ko'z.\n• \"Ko'zda nimadir bor\" hissi (foreign body sensation).\n• Shox pardada oq dog' (infiltrat/yara), ko'rish pasayishi.\n\n🔸 Asorat: shox parda chandig'i, teshilishi, ko'rlik -> shoshilinch davolash.\n\n💡 USMLE: \"kontakt linza + og'riq + fotofobiya + shox pardada infiltrat\" -> bakterial keratit (Pseudomonas) -> antipsevdomonal tomchilar (ftorxinolon).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Corneal abrasion",
+          "bandlar": [
+            "Common in contact lens wearers",
+            "Painful - superficial corneal nerve endings",
+            "Seen with fluorescein dye and cobalt blue light",
+            "May be infected by Pseudomonas -> ciprofloxacin drops"
+          ],
+          "izoh": "✨ Shox parda abraziyasi - epiteliyning yuza shikastlanishi (tirnalish).\n\n🔸 Kimda: kontakt linza taqadiganlar, ko'zga begona jism, tirnoq, qog'oz chetidan travma.\n\n🔸 Belgilar: kuchli og'riq (shox pardaning yuza nerv uchlari), ko'z yoshlanishi, fotofobiya, \"ko'zda qum\" hissi.\n\n🔸 Diagnostika: ko'zga fluorestsein bo'yog'i tomiziladi va ko'k (kobalt) nur bilan qaraladi - epiteliy yo'q joy YASHIL rangda yaltiraydi.\n\n🔸 Asorat: infeksiya qo'shilishi - kontakt linza taqadiganlarda Pseudomonas.\n🔸 Davolash: kontakt linza taqadiganlarda antipsevdomonal tomchilar, masalan, siprofloksatsin; linzani to'xtatish.\n\n🧠 Eslatma: abraziyada fluorestsein bilan \"yamoq\" shaklidagi dog'; HSV keratitida esa \"daraxt shoxlari\" (dendrit) shakli - keyingi post.\n\n💡 USMLE: kontakt linza taqadigan bemorga yamoq (patch) qo'yilmaydi - Pseudomonas xavfi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "HSV-1 keratoconjunctivitis",
+          "bandlar": [
+            "HSV-1 causes cold sores and can infect the eye",
+            "Infects cornea and conjunctiva: pain, redness, discharge",
+            "Most ocular disease is recurrent HSV",
+            "Reactivation after latency; dendritic ulcer on fluorescein"
+          ],
+          "izoh": "🌿 HSV-1 - lab gerpesi (herpes labialis) qo'zg'atuvchisi; ko'zni ham zararlaydi: keratokon'yunktivit (shox parda + kon'yunktiva infeksiyasi).\n\n🔸 Belgilar: og'riq, qizarish, ajralma, fotofobiya, ko'rish xiralashishi.\n\n🔸 Ko'z kasalliklarining ko'pchiligi - RETSIDIV: virus birlamchi infeksiyadan keyin nerv tugunida (ganglion trigeminale) yashirin (latent) holatda qoladi va stress, isitma, UV, immunosupressiyada qayta faollashadi.\n\n🔸 Diagnostik belgi: fluorestsein bo'yog'i bilan shox pardada shoxlangan \"dendritik\" yara.\n\n🔸 Davolash: antiviral (topik yoki peroral asiklovir guruhi). Faqat kortikosteroid tomchilarini berish xavfli - infeksiyani kuchaytiradi.\n\n🔸 Takroriy epizodlar shox parda chandig'i va ko'rlikka olib keladi.\n\n💡 USMLE: \"dendritik yara\" = HSV keratiti. Ko'z bilan birga burun uchida pufakchalar (Hutchinson belgisi) bo'lsa - V1 bo'ylab Herpes zoster.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Conjunctivitis: the commonest red eye",
+          "bandlar": [
+            "Inflammation of the conjunctiva -> conjunctival injection",
+            "Viral (most common), bacterial or allergic",
+            "Discharge is a key clue to the cause",
+            "Usually no vision loss and no severe pain"
+          ],
+          "izoh": "👁‍🗨 Kon'yunktivit - kon'yunktiva (ko'z oqi va qovoq ichini qoplovchi yupqa parda) yallig'lanishi. \"Qizil ko'z\"ning eng ko'p sababi.\n\n🔸 Atlas rasmida: Conjunctiva bulbi (sklera ustida), Fornix conjunctivae, Caruncula lacrimalis, Plica semilunaris - shular yallig'lanadi.\n\n🔸 Uch asosiy tur:\n• Virusli (eng ko'p, ~80%) - adenovirus, qizamiq, HSV-1. Suvli ajralma.\n• Bakterial - S. aureus, H. influenzae, S. pneumoniae, Neisseria, Chlamydia. Yiringli ajralma.\n• Allergik - qichishish, ikki tomonlama.\n\n🔸 Umumiy belgilar: kon'yunktiva tomirlarining to'lishi (injection), ajralma; ko'rish odatda saqlanadi, og'riq kuchli emas.\n\n🧠 Tezkor farqlash:\n• Qichishish -> allergik.\n• Yiring -> bakterial.\n• Suvli + quloq oldi limfa tuguni -> virusli.\n\n⚠️ Qizil ko'z + kuchli og'riq + ko'rish pasayishi = kon'yunktivit EMAS (keratit, uveit, o'tkir glaukoma).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_40.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Viral conjunctivitis: adenovirus",
+          "bandlar": [
+            "65-90% of viral conjunctivitis",
+            "Watery discharge, swollen preauricular node, tearing",
+            "Non-enveloped DNA virus - very stable on surfaces",
+            "Spread by droplets, fecal-oral route and fomites"
+          ],
+          "izoh": "💧 Adenovirus - virusli kon'yunktivitning 65-90% ining sababi.\n\n🔸 Klinika:\n• Suvli (seroz) ajralma, ko'p ko'z yoshi.\n• Quloq oldi (preaurikulyar) limfa tuguni kattalashgan.\n• Ko'pincha bir ko'zdan boshlanib, ikkinchisiga o'tadi.\n• O'z-o'zidan o'tib ketadi (1-2 hafta), juda yuqumli.\n\n🔸 Virus xususiyatlari:\n• DNK virus, qobiqsiz (non-enveloped) -> juda chidamli, yuzalarda uzoq yashaydi, spirt bilan qiyin o'ladi.\n• Yuqish: havo-tomchi (aerozol), fekal-oral, ifloslangan yuzalar/qo'llar.\n\n🔸 Adenovirus boshqa kasalliklar ham beradi: faringit, pnevmoniya; \"faringokon'yunktival isitma\" (isitma + tomoq og'rig'i + kon'yunktivit) - yozda basseyn orqali.\n\n💡 USMLE: \"yozgi lager, basseyn, isitma, tomoq og'rig'i, suvli qizil ko'z\" -> adenovirus. Davo - simptomatik, qo'l gigiyenasi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Measles (rubeola) and conjunctivitis",
+          "bandlar": [
+            "Paramyxovirus - enveloped RNA virus",
+            "3 Cs: cough, coryza, conjunctivitis",
+            "Koplik spots in the mouth before the rash",
+            "Maculopapular rash spreading head to toe"
+          ],
+          "izoh": "🔴 Qizamiq (measles, rubeola) - virusli kon'yunktivitning yana bir sababi.\n\n🔸 Qo'zg'atuvchi: paramiksovirus - qobiqli (enveloped), RNK virus.\n\n🔸 Prodrom - \"3 C\":\n• Cough - yo'tal.\n• Coryza - tumov.\n• Conjunctivitis - kon'yunktivit (fotofobiya bilan).\n+ yuqori isitma.\n\n🔸 Koplik dog'lari: lunj shilliq qavatida (pastki oziq tishlar ro'parasida) qizil fonda oq-ko'kimtir mayda dog'lar. Toshmadan 1-2 kun OLDIN chiqadi - patognomonik.\n\n🔸 Toshma: makulopapulyoz, boshdan (quloq orqasi, yuz) boshlanib pastga tarqaladi.\n\n🧠 Yodlash: \"3 C + K\" (Cough, Coryza, Conjunctivitis + Koplik).\n\n💡 USMLE: emlanmagan bola + isitma + 3C + Koplik -> qizamiq. Asoratlar: pnevmoniya (o'lim sababi), ensefalit, keyinroq SSPE; A vitamini og'irlikni kamaytiradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Bacterial conjunctivitis",
+          "bandlar": [
+            "Copious purulent discharge; lids stuck in the morning",
+            "Adults: S. aureus, S. pneumoniae, H. influenzae",
+            "Children: H. influenzae, S. pneumoniae, M. catarrhalis",
+            "Treated with topical antibiotics"
+          ],
+          "izoh": "🟡 Bakterial kon'yunktivit - ko'p miqdordagi YIRINGLI ajralma bilan.\n\n🔸 Belgilar:\n• Qalin sariq-yashil yiring, ertalab qovoqlar yopishib qoladi.\n• Kon'yunktiva qizargan, ko'rish odatda normal.\n• Qichishish odatda yo'q.\n\n🔸 Qo'zg'atuvchilar:\n• Kattalarda: Staphylococcus aureus, Streptococcus pneumoniae, Haemophilus influenzae.\n• Bolalarda: H. influenzae, S. pneumoniae, Moraxella catarrhalis (o'tkir o'rta otit qo'zg'atuvchilari bilan bir xil!).\n\n🔸 Davolash: mahalliy antibiotik tomchilari yoki surtmasi.\n\n🧠 Farqlash: yiring -> bakterial; suvli -> virusli; qichishish -> allergik.\n\n💡 USMLE: \"juda tez, juda ko'p yiring\" (giperakut) kattalarda - Neisseria gonorrhoeae -> shoshilinch, tizimli antibiotik (shox parda teshilishi xavfi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Neonatal conjunctivitis (ophthalmia neonatorum)",
+          "bandlar": [
+            "Infection acquired in the birth canal",
+            "N. gonorrhoeae: days 2-5, profuse pus",
+            "Chlamydia trachomatis: days 5-14",
+            "Prophylaxis: erythromycin eye ointment at birth"
+          ],
+          "izoh": "👶 Ophthalmia neonatorum - chaqaloqning hayotining birinchi oyidagi kon'yunktiviti; tug'ruq yo'lidan o'tishda yuqadi.\n\n🔸 Neisseria gonorrhoeae:\n• Erta - 2-5 kunlarda.\n• Juda ko'p yiring, qovoq shishi.\n• Tez shox parda yarasi va teshilishiga olib keladi -> ko'rlik.\n\n🔸 Chlamydia trachomatis:\n• Kechroq - 5-14 kunlarda.\n• Shilliq-yiringli ajralma; keyin xlamidiyali pnevmoniya (\"staccato\" yo'tal) bo'lishi mumkin.\n\n🔸 Davosiz qolsa - ko'rish buzilishi.\n\n🔸 Profilaktika: tug'ilgandan so'ng darhol ko'zga eritromitsin ko'z surtmasi (asosan gonokokkdan himoya).\n\n💡 USMLE: kasallik qaysi kuni boshlanganini ko'ring - 2-5 kun gonokokk, 5-14 kun xlamidiya. Xlamidiyaga tizimli (peroral) eritromitsin beriladi, chunki pnevmoniyani ham oldini olish kerak.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Reactive arthritis (Reiter syndrome)",
+          "bandlar": [
+            "Autoimmune arthritis triggered by an infection",
+            "GI: Salmonella, Shigella, Campylobacter, Yersinia, C. difficile",
+            "GU: Chlamydia trachomatis",
+            "Triad: arthritis, conjunctivitis, urethritis"
+          ],
+          "izoh": "🦵 Reaktiv artrit - infeksiyadan keyin (1-4 hafta) rivojlanadigan autoimmun artrit; HLA-B27 bilan bog'liq.\n\n🔸 Qo'zg'atuvchi infeksiyalar:\n• Ichak: Salmonella, Shigella, Campylobacter, Yersinia, C. difficile.\n• Jinsiy: Chlamydia trachomatis.\n\n🔸 Klassik triada (Reiter sindromi):\n1️⃣ Artrit - ko'pincha oyoq yirik bo'g'imlarining assimetrik artriti (tizza, to'piq), entezit, \"sosiska barmoq\".\n2️⃣ Kon'yunktivit - qizil ko'z, ajralma (yoki oldingi uveit).\n3️⃣ Uretrit - dizuriya, tez-tez siyish.\n\n🧠 Yodlash: \"Can't see (ko'z), can't pee (siydik), can't climb a tree (bo'g'im)\".\n\n💡 USMLE: \"yosh yigit, 2 hafta oldin diareya yoki yangi jinsiy sherik, endi tizza shishgan + ko'z qizargan + siyishda og'riq\" -> reaktiv artrit. Bu ko'z belgisi kon'yunktivit yoki uveit bo'lishi mumkin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Allergic conjunctivitis",
+          "bandlar": [
+            "Bilateral, itchy, watery eyes",
+            "Type I hypersensitivity (IgE on mast cells)",
+            "Histamine release from mast cells",
+            "Treatment: antihistamines"
+          ],
+          "izoh": "🌼 Allergik kon'yunktivit - allergenga (gul changi, uy changi, hayvon juni) javoban.\n\n🔸 Belgilar:\n• IKKI tomonlama.\n• QICHISHISH - asosiy belgi.\n• Suvli ko'z yoshi, kon'yunktiva qizarishi va shishi.\n• Ko'pincha allergik rinit, ekzema, astma bilan birga; mavsumiy.\n\n🔸 Mexanizm: I tip gipersensitivlik.\n1. Allergen semiz hujayralar (mast cell) ustidagi IgE ga bog'lanadi.\n2. Semiz hujayra degranulyatsiyasi -> gistamin ajraladi.\n3. Gistamin -> qichishish, tomirlar kengayishi (qizarish), o'tkazuvchanlik oshishi (shish, suvli ajralma).\n\n🔸 Davolash: antigistamin tomchilari yoki tabletkalari; allergendan qochish.\n\n🧠 Yodlash: \"ITCH = allergic\".\n\n💡 USMLE: \"bahor, ikki ko'z qichiydi, suvli, aksirish\" -> allergik kon'yunktivit. Gistamin H1 blokatorlari + semiz hujayra stabilizatorlari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_46.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Uvea and uveitis: terminology",
+          "bandlar": [
+            "Uvea = iris + ciliary body + choroid (vascular coat)",
+            "Uveitis: white cells inside the uvea",
+            "Anterior uveitis = iritis / iridocyclitis",
+            "Intermediate = vitreous; posterior = chorioretinal"
+          ],
+          "izoh": "🟤 Uvea (tunica vasculosa bulbi) - ko'zning o'rta, tomirli qavati. Uch qismdan iborat:\n• Iris (rangdor parda).\n• Corpus ciliare (kiprikli tana).\n• Chorioidea (tomirli parda).\n\n🔸 Atlas rasmida (ko'z tomirlari sxemasi): Circulus arteriosus iridis major/minor, Aa. ciliares posteriores breves, V. vorticosa, Lamina choriocapillaris - uvea qanchalik tomirga boy ekanini ko'rsatadi. Shuning uchun u tizimli yallig'lanish va infeksiyalarga \"nishon\".\n\n🔸 Uveit - uveal qavatning yallig'lanishi (unda oq qon hujayralari paydo bo'ladi).\n\n🔸 Terminologiya joyiga qarab:\n• Oldingi uveit - irit (iris) yoki iridotsiklit (iris + kiprikli tana).\n• O'rta (intermediate) uveit - shishasimon tana (corpus vitreum) yallig'lanishi.\n• Orqa uveit - xorioretinit (chorioidea + retina).\n\n💡 USMLE: oldingi uveitda old kamerada \"hujayralar va flare\" (yorug'lik dastasida suzib yuruvchi hujayralar) ko'rinadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_47.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Uveitis: symptoms and infectious causes",
+          "bandlar": [
+            "Anterior uveitis: pain, redness, photophobia",
+            "Posterior uveitis: painless floaters, decreased vision",
+            "Infections that also hit the CNS: HSV, CMV",
+            "Toxoplasmosis and syphilis"
+          ],
+          "izoh": "🩺 Uveitning belgilari uning joyiga bog'liq.\n\n🔸 Oldingi uveit (irit):\n• Og'riq.\n• Qizarish - ayniqsa shox parda atrofida halqa shaklida (\"ciliary flush\").\n• Fotofobiya, qorachiq kichik va notekis bo'lishi mumkin.\n\n🔸 Orqa uveit:\n• Og'riqSIZ.\n• Floaters (suzuvchi dog'lar), ko'rish pasayishi.\n• Tashqaridan ko'z deyarli normal ko'rinishi mumkin.\n\n🔸 Infeksion sabablar - ko'pincha MNS ni ham zararlaydigan agentlar:\n• HSV, CMV (immunodefitsitda).\n• Toxoplasma - orqa uveitning eng ko'p infeksion sababi (xorioretinit).\n• Sifilis - \"buyuk taqlidchi\", har qanday uveit shaklini beradi.\n\n💡 USMLE: \"qizil, og'riqli ko'z + fotofobiya + kichik qorachiq + ko'rish biroz xira\" -> oldingi uveit (kon'yunktivit emas, chunki og'riq va fotofobiya kuchli).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_48.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Uveitis: systemic associations",
+          "bandlar": [
+            "Seronegative spondyloarthropathies (HLA-B27)",
+            "Ankylosing spondylitis, reactive and psoriatic arthritis, IBD",
+            "Juvenile idiopathic arthritis, rheumatoid arthritis",
+            "Sarcoidosis"
+          ],
+          "izoh": "🔗 Uveit ko'pincha tizimli yallig'lanish kasalligining ko'zdagi ko'rinishi.\n\n🔸 HLA-B27 bilan bog'liq seronegativ spondiloartropatiyalar (asosan o'tkir oldingi uveit):\n• Ankilozlovchi spondilit (Bexterev) - eng klassik.\n• Reaktiv artrit.\n• Psoriatik artrit.\n• Yallig'lanishli ichak kasalligi (Kron, yarali kolit).\n\n🔸 Boshqalar:\n• Yuvenil idiopatik artrit - bolalarda belgisiz surunkali oldingi uveit (shuning uchun muntazam oftalmologik ko'rik).\n• Revmatoid artrit.\n• Sarkoidoz - granulematoz uveit (ikki tomonlama), qora tanlilarda ko'proq, o'pka ildiz limfadenopatiyasi bilan.\n\n🧠 Yodlash: HLA-B27 \"PAIR\" - Psoriatic, Ankylosing, IBD, Reactive - hammasida uveit bo'lishi mumkin.\n\n💡 USMLE: \"yosh erkak, ertalabki bel qotishi harakat bilan yaxshilanadi + og'riqli qizil ko'z, fotofobiya\" -> ankilozlovchi spondilit + oldingi uveit.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_49.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hypopyon and endophthalmitis",
+          "bandlar": [
+            "Layer of inflammatory cells in the anterior chamber",
+            "Seen in endophthalmitis (aqueous/vitreous inflammation)",
+            "Can also occur in keratitis and uveitis",
+            "May be bacterial or sterile"
+          ],
+          "izoh": "⚪ Gipopion - old kamerada (shox parda va iris orasida) to'plangan yallig'lanish hujayralari (leykotsitlar). Pastda gorizontal chiziq bilan oq qatlam hosil qiladi - suyuqlik og'irlik kuchi bilan cho'kadi.\n\n🔸 Qachon uchraydi:\n• Endoftalmit - ko'z ichi suyuqliklari (humor aquosus va/yoki corpus vitreum) ning yallig'lanishi; odatda ko'z jarrohligi (katarakta operatsiyasi), teshib o'tuvchi travma yoki qon orqali infeksiyadan keyin.\n• Og'ir keratit (shox parda yarasi).\n• Og'ir oldingi uveit (masalan, Behçet, HLA-B27).\n\n🔸 Gipopion bakterial (infeksion) yoki steril (immun yallig'lanish) bo'lishi mumkin.\n\n🔸 Endoftalmit belgilari: kuchli og'riq, ko'rishning keskin pasayishi, qizil ko'z, gipopion -> shoshilinch: shishasimon tanaga antibiotik yuborish.\n\n💡 USMLE: \"katarakta operatsiyasidan bir necha kun keyin og'riq + ko'rish pasayishi + gipopion\" -> bakterial endoftalmit.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_50.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Visual pathway: the components",
+          "bandlar": [
+            "Optic nerve -> optic chiasm -> optic tract",
+            "Lateral geniculate nucleus (LGN) of the thalamus",
+            "Optic radiations: Meyer's loop and Baum's loop",
+            "Primary visual cortex (calcarine fissure, occipital lobe)"
+          ],
+          "izoh": "🛣 Ko'rish yo'li - retinadan ensa po'stlog'igacha. Ko'rish maydoni defektlarini tushunish uchun bu yo'lni bilish shart.\n\n🔸 Bosqichlar:\n1. N. opticus - har bir ko'zdan (to'r pardaning ganglioz hujayralari aksonlari).\n2. Chiasma opticum - turk egari (gipofiz) ustida, nazal tolalar kesishadi. Atlas rasmida (miyaning pastki yuzasi): Chiasma opticum, Hypophysis yonida.\n3. Tractus opticus - kesishgandan keyingi yo'l, pedunculus cerebri atrofidan aylanib o'tadi.\n4. Corpus geniculatum laterale (LGN) - talamusdagi asosiy uzatish stansiyasi.\n5. Radiatio optica - ikki yo'l:\n• Meyer qovuzlog'i (chakka bo'lagi orqali).\n• Baum qovuzlog'i (tepa bo'lagi orqali).\n6. Birlamchi ko'rish po'stlog'i - ensa bo'lagi, sulcus calcarinus atrofida (V1).\n\n💡 USMLE: savoldagi ko'rish maydoni rasmi -> qaysi bosqich shikastlanganini toping: bir ko'z (nerv), ikki chakka (xiazma), bir tomon (traktdan keyin).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_51.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "The chiasm: left world goes to the right brain",
+          "bandlar": [
+            "Left visual field -> right cortex, and vice versa",
+            "Nasal retinal fibers cross in the chiasm",
+            "Nasal retina sees the temporal (lateral) field",
+            "Each tract carries the opposite visual field of both eyes"
+          ],
+          "izoh": "✖️ Xiazmadagi kesishish - ko'rish maydoni mantiqining kaliti.\n\n🔸 Asosiy qoida: dunyoning chap yarmi o'ng yarimsharga, o'ng yarmi chap yarimsharga boradi.\n\n🔸 Qanday ta'minlanadi:\n• Har bir ko'zning to'r pardasi nazal (burun tomondagi) va temporal (chakka tomondagi) yarmlarga bo'linadi.\n• Nazal retina - TEMPORAL (lateral) ko'rish maydonini ko'radi (nurlar gavharda kesishadi).\n• Nazal tolalar xiazmada KESISHADI (sxemada qizil).\n• Temporal tolalar kesishmaydi, o'z tomonida qoladi (ko'k).\n\n🔸 Natija: o'ng tractus opticus = o'ng ko'zning temporal tolalari + chap ko'zning nazal tolalari = IKKALA ko'zning CHAP ko'rish maydoni.\n\n🧠 Qoida: xiazmadan oldin - bitta ko'z muammosi; xiazmada - ikki chakka; xiazmadan keyin - qarama-qarshi tomon (gomonim).\n\n💡 USMLE: xiazma ostida gipofiz joylashgan -> gipofiz o'smasi nazal (kesishuvchi) tolalarni bosadi -> bitemporal gemianopiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_52.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "LGN and the optic radiations",
+          "bandlar": [
+            "LGN in the thalamus - main relay for retinal fibers",
+            "Two projections from LGN to the visual cortex",
+            "Meyer's loop: inferior retina, temporal lobe",
+            "Baum's loop: superior retina, parietal lobe"
+          ],
+          "izoh": "🔀 Corpus geniculatum laterale (LGN) - talamusdagi yadro; to'r pardadan keluvchi tolalarning asosiy tugash joyi. Bu yerdan yangi neyronlar ko'rish po'stlog'iga yo'l oladi.\n\n🔸 Radiatio optica ikki qismga bo'linadi:\n\n🔸 Meyer qovuzlog'i (pastki/ventral radiatsiya):\n• Pastki retina tolalari -> YUQORI ko'rish maydoni.\n• Chakka bo'lagi orqali o'tadi, yon qorinchaning pastki shoxi atrofida qovuzloq hosil qiladi.\n• Shikastlansa: qarama-qarshi yuqori kvadrantanopiya - \"pie in the sky\".\n\n🔸 Baum qovuzlog'i (dorsal radiatsiya):\n• Yuqori retina tolalari -> PASTKI ko'rish maydoni.\n• Tepa bo'lagi orqali to'g'ri ensaga boradi.\n• Shikastlansa: qarama-qarshi pastki kvadrantanopiya - \"pie on the floor\".\n\n🧠 Yodlash: Temporal = Top (yuqori); Parietal = Pastki (Pol, floor).\n\n💡 USMLE: \"chakka bo'lagi o'smasi/epilepsiya operatsiyasidan keyin\" -> qarama-qarshi yuqori kvadrant yo'qoladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_53.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Monocular vision loss (anopia)",
+          "bandlar": [
+            "Lesion of one optic nerve or retina",
+            "Complete loss of vision in that eye",
+            "Lesion lies in front of the chiasm",
+            "RAPD in the same eye"
+          ],
+          "izoh": "⚫ Anopiya (monokulyar ko'rish yo'qolishi) - bitta ko'zning butunlay ko'rmay qolishi.\n\n🔸 Joyi: xiazmadan OLDIN - bitta N. opticus yoki o'sha ko'zning retinasi.\n\n🔸 Ko'rish maydoni: shikastlangan ko'zning butun maydoni qora; ikkinchi ko'z to'liq normal.\n\n🔸 Sabablar:\n• Optik nevrit (MS).\n• A. centralis retinae okklyuziyasi (to'satdan og'riqsiz ko'rlik, \"cherry-red spot\").\n• Ko'rish nervi travmasi yoki o'smasi; ishemik optik neyropatiya (gigant hujayrali arteriit).\n• To'r parda ko'chishi.\n\n🔸 Qorachiq: o'sha ko'zda RAPD (afferent defekt); to'liq ko'rlikda shu ko'zga yorug'lik tushirsak ikkala qorachiq torayamaydi, lekin sog' ko'zni yoritsak ikkalasi torayadi.\n\n🧠 Qoida: \"faqat bitta ko'z\" = xiazmadan oldin.\n\n💡 USMLE: \"keksa bemor, chakka og'rig'i, chaynaganda jag' og'rig'i, to'satdan bir ko'z ko'rmay qoldi\" -> gigant hujayrali arteriit -> zudlik bilan steroid.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_54.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Optic neuritis",
+          "bandlar": [
+            "Inflammatory demyelinating disease of the optic nerve",
+            "Acute monocular visual loss, pain with eye movement",
+            "Strongly associated with multiple sclerosis",
+            "Presenting feature in 15-20%; occurs in 50% during MS"
+          ],
+          "izoh": "🧿 Optik nevrit - ko'rish nervining yallig'lanishli demiyelinizatsiyalovchi kasalligi.\n\n🔸 Klinika:\n• Bir ko'zda o'tkir (soatlar-kunlar) ko'rish pasayishi.\n• Ko'z harakatida og'riq (nerv qobig'i mushaklar yopishgan joyga yaqin).\n• Rangni ko'rishning buzilishi (ayniqsa qizil \"xira\" ko'rinadi).\n• Markaziy skotoma.\n• O'sha ko'zda RAPD.\n• Fundus ko'pincha normal (retrobulbar nevrit) - \"bemor ham, shifokor ham hech narsa ko'rmaydi\".\n\n🔸 Tarqoq skleroz (MS) bilan kuchli bog'liq:\n• MS bemorlarining 15-20% ida birinchi belgi.\n• MS davomida taxminan 50% bemorda uchraydi.\n\n🔸 Odatda bir necha hafta ichida qisman tiklanadi; MRI da oq modda o'choqlari - MS xavfini baholaydi.\n\n💡 USMLE: \"25 yoshli ayol, ko'z harakatida og'riq, bir ko'zda ko'rish pasaygan, RAPD\" -> optik nevrit -> miya MRI. Uhthoff fenomeni: issiqda (dush, jismoniy mashq) ko'rish yomonlashadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_55.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Amaurosis fugax",
+          "bandlar": [
+            "Painless, transient vision loss in one eye",
+            "Classic: 'a curtain coming down' over the vision",
+            "Symptom of a TIA - retinal ischemia",
+            "Usually an embolus to the retinal artery from the carotid"
+          ],
+          "izoh": "🎭 Amaurosis fugax - bir ko'zda og'riqsiz, vaqtinchalik (bir necha daqiqa) ko'rish yo'qolishi.\n\n🔸 Klassik ta'rif: \"ko'z oldiga parda tushdi\" (yuqoridan pastga tushuvchi parda), keyin o'zi ko'tariladi.\n\n🔸 Mexanizm: to'r pardaning vaqtinchalik ishemiyasi - ko'pincha a. carotis interna dagi aterosklerotik pilakchadan ajralgan emboldan a. ophthalmica / a. centralis retinae shoxiga.\n\n🔸 Bu - TIA (tranzitor ishemik ataka) ning ko'zdagi shakli. Ya'ni, yaqin orada insult xavfi yuqori!\n\n🔸 Tekshiruv: uyqu arteriyasi dupleks UTT (stenoz), yurak manbasini qidirish (bo'lmachalar fibrillyatsiyasi); fundusda Hollenhorst pilakchasi (yaltiroq xolesterin emboli) ko'rinishi mumkin.\n\n🧠 Yodlash: \"amaurosis\" = ko'rlik, \"fugax\" = qochuvchi, o'tkinchi.\n\n💡 USMLE: \"keksa bemor, gipertenziya, chekuvchi, 5 daqiqa bir ko'zga parda tushdi, bo'yinda shovqin\" -> karotid stenoz -> ultratovush, ehtimol endarterektomiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_56.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Bitemporal hemianopia",
+          "bandlar": [
+            "Lesion of the optic chiasm",
+            "Crossing nasal fibers are damaged",
+            "Both temporal (lateral) fields are lost",
+            "Classic causes: pituitary adenoma, aneurysm"
+          ],
+          "izoh": "🎯 Bitemporal gemianopiya - ikkala ko'zning temporal (tashqi) yarim maydonlari yo'qoladi; bemor \"ko'z qopqog'i bilan\" yurgandek - yon tomonlarni ko'rmaydi.\n\n🔸 Joyi: Chiasma opticum.\n🔸 Mexanizm: xiazmada kesishuvchi NAZAL tolalar shikastlanadi. Nazal retina temporal maydonni ko'radi -> ikkala temporal maydon yo'qoladi.\n\n🔸 Sabablar:\n• Gipofiz adenomasi - eng ko'p (xiazma bevosita gipofiz ustida).\n• Kraniofaringioma (bolalarda), meningioma.\n• A. communicans anterior anevrizmasi.\n\n🔸 Gipofiz o'smasi pastdan bosadi -> avval pastki nazal tolalar -> avval YUQORI temporal kvadrantlar yo'qoladi. Kraniofaringioma yuqoridan bosadi -> avval pastki temporal.\n\n💡 USMLE: \"bemor mashina haydaganda yondan kelganlarni ko'rmaydi + bosh og'rig'i + galaktoreya/amenoreya yoki akromegaliya\" -> gipofiz adenomasi (prolaktinoma) -> MRI.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_57.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Homonymous hemianopia",
+          "bandlar": [
+            "Loss of the same half of the field in both eyes",
+            "Lesion behind the chiasm: optic tract, radiation, cortex",
+            "Right tract or right PCA stroke -> LEFT field loss",
+            "Left tract or left PCA stroke -> RIGHT field loss"
+          ],
+          "izoh": "🌓 Gomonim gemianopiya - ikkala ko'zda ko'rish maydonining BIR XIL (o'ng yoki chap) yarmi yo'qoladi.\n\n🔸 Joyi: xiazmadan KEYIN - tractus opticus, radiatsiya yoki ensa po'stlog'i.\n\n🔸 Qoida - qarama-qarshi tomon:\n• O'ng tractus opticus yoki o'ng PCA insulti -> CHAP gomonim gemianopiya.\n• Chap tractus yoki chap PCA insulti -> O'NG gomonim gemianopiya.\n\n🔸 Sabab: tractus o'z tomonidagi har ikki ko'zning yarmini olib boradi - masalan, o'ng traktda o'ng ko'zning temporal va chap ko'zning nazal tolalari bor; ular ikkalasi CHAP maydonni ko'radi.\n\n🔸 Sabablar: insult (eng ko'p - PCA yoki MCA), o'sma, travma.\n\n🧠 Qoida: \"homonymous\" - \"bir xil nomli\" - ikkala ko'zda bir xil tomon.\n\n💡 USMLE: gomonim gemianopiya + makula saqlangan -> ensa po'stlog'i (PCA). Makula saqlanmagan, qarama-qarshi gemiparez bilan -> MCA hududidagi chuqur o'choq/trakt.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_58.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Macular sparing",
+          "bandlar": [
+            "Macula = central, high-resolution vision",
+            "Occipital pole often has dual supply: MCA and PCA",
+            "PCA strokes often spare the macula",
+            "Homonymous hemianopia with macular sparing = occipital"
+          ],
+          "izoh": "🎯 Makulaning saqlanishi - gomonim gemianopiyada markaziy ko'rishning \"orolchasi\" saqlanib qolishi.\n\n🔸 Makula - markaziy, yuqori aniqlikdagi ko'rish; uning tasviri ensa qutbida (occipital pole) katta maydonga ega.\n\n🔸 Nega saqlanadi: ensa qutbi ko'pincha ikki tomondan qon oladi:\n• PCA (a. cerebri posterior) - asosiy.\n• MCA (a. cerebri media) shoxlari - kollateral.\nPCA tiqilib qolganda MCA makula sohasini oziqlantirishda davom etadi.\n\n🔸 Natija: qarama-qarshi gomonim gemianopiya, LEKIN markazda saqlangan maydon.\n\n🧠 Qoida: \"gomonim gemianopiya + makula saqlangan\" = ensa po'stlog'i, PCA insulti.\n\n💡 USMLE: \"keksa bemor to'satdan chap tomonni ko'rmay qoldi, ammo o'qiy oladi (markaziy ko'rish bor), boshqa nevrologik belgi yo'q\" -> o'ng PCA insulti. PCA insultida aleksiya bez agrafiyasi (dominant tomon) ham bo'lishi mumkin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_59.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Quadrantanopia: 'pie in the sky' and 'pie on the floor'",
+          "bandlar": [
+            "Meyer's loop (temporal lobe) -> contralateral upper quadrant",
+            "'Pie in the sky' - temporal lobe damage",
+            "Baum's loop (parietal lobe) -> contralateral lower quadrant",
+            "'Pie on the floor' - parietal lobe damage"
+          ],
+          "izoh": "🥧 Kvadrantanopiya - ikkala ko'zda bir xil chorak (kvadrant) maydonning yo'qolishi. Radiatio optica ning bir qismi shikastlanganda.\n\n🔸 Meyer qovuzlog'i (chakka bo'lagi):\n• Pastki retina tolalari = YUQORI maydon.\n• Shikastlansa: qarama-qarshi YUQORI kvadrantanopiya - \"pie in the sky\" (osmondagi pirog).\n• Masalan, o'ng chakka bo'lagi -> chap yuqori kvadrant.\n• Sabablar: MCA pastki shoxi insulti, chakka bo'lagi o'smasi, epilepsiya jarrohligi.\n\n🔸 Baum qovuzlog'i (tepa bo'lagi):\n• Yuqori retina tolalari = PASTKI maydon.\n• Shikastlansa: qarama-qarshi PASTKI kvadrantanopiya - \"pie on the floor\" (poldagi pirog).\n• Masalan, o'ng tepa bo'lagi -> chap pastki kvadrant.\n• Sabab: MCA yuqori shoxi insulti.\n\n🧠 Yodlash: PITS - Parietal Inferior, Temporal Superior.\n\n💡 USMLE: kvadrant ikkala ko'zda bir xil (gomonim) va qarama-qarshi tomonda - chunki yo'l xiazmadan keyin.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_60.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Visual field defects: summary",
+          "bandlar": [
+            "1 Optic nerve -> monocular loss; 2 chiasm -> bitemporal",
+            "3 Optic tract -> contralateral homonymous hemianopia",
+            "4 Temporal (Meyer) -> upper; 5 parietal (Baum) -> lower",
+            "6 PCA -> macular sparing; 7 macular degeneration -> scotoma"
+          ],
+          "izoh": "🗂 Ko'rish maydoni defektlari - bitta jadvalda (rasmda 7 ta holat):\n\n1️⃣ O'ng anopiya - o'ng N. opticus yoki retina.\n2️⃣ Bitemporal gemianopiya - xiazma (gipofiz).\n3️⃣ Chap gomonim gemianopiya - o'ng tractus opticus.\n4️⃣ Chap yuqori kvadrantanopiya - o'ng chakka bo'lagi (Meyer, MCA).\n5️⃣ Chap pastki kvadrantanopiya - o'ng tepa bo'lagi (Baum, MCA).\n6️⃣ Makula saqlangan chap gemianopiya - o'ng ensa bo'lagi (PCA).\n7️⃣ Markaziy skotoma - masalan, makula degeneratsiyasi (yoki optik nevrit).\n\n🔸 Muhim: birlamchi ko'rish po'stlog'iga tasvir TESKARI (pastga-yuqoriga) va chap-o'ng almashgan holda tushadi. Shuning uchun yuqori maydon - sulcus calcarinus ostida (lingual girus), pastki maydon - ustida (cuneus).\n\n🧠 Algoritm: bitta ko'z? -> nerv. Ikkala chakka? -> xiazma. Bir tomon? -> traktdan keyin; kvadrant bo'lsa -> radiatsiya; makula saqlansa -> po'stloq.\n\n💡 USMLE: rasmda qora joylarni o'qishda \"OS chapda, OD o'ngda\" va maydon bemorning nigohi bo'yicha ekanini unutmang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_61.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ocular motility: LR6 SO4 R3",
+          "bandlar": [
+            "CN VI innervates the lateral rectus",
+            "CN IV innervates the superior oblique",
+            "CN III innervates all the rest (+ levator palpebrae)",
+            "'Chemical formula': LR6 SO4 R3"
+          ],
+          "izoh": "🧪 Ko'z harakatini 6 ta tashqi mushak ta'minlaydi; ularni uchta nerv innervatsiya qiladi.\n\n🔸 Qoida - \"kimyoviy formula\" LR6 SO4 R3:\n• LR6 - M. rectus lateralis -> CN VI (n. abducens). Ko'zni tashqariga (abduksiya).\n• SO4 - M. obliquus superior -> CN IV (n. trochlearis). Ko'zni ichkariga burab (intorsiya), adduksiyada pastga tushiradi.\n• R3 - qolganlari -> CN III (n. oculomotorius): M. rectus superior, M. rectus inferior, M. rectus medialis, M. obliquus inferior + M. levator palpebrae superioris.\n\n🔸 Atlas rasmida (o'ng orbita yon tomondan): Annulus tendineus communis (Zinn halqasi) - to'g'ri mushaklarning umumiy boshlanish joyi; M. rectus superior, lateralis, inferior, M. obliquus inferior, M. levator palpebrae superioris ko'rinadi.\n\n🧠 Eslatma: CN III ning parasimpatik tolalari ham bor (qorachiq va akkomodatsiya).\n\n💡 USMLE: bitta mushak ishlamasa - qaysi nerv? LR -> VI, SO -> IV, boshqa hammasi + ptoz + qorachiq -> III.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_62.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Conjugate gaze: PPRF and MLF",
+          "bandlar": [
+            "Both eyes move together in the same direction",
+            "PPRF (pons) initiates horizontal gaze",
+            "Abducens nucleus -> ipsilateral LR + interneurons",
+            "MLF carries the signal to the opposite CN III (medial rectus)"
+          ],
+          "izoh": "↔️ Konyugat (birgalikdagi) qarash - ikkala ko'zning bir vaqtda bir tomonga harakati (o'ngga/chapga qarash, narsani kuzatish). Buzilsa - diplopiya (ikkilanib ko'rish).\n\n🔸 Gorizontal qarash zanjiri:\n1. PPRF (paramedian pontin retikulyar formatsiya) - ko'prikda; gorizontal qarashni BOSHLAYDI (\"gaze center\").\n2. PPRF -> o'z tomonidagi nucleus n. abducentis.\n3. Abdutsens yadrosidan: (a) CN VI -> shu tomon M. rectus lateralis; (b) internevronlar -> qarama-qarshi tomonga o'tib, MLF (medial bo'ylama tutam) bo'ylab yuqoriga.\n4. MLF -> qarama-qarshi CN III yadrosi -> M. rectus medialis.\n\n🔸 Natija: chap PPRF faollashsa - chap ko'z tashqariga, o'ng ko'z ichkariga = ikkalasi CHAPGA qaraydi.\n\n🔸 Atlas rasmida (miya ustunidagi yadrolar): Nucleus n. oculomotorii, Nucleus n. trochlearis, Nucleus n. abducentis.\n\n💡 USMLE: zanjirning har bir halqasi - alohida sindrom: MLF -> INO; PPRF/VI yadrosi -> qarash falaji; ikkalasi -> \"bir yarim\" sindrom.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_63.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Internuclear ophthalmoplegia (INO)",
+          "bandlar": [
+            "Lesion of the MLF - horizontal gaze disorder",
+            "Affected eye cannot adduct on lateral gaze",
+            "Opposite (abducting) eye develops nystagmus",
+            "Convergence is spared - CN III itself is normal"
+          ],
+          "izoh": "👀 Internuklear oftalmoplegiya (INO) - MLF shikastlanishi oqibatida gorizontal qarash buzilishi.\n\n🔸 Nima bo'ladi (masalan, CHAP INO = chap MLF shikastlangan):\n• O'ngga qaraganda chap ko'z ichkariga (burunga) o'ta olmaydi - adduksiya yo'q yoki sust.\n• O'ng ko'z tashqariga normal ketadi, lekin unda nistagm paydo bo'ladi (abduksiyadagi ko'zda monokulyar gorizontal nistagm).\n• Chapga qaraganda hammasi normal.\n\n🔸 Nistagm mexanizmi: abduksiyadagi ko'z silliq tashqariga boradi, keyin tez sakkada bilan o'rtaga qaytadi - miya ikkinchi ko'zni \"tortib\" olishga harakat qiladi.\n\n🔸 Konvergensiya SAQLANADI: yaqin narsaga qaraganda ikkala ko'z ichkariga kela oladi. Chunki konvergensiya boshqa yo'l bilan to'g'ridan-to'g'ri CN III yadrosiga keladi - CN III va m. rectus medialis o'zi sog'.\n\n💡 USMLE: \"adduksiya yo'q, lekin konvergensiya bor\" = INO (CN III falaji emas).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_64.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "INO: which side? MS and stroke",
+          "bandlar": [
+            "The eye that cannot adduct = side of the MLF lesion",
+            "Trouble looking right = left MLF lesion",
+            "MLF is heavily myelinated - classic in multiple sclerosis",
+            "Young: MS (often bilateral); elderly: brainstem stroke"
+          ],
+          "izoh": "📍 INO da shikastlangan tomonni topish qoidasi:\n\n🔸 Ichkariga (medial) borolmaydigan ko'z = MLF shikastlangan tomon.\n• Masalan: o'ngga qaraganda chap ko'z adduksiya qilmaydi -> CHAP MLF -> chap INO.\n• \"O'ngga qarashda muammo = chap MLF\".\n\n🔸 Sxemada: o'ng MLF shikastlangan -> chapga qaraganda o'ng ko'z (o'ng m. rectus medialis) ichkariga kelmaydi -> o'ng INO.\n\n🔸 Sabablar:\n• Tarqoq skleroz (MS) - MLF juda qalin miyelin bilan qoplangan, demiyelinizatsiyaga sezgir. Yosh bemor, ko'pincha IKKI tomonlama INO.\n• Ko'prik/o'rta miyaning kichik insulti (paramedian shoxlar) - keksalarda, odatda bir tomonlama.\n\n🧠 Yodlash: \"MLF = MS\".\n\n💡 USMLE: \"28 yoshli ayol, ikkilanib ko'rish; ikki tomonga qaraganda ham adduksiya yo'q, abduksiyadagi ko'zda nistagm, konvergensiya normal\" -> ikki tomonlama INO -> MS -> MRI.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_65.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN III palsy: motor vs parasympathetic fibers",
+          "bandlar": [
+            "Motor fibers central; parasympathetic fibers peripheral",
+            "Signs: ptosis, 'down and out' eye, +/- blown pupil",
+            "Ischemia (DM) -> pupil sparing; compression -> pupil involved",
+            "Causes: PCom aneurysm, uncal herniation, cavernous sinus, midbrain"
+          ],
+          "izoh": "🔻 CN III falaji - ko'z pastga va tashqariga qarab qoladi (\"down and out\"), chunki faqat LR (VI) va SO (IV) ishlaydi; ptoz (levator ishlamaydi).\n\n🔸 Nerv ichidagi tolalar:\n• Harakat tolalari - MARKAZDA. Ular qon tomir kasalliklarida (diabet: glyukoza -> sorbitol, mikroangiopatiya) zararlanadi, chunki markaz tashqaridagi tomirlardan eng uzoq.\n• Parasimpatik tolalar - SIRTDA. Ular tashqi bosimda birinchi zararlanadi -> qorachiq kengayadi, yorug'lik refleksi yo'q (\"blown pupil\").\n\n🔸 Sabablar va farqlovchi belgi:\n• Ishemiya (diabet) -> qorachiq SAQLANGAN.\n• Uncal gerniatsiya -> koma.\n• PCom anevrizmasi -> to'satdan bosh og'rig'i.\n• Kavernoz sinus trombozi -> proptoz, CN IV, V1/V2, VI ham zararlangan.\n• O'rta miya insulti (Weber) -> qarama-qarshi gemiplegiya.\n\n💡 USMLE: har bir CN III falajida qorachiqni tekshiring - u sababni ko'rsatadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_66.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN IV (trochlear) palsy",
+          "bandlar": [
+            "Superior oblique: intorsion, depression in adduction",
+            "Affected eye sits higher (hypertropia)",
+            "Head tilts to the healthy side to compensate",
+            "Vertical diplopia - trouble going down stairs, reading"
+          ],
+          "izoh": "↘️ CN IV (n. trochlearis) - faqat M. obliquus superior ni innervatsiya qiladi. Bu mushak ko'zni ichkariga buraydi (intorsiya) va adduksiyada pastga tushiradi.\n\n🔸 Falajda:\n• Shikastlangan ko'z biroz YUQORIDA turadi (gipertropiya) va tashqariga buralgan (ekstorsiya).\n• Vertikal diplopiya - ayniqsa pastga va ichkariga qaraganda: zinadan tushish, kitob o'qish qiyin (\"polni ko'ra olmayman\").\n• Bosh SOG' tomonga (qarama-qarshi tomonga) egiladi - yo'qolgan intorsiyani kompensatsiya qilish uchun.\n\n🔸 Xususiyatlari: CN IV - eng ingichka va bosh ichidagi yo'li eng uzun nerv; miya ustunidan ORQA tomondan chiqadigan yagona nerv; yadrodan keyin to'liq kesishadi. Shuning uchun bosh travmasida oson zararlanadi.\n\n💡 USMLE: \"bosh travmasidan keyin zinadan tushishda ikkilanib ko'radi, boshini chapga egib yuradi\" -> o'ng CN IV falaji.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_67.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN VI palsy and esotropia",
+          "bandlar": [
+            "Lateral rectus weak: affected eye cannot abduct",
+            "Eye is turned medially in primary gaze (esotropia)",
+            "Horizontal diplopia, worse looking to the lesion side",
+            "Stuck eye: can't go medial -> INO; can't go lateral -> CN VI"
+          ],
+          "izoh": "↪️ CN VI (n. abducens) falaji - M. rectus lateralis ishlamaydi.\n\n🔸 Belgilar:\n• Shikastlangan ko'z tashqariga (abduksiya) bora olmaydi.\n• To'g'riga qaraganda ham ko'z ichkariga (burunga) og'ib turadi - ezotropiya.\n• Gorizontal diplopiya; shikastlangan tomonga qaraganda kuchayadi.\n\n🔸 Ezotropiya - strabizm (g'ilaylik) turi: bir yoki ikkala ko'zning ichkariga og'ishi. CN VI falajida ko'p uchraydi (m. rectus medialis qarshiliksiz tortadi).\n\n🔸 INO dan farqlash qoidasi - \"qotib qolgan ko'zga qarang\":\n• Ichkariga (medial) bora olmayapti -> INO (MLF).\n• Tashqariga (lateral) bora olmayapti -> CN VI falaji.\n\n🔸 Sabablar: bosh ichi bosimi oshishi (keyingi post), diabetik mononeyropatiya, kavernoz sinus, ko'prik shikastlanishi.\n\n💡 USMLE: \"o'ngga qaraganda o'ng ko'z o'rta chiziqdan o'tmaydi, to'g'riga qaraganda ichkariga og'gan\" -> o'ng CN VI falaji.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_68.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Pseudotumor cerebri and CN VI",
+          "bandlar": [
+            "Raised intracranial pressure can cause CN VI palsy",
+            "CN VI has a long course - very pressure-sensitive",
+            "Sometimes bilateral; papilledema on fundoscopy",
+            "Classic: overweight woman of childbearing age with headaches"
+          ],
+          "izoh": "🎈 Bosh ichi bosimi oshishi CN VI falajini keltirib chiqarishi mumkin.\n\n🔸 Nega aynan CN VI: u ko'prikdan chiqib, clivus bo'ylab uzoq yo'l bosadi va chakka suyagi cho'qqisi ustidan egilib o'tadi. Bosim oshib miya pastga siljisa, nerv cho'ziladi/eziladi. Shuning uchun CN VI falaji \"yolg'on lokalizatsiya qiluvchi belgi\" - o'choq CN VI da emas, umumiy bosimda.\n🔸 Ba'zan ikki tomonlama.\n\n🔸 Pseudotumor cerebri (idiopatik intrakranial gipertenziya):\n• Klassik bemor: ortiqcha vaznli, tug'ish yoshidagi ayol.\n• Bosh og'rig'i (ertalab, yotganda kuchli), pulsli quloq shovqini, vaqtinchalik ko'rish xiralashishi.\n• Fundoskopiyada papilloedema (disk shishgan, chegaralari xira).\n• MRI normal (o'sma yo'q), lyumbal punksiyada bosim yuqori.\n\n💡 USMLE: \"semiz yosh ayol, bosh og'rig'i, ikki tomonlama papilloedema, gorizontal diplopiya, MRI normal\" -> IIH. Davolash: vazn yo'qotish, atsetazolamid; ko'rish xavf ostida bo'lsa - jarrohlik.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_69.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "PPRF lesion: ipsilateral gaze palsy",
+          "bandlar": [
+            "PPRF coordinates gaze toward its own side",
+            "Lesion -> paralysis of conjugate gaze to the lesion side",
+            "Patient cannot look toward the lesion",
+            "Medial pons lesion; convergence preserved"
+          ],
+          "izoh": "🚫 PPRF shikastlanishi - shu tomonga konyugat qarash falaji.\n\n🔸 Mantiq: chap PPRF chapga qarashni boshqaradi (chap abdutsens yadrosi -> chap LR, va MLF orqali o'ng MR). Chap PPRF ishlamasa - ikkala ko'z ham CHAPGA bora olmaydi.\n\n🔸 Belgilar:\n• Shikastlangan tomonga qarab bo'lmaydi - ikkala ko'z o'rta chiziqda to'xtaydi.\n• Qarama-qarshi tomonga qarash normal.\n• Ko'zlar tinch holatda biroz sog' tomonga og'ib turishi mumkin.\n• Konvergensiya saqlanadi (CN III va MR sog').\n\n🔸 Joyi: ko'prikning medial qismi (paramedian shoxlar insulti, o'sma, MS).\n\n🧠 Taqqoslang:\n• PPRF shikastlansa - ko'zlar o'choqqa qaray OLMAYDI.\n• FEF (frontal) shikastlansa - ko'zlar o'choqqa qarab TURADI.\n\n💡 USMLE: \"insultdan keyin bemor chapga qaray olmaydi, ikki ko'z ham o'rtada to'xtaydi; konvergensiya bor\" -> chap PPRF (ko'prik).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_70.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "One-and-a-half syndrome",
+          "bandlar": [
+            "Damage to the PPRF (or abducens nucleus) and the same-side MLF",
+            "INO plus conjugate gaze palsy to the lesion side",
+            "Only the opposite eye can abduct (with nystagmus)",
+            "Convergence spared; the 'frozen' eye is on the lesion side"
+          ],
+          "izoh": "1️⃣½ \"Bir yarim\" sindrom - bir tomondagi PPRF (yoki abdutsens yadrosi) VA o'sha tomondagi MLF ning birgalikda shikastlanishi.\n\n🔸 Nomi qayerdan:\n• \"Bir\" - shikastlangan tomonga to'liq konyugat qarash falaji (PPRF): ikkala ko'z o'sha tomonga bormaydi.\n• \"Yarim\" - qarama-qarshi tomonga qaraganda INO (MLF): shu tomondagi ko'z ichkariga bormaydi.\n\n🔸 Misol - chap tomondagi o'choq:\n• Chapga qarash: ikkala ko'z harakatsiz (chap PPRF).\n• O'ngga qarash: chap ko'z ichkariga bormaydi (chap MLF), o'ng ko'z tashqariga boradi + nistagm.\n• Ya'ni, gorizontal harakatlardan FAQAT o'ng ko'zning abduksiyasi qoladi.\n\n🔸 Shikastlangan tomondagi ko'z gorizontal tekislikda \"muzlab qolgan\"; konvergensiya saqlanadi.\n\n🔸 Sabablar: MS, ko'prik insulti, o'sma.\n\n💡 USMLE: \"faqat bitta ko'z, faqat bitta tomonga (tashqariga) harakatlanadi\" -> bir yarim sindrom; o'choq - harakatsiz ko'z tomonida.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_71.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Frontal eye fields (Brodmann area 8)",
+          "bandlar": [
+            "Frontal cortex region that drives voluntary saccades",
+            "Projects to the contralateral PPRF",
+            "Lesion: both eyes deviate TOWARD the lesion",
+            "Stimulation (frontal seizure): eyes deviate AWAY"
+          ],
+          "izoh": "🧠 Frontal ko'z maydoni (FEF) - peshona bo'lagidagi soha (Brodmann 8-maydoni), ixtiyoriy tez ko'z harakatlarini (sakkadalar) boshqaradi.\n\n🔸 Proyeksiya: har bir FEF QARAMA-QARSHI PPRF ga signal beradi. O'ng FEF -> chap PPRF -> ko'zlar CHAPGA. Ya'ni har bir FEF ko'zlarni qarama-qarshi tomonga \"itaradi\".\n\n🔸 Normal holatda ikkala FEF teng ishlaydi -> ko'zlar o'rtada.\n\n🔸 Shikastlanish (masalan, MCA insulti o'ng FEF ni oldi): o'ng FEF jim, chap FEF qarshiliksiz ko'zlarni o'ngga itaradi -> ikkala ko'z o'choq TOMONGA og'adi (\"ko'zlar o'choqqa qaraydi\", gemiplegiyadan uzoqqa).\n\n🔸 Stimulyatsiya (frontal epileptik tutqanoq): o'ng FEF haddan tashqari faol -> ko'zlar o'choqdan UZOQQA (chapga) og'adi.\n\n🧠 Yodlash: insultda ko'zlar o'choqqa \"tikiladi\"; tutqanoqda o'choqdan \"qochadi\".\n\n💡 USMLE: ko'prik (PPRF) insultida aksincha - ko'zlar o'choqdan uzoqqa og'adi (gemiplegiya tomonga qaraydi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_72.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Gaze palsies: summary",
+          "bandlar": [
+            "MLF/INO: affected eye cannot adduct",
+            "CN VI palsy: affected eye cannot abduct",
+            "PPRF lesion: no gaze toward the lesion side",
+            "1.5 syndrome = INO + gaze palsy; FEF lesion: eyes to lesion"
+          ],
+          "izoh": "📋 Qarash falajlari - bitta jadvalda:\n\n🔸 MLF / INO -> shikastlangan tomondagi ko'z ichkariga (adduksiya) bormaydi; qarama-qarshi ko'zda nistagm; konvergensiya saqlangan.\n\n🔸 CN VI falaji -> shikastlangan tomondagi ko'z tashqariga (abduksiya) bormaydi; ezotropiya.\n\n🔸 PPRF shikastlanishi -> o'choq tomoniga ikkala ko'z ham bormaydi.\n\n🔸 Bir yarim sindrom -> INO + o'choq tomonga qarash falaji; faqat qarama-qarshi ko'z tashqariga boradi.\n\n🔸 FEF shikastlanishi -> ko'zlar o'choq tomonga og'adi; FEF tutqanog'i -> ko'zlar o'choqdan uzoqqa.\n\n🧠 Algoritm:\n1. Bitta ko'z, bitta yo'nalish? -> medial bormasa INO, lateral bormasa CN VI.\n2. Ikkala ko'z bir tomonga bormaydi? -> PPRF (pons) yoki FEF (po'stloq).\n3. Faqat bitta ko'z bitta tomonga boradi? -> bir yarim.\n\n💡 USMLE: konvergensiyani tekshirish - INO ni CN III falajidan farqlashning eng tez yo'li.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_73.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Aqueous humor: production and drainage",
+          "bandlar": [
+            "Produced by ciliary body epithelium (beta stimulation)",
+            "Posterior chamber -> through the pupil -> anterior chamber",
+            "Drains via the trabecular meshwork in the angle",
+            "-> canal of Schlemm -> episcleral veins"
+          ],
+          "izoh": "💧 Humor aquosus (ko'z ichi suyuqligi) - shox parda va gavharni oziqlantiradi, ko'z ichi bosimini (IOP) ushlab turadi.\n\n🔸 Yo'li (atlas rasmida izlang):\n1. Ishlab chiqarish - Corpus ciliare (Processus ciliares) epiteliysi; beta-adrenergik stimulyatsiya uni oshiradi.\n2. Orqa kamera (camera posterior - iris va gavhar orasida).\n3. Qorachiq orqali old kameraga (camera anterior).\n4. Old kamera burchagi (Angulus iridis - shox parda va iris uchrashgan joy).\n5. Trabekulyar to'r (Lig. pectinatum iridis sohasi) -> Sinus venosus sclerae (Schlemm kanali) -> episkleral venalar.\n\n🔸 Qo'shimcha yo'l - uveoskleral oqim (kiprikli tana mushagi orqali) - prostaglandin analoglari shuni oshiradi.\n\n🔸 Ko'z ichi bosimi = ishlab chiqarish va chiqib ketish muvozanati.\n\n💡 USMLE: glaukoma dorilari ikki yo'l bilan ishlaydi - suyuqlik ishlab chiqarishni kamaytirish yoki chiqib ketishini ko'paytirish. Har bir dori uchun \"qaysi biri?\" deb so'rang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_74.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Intraocular pressure: autonomic control",
+          "bandlar": [
+            "Measured by tonometry; set by the amount of aqueous",
+            "Parasympathetic (M3): ciliary muscle contracts -> outflow up",
+            "Sympathetic (beta-2): more aqueous production -> pressure up",
+            "Basis of glaucoma pharmacology"
+          ],
+          "izoh": "📏 Ko'z ichi bosimi (IOP) tonometriya bilan o'lchanadi; u ko'zdagi suyuqlik miqdoriga bog'liq.\n\n🔸 Parasimpatik tizim (muskarinli M3):\n• M. ciliaris ni qisqartiradi.\n• Bu trabekulyar to'rni \"tortib ochadi\" -> suyuqlik osonroq chiqadi.\n• Natija: IOP pasayadi.\n\n🔸 Simpatik tizim (beta-2):\n• Kiprikli tana epiteliysi ko'proq suyuqlik ishlab chiqaradi.\n• Natija: IOP oshadi.\n• Mantiqi: \"jang yoki qoch\" holatida ko'z yaxshi fokuslashi uchun.\n\n🔸 Alfa-2 retseptorlar esa ishlab chiqarishni kamaytiradi.\n\n🧠 Glaukomada maqsad:\n• Ishlab chiqarishni kamaytirish - beta-blokatorlar, alfa-2 agonistlar, karboangidraza ingibitorlari.\n• Chiqishni oshirish - M-agonistlar (trabekulyar), prostaglandinlar (uveoskleral).\n\n💡 USMLE: timolol (beta-blokator) qorachiq va akkomodatsiyaga ta'sir qilmaydi - u faqat suyuqlik ishlab chiqarishni kamaytiradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_75.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Glaucoma: optic neuropathy",
+          "bandlar": [
+            "Optic neuropathy, usually with raised intraocular pressure",
+            "Vision loss: peripheral first, then central",
+            "Fundoscopy: optic disc cupping (thin outer rim)",
+            "Two types: open angle and closed (narrow) angle"
+          ],
+          "izoh": "🟢 Glaukoma - ko'rish nervining progressiv shikastlanishi (optik neyropatiya); odatda ko'z ichi bosimi oshishi bilan, lekin har doim emas.\n\n🔸 Ko'rish yo'qolishi: avval PERIFERIK maydon, keyin markaziy. Shuning uchun bemor uzoq vaqt sezmaydi - ko'rish \"tunnel\"ga aylanib boradi.\n\n🔸 Fundoskopiya: ko'rish nervi diskining chuqurlashishi (\"cupping\") - disk chetidagi nerv to'qimasi halqasi (neyroretinal rim) yupqalashadi, chuqurcha (cup) kattalashadi. Cup/disk nisbati oshadi (normal ~0.3).\n\n🔸 Etiologiya: ko'pincha birlamchi; ikkilamchi - uveit, glyukokortikoidlar va boshqalar.\n\n🔸 Ikki asosiy tur:\n• Ochiq burchakli (eng ko'p, surunkali, belgisiz).\n• Yopiq (tor) burchakli (o'tkir yoki surunkali).\n\n🔸 Davolash: IOP ni dori yoki jarrohlik bilan pasaytirish.\n\n💡 USMLE: \"belgisiz keksa bemor, periferik ko'rish torayib bormoqda, disk cup kattalashgan\" -> ochiq burchakli glaukoma.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_76.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Open-angle glaucoma",
+          "bandlar": [
+            "Most common type; chronic, asymptomatic until vision is lost",
+            "Angle is open, but trabecular outflow resistance is high",
+            "Risks: age, family history, Black race, diabetes",
+            "Secondary: uveitis, trauma, steroids, retinopathy"
+          ],
+          "izoh": "🔓 Ochiq burchakli glaukoma - eng ko'p uchraydigan tur (AQSh da).\n\n🔸 Mohiyati: old kamera burchagi ochiq (normal), lekin trabekulyar to'r orqali suyuqlik chiqishiga qarshilik oshgan (yoki ortiqcha ishlab chiqarish) -> asta-sekin IOP oshadi.\n\n🔸 Klinika:\n• Surunkali, og'riqsiz.\n• Ko'rish yo'qolguncha belgisiz - ko'pincha tasodifan topiladi.\n• Avval periferik, keyin markaziy ko'rish yo'qoladi.\n• Doimiy (umrbod) dori bilan davolanadi.\n\n🔸 Xavf omillari:\n• Keksa yosh.\n• Oilaviy anamnez.\n• Qora tanlilar (afroamerikaliklar).\n• Qandli diabet.\n\n🔸 Turlari:\n• Birlamchi - sababi noaniq.\n• Ikkilamchi - uveit, travma, steroidlar, retinopatiya (neovaskulyar).\n\n💡 USMLE: \"60 yoshli qora tanli erkak, belgisiz, otasi glaukomadan ko'r bo'lgan\" -> ochiq burchakli glaukoma skriningi (tonometriya + disk).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_77.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Angle-closure glaucoma: mechanism",
+          "bandlar": [
+            "Narrow or closed anterior chamber angle",
+            "Anteriorly displaced lens rests on the central iris",
+            "Pupillary block -> pressure builds in the posterior chamber",
+            "Peripheral iris bows forward and blocks the meshwork"
+          ],
+          "izoh": "🔒 Yopiq burchakli glaukoma - old kamera burchagi torayadi yoki yopiladi.\n\n🔸 Mexanizm (zanjir):\n1. Anatomik moyillik: gavhar oldinga siljigan (yosh bilan kattalashgan), irisning markaziy qismiga tegib turadi.\n2. Qorachiq orqali suyuqlik oqimi kamayadi - \"pupillary block\".\n3. Suyuqlik orqa kamerada yig'ilib, bosim oshadi.\n4. Irisning periferik qismi oldinga bo'rtib chiqadi (\"iris bombé\") va shox pardaga tegadi.\n5. Trabekulyar to'r iris bilan to'siladi -> suyuqlik chiqmaydi -> IOP keskin oshadi.\n\n🔸 Xavf: gipermetropiya (kalta ko'z, sayoz old kamera), keksa yosh, osiyoliklar, ayollar.\n\n🔸 Kechishi: ko'pincha surunkali va belgisiz, ammo to'satdan o'tkir xuruj bo'lishi mumkin.\n\n💡 USMLE: \"qorachiq kengaytiruvchi tomchi yoki qorong'i kinoteatrdan keyin og'riqli qizil ko'z\" -> yopiq burchak: qorachiq kengayganda iris qalinlashib burchakni yopadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_78.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Acute angle-closure glaucoma",
+          "bandlar": [
+            "Complete pupillary block -> abrupt rise in IOP",
+            "Severe pain, red eye, halos, headache, nausea/vomiting",
+            "Fixed, mid-dilated pupil; eye 'rock hard'",
+            "Triggers: darkness, atropine, scopolamine - mydriatics contraindicated"
+          ],
+          "izoh": "🚨 O'tkir yopiq burchakli glaukoma - haqiqiy oftalmologik SHOSHILINCH holat.\n\n🔸 Mexanizm: to'liq pupillyar blok -> burchak to'satdan yopiladi -> IOP juda tez oshadi.\n\n🔸 Belgilar:\n• Ko'zda kuchli og'riq, qizarish (kon'yunktival eritema).\n• To'satdan ko'rish xiralashishi, chiroqlar atrofida kamalak halqalar (halos) - shox parda shishi.\n• Bosh og'rig'i, ko'ngil aynishi, qusish (ba'zan qorin kasalligi deb o'ylanadi).\n• Qorachiq o'rtacha kengaygan va qotgan (yorug'likka javobsiz).\n• Ko'z olmasi paypaslaganda \"tosh kabi qattiq\".\n\n🔸 Provokatsiya: qorachiq kengayishi - qorong'i xona; dorilar - skopolamin, atropin (antixolinergiklar), simpatomimetiklar.\n\n🔸 Davosiz - bir necha soat-kunda ko'rlik. Midriatiklar QAT'IYAN mumkin emas.\n\n🧠 Yodlash: \"Hurts in a hurry, with halos, a headache and a half-dilated pupil\".\n\n💡 USMLE: \"keksa ayol, kechqurun kinoteatrdan keyin ko'zi og'ridi, qusdi, chiroq atrofida halqalar\" -> o'tkir yopiq burchak.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_79.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Acute angle closure: treatment",
+          "bandlar": [
+            "Acetazolamide - carbonic anhydrase inhibitor",
+            "Mannitol - osmotic diuretic",
+            "Timolol (beta-blocker); pilocarpine (muscarinic agonist)",
+            "Definitive: eye surgery (laser iridotomy)"
+          ],
+          "izoh": "💊 O'tkir yopiq burchakli glaukomada maqsad - IOP ni darhol tushirish, keyin qayta xurujning oldini olish.\n\n🔸 Dori davosi:\n• Atsetazolamid (vena ichiga yoki peroral) - karboangidraza ingibitori: kiprikli tana kam suyuqlik ishlab chiqaradi.\n• Mannitol - osmotik diuretik: qonda osmotik bosim oshadi -> shishasimon tanadan suv chiqadi -> ko'z \"quriydi\", bosim tushadi.\n• Timolol - beta-blokator tomchi: ishlab chiqarishni kamaytiradi.\n• Pilokarpin - M-agonist: qorachiqni toraytiradi (miosis), irisni burchakdan tortib, suyuqlik oqimini ochadi.\n\n🔸 Jarrohlik (yakuniy davo): lazer periferik iridotomiya - irisda kichik teshik ochiladi, suyuqlik orqa kameradan old kameraga qorachiqni chetlab o'tadi. Ko'pincha ikkinchi ko'zga ham profilaktik qilinadi.\n\n⚠️ Midriatiklar (atropin, epinefrin) - mumkin emas.\n\n💡 USMLE: \"bu bemorga qaysi dori berilmaydi?\" -> atropin/epinefrin (midriaz).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_80.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Chronic angle-closure glaucoma",
+          "bandlar": [
+            "Only a portion of the angle is blocked",
+            "Scarring (synechiae) progressively closes the angle",
+            "IOP not as high - few symptoms",
+            "Late diagnosis: more optic nerve damage, peripheral loss"
+          ],
+          "izoh": "🐌 Surunkali yopiq burchakli glaukoma - burchak asta-sekin yopiladi.\n\n🔸 Rivojlanishi:\n1. Burchakning faqat bir qismi to'silgan.\n2. Iris va shox parda orasida chandiqlar (sinexiyalar) hosil bo'ladi.\n3. Vaqt o'tishi bilan burchak tobora ko'proq yopiladi.\n\n🔸 Klinika:\n• IOP o'tkir shaklidagidek baland emas.\n• Og'riq va boshqa belgilar kam yoki yo'q.\n• Shuning uchun kech murojaat qilinadi.\n\n🔸 Oqibat: tashxis qo'yilganda ko'rish nervi ko'proq shikastlangan bo'ladi; ko'pincha diagnoz periferik ko'rish yo'qolganda qo'yiladi.\n\n🧠 Taqqoslang:\n• O'tkir yopiq burchak - shovqinli, og'riqli, tez tashxis.\n• Surunkali yopiq burchak - jim, sekin, kech tashxis (ochiq burchakliga o'xshab).\n\n💡 USMLE: gonioskopiya (burchakni maxsus linza bilan ko'rish) ochiq va yopiq burchakni farqlaydi; davolash - iridotomiya + IOP pasaytiruvchi tomchilar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_81.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Chronic glaucoma drugs: overview",
+          "bandlar": [
+            "Decrease production: beta-blockers, alpha-2 agonists, CAIs",
+            "Increase outflow: M3 agonists (trabecular route)",
+            "Prostaglandin analogs: more uveoscleral outflow",
+            "Epinephrine: mixed; never in angle closure"
+          ],
+          "izoh": "🗂 Surunkali glaukoma dorilari - ikki strategiya.\n\n🔸 Suyuqlik ISHLAB CHIQARISHINI kamaytiruvchilar:\n• Beta-blokatorlar (timolol) - kiprikli tana epiteliysini to'sadi.\n• Alfa-2 agonistlar (brimonidin, apraklonidin) - epiteliyning suyuqlik chiqarishini kamaytiradi.\n• Karboangidraza ingibitorlari (atsetazolamid) - suyuqlik sintezini kamaytiradi.\n\n🔸 Suyuqlik CHIQISHINI oshiruvchilar:\n• M3 agonistlar (pilokarpin, karbaxol) - m. ciliaris qisqaradi, trabekulyar to'r ochiladi.\n• Prostaglandin analoglari (latanoprost) - uveoskleral oqimni oshiradi.\n\n🔸 Epinefrin - aralash alfa+beta agonist; qorachiqni kengaytiradi -> yopiq burchakda MUMKIN EMAS.\n\n🧠 Yodlash: \"Beta, Alfa, CAI - ishlab chiqarishni kamaytiradi; Pilo va PG - chiqarib yuboradi\".\n\n💡 USMLE: har bir dori uchun nojo'ya ta'sirni biling: PG - iris qorayadi; pilokarpin - miosis, yaqinni ko'rish spazmi; timolol - bradikardiya, bronxospazm.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_82.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Parasympathomimetics: pilocarpine, carbachol",
+          "bandlar": [
+            "Muscarinic (M3) agonists",
+            "Contract the ciliary muscle",
+            "Open the trabecular meshwork -> more drainage",
+            "Also cause miosis; pilocarpine used in acute closure too"
+          ],
+          "izoh": "🟢 Parasimpatomimetiklar - pilokarpin, karbaxol.\n\n🔸 Mexanizm:\n• Muskarinli (M3) retseptor agonistlari.\n• M. ciliaris qisqaradi -> skleral shpor tortiladi -> trabekulyar to'r ochiladi.\n• Suyuqlik chiqishi (drenaj) ko'payadi -> IOP pasayadi.\n• Bir vaqtda m. sphincter pupillae qisqaradi -> miosis; bu irisni burchakdan tortib oladi.\n\n🔸 Qo'llanilishi: ochiq burchakli glaukoma; pilokarpin o'tkir yopiq burchakda ham (burchakni ochish uchun).\n\n🔸 Nojo'ya ta'sirlar: miosis (qorong'ida yomon ko'rish), siliar spazm -> peshona og'rig'i, yaqinni ko'rishga \"qotib qolish\" (miopik siljish).\n\n🧠 Bog'lanish: pilokarpin - to'g'ridan-to'g'ri agonist; kokain/fizostigmin bilan adashtirmang.\n\n💡 USMLE: pilokarpin ter va so'lak ajralishini ham oshiradi (Sjögren sindromida og'iz qurishiga beriladi) - bu ham M3 ta'siri.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_83.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Alpha-2 agonists: apraclonidine, brimonidine",
+          "bandlar": [
+            "Decrease aqueous humor production",
+            "Act on the ciliary epithelium",
+            "Ocular side effects in <15%",
+            "Blurry vision, hyperemia, foreign body sensation, itching"
+          ],
+          "izoh": "🔵 Alfa-2 agonistlar - apraklonidin, brimonidin.\n\n🔸 Mexanizm: kiprikli tana epiteliysidagi alfa-2 retseptorlarni stimullaydi -> suyuqlik ishlab chiqarish kamayadi -> IOP pasayadi. (Brimonidin uveoskleral oqimni ham biroz oshiradi.)\n\n🔸 Nojo'ya ta'sirlar (bemorlarning 15% dan kamida, asosan ko'zda):\n• Ko'rishning xiralashishi.\n• Ko'z giperemiyasi (qizarish).\n• \"Ko'zda begona jism\" hissi.\n• Qichishish (allergik reaksiya).\n• Tizimli: og'iz qurishi, charchoq, uyquchanlik.\n\n🧠 Yodlash: \"Alfa-2 - aqueous less\" (suyuqlik kamroq).\n\n💡 USMLE: brimonidin kichik bolalarda (2 yoshgacha) markaziy nerv tizimini susaytirishi (apnoe, letargiya) mumkin - ehtiyot. Apraklonidin, shuningdek, Horner sindromini tasdiqlash testida ham ishlatiladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_84.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Beta-blockers: timolol, betaxolol, carteolol",
+          "bandlar": [
+            "Decrease aqueous production by the ciliary epithelium",
+            "No effect on pupil size or accommodation",
+            "Systemic absorption possible",
+            "Caution in asthma/COPD, bradycardia, heart block"
+          ],
+          "izoh": "🔴 Beta-blokatorlar - timolol, betaksolol, karteolol.\n\n🔸 Mexanizm: kiprikli tana epiteliysidagi beta retseptorlarni bloklaydi -> humor aquosus ishlab chiqarilishi kamayadi -> IOP pasayadi.\n\n🔸 Afzalligi: qorachiq kattaligi va akkomodatsiyaga TA'SIR QILMAYDI - bemor normal ko'radi.\n\n🔸 Muhim: tomchi burun-ko'z yo'li orqali qonga so'rilib, tizimli ta'sir ko'rsatishi mumkin:\n• Bradikardiya, AV blokada, gipotenziya.\n• Bronxospazm - astma va XOBL da xavfli (timolol noselektiv).\n• Betaksolol beta-1 selektiv - nafas yo'llari uchun xavfsizroq.\n\n🧠 Mantiq: simpatik beta stimulyatsiya suyuqlikni ko'paytiradi -> beta-blokada uni kamaytiradi.\n\n💡 USMLE: \"glaukoma tomchisini boshlagandan keyin astma xuruji yoki bradikardiya\" -> timolol. Tomchidan keyin ko'z burchagini (nazolakrimal) bosib turish so'rilishni kamaytiradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_85.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Prostaglandin analogs: latanoprost and others",
+          "bandlar": [
+            "Bimatoprost, latanoprost, tafluprost, travoprost",
+            "Increase outflow - mainly the uveoscleral route",
+            "Lower IOP; often first-line, once daily",
+            "Side effect: darkening (brown pigmentation) of the iris"
+          ],
+          "izoh": "🟣 Prostaglandin analoglari - bimatoprost, latanoprost, tafluprost, travoprost (PGF2-alfa analoglari).\n\n🔸 Mexanizm: suyuqlik CHIQISHINI oshiradi - asosan uveoskleral yo'l orqali (kiprikli tana mushagi orasidagi bo'shliqlar). Natija - IOP pasayadi.\n\n🔸 Qo'llanilishi: ochiq burchakli glaukomada ko'pincha birinchi tanlov; kuniga bir marta (kechqurun).\n\n🔸 Klassik nojo'ya ta'sir: IRISNING QORAYISHI - melanotsitlarda melanin ko'payadi; ayniqsa aralash rangli (yashil-qo'ng'ir, ko'k-qo'ng'ir) ko'zlarda iris jigarrang tus oladi, va bu qaytmas.\n🔸 Boshqalar: kipriklar uzayishi va qalinlashishi (bimatoprost kosmetik maqsadda ham ishlatiladi), qovoq terisining qorayishi, ko'z qizarishi.\n\n🧠 Yodlash: \"latanoPROST - BROWN iris\".\n\n💡 USMLE: \"glaukoma uchun tomchi boshlagan bemorda iris rangi o'zgardi va kipriklar uzaydi\" -> latanoprost.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_86.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Carbonic anhydrase inhibitors: acetazolamide",
+          "bandlar": [
+            "Acetazolamide - oral",
+            "Diuretic class (proximal tubule)",
+            "Less aqueous production by the ciliary epithelium",
+            "Used in acute and chronic glaucoma"
+          ],
+          "izoh": "🟦 Karboangidraza ingibitorlari - atsetazolamid (peroral/v/i); tomchi shakllari ham bor (dorzolamid, brinzolamid).\n\n🔸 Mexanizm: kiprikli tana epiteliysida karboangidraza bikarbonat (HCO3-) hosil qiladi; HCO3- bilan birga natriy va suv old kameraga tashiladi. Ferment bloklansa -> HCO3- kam -> suyuqlik kam ishlab chiqariladi -> IOP pasayadi.\n\n🔸 Atsetazolamid - diuretik ham (proksimal kanalchada HCO3- so'rilishini to'sadi).\n\n🔸 Qo'llanilishi: o'tkir yopiq burchakli glaukoma (tez ta'sir), surunkali glaukoma; boshqa ko'rsatmalar - tog' kasalligi, idiopatik intrakranial gipertenziya.\n\n🔸 Nojo'ya ta'sirlar (peroral): giperxloremik metabolik atsidoz, gipokaliemiya, paresteziya, buyrakda kalsiy fosfat toshlari; sulfanilamid allergiyasi.\n\n💡 USMLE: \"atsetazolamid qabul qilayotgan bemorda qo'l-oyoq uvishishi va qonda pH past, HCO3- past, xlor yuqori\" -> CAI ta'siri (NAGMA).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_87.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Epinephrine in glaucoma",
+          "bandlar": [
+            "Mixed alpha + beta agonist",
+            "Early: more aqueous (beta effect)",
+            "Later: ciliary body vasoconstriction -> less aqueous",
+            "Dilates the pupil - NEVER in closed-angle glaucoma"
+          ],
+          "izoh": "⚠️ Epinefrin - aralash alfa va beta agonist; glaukomada ishlatilishi mumkin, lekin muhim cheklovi bor.\n\n🔸 Ta'sir bosqichlari:\n• Erta (beta ta'siri): humor aquosus ishlab chiqarilishi OSHADI.\n• Keyin (alfa ta'siri): kiprikli tana tomirlari torayadi -> qon oqimi kamayadi -> suyuqlik ishlab chiqarilishi KAMAYADI. (Shuningdek chiqishni biroz oshiradi.)\n\n🔸 Asosiy xavf: epinefrin alfa-1 orqali m. dilator pupillae ni qisqartiradi -> MIDRIAZ.\n• Yopiq burchakli glaukomada qorachiq kengayganda iris qalinlashib burchakni battar yopadi -> o'tkir xuruj.\n• Shuning uchun yopiq burchakli glaukomada epinefrin HECH QACHON berilmaydi.\n\n🧠 Umumiy qoida: midriaz beruvchi har qanday dori (epinefrin, fenilefrin, atropin, skopolamin, antigistaminlar, TCA) - yopiq burchakda xavfli.\n\n💡 USMLE: \"qaysi dori yopiq burchakli glaukomani yomonlashtiradi?\" -> epinefrin yoki atropin (midriatiklar).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d23_88.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 62-year-old man with a 40-pack-year smoking history has right shoulder pain radiating down the inner arm. On exam his right upper eyelid droops slightly, the right pupil is smaller than the left (difference greater in dim light), and the right side of his face is dry.",
+          "savol": "Which structure is most likely compressed?",
+          "javoblar": [
+            "Stellate (cervicothoracic) ganglion",
+            "Oculomotor nerve",
+            "Ciliary ganglion",
+            "Edinger-Westphal nucleus",
+            "Optic chiasm"
+          ],
+          "togri": 0,
+          "izoh": "Pancoast o'smasi 2-neyronni (ganglion stellatum) bosadi -> Horner: engil ptoz, miosis, anhidrosis.",
+          "vinyetka_uz": "40 quti-yil chekkan 62 yoshli erkakda o'ng yelka og'rig'i qo'lning ichki yuzasiga tarqaladi. Ko'rikda o'ng yuqori qovoq biroz tushgan, o'ng qorachiq chapdan kichik (farq xira yorug'da kattaroq), yuzning o'ng tomoni quruq.",
+          "savol_uz": "Qaysi tuzilma bosilgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "ganglion stellatum",
+            "CN III",
+            "ganglion ciliare",
+            "EW yadrosi",
+            "xiazma"
+          ]
+        },
+        {
+          "vinyetka": "A 58-year-old woman with long-standing type 2 diabetes has sudden painless double vision. Her left eye is turned down and out and the left eyelid droops. Both pupils are equal and react briskly to light.",
+          "savol": "Why is the pupil spared?",
+          "javoblar": [
+            "Ischemia affects central fibers; pupillary fibers are peripheral",
+            "Pupillary fibers travel with CN VI",
+            "The ciliary ganglion is spared by diabetes",
+            "Pupillary fibers are central in CN III",
+            "Sympathetic fibers compensate"
+          ],
+          "togri": 0,
+          "izoh": "Diabetik ishemiya CN III markazini (harakat tolalari) zararlaydi; sirtdagi parasimpatik tolalar saqlanadi.",
+          "vinyetka_uz": "Uzoq yillik 2-tip diabetli 58 yoshli ayolda to'satdan og'riqsiz ikkilanib ko'rish. Chap ko'z pastga-tashqariga qaragan, chap qovoq tushgan. Ikkala qorachiq teng va yorug'likka tez javob beradi.",
+          "savol_uz": "Nega qorachiq saqlangan?",
+          "javoblar_uz": [
+            "ishemiya markazni oladi",
+            "CN VI bilan yuradi",
+            "ganglion saqlangan",
+            "tolalar markazda",
+            "simpatik kompensatsiya"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old woman has the 'worst headache of her life'. Her right eyelid is completely closed; when lifted, the right eye is down and out and the right pupil is 7 mm and unreactive.",
+          "savol": "What is the most likely cause?",
+          "javoblar": [
+            "Posterior communicating artery aneurysm",
+            "Diabetic microvascular ischemia",
+            "Pancoast tumor",
+            "Multiple sclerosis",
+            "Myasthenia gravis"
+          ],
+          "togri": 0,
+          "izoh": "Kuchli bosh og'rig'i + CN III falaji + kengaygan qorachiq = sirtdan bosim, PCom anevrizmasi.",
+          "vinyetka_uz": "45 yoshli ayolda \"hayotidagi eng kuchli bosh og'rig'i\". O'ng qovoq butunlay yopiq; ko'tarilganda o'ng ko'z pastga-tashqariga qaragan, o'ng qorachiq 7 mm va javobsiz.",
+          "savol_uz": "Eng ehtimoliy sabab nima?",
+          "javoblar_uz": [
+            "PCom anevrizmasi",
+            "diabetik ishemiya",
+            "Pancoast o'smasi",
+            "tarqoq skleroz",
+            "miasteniya"
+          ]
+        },
+        {
+          "vinyetka": "A 27-year-old woman has 3 days of blurred vision in the left eye with pain on eye movement. When a light is swung from the right eye to the left eye, both pupils dilate.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Left optic nerve",
+            "Left oculomotor nerve",
+            "Optic chiasm",
+            "Right optic tract",
+            "Left ciliary ganglion"
+          ],
+          "togri": 0,
+          "izoh": "Swinging flashlight testida dilatatsiya = afferent defekt (RAPD) chap N. opticusda; optik nevrit, MS.",
+          "vinyetka_uz": "27 yoshli ayolda 3 kundan beri chap ko'zda xira ko'rish, ko'z harakatida og'riq. Yorug'lik o'ng ko'zdan chap ko'zga o'tkazilganda ikkala qorachiq kengayadi.",
+          "savol_uz": "O'choq qayerda?",
+          "javoblar_uz": [
+            "chap N. opticus",
+            "chap CN III",
+            "xiazma",
+            "o'ng tractus opticus",
+            "chap ganglion ciliare"
+          ]
+        },
+        {
+          "vinyetka": "A 55-year-old man with poor balance and lightning-like leg pains has small, irregular pupils that do not constrict to light but constrict when he looks at a near object.",
+          "savol": "Which test is most appropriate?",
+          "javoblar": [
+            "Treponemal and nontreponemal serology",
+            "Cocaine eye drops",
+            "Serum vitamin B12 only",
+            "Acetylcholine receptor antibodies",
+            "Carotid duplex ultrasound"
+          ],
+          "togri": 0,
+          "izoh": "Argyll Robertson pupili + tabes dorsalis = neyrosifilis -> serologik test (RPR/VDRL + FTA-ABS).",
+          "vinyetka_uz": "Muvozanati yomon, oyoqlarida chaqmoqsimon og'riqlar bor 55 yoshli erkakda qorachiqlar kichik, notekis; yorug'likka torayamaydi, yaqin narsaga qaraganda torayadi.",
+          "savol_uz": "Qaysi tekshiruv eng mos?",
+          "javoblar_uz": [
+            "sifilis serologiyasi",
+            "kokain tomchisi",
+            "faqat B12",
+            "AChR antitanalari",
+            "karotid UTT"
+          ]
+        },
+        {
+          "vinyetka": "A 32-year-old woman notices her right pupil is larger than the left. The right pupil reacts very poorly to light but slowly constricts during prolonged near effort. Eye movements and eyelids are normal.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Ciliary ganglion",
+            "Superior cervical ganglion",
+            "Pretectal nucleus",
+            "Oculomotor nucleus",
+            "Optic chiasm"
+          ],
+          "togri": 0,
+          "izoh": "Adie tonik pupili: postganglionar parasimpatik (ganglion ciliare) shikastlanishi; ptoz va ko'z harakati buzilmaydi.",
+          "vinyetka_uz": "32 yoshli ayol o'ng qorachig'i chapdan kattaligini sezdi. O'ng qorachiq yorug'likka juda sust javob beradi, ammo uzoq yaqinga qaraganda sekin torayadi. Ko'z harakatlari va qovoqlar normal.",
+          "savol_uz": "O'choq qayerda?",
+          "javoblar_uz": [
+            "ganglion ciliare",
+            "yuqori bo'yin tuguni",
+            "pretektal yadro",
+            "CN III yadrosi",
+            "xiazma"
+          ]
+        },
+        {
+          "vinyetka": "A 46-year-old man has trouble reading restaurant menus but sees road signs clearly. He holds his phone at arm's length to read it. Eye exam is otherwise normal.",
+          "savol": "What is the underlying mechanism?",
+          "javoblar": [
+            "Decreased lens elasticity",
+            "Eyeball too long",
+            "Irregular corneal curvature",
+            "Lens opacification",
+            "Ciliary ganglion damage"
+          ],
+          "togri": 0,
+          "izoh": "Presbiopiya: gavhar elastikligi kamayadi, akkomodatsiya pasayadi -> o'qish uchun musbat linza.",
+          "vinyetka_uz": "46 yoshli erkak restoran menyusini o'qishga qiynaladi, lekin yo'l belgilarini aniq ko'radi. Telefonni qo'lini to'liq cho'zib o'qiydi. Boshqa ko'rik normal.",
+          "savol_uz": "Asosiy mexanizm nima?",
+          "javoblar_uz": [
+            "gavhar elastikligi kamayishi",
+            "ko'z olmasi uzun",
+            "shox parda notekis",
+            "gavhar xiralashishi",
+            "ganglion ciliare shikasti"
+          ]
+        },
+        {
+          "vinyetka": "A 14-year-old boy cannot read the classroom board from the back row but reads books without difficulty. Refraction shows the image focuses in front of the retina.",
+          "savol": "Which correction is appropriate?",
+          "javoblar": [
+            "Concave (diverging) lens",
+            "Convex (converging) lens",
+            "Cylindrical lens",
+            "Bifocal reading lens",
+            "No lens; pilocarpine drops"
+          ],
+          "togri": 0,
+          "izoh": "Miopiya: fokus to'r parda oldida (ko'z uzun) -> botiq (minus) linza.",
+          "vinyetka_uz": "14 yoshli o'g'il bola orqa partadan doskani o'qiy olmaydi, kitobni esa qiynalmay o'qiydi. Refraksiya: tasvir to'r pardaning oldida fokuslanadi.",
+          "savol_uz": "Qaysi tuzatish mos?",
+          "javoblar_uz": [
+            "botiq linza",
+            "qavariq linza",
+            "silindrik linza",
+            "bifokal linza",
+            "pilokarpin"
+          ]
+        },
+        {
+          "vinyetka": "A tall 17-year-old with long fingers, arachnodactyly and a dilated aortic root has blurred vision. Slit-lamp exam shows the lens displaced superotemporally.",
+          "savol": "Which protein is defective?",
+          "javoblar": [
+            "Fibrillin-1",
+            "Cystathionine beta-synthase",
+            "Type IV collagen",
+            "Galactose-1-phosphate uridyltransferase",
+            "Type I collagen"
+          ],
+          "togri": 0,
+          "izoh": "Marfan: fibrillin-1 -> zonula zaif, gavhar yuqoriga-tashqariga siljiydi. Gomotsistinuriyada pastga-ichkariga.",
+          "vinyetka_uz": "Uzun barmoqli (araxnodaktiliya), aorta ildizi kengaygan baland bo'yli 17 yoshli o'smirda ko'rish xira. Yoriqli chiroqda gavhar yuqori-temporal tomonga siljigan.",
+          "savol_uz": "Qaysi oqsil nuqsonli?",
+          "javoblar_uz": [
+            "fibrillin-1",
+            "sistationin-beta-sintaza",
+            "IV tip kollagen",
+            "GALT",
+            "I tip kollagen"
+          ]
+        },
+        {
+          "vinyetka": "A 2-week-old infant has vomiting, jaundice and hepatomegaly after starting breast milk. Exam shows bilateral cataracts. Urine is positive for reducing substances.",
+          "savol": "Which compound causes the cataracts?",
+          "javoblar": [
+            "Galactitol",
+            "Sorbitol from glucose",
+            "Fructose-1-phosphate",
+            "Homocysteine",
+            "Glycogen"
+          ],
+          "togri": 0,
+          "izoh": "Klassik galaktozemiya (GALT): galaktoza aldoza reduktaza bilan galaktitolga aylanadi -> osmotik katarakta.",
+          "vinyetka_uz": "2 haftalik chaqaloqda ko'krak suti boshlangach qusish, sariqlik va gepatomegaliya. Ko'rikda ikki tomonlama katarakta. Siydikda qaytaruvchi moddalar musbat.",
+          "savol_uz": "Kataraktaga qaysi modda sabab?",
+          "javoblar_uz": [
+            "galaktitol",
+            "sorbitol",
+            "fruktoza-1-fosfat",
+            "gomotsistein",
+            "glikogen"
+          ]
+        },
+        {
+          "vinyetka": "A 38-year-old man with AIDS (CD4 count 28/uL) reports floaters and painless blurred vision in the right eye. Fundoscopy shows white necrotic areas with hemorrhages along the vessels.",
+          "savol": "What is the most likely cause?",
+          "javoblar": [
+            "Cytomegalovirus",
+            "Toxoplasma gondii",
+            "Herpes simplex virus 1",
+            "Treponema pallidum",
+            "Candida albicans"
+          ],
+          "togri": 0,
+          "izoh": "CD4 < 50 + floaters + oq nekroz va qon quyilish = CMV retiniti -> gansiklovir.",
+          "vinyetka_uz": "AIDS li (CD4 28/mkl) 38 yoshli erkak o'ng ko'zda suzuvchi dog'lar va og'riqsiz xira ko'rishdan shikoyat qiladi. Fundusda tomirlar bo'ylab oq nekroz zonalari va qon quyilishlar.",
+          "savol_uz": "Eng ehtimoliy sabab nima?",
+          "javoblar_uz": [
+            "sitomegalovirus",
+            "toksoplazma",
+            "HSV-1",
+            "oqish treponema",
+            "kandida"
+          ]
+        },
+        {
+          "vinyetka": "A 24-year-old contact lens wearer has severe right eye pain, photophobia and tearing after sleeping in his lenses. Fluorescein shows a corneal epithelial defect with a white infiltrate.",
+          "savol": "Which organism must the treatment cover?",
+          "javoblar": [
+            "Pseudomonas aeruginosa",
+            "Streptococcus pyogenes",
+            "Adenovirus",
+            "Chlamydia trachomatis",
+            "Staphylococcus epidermidis"
+          ],
+          "togri": 0,
+          "izoh": "Kontakt linza + keratit/abraziya -> Pseudomonas; siprofloksatsin kabi antipsevdomonal tomchi.",
+          "vinyetka_uz": "Kontakt linzada uxlagan 24 yoshli yigitda o'ng ko'zda kuchli og'riq, fotofobiya, ko'z yoshlanishi. Fluoresteinda shox parda epiteliy defekti va oq infiltrat.",
+          "savol_uz": "Davo qaysi qo'zg'atuvchini qamrashi shart?",
+          "javoblar_uz": [
+            "Pseudomonas",
+            "S. pyogenes",
+            "adenovirus",
+            "xlamidiya",
+            "S. epidermidis"
+          ]
+        },
+        {
+          "vinyetka": "A 4-day-old newborn has bilateral eyelid swelling and copious purulent discharge. The mother had no prenatal care.",
+          "savol": "What is the most likely organism?",
+          "javoblar": [
+            "Neisseria gonorrhoeae",
+            "Chlamydia trachomatis",
+            "Adenovirus",
+            "Herpes simplex virus 2",
+            "Haemophilus influenzae"
+          ],
+          "togri": 0,
+          "izoh": "2-5 kun + ko'p yiring = gonokokk ophthalmia neonatorum; xlamidiya 5-14 kunda. Profilaktika: eritromitsin surtma.",
+          "vinyetka_uz": "4 kunlik chaqaloqda ikki tomonlama qovoq shishi va ko'p yiringli ajralma. Onasi homiladorlikda kuzatilmagan.",
+          "savol_uz": "Eng ehtimoliy qo'zg'atuvchi?",
+          "javoblar_uz": [
+            "gonokokk",
+            "xlamidiya",
+            "adenovirus",
+            "HSV-2",
+            "H. influenzae"
+          ]
+        },
+        {
+          "vinyetka": "A 30-year-old man has low back stiffness that is worst in the morning and improves with exercise. He now has a painful red right eye with photophobia and a small pupil.",
+          "savol": "What is the most likely eye diagnosis?",
+          "javoblar": [
+            "Anterior uveitis",
+            "Allergic conjunctivitis",
+            "Episcleritis",
+            "Acute angle-closure glaucoma",
+            "Central retinal artery occlusion"
+          ],
+          "togri": 0,
+          "izoh": "HLA-B27 (ankilozlovchi spondilit) + og'riqli qizil ko'z, fotofobiya, kichik qorachiq = oldingi uveit.",
+          "vinyetka_uz": "30 yoshli erkakda ertalab kuchli, mashqdan keyin yengillashadigan bel qotishi bor. Endi o'ng ko'z og'riqli, qizil, fotofobiya va qorachiq kichik.",
+          "savol_uz": "Ko'zdagi eng ehtimoliy tashxis?",
+          "javoblar_uz": [
+            "oldingi uveit",
+            "allergik kon'yunktivit",
+            "episklerit",
+            "o'tkir glaukoma",
+            "markaziy arteriya okklyuziyasi"
+          ]
+        },
+        {
+          "vinyetka": "A 52-year-old woman has headaches, galactorrhea and amenorrhea. She has bumped into people on both sides because she cannot see them. Visual fields show loss of both temporal fields.",
+          "savol": "Where is the lesion?",
+          "javoblar": [
+            "Optic chiasm",
+            "Right optic tract",
+            "Left optic nerve",
+            "Meyer's loop",
+            "Occipital pole"
+          ],
+          "togri": 0,
+          "izoh": "Bitemporal gemianopiya = xiazmada nazal kesishuvchi tolalar; gipofiz adenomasi (prolaktinoma).",
+          "vinyetka_uz": "52 yoshli ayolda bosh og'rig'i, galaktoreya va amenoreya. U ikki tomondagi odamlarga urilib ketadi, chunki ularni ko'rmaydi. Ko'rish maydoni: ikkala temporal maydon yo'q.",
+          "savol_uz": "O'choq qayerda?",
+          "javoblar_uz": [
+            "xiazma",
+            "o'ng tractus opticus",
+            "chap N. opticus",
+            "Meyer qovuzlog'i",
+            "ensa qutbi"
+          ]
+        },
+        {
+          "vinyetka": "A 70-year-old man suddenly cannot see objects on his left side. Visual field testing shows a left homonymous hemianopia, but central vision is preserved. Strength and sensation are normal.",
+          "savol": "Which artery is most likely occluded?",
+          "javoblar": [
+            "Right posterior cerebral artery",
+            "Left posterior cerebral artery",
+            "Right anterior cerebral artery",
+            "Left middle cerebral artery",
+            "Right ophthalmic artery"
+          ],
+          "togri": 0,
+          "izoh": "Chap gomonim gemianopiya + makula saqlangan = o'ng ensa po'stlog'i, o'ng PCA (makulaga MCA kollaterali).",
+          "vinyetka_uz": "70 yoshli erkak to'satdan chap tomondagi narsalarni ko'rmay qoldi. Ko'rish maydoni: chap gomonim gemianopiya, ammo markaziy ko'rish saqlangan. Kuch va sezgi normal.",
+          "savol_uz": "Qaysi arteriya tiqilgan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "o'ng PCA",
+            "chap PCA",
+            "o'ng ACA",
+            "chap MCA",
+            "o'ng a. ophthalmica"
+          ]
+        },
+        {
+          "vinyetka": "A 26-year-old woman has double vision. On right gaze the left eye does not cross the midline and the right eye shows horizontal nystagmus. Convergence is normal. Two years ago she had optic neuritis.",
+          "savol": "Which structure is damaged?",
+          "javoblar": [
+            "Left medial longitudinal fasciculus",
+            "Right medial longitudinal fasciculus",
+            "Left abducens nerve",
+            "Left oculomotor nerve",
+            "Right PPRF"
+          ],
+          "togri": 0,
+          "izoh": "Adduksiya yo'q + qarama-qarshi ko'zda nistagm + konvergensiya bor = INO; adduksiya qilmaydigan tomon = chap MLF (MS).",
+          "vinyetka_uz": "26 yoshli ayol ikkilanib ko'radi. O'ngga qaraganda chap ko'z o'rta chiziqdan o'tmaydi, o'ng ko'zda gorizontal nistagm. Konvergensiya normal. 2 yil oldin optik nevrit bo'lgan.",
+          "savol_uz": "Qaysi tuzilma shikastlangan?",
+          "javoblar_uz": [
+            "chap MLF",
+            "o'ng MLF",
+            "chap CN VI",
+            "chap CN III",
+            "o'ng PPRF"
+          ]
+        },
+        {
+          "vinyetka": "A 64-year-old woman leaves a dark cinema with sudden severe left eye pain, blurred vision with halos around lights, headache and vomiting. The left eye is red, the pupil is mid-dilated and fixed, and the globe is hard.",
+          "savol": "Which drug is contraindicated?",
+          "javoblar": [
+            "Atropine",
+            "Acetazolamide",
+            "Timolol",
+            "Pilocarpine",
+            "Mannitol"
+          ],
+          "togri": 0,
+          "izoh": "O'tkir yopiq burchakli glaukoma: midriatiklar (atropin, epinefrin) burchakni battar yopadi - mumkin emas.",
+          "vinyetka_uz": "64 yoshli ayol qorong'i kinoteatrdan chiqqach chap ko'zda to'satdan kuchli og'riq, chiroq atrofida halqali xira ko'rish, bosh og'rig'i va qusish paydo bo'ldi. Chap ko'z qizil, qorachiq o'rtacha keng va qotgan, ko'z olmasi qattiq.",
+          "savol_uz": "Qaysi dori mumkin emas?",
+          "javoblar_uz": [
+            "atropin",
+            "atsetazolamid",
+            "timolol",
+            "pilokarpin",
+            "mannitol"
+          ]
+        },
+        {
+          "vinyetka": "A 68-year-old man with open-angle glaucoma is started on eye drops. Months later he notices his green-hazel irises have turned brown and his eyelashes are longer.",
+          "savol": "How does this drug lower intraocular pressure?",
+          "javoblar": [
+            "Increases uveoscleral outflow",
+            "Blocks beta receptors on ciliary epithelium",
+            "Inhibits carbonic anhydrase",
+            "Contracts the ciliary muscle via M3",
+            "Stimulates alpha-2 receptors"
+          ],
+          "togri": 0,
+          "izoh": "Latanoprost (PGF2-alfa analogi): uveoskleral oqimni oshiradi; iris qorayadi, kipriklar uzayadi.",
+          "vinyetka_uz": "Ochiq burchakli glaukomasi bor 68 yoshli erkakka ko'z tomchisi buyurildi. Bir necha oydan so'ng u yashil-qo'ng'ir irislari jigarrangga aylanganini va kipriklari uzayganini sezdi.",
+          "savol_uz": "Bu dori ko'z ichi bosimini qanday pasaytiradi?",
+          "javoblar_uz": [
+            "uveoskleral oqimni oshiradi",
+            "beta retseptorlarni to'sadi",
+            "karboangidrazani to'sadi",
+            "M3 orqali mushakni qisadi",
+            "alfa-2 ni stimullaydi"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Qorachiqni toraytiruvchi mushak va uning retseptori?",
+          "javob": "M. sphincter pupillae - parasimpatik, M3 (CN III -> ganglion ciliare)"
+        },
+        {
+          "savol": "Simpatik yo'lning 1-neyroni qayerda tugaydi?",
+          "javob": "Centrum ciliospinale Budge (C8-T2)"
+        },
+        {
+          "savol": "Horner sindromi triadasi?",
+          "javob": "Ptosis (engil), miosis, anhidrosis"
+        },
+        {
+          "savol": "Karotid disseksiyasidagi Horner'da qaysi belgi odatda bo'lmaydi?",
+          "javob": "Anhidrosis (yuz ter tolalari a. carotis externa bo'ylab ketadi)"
+        },
+        {
+          "savol": "Argyll Robertson pupili - qaysi kasallik?",
+          "javob": "Neyrosifilis (tertiar): yorug'likka yo'q, yaqinga bor"
+        },
+        {
+          "savol": "Akkomodatsiyada m. ciliaris, zonula va gavhar?",
+          "javob": "Mushak qisqaradi -> zonula bo'shaydi -> gavhar dumaloqlashadi"
+        },
+        {
+          "savol": "Miopiya qaysi linza bilan tuzatiladi?",
+          "javob": "Botiq (konkav, minus) linza - fokus to'r parda oldida"
+        },
+        {
+          "savol": "Marfan va gomotsistinuriyada gavhar qayoqqa siljiydi?",
+          "javob": "Marfan - yuqoriga/tashqariga; gomotsistinuriya - pastga/ichkariga"
+        },
+        {
+          "savol": "Diabetik kataraktada to'planadigan modda?",
+          "javob": "Sorbitol (aldoza reduktaza; gavharda sorbitol degidrogenaza kam)"
+        },
+        {
+          "savol": "Meyer qovuzlog'i shikastlansa?",
+          "javob": "Qarama-qarshi yuqori kvadrantanopiya - \"pie in the sky\" (chakka bo'lagi)"
+        },
+        {
+          "savol": "INO da qaysi harakat saqlanadi?",
+          "javob": "Konvergensiya (CN III va m. rectus medialis sog')"
+        },
+        {
+          "savol": "Latanoprostning klassik nojo'ya ta'siri?",
+          "javob": "Iris qorayishi (jigarrang pigmentatsiya), kipriklar uzayishi"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t23_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Ko'z olmasining oldingi qismi (meridional kesim). '?' bilan belgilangan, old kamera burchagi yonida joylashgan va humor aquosus oqib chiqadigan venoz kanal qaysi? Glaukomada aynan shu yo'l to'siladi.",
+          "javoblar": [
+            "Sinus venosus sclerae (canalis Schlemmi) - Schlemm kanali",
+            "Corpus ciliare - kiprikli tana",
+            "Zonula ciliaris - Zinn boylami",
+            "Circulus arteriosus iridis major - irisning katta arterial halqasi"
+          ],
+          "togri": 0,
+          "izoh": "Humor aquosus: kiprikli tana -> orqa kamera -> qorachiq -> old kamera -> trabekulyar to'r -> Schlemm kanali -> episkleral venalar."
+        },
+        {
+          "fayl": "usmle_rasmlar/t23_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "O'ng orbita yuqoridan (nervlar). '?' bilan belgilangan, ko'rish nervining lateral tomonida yotgan va CN III ning parasimpatik tolalari sinaps qiladigan tugun qaysi?",
+          "javoblar": [
+            "Ganglion ciliare - kiprikli tugun",
+            "Ganglion pterygopalatinum - qanot-tanglay tuguni",
+            "Ganglion cervicale superius - yuqori bo'yin tuguni",
+            "Ganglion semilunare (trigeminale) - uchlik tuguni"
+          ],
+          "togri": 0,
+          "izoh": "EW -> CN III -> ganglion ciliare -> nn. ciliares breves -> sfinkter va m. ciliaris. Shikasti - Adie tonik pupili."
+        },
+        {
+          "fayl": "usmle_rasmlar/t23_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Bosh miya pastdan. '?' bilan belgilangan, gipofiz ustida ikki ko'rish nervi uchrashadigan tuzilma qaysi? Gipofiz adenomasi uni bosib bitemporal gemianopiya beradi.",
+          "javoblar": [
+            "Chiasma opticum - ko'rish kesishmasi",
+            "Tractus opticus - ko'rish yo'li",
+            "Corpus mamillare - so'rg'ichsimon tana",
+            "Tuber cinereum - kulrang do'mboq"
+          ],
+          "togri": 0,
+          "izoh": "Xiazmada nazal (temporal maydonni ko'ruvchi) tolalar kesishadi; pastdan bosim -> ikkala temporal maydon, avval yuqori kvadrantlar."
+        }
+      ],
+      "xulosa": [
+        "Qorachiq: m. sphincter pupillae (parasimpatik, M3) - miosis; m. dilator pupillae (simpatik, alfa-1) - mydriasis.",
+        "Parasimpatik yo'l: EW yadrosi -> CN III -> ganglion ciliare -> qisqa kiprikli nervlar. CN III da qorachiq tolalari sirtda: bosim -> keng qorachiq, diabet -> qorachiq saqlanadi.",
+        "Simpatik 3 neyron: gipotalamus -> C8-T2 -> T1, o'pka cho'qqisi -> yuqori bo'yin tuguni -> a. carotis interna. Buzilsa Horner: ptoz, miosis, anhidrosis.",
+        "Yorug'lik refleksi: CN II -> pretektal yadro -> ikkala EW -> CN III. RAPD = afferent defekt (optik nevrit); Argyll Robertson = neyrosifilis.",
+        "Akkomodatsiya: m. ciliaris qisqaradi -> zonula bo'shaydi -> gavhar dumaloq. Presbiopiya - gavhar elastikligi kamayadi.",
+        "Miopiya - ko'z uzun, botiq linza; gipermetropiya - ko'z qisqa, qavariq linza; astigmatizm - silindrik linza.",
+        "Katarakta: og'riqsiz xiralashish, qizil refleks yo'q. Diabet - sorbitol, galaktozemiya - galaktitol; tug'ma - qizilcha. Marfan gavhari yuqoriga, gomotsistinuriya pastga.",
+        "Qizil ko'z: kon'yunktivit (qichishish - allergik, yiring - bakterial, suvli - adenovirus), sklerit (kuchli og'riq, RA), keratit (kontakt linza - Pseudomonas), uveit (HLA-B27).",
+        "Ko'rish maydoni: nerv - bir ko'z; xiazma - bitemporal; trakt - gomonim; Meyer - yuqori, Baum - pastki kvadrant; PCA - makula saqlanadi.",
+        "Qarash: MLF -> INO (MS), PPRF -> o'sha tomonga qarash yo'q, FEF shikasti -> ko'zlar o'choqqa. Glaukoma: o'tkir yopiq burchakda atropin/epinefrin mumkin emas; latanoprost iris rangini o'zgartiradi."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [
