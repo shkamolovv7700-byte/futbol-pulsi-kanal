@@ -509,34 +509,6 @@
   "last_video_source": "LaLiga",
   "table_idx": 2,
   "live": {
-    "401915377": {
-      "goals": [
-        "132-850.0",
-        "166-2758.0",
-        "166-3677.0",
-        "166-3890.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        1
-      ],
-      "lag": 0
-    },
-    "401915374": {
-      "goals": [
-        "104-285.0",
-        "104-4646.0",
-        "160-1853.0",
-        "160-3684.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        2
-      ],
-      "lag": 0
-    },
     "401915373": {
       "goals": [
         "2250-1936.0",
@@ -1538,7 +1510,7 @@
         "364-4928.0",
         "367-3276.0"
       ],
-      "ft": false,
+      "ft": true,
       "score": [
         2,
         1
@@ -1562,10 +1534,36 @@
         "11420-4845.0",
         "11420-546.0"
       ],
-      "ft": false,
+      "ft": true,
       "score": [
         2,
         0
+      ],
+      "lag": 0
+    },
+    "401882762": {
+      "goals": [
+        "83-286.0",
+        "83-3025.0",
+        "83-34.0"
+      ],
+      "ft": true,
+      "score": [
+        3,
+        0
+      ],
+      "lag": 0
+    },
+    "401874813": {
+      "goals": [
+        "111-1027.0",
+        "111-2487.0",
+        "111-4703.0"
+      ],
+      "ft": true,
+      "score": [
+        0,
+        3
       ],
       "lag": 0
     }
@@ -1575,7 +1573,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1011,
+    "last_id": 1014,
     "strikes": {},
     "reset_day": "2026-12-14"
   },
@@ -2599,6 +2597,11 @@
     "Cody Gakpo": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Cody_Gakpo_Liverpool_FC_20261103_%281%29_%28cropped%29.JPG/1280px-Cody_Gakpo_Liverpool_FC_20261103_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "User:Zafer",
+      "license": "CC BY-SA 4.0"
+    },
+    "João Cancelo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Joao_Cancelo_Croatia_v_Portugal_2_July_2026-220.jpg/1280px-Joao_Cancelo_Croatia_v_Portugal_2_July_2026-220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bryan Berlin",
       "license": "CC BY-SA 4.0"
     }
   },
