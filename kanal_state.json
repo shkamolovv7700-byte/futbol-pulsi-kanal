@@ -509,43 +509,6 @@
   "last_video_source": "LaLiga",
   "table_idx": 2,
   "live": {
-    "401915291": {
-      "goals": [
-        "1068-1117.0",
-        "1068-1420.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        0
-      ],
-      "lag": 0
-    },
-    "401915292": {
-      "goals": [
-        "364-4697.0",
-        "364-4918.0",
-        "364-723.0"
-      ],
-      "ft": true,
-      "score": [
-        0,
-        3
-      ],
-      "lag": 0
-    },
-    "401915376": {
-      "goals": [
-        "110-3371.0",
-        "110-4423.0"
-      ],
-      "ft": true,
-      "score": [
-        2,
-        0
-      ],
-      "lag": 0
-    },
     "401915377": {
       "goals": [
         "132-850.0",
@@ -1543,20 +1506,65 @@
     },
     "401884698": {
       "goals": [
+        "125-5373.0",
+        "131-4942.0",
+        "131-5230.0",
+        "131-5400.0",
         "131-620.0"
       ],
-      "ft": false,
+      "ft": true,
       "score": [
-        1,
-        0
+        4,
+        1
       ],
       "lag": 0
     },
     "401879199": {
-      "goals": [],
+      "goals": [
+        "306-5139.0",
+        "382-2475.0",
+        "382-4560.0"
+      ],
+      "ft": true,
+      "score": [
+        2,
+        1
+      ],
+      "lag": 0
+    },
+    "401879200": {
+      "goals": [
+        "364-2183.0",
+        "364-4928.0",
+        "367-3276.0"
+      ],
       "ft": false,
       "score": [
-        0,
+        2,
+        1
+      ],
+      "lag": 0
+    },
+    "401875044": {
+      "goals": [
+        "103-2368.0",
+        "2572-3663.0"
+      ],
+      "ft": true,
+      "score": [
+        1,
+        1
+      ],
+      "lag": 0
+    },
+    "401884699": {
+      "goals": [
+        "11420-4845.0",
+        "11420-546.0"
+      ],
+      "ft": false,
+      "score": [
+        2,
         0
       ],
       "lag": 0
@@ -1567,7 +1575,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 996,
+    "last_id": 1011,
     "strikes": {},
     "reset_day": "2026-12-14"
   },
@@ -2560,7 +2568,39 @@
     "Rômulo": null,
     "Rômulo (footballer)": null,
     "Afonso Moreira": null,
-    "Afonso Moreira (footballer)": null
+    "Afonso Moreira (footballer)": null,
+    "Ilyas Ansah": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ilyas_Ansah_SC_Paderborn_07_vs_Karlsruher_SC_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Dirk Einecke",
+      "license": "CC BY-SA 4.0"
+    },
+    "James Maddison": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/James_Maddison_pre-match_training_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "KrispyKrumpets",
+      "license": "CC BY 4.0"
+    },
+    "Nico Paz": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg/1280px-Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0"
+    },
+    "Malik Pimpong": null,
+    "Malik Pimpong (footballer)": null,
+    "Nathan Tella": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Nathan-Tella-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Fuguito",
+      "license": "CC BY-SA 4.0"
+    },
+    "Christopher Nkunku": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3321_by_Stepro_%28cropped%29.jpg/1280px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3321_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0"
+    },
+    "Cody Gakpo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Cody_Gakpo_Liverpool_FC_20261103_%281%29_%28cropped%29.JPG/1280px-Cody_Gakpo_Liverpool_FC_20261103_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0"
+    }
   },
   "matchday": {
     "401915559": "2026-10-22",
@@ -2639,6 +2679,8 @@
     "401884740": "2026-11-07",
     "401874810": "2026-11-08",
     "401879243": "2026-11-08",
-    "401879239": "2026-11-08"
+    "401879239": "2026-11-08",
+    "401879200": "2026-12-19",
+    "401884699": "2026-12-19"
   }
 }
