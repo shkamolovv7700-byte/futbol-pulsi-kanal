@@ -438,7 +438,8 @@
     3,
     11,
     19,
-    18
+    18,
+    7
   ],
   "feed_initialized": true,
   "recent_titles": [
@@ -503,42 +504,11 @@
     "O‘zbekiston Superligasining yangi taqvimi va transfer oynalari muddatlari e’lon qilindi",
     "“Manchester Yunayted” tarixida ilk bor ayol mutaxassis murabbiylar shtabiga kiritildi"
   ],
-  "last_slot": "2026-12-19 14:00",
+  "last_slot": "2026-12-19 20:00",
   "scorers_idx": 2,
   "last_video_source": "LaLiga",
   "table_idx": 2,
   "live": {
-    "401915298": {
-      "goals": [
-        "148-1876.0",
-        "86-2943.0",
-        "86-3580.0",
-        "86-3812.0",
-        "86-4997.0",
-        "86-5194.0"
-      ],
-      "ft": true,
-      "score": [
-        5,
-        1
-      ],
-      "lag": 0
-    },
-    "401915378": {
-      "goals": [
-        "21922-3754.0",
-        "83-1847.0",
-        "83-3013.0",
-        "83-3259.0",
-        "83-3569.0"
-      ],
-      "ft": true,
-      "score": [
-        1,
-        4
-      ],
-      "lag": 0
-    },
     "401915291": {
       "goals": [
         "1068-1117.0",
@@ -1570,6 +1540,26 @@
         0
       ],
       "lag": 0
+    },
+    "401884698": {
+      "goals": [
+        "131-620.0"
+      ],
+      "ft": false,
+      "score": [
+        1,
+        0
+      ],
+      "lag": 0
+    },
+    "401879199": {
+      "goals": [],
+      "ft": false,
+      "score": [
+        0,
+        0
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1577,7 +1567,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 992,
+    "last_id": 996,
     "strikes": {},
     "reset_day": "2026-12-14"
   },
@@ -2566,11 +2556,13 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/NiclasF%C3%BCllkrug_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "author": "Silesia711",
       "license": "CC BY-SA 4.0"
-    }
+    },
+    "Rômulo": null,
+    "Rômulo (footballer)": null,
+    "Afonso Moreira": null,
+    "Afonso Moreira (footballer)": null
   },
   "matchday": {
-    "401915313": "2026-10-21",
-    "401915547": "2026-10-22",
     "401915559": "2026-10-22",
     "401915557": "2026-10-22",
     "401878768": "2026-10-24",
@@ -2618,7 +2610,9 @@
     "401875028": "2026-12-13",
     "401876368": "2026-12-13",
     "401882769": "2026-12-13",
-    "401884700": "2026-12-18"
+    "401884700": "2026-12-18",
+    "401879200": "2026-12-19",
+    "401884699": "2026-12-19"
   },
   "kickoff": {
     "401876422": "2026-10-27",
