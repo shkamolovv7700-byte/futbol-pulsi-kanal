@@ -24096,6 +24096,1262 @@
         "Ko'rish maydoni: nerv - bir ko'z; xiazma - bitemporal; trakt - gomonim; Meyer - yuqori, Baum - pastki kvadrant; PCA - makula saqlanadi.",
         "Qarash: MLF -> INO (MS), PPRF -> o'sha tomonga qarash yo'q, FEF shikasti -> ko'zlar o'choqqa. Glaukoma: o'tkir yopiq burchakda atropin/epinefrin mumkin emas; latanoprost iris rangini o'zgartiradi."
       ]
+    },
+    {
+      "nomi": "Neyroanatomiya 12-dars: eshitish va vestibulyar tizim - quloq tuzilishi, tonotopiya, eshitish yo'li, karlik turlari (Weber va Rinne), muvozanat a'zolari, nistagm va VOR, markaziy va periferik vertigo, BPPV, vestibulyar nevrit va Menyer kasalligi",
+      "fan": "Neuroanatomy",
+      "manba": "Neuroanatomy/12-lesson._Auditory_and_Vestibular_system_anatomy.pdf",
+      "postlar": [
+        {
+          "sarlavha": "The ear: three parts",
+          "bandlar": [
+            "Outer ear: pinna, ear canal, tympanic membrane",
+            "Middle ear: air-filled, 3 ossicles (malleus, incus, stapes)",
+            "Inner ear: fluid-filled cochlea (hearing) + vestibule (balance)",
+            "Both inner-ear organs send signals via CN VIII"
+          ],
+          "izoh": "👂 Quloq - uch bo'g'inli estafeta: havo -> suyak -> suyuqlik.\n\n🔸 Tashqi quloq (auris externa): quloq suprasi (auricula), tashqi eshituv yo'li (meatus acusticus externus) va nog'ora parda (membrana tympani). Tovush to'lqinini yig'adi va nog'ora pardani tebratadi.\n🔸 O'rta quloq (auris media): havo bilan to'la nog'ora bo'shlig'i (cavum tympani), ichida 3 ta suyakcha - malleus (bolg'acha), incus (sandon), stapes (uzangi). Tovushni o'tkazadi va kuchaytiradi.\n🔸 Ichki quloq (auris interna): suyuqlikka to'la chig'anoq (cochlea) - eshitish uchun, va vestibulyar apparat - muvozanat uchun. Ikkalasining signali bitta nerv - CN VIII (n. vestibulocochlearis) orqali miyaga boradi.\n\n🧠 Suyakchalar tartibi: \"M-I-S\" - Malleus -> Incus -> Stapes.\n\n💡 USMLE: tashqi va o'rta quloq muammosi -> konduktiv karlik; ichki quloq yoki nerv muammosi -> sensonevral karlik. Butun dars shu ikki guruh atrofida quriladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_01.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Outer ear: pinna, canal, tympanic membrane",
+          "bandlar": [
+            "Visible part of the ear = pinna (auricle)",
+            "External auditory canal leads sound inward",
+            "Tympanic membrane vibrates with sound waves",
+            "Its vibration passes to the malleus"
+          ],
+          "izoh": "👂 Tashqi quloq - tovushning \"kirish eshigi\".\n\n🔸 Auricula (quloq suprasi) - tog'aydan iborat; rasmda helix, anthelix, concha va lobulus auriculae ko'rinadi. U tovushni yig'ib, eshituv yo'liga yo'naltiradi.\n🔸 Meatus acusticus externus - tashqi qismi tog'ayli (cartilagineus), ichki qismi suyakli (osseus). Yo'l oxirida nog'ora parda turadi.\n🔸 Membrana tympani - yupqa parda; tovush to'lqini uni tebratadi va tebranish birinchi suyakcha - malleusga o'tadi. Shunday qilib havo tebranishi mexanik harakatga aylanadi.\n\n🔍 Rasmda: nog'ora pardadan keyin cavum tympani (o'rta quloq), ichkarida esa cochlea ko'rinadi - uchala bo'lim bitta kesimda.\n\n💡 USMLE: tashqi yo'lning to'silishi (quloq kiri, yot jism) yoki nog'ora parda yirtilishi (masalan, to'satdan juda kuchli shovqindan) konduktiv karlik beradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_02.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Middle ear: the ossicles",
+          "bandlar": [
+            "Air-filled space with three ossicles",
+            "Malleus -> incus -> stapes (a chain of joints)",
+            "Malleus handle attaches to the tympanic membrane",
+            "Stapes footplate sits in the oval window"
+          ],
+          "izoh": "🦴 O'rta quloq - havo bilan to'la kichik xona, ichida tananing eng kichik suyaklari zanjiri.\n\n🔸 Malleus (bolg'acha): dastasi (manubrium mallei) nog'ora pardaga yopishgan, boshi (capitulum mallei) incus bilan bo'g'im hosil qiladi.\n🔸 Incus (sandon): tanasi (corpus incudis) va ikki oyoqchasi - crus breve va crus longum. Uzun oyoqcha stapesga ulanadi.\n🔸 Stapes (uzangi): boshi (capitulum), ikki oyoqcha (crus anterius/posterius) va asosi (basis stapedis). Asosi ichki quloqning oval darchasiga (fenestra vestibuli) o'rnashgan.\n\n🧠 Zanjir: nog'ora parda -> malleus -> incus -> stapes -> oval darcha -> ichki quloq suyuqligi.\n\n💡 USMLE: suyakchalar zanjiri buzilsa (otit, otoskleroz, travma) tovush ichki quloqqa yetmaydi -> konduktiv karlik. Rinne testida suyak o'tkazuvchanligi havodan ustun bo'ladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_03.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Why the ossicles amplify sound",
+          "bandlar": [
+            "Ossicles conduct AND amplify sound",
+            "Tympanic membrane area >> oval window area",
+            "Lever action of the ossicles adds more force",
+            "Matches air impedance to inner-ear fluid"
+          ],
+          "izoh": "🔊 Nega o'rta quloq kerak? Havodagi tovush to'g'ridan-to'g'ri suyuqlikka tushsa, energiyaning katta qismi qaytib ketadi (suv yuzasidan tovush qaytgandek). Suyakchalar buni tuzatadi.\n\n🔸 Maydonlar farqi: nog'ora parda oval darchadan taxminan 17 marta katta. Katta yuzadan yig'ilgan kuch kichik yuzaga to'planadi -> bosim oshadi.\n🔸 Richag (vectis): malleus-incus zanjiri richag kabi kuchni yana biroz oshiradi.\n🔸 Natija: bosim ~20 marta kuchayadi va tovush suyuqlikka yaxshi o'tadi (impedans moslashadi).\n\n🧠 Tasavvur qiling: keng kaft bilan bosilgan kuch ingichka igna uchiga yig'ilsa, igna oson kiradi - nog'ora parda \"kaft\", stapes asosi \"igna uchi\".\n\n💡 USMLE uchun asosiy xulosa: o'rta quloq tovushni o'tkazadi va kuchaytiradi; u buzilsa karlik KONDUKTIV bo'ladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_04.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Inner ear: the cochlea",
+          "bandlar": [
+            "Snail-shaped, fluid-filled cochlea",
+            "Scala vestibuli and scala tympani wind around the modiolus",
+            "They connect at the apex through the helicotrema",
+            "Converts vibration into nerve signals"
+          ],
+          "izoh": "🐌 Chig'anoq (cochlea) - chakka suyagi ichidagi ~2.5 aylanmali spiral kanal.\n\n🔸 Spiral markazida suyak o'q - modiolus; undan spiral suyak plastinka (lamina spiralis ossea) chiqadi.\n🔸 Kanal uch qavatga bo'linadi: yuqorida scala vestibuli, pastda scala tympani (ikkalasida perilimfa), o'rtada ductus cochlearis (endolimfa). Rasmda scala vestibuli va scala tympani yozuvlarini toping.\n🔸 Oval darcha (stapes) tebranishi scala vestibuli suyuqligini harakatga keltiradi; to'lqin cho'qqidagi helicotrema orqali scala tympani ga o'tadi va dumaloq darchada (fenestra cochleae) so'nadi.\n🔸 Rasmda vestibulum (dahliz) ham ko'rinadi - u chig'anoq va yarim doira kanallar orasida.\n\n💡 USMLE: chig'anoq ichki quloqning ESHITISH qismi; uning kasalligi (shovqin, keksalik, Menyer) sensonevral karlik beradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_05.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Basilar membrane and hair cells (organ of Corti)",
+          "bandlar": [
+            "Basilar membrane vibrates secondary to sound waves",
+            "Organ of Corti sits on the basilar membrane",
+            "Hair cells (stereocilia) bend against the tectorial membrane",
+            "Signal -> spiral ganglion -> cochlear nerve -> brainstem"
+          ],
+          "izoh": "🎹 Eshitishning \"mikrofoni\" - Corti a'zosi (organum spirale).\n\n🔸 Ductus cochlearis tubida bazilyar membrana (membrana basilaris) yotadi. Tovush to'lqini suyuqlikni harakatga keltirganda, bazilyar membrana tebranadi.\n🔸 Membrana ustida Corti a'zosi: tukli hujayralar (cellulae ciliatae) va ularning ustidagi qopqoq parda (membrana tectoria).\n🔸 Membrana tebranganda tukchalar (stereocilia) qopqoq pardaga ishqalanib egiladi -> hujayra depolarizatsiyalanadi -> neyromediator chiqadi.\n🔸 Signal ganglion spirale neyronlariga, ulardan n. cochlearis (CN VIII) orqali miya ustuniga boradi.\n\n🧠 Membrana - pianino klavishasi, tukchalar - torlar: klavisha bosilsa, tor tebranadi va ovoz (signal) chiqadi.\n\n💡 USMLE: tukli hujayralar qayta tiklanmaydi. Shovqin, keksalik va ototoksik dorilar ularni o'ldiradi -> doimiy sensonevral karlik.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_06.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Tonotopy: high frequencies at the base",
+          "bandlar": [
+            "Each frequency vibrates a specific spot = tonotopy",
+            "Base (near oval window): narrow and stiff",
+            "Base responds best to HIGH frequencies",
+            "Base is damaged first by noise and aging"
+          ],
+          "izoh": "🎼 Tonotopiya - har bir chastota bazilyar membrananing o'z joyini tebratadi.\n\n🔸 Chig'anoq ASOSI (basis) - oval darcha yonida. Bu yerda bazilyar membrana TOR va QATTIQ (rigid).\n🔸 Tor va tarang narsa tez tebranadi -> asos YUQORI chastotalarga (ingichka ovozlar, ~20 000 Hz gacha) javob beradi.\n🔸 Cho'qqiga qarab membrana kengayib, yumshab boradi va past chastotalarga moslashadi.\n\n🧠 Gitara torini eslang: ingichka va tarang tor - ingichka (yuqori) ovoz; yo'g'on, bo'sh tor - past ovoz. Asos - \"ingichka tor\".\n\n⚠️ Asos tovush kirish joyiga eng yaqin, shuning uchun har bir tovushda tebranadi va birinchi bo'lib yeyiladi.\n\n💡 USMLE: shovqin va presbiakuziyada avval YUQORI chastotalar yo'qoladi - chunki chig'anoq asosidagi tukli hujayralar birinchi nobud bo'ladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_07.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Tonotopy: low frequencies at the apex (helicotrema)",
+          "bandlar": [
+            "Apex of the cochlea lies near the helicotrema",
+            "Basilar membrane at the apex is wide and flexible",
+            "Apex responds best to LOW frequencies",
+            "Low-frequency hearing is preserved longest"
+          ],
+          "izoh": "🎺 Chig'anoq CHO'QQISI (apex) - spiralning oxiri.\n\n🔸 Rasmda chig'anoq gumbazi ochilgan: helicotrema - cho'qqidagi teshik, u orqali scala vestibuli va scala tympani bir-biriga qo'shiladi. Yonida caecum cupulare (ductus cochlearis berk uchi) va membrana vestibularis (Reissneri) ko'rinadi.\n🔸 Cho'qqida bazilyar membrana KENG va EGILUVCHAN -> sekin tebranadi -> PAST chastotalarni (yo'g'on ovozlar, ~20 Hz gacha) qabul qiladi.\n🔸 Cho'qqi kamroq zo'riqadi, shuning uchun bu yerdagi tukli hujayralar uzoqroq saqlanadi.\n\n🧠 Yodlash: \"Asos - Achchiq (yuqori, ingichka); Apex - Ayiq ovozi (past, yo'g'on)\". Yoki: Base = High, Apex = Low.\n\n💡 USMLE: presbiakuziyali bemorda past chastotali eshitish (cho'qqi) saqlangan, yuqori chastota (asos) yo'qolgan.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_08.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "The auditory pathway: overview",
+          "bandlar": [
+            "CN VIII -> cochlear nuclei -> superior olive",
+            "-> lateral lemniscus -> inferior colliculus",
+            "-> medial geniculate body -> Heschl gyri",
+            "Mnemonic: E. COLI M (+ Heschl)"
+          ],
+          "izoh": "🛣 Eshitish yo'li - quloqdan chakka po'stlog'igacha bo'lgan \"estafeta\".\n\n🔸 E - Eighth nerve (CN VIII) - chig'anoqdan signalni olib, pontoserebellar burchakda miya ustuniga kiradi.\n🔸 C - Cochlear nuclei (dorsal va ventral) - pons/uzunchoq miya chegarasida; birinchi sinaps.\n🔸 O - superior Olive (nucleus olivaris superior) - ikkala quloq signali shu yerda solishtiriladi; tolalar trapezoid tana (corpus trapezoideum) orqali kesishadi.\n🔸 L - Lateral lemniscus - yuqoriga ko'tariluvchi tola tutami.\n🔸 I - Inferior colliculus - o'rta miyadagi eshitish markazi.\n🔸 M - MGN (corpus geniculatum mediale) - talamusdagi eshitish stansiyasi.\n🔸 So'ng - Heschl burmalari (gyri temporales transversi), birlamchi eshitish po'stlog'i.\n\n🧠 \"E. COLI M\" - ichak tayoqchasi quloqqa kirib, musiqa tinglagani ketdi.\n\n💡 USMLE: superior olivadan boshlab yo'l IKKI tomonlama.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_09.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "CN VIII and the cerebellopontine angle",
+          "bandlar": [
+            "Cochlear nerve (CN VIII) enters at the cerebellopontine angle",
+            "CPA = lateral pons, next to CN VII",
+            "Watch for brainstem lesions with hearing loss",
+            "AICA (labyrinthine a.) supplies the lateral pons and inner ear"
+          ],
+          "izoh": "📍 Pontoserebellar burchak (angulus pontocerebellaris) - pons, uzunchoq miya va miyacha uchrashgan joy.\n\n🔸 CN VIII (va yonida CN VII) ichki eshituv yo'li (meatus acusticus internus) orqali chiqib, aynan shu burchakda miya ustuniga kiradi. Biroz yuqorida CN V turadi.\n🔸 Shu sababli bu joydagi o'sma yoki shikast bir vaqtda eshitish, muvozanat va yuz nervini buzishi mumkin.\n🔸 Ponsning lateral qismi ham eshitish tolalari va yadrolarini o'z ichiga oladi. Bu sohani AICA qon bilan ta'minlaydi; uning shoxi a. labyrinthi ichki quloqqa boradi.\n\n⚠️ \"Watch for brainstem lesions with hearing loss\": karlik + miya ustuni belgilari (vertigo, yuz falaji, ataksiya, Horner) -> lateral pons (AICA) sindromi yoki burchak o'smasini o'ylang.\n\n💡 USMLE: AICA infarktida ipsilateral karlik va yuz falaji bo'lishi PICA (Wallenberg) dan asosiy farqidir.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_10.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Cochlear nuclei: the first relay",
+          "bandlar": [
+            "Cochlear nerve fibers synapse in the cochlear nuclei",
+            "Dorsal and ventral cochlear nuclei",
+            "Located at the pontomedullary junction, laterally",
+            "Lesion here -> ipsilateral deafness"
+          ],
+          "izoh": "🎧 Koxlear yadrolar - eshitish yo'lining birinchi sinaps joyi.\n\n🔸 Rasmda uzunchoq miya-pons chegarasi kesimi: lateral tomonda nucleus n. cochlearis dorsalis (tuberculum acusticum) va nucleus n. cochlearis ventralis ko'rinadi. Ular pastki miyacha oyoqchasi (corpus restiforme) atrofida yotadi.\n🔸 CN VIII ning koxlear tolalari faqat O'Z tomonidagi koxlear yadrolarga boradi.\n🔸 Yadrolardan chiqqan tolalar ikki tomonga - ipsilateral va (asosan) kontralateral superior olivaga yo'naladi.\n\n🔍 Rasmda nucleus n. vestibularis medialis ham ko'rinadi - vestibulyar va koxlear yadrolar qo'shni.\n\n💡 USMLE: koxlear yadro yoki undan pastda (chig'anoq, CN VIII) shikast -> o'sha tomonda TO'LIQ karlik. Undan yuqorida (bilateral yo'l) bir tomonlama shikast karlik bermaydi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_11.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Superior olivary nucleus and trapezoid body",
+          "bandlar": [
+            "Superior olive receives input from BOTH ears",
+            "Compares timing/loudness -> sound localization",
+            "Trapezoid body = crossing auditory fibers in the pons",
+            "From here the pathway is bilateral"
+          ],
+          "izoh": "↔️ Superior oliva - tovush qayerdan kelayotganini aniqlaydigan \"kompas\".\n\n🔸 Rasmda pons kesimi: nucleus olivaris superior va corpus trapezoideum (trapezoid tana) ko'rinadi.\n🔸 Koxlear yadrolardan kelgan tolalarning bir qismi o'z tomonidagi, katta qismi esa trapezoid tana orqali qarama-qarshi tomondagi superior olivaga boradi.\n🔸 Superior oliva ikkala quloqdan signal oladi va ularning vaqt hamda balandlik farqini solishtiradi -> tovushning yo'nalishi aniqlanadi.\n🔸 Shu nuqtadan boshlab eshitish yo'li ikki tomonlama: har bir quloq ikkala yarim sharga yetib boradi.\n\n🧠 Trapezoid tana - eshitish tolalarining \"ko'prigi\" - pons ichida chapdan o'ngga va o'ngdan chapga o'tadi.\n\n💡 USMLE: superior olivadan yuqoridagi bir tomonlama shikast karlik bermaydi, faqat tovush yo'nalishini aniqlash qiyinlashadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_12.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Lateral lemniscus and inferior colliculus",
+          "bandlar": [
+            "Lateral lemniscus = ascending auditory tract in the brainstem",
+            "Ends in the inferior colliculus (midbrain)",
+            "Inferior colliculus -> brachium -> medial geniculate body",
+            "Superior colliculus = vision, inferior = hearing"
+          ],
+          "izoh": "🚀 Lateral lemnisk - eshitish signalining miya ustuni bo'ylab \"ko'tariluvchi lifti\".\n\n🔸 Superior oliva va koxlear yadrolardan chiqqan tolalar lemniscus lateralis bo'lib yuqoriga ko'tariladi. Rasmda o'rta miya orqa yuzasida trigonum lemnisci - lemnisk sirtga yaqinlashgan joy ko'rinadi.\n🔸 Lemnisk o'rta miyadagi colliculus inferior (pastki tepacha) da tugaydi. Bu eshitish refleks markazi (masalan, kutilmagan tovushga boshni burish).\n🔸 Pastki tepachadan brachium colliculi inferioris (rasmda brachium quadrigeminum inferius) orqali signal talamusning medial tizzasimon tanasiga boradi.\n\n🧠 Yodlash: Superior colliculus - ko'rish (Sight), Inferior colliculus - eshitish (I hear).\n\n💡 USMLE: pineal o'sma yuqori tepachani bosib Parinaud sindromini beradi; pastki tepacha eshitish yo'lining bir qismi ekanini unutmang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_13.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Medial geniculate body (MGN)",
+          "bandlar": [
+            "Thalamic relay nucleus for hearing",
+            "Receives input from the inferior colliculus",
+            "Projects via acoustic radiation to Heschl gyri",
+            "MGN = Music, LGN = Light"
+          ],
+          "izoh": "🎵 Medial tizzasimon tana (corpus geniculatum mediale, MGN) - talamusdagi eshitish stansiyasi.\n\n🔸 Pastki tepachadan kelgan signal MGN da sinaps qiladi.\n🔸 MGN dan radiatio acustica (eshitish nurlanishi) ichki kapsulaning orqa qismi orqali chakka po'stlog'iga - Heschl burmalariga boradi.\n🔸 Hid sezgisidan tashqari barcha sezgilar po'stloqqa chiqishdan oldin talamusda \"to'xtab\" o'tadi - eshitish ham istisno emas.\n\n🧠 Yodlash: Medial = Music (eshitish); Lateral = Light (ko'rish, LGN). Ikkalasi ham talamusning orqa qismida, yonma-yon.\n\n💡 USMLE: talamus yadrolari bo'yicha savollarda MGN - eshitish, LGN - ko'rish, VPL - tana sezgisi, VPM - yuz sezgisi va ta'm. Bu juftliklarni chalkashtirmang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_14.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Heschl gyri: primary auditory cortex",
+          "bandlar": [
+            "Transverse temporal gyri of Heschl",
+            "Primary auditory cortex (Brodmann 41, 42)",
+            "On the superior surface of the temporal lobe",
+            "Tonotopic map, like the cochlea"
+          ],
+          "izoh": "🧠 Heschl burmalari (gyri temporales transversi) - birlamchi eshitish po'stlog'i.\n\n🔸 Rasmda yuqori chakka burmasining ichki (yuqori) yuzasi ochilgan: lateral egat (fissura cerebri lateralis) chuqurida, orolcha (insula) orqasida ko'ndalang yotgan burmalar - gyri temporales transversi.\n🔸 Brodmann 41 va 42-maydonlar. Bu yerda ham tonotopik xarita bor - chig'anoqdagi kabi har bir chastota o'z joyida.\n🔸 Yonidagi assotsiativ maydon (dominant yarim sharda Wernicke sohasi) eshitilgan nutqni tushunishga xizmat qiladi.\n\n🧠 Yodlash: Heschl - \"Hear\" bilan boshlanadi; ko'ndalang (transversi) yotadi.\n\n💡 USMLE: bir tomonlama Heschl shikasti karlik bermaydi (yo'l bilateral). Wernicke afaziyasi - eshitish yo'q emas, balki nutqni tushunish yo'q.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_15.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Bilateral representation of hearing",
+          "bandlar": [
+            "Each ear projects to BOTH hemispheres",
+            "Unilateral cortex/upper pathway lesion: no deafness",
+            "Cochlea, CN VIII or cochlear nucleus lesion: ipsilateral deafness",
+            "Upper lesions impair sound localization"
+          ],
+          "izoh": "⚖️ Eshitish ikki tomonlama ifodalangan - bu USMLE uchun eng muhim lokalizatsiya qoidasi.\n\n🔸 Superior olivadan boshlab tolalar ikkala tomonga ketadi. Shuning uchun har bir quloq ikkala yarim shar po'stlog'iga yetib boradi.\n🔸 Bir tomonlama shikast lateral lemnisk, pastki tepacha, MGN yoki Heschl burmasida bo'lsa -> karlik YO'Q (yoki juda yengil). Faqat tovush yo'nalishini aniqlash va shovqinda eshitish yomonlashadi.\n🔸 Shikast chig'anoq, CN VIII yoki koxlear yadroda bo'lsa (kesishmadan oldin) -> o'sha tomonda (ipsilateral) karlik.\n\n🧠 Ko'rish yo'li bilan solishtiring: ko'rish yo'lida xiazmadan keyingi shikast aniq maydon defekti beradi; eshitishda esa \"zaxira\" yo'l bor.\n\n💡 USMLE: insultdan keyin \"bir qulog'im eshitmayapti\" desa - po'stloq emas, periferik sabab (yoki lateral pons, AICA) ni qidiring.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_16.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Hearing loss: conductive vs sensorineural",
+          "bandlar": [
+            "Conductive: sound cannot reach the cochlea",
+            "Causes: wax, otitis media, otosclerosis",
+            "Sensorineural: cochlea or nerve cannot make/send the signal",
+            "Causes: cochlear disease, acoustic neuroma, CN damage"
+          ],
+          "izoh": "🔀 Karlikning ikki asosiy turi.\n\n🔸 KONDUKTIV (o'tkazuvchi): tovush to'lqini nerv signaliga aylanishi uchun chig'anoqqa yetib bormaydi. Muammo tashqi yoki o'rta quloqda.\n   • To'siq - quloq kiri (cerumen), yot jism.\n   • Infeksiya - otitis media (o'rta quloqda suyuqlik).\n   • Otoskleroz - stapes atrofida suyak o'sishi.\n🔸 SENSONEVRAL: tovush chig'anoqqa yetadi, lekin chig'anoq yoki nerv ishlamaydi.\n   • Chig'anoq kasalligi - shovqin, keksalik, Menyer.\n   • Koxlear nerv yetishmovchiligi - akustik nevroma.\n   • Kranial nerv shikasti.\n\n🧠 Konduktiv = \"pochtachi xatni eshikkacha olib kelmadi\"; sensonevral = \"xat keldi, lekin uyda o'qiydigan odam yo'q\".\n\n💡 USMLE: turini Weber va Rinne testlari ajratadi - keyingi postlarda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_17.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Conductive loss: obstruction (cerumen)",
+          "bandlar": [
+            "Obstruction of the ear canal blocks sound",
+            "Cerumen (ear wax) is the classic example",
+            "Weber lateralizes to the blocked ear",
+            "Rinne: bone > air on that side"
+          ],
+          "izoh": "🟤 Quloq kiri (cerumen) bilan to'silish - konduktiv karlikning eng oddiy sababi.\n\n🔸 Kir tashqi eshituv yo'lini to'liq bekitsa, havo to'lqini nog'ora pardaga yetmaydi.\n🔸 Ko'pincha suv kirgandan yoki quloqni paxta tayoqcha bilan tozalagandan keyin (kir ichkariga itarilib, shishadi) to'satdan bir quloqda eshitish pasayadi.\n🔸 Suyak o'tkazuvchanligi saqlanadi, chunki ichki quloq sog'.\n\n🩺 Testlar:\n• Weber - tovush TO'SILGAN quloqda balandroq.\n• Rinne (shu quloqda) - BC > AC (suyak havodan yaxshiroq).\n\n🧠 Barmog'ingiz bilan bir qulog'ingizni yopib g'o'ng'illang - ovoz yopiq quloqda balandroq eshitiladi. Bu konduktiv karlikning \"uy tajribasi\".\n\n💡 USMLE: otoskopiyada kir ko'rinsa va testlar konduktiv bo'lsa - davolash kirni olib tashlash; eshitish to'liq tiklanadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_18.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Conductive loss: otitis media",
+          "bandlar": [
+            "Infection/fluid in the middle ear",
+            "Fluid dampens tympanic membrane and ossicles",
+            "Eustachian tube links the middle ear to the pharynx",
+            "Weber to affected ear, Rinne BC > AC"
+          ],
+          "izoh": "🦠 O'rta otit (otitis media) - o'rta quloq infeksiyasi; konduktiv karlikning keng tarqalgan sababi.\n\n🔸 Rasmda: membrana tympani orqasida cavum tympani, oldinda eshituv nayining teshigi (ostium tympanicum tubae auditivae), orqada so'rg'ichsimon o'siq hujayralari (cellulae mastoideae).\n🔸 Eshituv nayi (tuba auditiva) o'rta quloqni burun-halqum bilan bog'laydi. Bolalarda u qisqa va gorizontal, shuning uchun infeksiya oson ko'tariladi.\n🔸 O'rta quloq suyuqlik yoki yiring bilan to'lsa, nog'ora parda va suyakchalar erkin tebranmaydi -> tovush kam o'tadi.\n\n🩺 Weber - kasal quloqqa; Rinne - BC > AC. Otoskopiyada qizargan, bo'rtib chiqqan, harakatsiz nog'ora parda.\n\n⚠️ Infeksiya orqaga - so'rg'ichsimon hujayralarga tarqalsa, mastoidit bo'ladi.\n\n💡 USMLE: ko'p uchraydigan qo'zg'atuvchilar - S. pneumoniae, H. influenzae (tipsiz), M. catarrhalis.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_19.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Conductive loss: otosclerosis",
+          "bandlar": [
+            "Abnormal bony overgrowth around the stapes",
+            "Stapes footplate fixed in the oval window",
+            "Progressive conductive loss in young adults",
+            "Rinne BC > AC; tympanic membrane looks normal"
+          ],
+          "izoh": "🦴 Otoskleroz - stapes atrofida g'ayritabiiy suyak o'sishi.\n\n🔸 Oval darcha (fenestra vestibuli) chetida yangi, g'ovak suyak o'sadi va stapes asosini (basis stapedis) \"payvandlab\" qo'yadi.\n🔸 Stapes tebranmaydi -> tovush ichki quloq suyuqligiga o'tmaydi -> konduktiv karlik.\n🔸 Ko'pincha yosh kattalarda, asta-sekin kuchayadi; oilaviy (irsiy) moyillik xos.\n🔸 Nog'ora parda odatda NORMAL ko'rinadi - bu otitdan asosiy farq.\n\n🩺 Weber - kasal quloqqa; Rinne - BC > AC.\n\n🧠 \"Oto-SKLEROZ\" = quloqda \"qotish\": uzangi zanglab, qotib qolgan eshik oshig'iga o'xshaydi.\n\n💡 USMLE klassik keys: 20-30 yoshli ayol, onasida ham karlik, nog'ora parda normal, testlar konduktiv -> otoskleroz. Davolash - stapedektomiya yoki eshitish apparati.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_20.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Sensorineural loss: cochlea and nerve",
+          "bandlar": [
+            "Sound reaches the cochlea but is not transduced or sent",
+            "Cochlear disease: noise, presbycusis, Meniere",
+            "Cochlear nerve failure: acoustic neuroma",
+            "Weber to the good ear; Rinne AC > BC"
+          ],
+          "izoh": "🔇 Sensonevral karlik - muammo ichki quloq yoki nervda.\n\n🔸 Chig'anoq kasalligi: tukli hujayralar shikastlanadi - shovqin, keksalik (presbiakuziya), Menyer kasalligi, ototoksik dorilar.\n🔸 Koxlear nerv yetishmovchiligi: CN VIII ni o'sma bosadi - akustik nevroma (vestibulyar shvannoma).\n🔸 Kranial nerv shikasti: travma, chakka suyagi sinishi, yallig'lanish.\n\n🩺 Testlar:\n• Weber - tovush SOG'LOM quloqda balandroq (kasal quloqning \"sensori\" ishlamaydi).\n• Rinne - AC > BC (normal tartib saqlanadi, lekin ikkalasi ham pasaygan).\n\n🧠 \"Sensonevral - Sog'lom tomonga\" (S-S).\n\n💡 USMLE: to'satdan bir tomonlama sensonevral karlik shoshilinch holat; asimmetrik sensonevral karlikda akustik nevromani istisno qilish uchun MRI qilinadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_21.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Acoustic neuroma (vestibular schwannoma)",
+          "bandlar": [
+            "Schwann cell tumor of CN VIII at the cerebellopontine angle",
+            "Unilateral sensorineural hearing loss + tinnitus",
+            "Imbalance; large tumors compress CN VII and V",
+            "Bilateral -> neurofibromatosis type 2"
+          ],
+          "izoh": "🎯 Akustik nevroma (vestibulyar shvannoma) - CN VIII ning Shvann hujayralaridan o'sadigan xavfsiz o'sma.\n\n🔸 Joyi - pontoserebellar burchak va ichki eshituv yo'li.\n🔸 Belgilar: bir tomonlama, asta kuchayuvchi sensonevral karlik, tinnitus (quloqda shovqin), muvozanat buzilishi.\n🔸 O'sma kattalashsa qo'shnilarini bosadi: CN V (shox parda refleksi yo'qoladi, yuz uvishishi), CN VII (yuz kuchsizligi), miyacha (ataksiya).\n🔸 Tashxis - gadoliniyli MRI.\n\n🧠 \"Quloq yonidagi o'sma qo'shnilarini birma-bir uyg'otadi: avval VIII (eshitish), keyin VII (yuz), keyin V (sezgi)\".\n\n💡 USMLE: ikki tomonlama akustik nevroma = neyrofibromatoz 2-tip (NF2, 22-xromosoma, merlin). Gistologiyada S-100 musbat, Antoni A/B sohalari, Verocay tanachalari.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_22.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Weber test",
+          "bandlar": [
+            "Tuning fork placed on the vertex/forehead",
+            "Normal: sound heard in the midline",
+            "Conductive loss: louder in the BAD ear",
+            "Sensorineural loss: louder in the GOOD ear"
+          ],
+          "izoh": "🎵 Weber testi - kamerton boshning tepasiga (yoki peshonaga) qo'yiladi va bemordan qaysi quloqda balandroq eshitilishi so'raladi.\n\n🔸 Normal: tovush o'rtada, ikkala quloqda bir xil.\n🔸 Konduktiv karlik: tovush KASAL quloqda balandroq. Sabab - tashqi shovqin kasal quloqqa kirmaydi va suyak orqali kelgan tovushni \"bosib\" qo'ymaydi; tovush ichkarida \"qamalib\" qoladi.\n🔸 Sensonevral karlik: tovush SOG'LOM quloqda balandroq, chunki kasal quloqning chig'anog'i/nervi tovushni sezmaydi.\n\n🧠 \"Konduktiv - Kasal tomonga; Sensonevral - Sog'lom tomonga\".\n\n⚠️ Weber faqat \"qaysi quloqqa og'di\"ni ko'rsatadi; o'zi turini aniqlay olmaydi. Masalan, chapga og'ish - chap konduktiv yoki o'ng sensonevral bo'lishi mumkin. Shuning uchun Rinne bilan birga o'qiladi.\n\n💡 USMLE: savolda ikkala test natijasi beriladi - avval Weber, keyin Rinne.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_23.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Rinne test",
+          "bandlar": [
+            "Compares air (AC) vs bone (BC) conduction in one ear",
+            "Fork on the mastoid, then next to the ear canal",
+            "Normal and sensorineural: AC > BC (positive)",
+            "Conductive: BC > AC (negative)"
+          ],
+          "izoh": "🎵 Rinne testi - bitta quloqda havo va suyak o'tkazuvchanligini solishtiradi.\n\n🔸 Kamerton avval so'rg'ichsimon o'siqqa (processus mastoideus) qo'yiladi - suyak o'tkazuvchanligi (BC). Bemor eshitmay qolgach, kamerton quloq teshigi oldiga keltiriladi - havo o'tkazuvchanligi (AC).\n🔸 Normal: AC > BC - havo suyakdan yaxshiroq o'tkazadi (\"Rinne musbat\").\n🔸 Konduktiv karlik: BC > AC (\"Rinne manfiy\") - havo yo'li to'silgan, suyak yo'li esa ishlaydi.\n🔸 Sensonevral karlik: AC > BC - tartib normal, lekin ikkala o'tkazuvchanlik ham pasaygan (vaqti qisqaroq).\n\n🧠 Normalda havo \"g'olib\". Faqat konduktiv karlikda suyak g'olib chiqadi.\n\n💡 USMLE: \"Rinne: AC > BC in both ears\" - bu sensonevral karlikni inkor qilmaydi! Uni Weber bilan birga o'qing.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_24.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Weber and Rinne: putting them together",
+          "bandlar": [
+            "Conductive: Weber -> bad ear; Rinne BC > AC (bad ear)",
+            "Sensorineural: Weber -> good ear; Rinne AC > BC",
+            "First Weber (which ear?), then Rinne (which type?)",
+            "Same logic applies to every cause"
+          ],
+          "izoh": "🧩 Ikkala testni birga o'qish - USMLE ning sevimli savoli.\n\n🔸 Konduktiv karlik:\n   • Weber - KASAL quloqda balandroq.\n   • Rinne (kasal quloqda) - BC > AC.\n   • Misollar: quloq kiri, otitis media, otoskleroz.\n🔸 Sensonevral karlik:\n   • Weber - SOG'LOM quloqda balandroq.\n   • Rinne - AC > BC (ikkala quloqda).\n   • Misollar: akustik nevroma, shovqin, presbiakuziya, Menyer.\n\n🧭 Algoritm:\n1) Weber qaysi quloqqa og'di?\n2) Shu quloqda Rinne manfiy (BC > AC) bo'lsa -> shu quloqda konduktiv karlik.\n3) Rinne ikkala tomonda musbat bo'lsa -> Weber og'magan (qarama-qarshi) quloqda sensonevral karlik.\n\n💡 Misol: Weber chapga, Rinne ikkala tomonda AC > BC -> O'NG sensonevral karlik.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_25.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Noise-induced hearing loss",
+          "bandlar": [
+            "Damage to stereociliated hair cells in the organ of Corti",
+            "High-frequency hearing is lost first",
+            "Sudden extremely loud noise can rupture the tympanic membrane",
+            "Chronic exposure -> permanent sensorineural loss"
+          ],
+          "izoh": "🔊 Shovqindan karlik - sensonevral karlikning oldini olsa bo'ladigan sababi.\n\n🔸 Uzoq vaqt kuchli shovqin (zavod, harbiy otishma, baland musiqa) Corti a'zosidagi stereosiliyali tukli hujayralarni shikastlaydi.\n🔸 Avval YUQORI chastotalar yo'qoladi (audiogrammada odatda ~4 kHz atrofida \"chuqurcha\"). Sababi - chig'anoq asosi har bir tovushda zo'riqadi.\n🔸 Tukli hujayralar qayta tiklanmaydi -> karlik doimiy.\n🔸 To'satdan juda kuchli tovush (portlash) nog'ora pardani yirtishi mumkin -> bu holda konduktiv komponent ham qo'shiladi.\n\n🧠 \"Zavod ishchisi qo'ng'iroq va qushlar sayrashini (yuqori tovush) birinchi yo'qotadi\".\n\n💡 USMLE: shovqin bilan ishlaydigan odamda yuqori chastotali sensonevral karlik va tinnitus -> himoya (quloqchin) - asosiy profilaktika.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_26.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Presbycusis",
+          "bandlar": [
+            "Aging-related progressive hearing loss",
+            "Bilateral, symmetric, sensorineural",
+            "High frequencies lost first (hair cells at the cochlear base)",
+            "Low-frequency hearing at the apex is preserved"
+          ],
+          "izoh": "👴 Presbiakuziya - keksalik bilan bog'liq karlik; keksalarda eng ko'p uchraydigan karlik turi.\n\n🔸 Asta-sekin kuchayadi, IKKI tomonlama va SIMMETRIK, SENSONEVRAL.\n🔸 Chig'anoq ASOSIDAGI tukli hujayralar nobud bo'ladi -> avval yuqori chastotalar yo'qoladi.\n🔸 Cho'qqidagi (apex) past chastotali eshitish saqlanadi.\n🔸 Natijada undosh tovushlar (s, f, sh - yuqori chastotali) eshitilmaydi: bemor \"eshitaman, lekin tushunmayman\", ayniqsa shovqinli joyda.\n\n🧠 Asos - eshikka eng yaqin xona: hamma kirib-chiqqani uchun gilami birinchi yeyiladi.\n\n💡 USMLE: audiogrammada ikki tomonlama pastga tushuvchi (yuqori chastotalarda yomonlashuvchi) chiziq. Bir tomonlama yoki asimmetrik bo'lsa - presbiakuziya emas, akustik nevromani o'ylang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_27.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Vestibular system: overview",
+          "bandlar": [
+            "Vestibule = central part of the inner ear (temporal bone)",
+            "Controls balance, posture and equilibrium",
+            "Coordinates head and eye movements",
+            "3 semicircular canals + utricle + saccule"
+          ],
+          "izoh": "🧭 Vestibulyar tizim - ichki quloqning muvozanat qismi.\n\n🔸 Vestibulum (dahliz) - ichki quloqning markaziy qismi, chakka suyagi ichida; oldinda chig'anoq, orqada yarim doira kanallar.\n🔸 Vazifalari: muvozanat, gavda holati va tana barqarorligi; shuningdek bosh va ko'z harakatlarini muvofiqlashtirish (bosh qimirlasa ham nigoh qimirlamasligi).\n\n🔍 Rasmda pardali labirint (labyrinthus membranaceus):\n• Ductus semicircularis superior, posterior, lateralis va ularning ampullalari (ampulla membranacea).\n• Utriculus va sacculus - otolit a'zolari.\n• Ductus cochlearis - chig'anoq qismi.\n• Nervlar: n. vestibularis (ganglion vestibulare bilan) va n. cochlearis birlashib n. acusticus (CN VIII) ni hosil qiladi.\n\n💡 USMLE: yarim doira kanallar - AYLANISH; utrikulus va sakkulus - TO'G'RI CHIZIQLI harakat va gravitatsiya.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_28.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Semicircular canals: rotation",
+          "bandlar": [
+            "Three canals in three planes (x, y, z)",
+            "Respond to ROTATION (angular acceleration) of the head",
+            "Filled with endolymph",
+            "Bulge at the base = ampulla"
+          ],
+          "izoh": "🔄 Yarim doira kanallar (canales semicirculares) - boshning aylanishini sezadi.\n\n🔸 Uchta kanal: anterior (superior), posterior va lateral (gorizontal). Ular bir-biriga deyarli tik joylashgan - x, y, z tekisliklari. Shuning uchun har qanday yo'nalishdagi aylanish seziladi.\n🔸 Kanallar ichida endolimfa; har bir kanal utrikulusga ochiladi va asosida kengaygan joy - ampula (ampulla) bor.\n🔸 Bosh aylanganda kanal devori bosh bilan birga buriladi, endolimfa esa inersiya tufayli biroz orqada qoladi -> ampuladagi sezgi apparatini egadi.\n\n🧠 Bir stakan suvni tez aylantiring: stakan buriladi, suv esa bir zum joyida qoladi - kanal va endolimfa ham shunday.\n\n💡 USMLE: lateral kanal gorizontal aylanishni sezadi - kalorik sinamada aynan shu kanal sovuq/iliq suv bilan qo'zg'atiladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_29.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Ampulla: hair cells signal rotation",
+          "bandlar": [
+            "Ampulla contains hair cells (crista ampullaris)",
+            "Endolymph bends the cupula and hair cells",
+            "Hair cells release neurotransmitter -> action potentials",
+            "More or fewer signals depending on the direction"
+          ],
+          "izoh": "⚡ Ampula - yarim doira kanalning \"sensori\".\n\n🔸 Ampula ichida qirra - crista ampullaris; unda tukli hujayralar bor. Ularning tukchalari jelesimon qopqoq - cupula ichiga botgan.\n🔸 Aylanishda endolimfa kupulani bir tomonga egadi -> tukchalar egiladi.\n🔸 Tukli hujayralar neyromediator chiqaradi -> n. vestibularis tolalarida harakat potensiallari hosil bo'ladi.\n🔸 Muhim: tinch holatda ham signal bor (bazal faollik). Bir tomonga egilsa - signallar KO'PAYADI, qarama-qarshi tomonga egilsa - KAMAYADI.\n\n🧠 Miya ikki quloqdan kelayotgan signalni doim solishtiradi: biri ko'p, biri kam bo'lsa - \"bosh aylanayapti\" degan xulosa chiqaradi.\n\n💡 USMLE: bir tomon vestibulyar apparati shikastlansa (nevrit), ikki tomon muvozanati buziladi -> miya buni aylanish deb qabul qiladi -> vertigo va nistagm.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_30.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Utricle and saccule: linear motion",
+          "bandlar": [
+            "Otolith organs: utricle and saccule",
+            "Respond to LINEAR acceleration and gravity",
+            "Utricle: horizontal motion (forward/backward), head tilt",
+            "Saccule: vertical motion (elevator)"
+          ],
+          "izoh": "↕️ Utrikulus va sakkulus (otolit a'zolari) - to'g'ri chiziqli harakatni sezadi.\n\n🔸 Ikkalasi vestibulum ichida joylashgan va har birida sezgi dog'i - macula bor.\n🔸 Utrikulus (utriculus): makulasi asosan gorizontal -> oldinga-orqaga, yonga tezlanish (mashina tormoz berishi) va boshning egilishini sezadi.\n🔸 Sakkulus (sacculus): makulasi asosan vertikal -> yuqoriga-pastga tezlanish (lift) va gravitatsiyani sezadi.\n🔸 Yarim doira kanallar bilan farqi: kanallar - AYLANISH, otolit a'zolari - TO'G'RI CHIZIQLI harakat va gravitatsiya.\n\n🧠 Yodlash: Utrikulus - \"Uzunasiga\" (gorizontal, mashina); Sakkulus - \"Sakrash\" (vertikal, lift).\n\n💡 USMLE: savolda \"linear acceleration\" yoki \"gravity/head tilt\" bo'lsa - javob otolit a'zolari; \"rotation\" bo'lsa - yarim doira kanallar.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_31.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Otoliths: the ear stones",
+          "bandlar": [
+            "Otoliths = 'ear stones' (Greek)",
+            "Calcium carbonate crystals",
+            "Sit on top of hair cells in a gelatinous layer",
+            "Drag hair cells during motion -> vestibular signal"
+          ],
+          "izoh": "🪨 Otolitlar (otokoniya) - yunoncha \"quloq toshlari\".\n\n🔸 Ular kalsiy karbonat (CaCO3) kristallari; makula ustidagi jelesimon otolit membranasiga (membrana otolithica) joylashgan.\n🔸 Membrana ostida tukli hujayralar - tukchalari membranaga botgan.\n🔸 Kristallar atrof to'qimadan og'irroq. Bosh egilsa yoki tana tezlansa, \"toshlar\" inersiya va gravitatsiya ta'sirida siljiydi, membranani tortadi -> tukchalar egiladi -> vestibulyar signal paydo bo'ladi.\n\n🧠 Tukli gilam ustidagi qum: gilamni qiyshaytirsangiz, qum siljib tukchalarni egadi.\n\n⚠️ Agar otokoniya o'z joyidan uzilib, yarim doira kanalga tushib qolsa - BPPV (benign pozitsion vertigo) rivojlanadi. Bu haqida darsning oxirida.\n\n💡 USMLE: \"calcium carbonate crystals\" iborasi - otolitlar yoki BPPV kalit so'zi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_32.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Vestibulocochlear nerve: two nerves in one sheath",
+          "bandlar": [
+            "CN VIII = vestibular + cochlear nerves in one sheath",
+            "Vestibular nerve -> vestibular nuclei in the brainstem",
+            "Vestibular nerve also projects directly to the cerebellum",
+            "Cochlear nerve -> cochlear nuclei"
+          ],
+          "izoh": "🌿 CN VIII (n. vestibulocochlearis) - bitta g'ilofda ikki nerv: vestibulyar va koxlear.\n\n🔸 Rasmda pons-uzunchoq miya chegarasi kesimi: chap tomonda N. vestibularis, o'ng tomonda N. cochlearis miya ustuniga kirayotgani ko'rinadi.\n🔸 Vestibulyar nerv signalni miya ustunidagi vestibulyar yadrolarga (nucleus n. vestibularis medialis, lateralis [Deiters], superior) olib boradi.\n🔸 Vestibulyar nervning bir qismi to'g'ridan-to'g'ri miyachaga (flocculus/nodulus) boradi - rasmda flocculus va pedunculus flocculi ham ko'rinadi.\n🔸 Koxlear nerv nucleus n. cochlearis ventralis/dorsalis ga boradi.\n\n🧠 Bitta \"kabel\" ichida ikki sim: biri musiqa (eshitish), biri muvozanat.\n\n💡 USMLE: CN VIII to'liq shikastlansa - ham karlik, ham vertigo; faqat vestibulyar qismi yallig'lansa (vestibulyar nevrit) - eshitish saqlanadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_33.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Vestibular nuclei",
+          "bandlar": [
+            "Located beneath the floor of the 4th ventricle (pons/medulla)",
+            "Receive input from the vestibular nerve",
+            "Four nuclei: superior, lateral (Deiters), medial, inferior",
+            "Close to the abducens nucleus and the MLF"
+          ],
+          "izoh": "🏛 Vestibulyar yadrolar - muvozanat signallarining \"markaziy stansiyasi\".\n\n🔸 Joyi: IV qorincha tubi (fossa rhomboidea) ostida, pons va uzunchoq miyada, lateral tomonda.\n🔸 Rasmda pons kesimi: nucleus n. vestibularis superior, radix n. vestibularis va N. vestibularis ko'rinadi. Yonida nucleus n. abducentis va fasciculus longitudinalis medialis (FLM, MLF) joylashgan - bu ko'z harakati bilan yaqin aloqani tushuntiradi.\n🔸 To'rtta yadro: superior, lateral (Deiters), medial (Schwalbe) va inferior. Lateral yadrodan vestibulospinal yo'l (gavda holati mushaklari) boshlanadi.\n🔸 Kirish - vestibulyar nervdan; chiqishlari ko'p (keyingi post).\n\n💡 USMLE: lateral uzunchoq miya (PICA, Wallenberg) infarktida vestibulyar yadrolar shikastlanadi -> vertigo, nistagm, ko'ngil aynishi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_34.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Vestibular nuclei: outputs",
+          "bandlar": [
+            "To the cerebellum (flocculonodular lobe)",
+            "To CN III, IV, VI nuclei via the MLF",
+            "To the thalamus -> cortex (perception of motion)",
+            "Purpose: gaze stability, balance, posture"
+          ],
+          "izoh": "📡 Vestibulyar yadrolarning chiqishlari - nega muvozanat buzilsa ko'z ham \"o'ynaydi\".\n\n🔸 Miyacha (lobus flocculonodularis) - muvozanat va yurishni muvofiqlashtiradi. Vestibulyar nerv ham bu yerga to'g'ridan-to'g'ri signal yuboradi.\n🔸 CN III, IV, VI yadrolari - medial bo'ylama tutam (MLF) orqali. Bu vestibulo-okulyar refleksning (VOR) asosiy yo'li: bosh burilganda ko'zlar teskari tomonga buriladi.\n🔸 Talamus -> po'stloq - harakatni ongli his qilish (\"men aylanayapman\").\n🔸 (Shuningdek orqa miyaga - vestibulospinal yo'l orqali gavda holati mushaklariga.)\n\n🧠 Vestibulyar yadro - dispetcher: bitta xabarni bir vaqtda miyacha (muvozanat), ko'z (nigoh) va po'stloqqa (his) tarqatadi.\n\n💡 USMLE: MLF ko'z harakatini muvofiqlashtiradi - uning shikasti INO beradi va kalorik sinamada adduksiya yo'qoladi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_35.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Vestibular dysfunction: vertigo",
+          "bandlar": [
+            "Vertigo = room spinning while the head is still",
+            "Contrast with dizzy / lightheaded (presyncope)",
+            "Accompanied by nystagmus",
+            "Nausea and vomiting are common"
+          ],
+          "izoh": "🌀 Vestibulyar disfunksiya belgilari.\n\n🔸 Vertigo - bosh qimirlamasa ham xona (yoki o'zi) aylanayotgandek soxta his. Bu harakat illyuziyasi.\n🔸 Uni \"dizzy, lightheaded\" dan ajrating: ko'z oldi qorong'ilashishi, holsizlik, hushdan ketish oldi holati (presinkope) - bu ko'pincha qon bosimi yoki yurak sababli, vestibulyar emas.\n🔸 Vertigoga hamroh belgilar:\n   • Nistagm - ko'zlarning ritmik tebranishi.\n   • Ko'ngil aynishi va qusish (vestibulyar yadrolar qusish markazi bilan bog'langan).\n\n🧠 Shifokorning birinchi savoli: \"Aylanayaptimi yoki ko'zingiz qorong'ilashayaptimi?\"\n\n💡 USMLE: \"room spinning\" -> vestibulyar tizim (periferik yoki markaziy); \"lightheaded on standing\" -> ortostatik gipotenziya, aritmiya - butunlay boshqa yo'nalish.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_36.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Nystagmus: definition and directions",
+          "bandlar": [
+            "Rhythmic, involuntary oscillation of the eyes",
+            "Horizontal: side to side",
+            "Vertical: up and down",
+            "Rotary (torsional): in a circle"
+          ],
+          "izoh": "👀 Nistagm - ko'zlarning tez, ixtiyorsiz va ritmik harakati.\n\n🔸 Yo'nalishi bo'yicha:\n   • Gorizontal - chapga-o'ngga.\n   • Vertikal - yuqoriga-pastga.\n   • Rotator (torsion) - ko'z o'z o'qi atrofida aylanadi.\n🔸 Nistagm vestibulyar tizim, miyacha yoki ko'z harakati markazlaridagi nomutanosiblik belgisi.\n\n🧠 Rasmda qalin strelka - tez faza, ingichka chiziq - sekin faza. Nistagm har doim TEZ faza yo'nalishi bo'yicha nomlanadi.\n\n💡 USMLE: nistagm yo'nalishi lezyon joyini taxmin qilishga yordam beradi: gorizontal/torsion - ko'pincha periferik; sof vertikal - markaziy. Batafsil keyingi postlarda.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_37.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Vestibulo-ocular reflex (VOR)",
+          "bandlar": [
+            "Stabilizes gaze during head movement",
+            "Rotates the eyes opposite to the head",
+            "Canal -> CN VIII -> vestibular nuclei -> CN VI + MLF -> CN III",
+            "Vestibular dysfunction disrupts the reflex"
+          ],
+          "izoh": "🎯 Vestibulo-okulyar refleks (VOR) - bosh harakatlanganda nigohni barqaror ushlaydi.\n\n🔸 Bosh o'ngga burilsa, ko'zlar xuddi shu tezlikda chapga buriladi - tasvir to'r pardada qimirlamaydi. Shuning uchun yugurayotganda ham matnni o'qiy olasiz.\n🔸 Yo'l (gorizontal VOR, bosh o'ngga): o'ng lateral kanal qo'zg'aladi -> o'ng vestibulyar nerv -> vestibulyar yadrolar -> chap CN VI yadrosi (chap ko'z abduksiyasi) + MLF orqali o'ng CN III (o'ng ko'z adduksiyasi) -> ikkala ko'z chapga.\n🔸 Vestibulyar disfunksiyada refleks buziladi: bosh qimirlamasa ham ko'zlar bir tomonga \"suriladi\" va po'stloq ularni tez qaytaradi -> nistagm.\n\n🧠 VOR - kameraning stabilizatori (gimbal).\n\n💡 USMLE: komadagi bemorda VOR \"qo'g'irchoq ko'zlari\" va kalorik sinama bilan tekshiriladi - miya ustuni butunligini ko'rsatadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_38.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Jerk nystagmus: slow drift, fast correction",
+          "bandlar": [
+            "Eyes drift slowly in one direction (vestibular)",
+            "Then a fast corrective movement back",
+            "Named for the FAST phase direction",
+            "Types: left, right, torsional, upbeat, downbeat"
+          ],
+          "izoh": "↩️ \"Jerk\" (silkinuvchi) nistagm - eng ko'p uchraydigan tur.\n\n🔸 Sekin faza: vestibulyar nomutanosiblik ko'zlarni asta bir tomonga suradi.\n🔸 Tez faza: po'stloq/miya ustuni ko'zni tez o'rtaga qaytaradi.\n🔸 Bu takrorlanib turadi - grafikda \"arra tishi\" shakli.\n🔸 Nomi TEZ faza yo'nalishi bo'yicha: chap, o'ng, torsion (rotator), upbeat (yuqoriga urilish), downbeat (pastga urilish).\n\n🔸 Pendulyar nistagm - boshqa tur: ikki tomonga teng tezlikdagi tebranish, tez faza yo'q. Kam uchraydi, odatda tug'ma.\n\n🧠 Sekin faza - \"muammo\" (vestibulyar), tez faza - \"tuzatish\" (po'stloq). Komada po'stloq ishlamasa, tez faza yo'qoladi.\n\n💡 USMLE: \"right-beating nystagmus\" = tez faza o'ngga, sekin faza chapga.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_39.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Nystagmus direction localizes the lesion",
+          "bandlar": [
+            "Left, right, torsional: peripheral vestibular dysfunction",
+            "Upbeat, downbeat (pure vertical): central dysfunction",
+            "Pendular nystagmus: rare, congenital",
+            "Direction-changing nystagmus suggests a central cause"
+          ],
+          "izoh": "🗺 Nistagm yo'nalishi bo'yicha lokalizatsiya.\n\n🔸 Gorizontal (chap/o'ng) va torsion (rotator) nistagm -> PERIFERIK vestibulyar disfunksiya (ichki quloq, vestibulyar nerv). Periferikda ko'pincha aralash gorizontal-torsion bo'ladi.\n🔸 Upbeat va downbeat (sof vertikal) nistagm -> MARKAZIY vestibulyar disfunksiya (miya ustuni, miyacha). Masalan, downbeat nistagm - kranioservikal o'tish (Arnold-Chiari) yoki miyacha shikastida.\n🔸 Pendulyar nistagm - kam uchraydi, tug'ma.\n\n🧠 \"Gorizontal - Gulxan yonida (quloqda, yaqin); Vertikal - Vahima (miyada)\".\n\n⚠️ Periferik va markaziy nistagmni ajratish - vertigoli bemorda insultni o'tkazib yubormaslik uchun eng muhim qadam.\n\n💡 USMLE: vertigo + sof vertikal nistagm = markaziy sabab, shoshilinch tasvirlash.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_40.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Caloric test in coma: intact brainstem",
+          "bandlar": [
+            "Cold water irrigated into the external auditory meatus",
+            "Brainstem intact: both eyes deviate TOWARD the irrigated side",
+            "Cold inhibits that horizontal canal",
+            "No fast phase in coma (cortex not working)"
+          ],
+          "izoh": "🧊 Komadagi bemorda VOR - kalorik sinama.\n\n🔸 Bemorning boshi ~30° ko'tariladi va tashqi eshituv yo'liga sovuq suv quyiladi.\n🔸 Sovuq suv o'sha tomondagi lateral kanal endolimfasini sovutadi -> konveksiya oqimi -> o'sha kanal TORMOZLANADI. Qarama-qarshi tomon nisbatan ustun bo'ladi.\n🔸 Natija (miya ustuni butun bo'lsa): ikkala ko'z tonik ravishda SUV QUYILGAN tomonga og'adi (sekin faza).\n🔸 Komada po'stloq ishlamagani uchun tuzatuvchi tez faza bo'lmaydi - ko'zlar o'sha tomonda turib qoladi.\n\n🧠 Komada: \"ko'zlar sovuq suvga qaraydi\".\n\n💡 USMLE: komadagi bemorda bu javob vestibulyar nerv, vestibulyar yadrolar, MLF va CN III/VI yadrolari - ya'ni miya ustuni yo'llari butunligini bildiradi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_41.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Caloric test in coma: MLF and lower brainstem lesions",
+          "bandlar": [
+            "MLFs transected: only the abducting eye deviates",
+            "Adduction needs the MLF to reach CN III",
+            "Lower brainstem damage: eyes stay in the midline",
+            "Absent reflex = poor prognosis (brain death workup)"
+          ],
+          "izoh": "🩻 Kalorik sinamada lezyon turlari (sovuq suv chap quloqqa).\n\n🔸 Miya ustuni butun: ikkala ko'z chapga og'adi (chap ko'z abduksiya, o'ng ko'z adduksiya).\n🔸 MLF lar kesilgan (ikki tomonlama): faqat ABDUKSIYA qiluvchi ko'z (chap ko'z, CN VI) og'adi. O'ng ko'z adduksiya qila olmaydi, chunki signal CN VI yadrosidan qarama-qarshi CN III ga aynan MLF orqali boradi.\n🔸 Pastki miya ustuni shikastlangan: refleks yoyi uzilgan -> ko'zlar o'rtada qoladi, hech qanday og'ish yo'q.\n\n🧠 MLF - ikki ko'zni bog'lovchi \"telefon kabeli\": kabel uzilsa, ikkinchi ko'z buyruqni eshitmaydi.\n\n💡 USMLE: kalorik javobning yo'qligi - miya o'limini tasdiqlash mezonlaridan biri. Uyg'oq bemorda MLF shikasti INO sifatida namoyon bo'ladi (ko'pincha tarqoq skleroz).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_42.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "COWS: caloric test in a conscious patient",
+          "bandlar": [
+            "COWS = Cold Opposite, Warm Same",
+            "Refers to the FAST phase of nystagmus",
+            "Cold water in left ear -> right-beating nystagmus",
+            "Warm water in left ear -> left-beating nystagmus"
+          ],
+          "izoh": "🐄 Hushidagi odamda kalorik sinama - \"COWS\" qoidasi.\n\n🔸 Cold - Opposite: sovuq suv -> nistagmning tez fazasi QARAMA-QARSHI tomonga.\n🔸 Warm - Same: iliq suv -> tez faza O'SHA tomonga.\n\n🔸 Nega? Sovuq suv o'sha kanalni tormozlaydi -> sekin faza ko'zlarni suv quyilgan tomonga suradi -> po'stloq ularni tez qarama-qarshi tomonga qaytaradi (tez faza). Iliq suv kanalni qo'zg'atadi - hammasi teskari.\n\n⚠️ Farqni eslang: uyg'oq odamda biz TEZ fazani nomlaymiz (COWS). Komada tez faza yo'q, faqat sekin faza bor -> ko'zlar sovuq suv tomonga og'adi.\n\n🧠 \"Sovuq - Sovuqdan Qochadi (tez faza boshqa tomonga); Iliq - Iliqqa Intiladi\".\n\n💡 USMLE: savolda bemor uyg'oqmi yoki komadami - birinchi navbatda shuni aniqlang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_43.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Peripheral vs central vertigo",
+          "bandlar": [
+            "Peripheral = inner ear; usually benign",
+            "Peripheral: BPPV, vestibular neuritis, Meniere disease",
+            "Central = brainstem or cerebellum; BAD",
+            "Central: vertebrobasilar stroke/TIA, cerebellar bleed, tumor"
+          ],
+          "izoh": "⚖️ Vertigo va nistagm - periferikmi yoki markaziy?\n\n🔸 PERIFERIK (odatda xavfsiz) - muammo ichki quloqda:\n   • Benign pozitsion vertigo (BPPV).\n   • Vestibulyar nevrit (nevronit).\n   • Menyer kasalligi.\n🔸 MARKAZIY (XAVFLI) - miya ustuni yoki miyacha lezyoni:\n   • Vertebrobazilyar insult yoki TIA.\n   • Miyacha infarkti yoki qon quyilishi.\n   • Orqa kalla chuqurchasi o'smasi.\n\n🧠 \"Peripheral = Pleasant, Central = Catastrophic\".\n\n⚠️ Markaziy vertigo o'tkazib yuborilsa, miyacha shishi to'rtinchi qorinchani bosib, gidrotsefaliya va o'limga olib kelishi mumkin.\n\n💡 USMLE: keksa, gipertoniya/diabetli bemorda to'satdan vertigo + yurolmaslik yoki boshqa nevrologik belgi -> markaziy (insult) deb qarang va shoshilinch MRI qiling.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_44.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Central vertigo: red flags",
+          "bandlar": [
+            "Purely vertical nystagmus; changes direction with gaze",
+            "Positional testing: IMMEDIATE nystagmus",
+            "Skew deviation: vertical misalignment of the eyes",
+            "Diplopia, dysmetria (ataxia), weakness, sensory loss"
+          ],
+          "izoh": "🚩 Markaziy vertigo belgilari - bittasi ham xavotir uchun yetarli.\n\n🔸 Sof VERTIKAL nistagm (upbeat yoki downbeat).\n🔸 Nistagm qarash yo'nalishi bilan YO'NALISHINI O'ZGARTIRADI (o'ngga qarasa o'ngga, chapga qarasa chapga uradi).\n🔸 Pozitsion sinamada nistagm DARHOL boshlanadi (latent davrsiz) va charchamaydi.\n🔸 Skew deviation - ko'zlarning vertikal noto'g'ri turishi (biri yuqorida, biri pastda).\n🔸 Diplopiya (ikkilanib ko'rish), dismetriya (ataksiya - barmoq-burun sinamasida mo'ljaldan o'tib ketish).\n🔸 Boshqa MNS belgilari: kuchsizlik, sezgi buzilishi, dizartriya, Horner.\n\n🧠 \"Markaziy - Mo'l belgili\": vertigo yolg'iz kelmaydi, o'zi bilan nevrologik \"mehmonlar\" olib keladi.\n\n💡 USMLE: bunday bemorga keyingi qadam - shoshilinch MRI (KT orqa kalla chuqurchasini yomon ko'rsatadi).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_45.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Peripheral vertigo: features",
+          "bandlar": [
+            "Mixed horizontal/torsional nystagmus",
+            "Positional testing: DELAYED nystagmus",
+            "Nystagmus fatigues with time",
+            "No other symptoms; normal proprioception, stable Romberg"
+          ],
+          "izoh": "✅ Periferik vertigo belgilari (ichki quloq).\n\n🔸 Nistagm aralash: gorizontal + torsion; bir yo'nalishli (qarash bilan yo'nalishini o'zgartirmaydi).\n🔸 Pozitsion sinamada nistagm KECHIKIB boshlanadi (bir necha soniya latent davr).\n🔸 Nistagm vaqt o'tishi va takrorlash bilan CHARCHAYDI (kamayadi).\n🔸 Boshqa nevrologik belgilar YO'Q: kuch, sezgi, koordinatsiya normal; propriosepsiya normal; Romberg sinamasi barqaror (markaziy belgilar yo'q).\n🔸 Ko'z bir nuqtaga tikilsa (fiksatsiya), periferik nistagm susayadi.\n\n🧠 Periferik = \"yolg'iz bezori\": shovqin ko'taradi (kuchli vertigo, qusish), lekin tez charchaydi va boshqa hech kimni ergashtirmaydi.\n\n💡 USMLE: \"delayed, fatigable, horizontal-torsional, no other deficits\" - periferik sabab; davolash ko'pincha manevr yoki simptomatik.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_46.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Benign positional vertigo (BPPV)",
+          "bandlar": [
+            "Brief vertigo with head turning/position change",
+            "Due to calcium debris in the semicircular canals",
+            "Canalithiasis: displaced otoconia (posterior canal most often)",
+            "Diagnosis: Dix-Hallpike; treatment: Epley"
+          ],
+          "izoh": "🛏 Benign paroksizmal pozitsion vertigo (BPPV) - vertigoning eng ko'p uchraydigan sababi.\n\n🔸 Belgilari: bosh holati o'zgarganda (yotish, yotgan joyda burilish, yuqoriga qarash) qisqa (1 daqiqadan kam) kuchli vertigo; eshitish normal.\n🔸 Sabab - kanalolitiaz: utrikulusdan uzilgan kalsiy bo'laklari (otokoniya) yarim doira kanalga (ko'pincha POSTERIOR kanalga) tushib qoladi.\n🔸 Bosh harakatlanganda bu \"toshchalar\" kanalda dumalab, endolimfani suradi va kupulani noto'g'ri qo'zg'atadi -> qisqa vertigo va nistagm.\n🔸 Tashxis - Dix-Hallpike manevri; odatdagidan farqli natija bo'lsa -> tasvirlash. Davolash - Epley manevri (otokoniyani joyiga qaytarish).\n\n🧠 BPPV - shishadagi qum: ag'darsangiz, qum bir necha soniyadan keyin oqa boshlaydi va to'xtaydi.\n\n💡 USMLE: keksa bemor, \"to'shakda o'girilganda xona aylanadi\", eshitish normal -> BPPV.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_47.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dix-Hallpike maneuver: technique",
+          "bandlar": [
+            "Done to reproduce vertigo and provoke nystagmus",
+            "Seated patient: extend the neck, turn the head to one side",
+            "Rapidly lie the patient down on the table",
+            "Let the head hang over the end of the table"
+          ],
+          "izoh": "🧪 Dix-Hallpike manevri - BPPV ni tasdiqlovchi sinama.\n\n🔸 Maqsad - vertigoni qayta chaqirish va nistagmni ko'rish.\n🔸 Bajarilishi:\n1) Bemor stolda o'tiradi; boshi ~45° tekshirilayotgan tomonga buriladi, bo'yni biroz orqaga egiladi.\n2) Bemor tez orqaga yotqiziladi.\n3) Bosh stol chetidan osilib turadi (~20° pastda), burilgan holat saqlanadi.\n4) Shifokor ko'zlarni kuzatadi: nistagm boshlanishi, yo'nalishi va davomiyligi.\n🔸 Bu holatda posterior kanal gravitatsiya yo'nalishida turadi -> undagi otokoniya dumalaydi.\n\n🧠 \"O'tir, burish, yot, osil\" - to'rt so'z.\n\n💡 USMLE: qaysi tomonga burilganda vertigo chiqsa - o'sha quloqning posterior kanali kasal; Epley ham shu tomondan boshlanadi.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_48.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Dix-Hallpike: typical result in BPPV",
+          "bandlar": [
+            "No symptoms for 5-10 seconds (latency)",
+            "Then vertigo + torsional nystagmus develop",
+            "Symptoms resolve on sitting up",
+            "Fewer symptoms with repeated maneuvers (fatigue)"
+          ],
+          "izoh": "📈 BPPV da Dix-Hallpike ning tipik natijasi.\n\n🔸 5-10 soniya hech narsa bo'lmaydi - latent davr (toshchalar dumalashni boshlashi uchun vaqt kerak).\n🔸 Keyin vertigo va TORSION nistagm paydo bo'ladi (posterior kanalda - yuqoriga-torsion).\n🔸 Bemor o'tirgach, belgilar o'tib ketadi.\n🔸 Manevr takrorlansa, belgilar kamayadi - charchash (fatigability).\n\n⚠️ Natija tipikdan farq qilsa - nistagm darhol boshlansa, charchamasa, sof vertikal bo'lsa yoki yo'nalishini o'zgartirsa - bu markaziy lezyon belgisi bo'lishi mumkin -> tasvirlash (MRI) kerak.\n\n🧠 Tipik BPPV: \"kechikadi - aylanadi - o'tadi - charchaydi\".\n\n💡 USMLE: latentlik + charchash + torsion nistagm = periferik (BPPV). Darhol + charchamaydigan + vertikal = markaziy.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_49.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Epley maneuver",
+          "bandlar": [
+            "Repositions the otoconia back into the utricle",
+            "Series of head and body positions",
+            "Gravity rolls the debris out of the canal",
+            "Curative for most BPPV; no drugs needed"
+          ],
+          "izoh": "🔁 Epley manevri - BPPV ni davolovchi \"joylashtirish\" usuli.\n\n🔸 Maqsad: posterior kanalga tushgan otokoniyani gravitatsiya yordamida kanal bo'ylab dumalatib, yana utrikulusga qaytarish (u yerda ular zarar bermaydi).\n🔸 Taxminiy bosqichlar:\n1) Kasal tomonga Dix-Hallpike holati.\n2) Bosh 90° qarama-qarshi tomonga buriladi.\n3) Bemor yonboshga, yuzi pastga qaratilgan holatda yotadi.\n4) Iyagi pastga tushirilgan holda o'tiradi.\nHar bir holatda nistagm/vertigo to'xtaguncha kutiladi.\n🔸 Ko'pchilik bemorlar 1-2 seansdan keyin sog'ayadi; dori kerak emas.\n\n🧠 Epley - labirint o'yinchog'idagi sharchani qutini burib-burib teshigiga tushirishga o'xshaydi.\n\n💡 USMLE: BPPV tasdiqlangandan keyingi eng to'g'ri qadam - Epley manevri (meklizin emas).",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_50.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Vestibular neuronitis (neuritis)",
+          "bandlar": [
+            "Cause of acute vertigo",
+            "Neuropathy of the vestibular portion of CN VIII",
+            "Usually viral or post-inflammatory",
+            "Benign and self-limited; hearing is preserved"
+          ],
+          "izoh": "🦠 Vestibulyar nevrit (nevronit) - CN VIII ning vestibulyar qismi yallig'lanishi.\n\n🔸 Ko'pincha virusli infeksiyadan (masalan, shamollashdan) keyin yoki yallig'lanishdan keyingi holat.\n🔸 Belgilari: to'satdan boshlangan kuchli, doimiy vertigo (soatlar-kunlar davomida), ko'ngil aynishi, qusish; gorizontal-torsion nistagm (sog'lom tomonga uradi); kasal tomonga og'ib yurish.\n🔸 Eshitish SAQLANADI - chunki koxlear qism zararlanmagan.\n🔸 Benign va o'zi o'tadi: kunlar-haftalar ichida miya kompensatsiya qiladi.\n\n🧠 Kabeldagi ikki simdan faqat \"muvozanat\" simi kuygan, \"musiqa\" simi butun.\n\n💡 USMLE: vertigo + eshitish normal + yaqinda virusli infeksiya + markaziy belgi yo'q -> vestibulyar nevrit. Eshitish ham buzilgan bo'lsa -> labirintit.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_51.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Labyrinthitis",
+          "bandlar": [
+            "Inflammation of the whole labyrinth",
+            "Vertigo PLUS sensorineural hearing loss (+/- tinnitus)",
+            "Usually viral, often after an upper respiratory infection",
+            "Vestibular neuritis = same without hearing loss"
+          ],
+          "izoh": "🌊 Labirintit - ichki quloq labirintining (chig'anoq + vestibulyar apparat) yallig'lanishi.\n\n🔸 Vestibulyar nevritga o'xshaydi: to'satdan vertigo, ko'ngil aynishi, qusish, nistagm.\n🔸 Farqi - chig'anoq ham zararlangani uchun ESHITISH PASAYADI (sensonevral karlik), tinnitus bo'lishi mumkin.\n🔸 Sababi ko'pincha virusli (yuqori nafas yo'llari infeksiyasidan keyin); kamroq - bakterial (o'rta otitning asorati).\n🔸 Odatda o'zi o'tadi, lekin eshitish to'liq tiklanmasligi mumkin.\n\n🧠 Yodlash: Nevrit - Nerv (faqat muvozanat simi); Labirintit - Labirint butunlay (muvozanat + eshitish).\n\n💡 USMLE farqlash jadvali:\n• Vertigo + eshitish normal -> vestibulyar nevrit.\n• Vertigo + eshitish pasaygan (bir martalik) -> labirintit.\n• Qaytalanuvchi vertigo + karlik + tinnitus -> Menyer.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_52.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meniere disease: endolymphatic hydrops",
+          "bandlar": [
+            "Endolymph fluid accumulation (hydrops)",
+            "Swelling of the labyrinthine system",
+            "Affects both cochlea and vestibular apparatus",
+            "Episodic attacks lasting hours"
+          ],
+          "izoh": "💧 Menyer kasalligi - endolimfatik gidrops: endolimfa ko'payib, pardali labirint shishadi.\n\n🔍 Rasm (Spalteholz sxemasi): QIZIL rangda endolimfatik bo'shliq (pardali labirint - ductus semicirculares, utriculus, sacculus, ductus cochlearis, ductus va saccus endolymphaticus), OQ rangda perilimfatik bo'shliq (scala vestibuli, scala tympani). Menyerda aynan qizil qism kengayadi.\n\n🔸 Endolimfa normalda saccus endolymphaticus da so'riladi. Uning ishlab chiqarilishi va so'rilishi buzilsa, suyuqlik to'planadi.\n🔸 Shish chig'anoqqa ham (karlik, tinnitus), vestibulyar apparatga ham (vertigo) ta'sir qiladi.\n🔸 Xurujlar epizodik, odatda bir necha soat davom etadi; xurujlar orasida eshitish qisman tiklanishi mumkin, lekin vaqt o'tib karlik kuchayadi.\n\n🧠 Menyer - \"quloqdagi suv toshqini\".\n\n💡 USMLE: \"endolymphatic hydrops\" = Menyer.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_53.jpg",
+            "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain"
+          }
+        },
+        {
+          "sarlavha": "Meniere disease: presentation",
+          "bandlar": [
+            "Triad: tinnitus, sensorineural hearing loss, vertigo",
+            "Often aural fullness; episodes last hours",
+            "Weber louder in the normal ear",
+            "Rinne: AC > BC (sensorineural pattern)"
+          ],
+          "izoh": "🔔 Menyer kasalligining klinikasi.\n\n🔸 Klassik triada:\n   1) Tinnitus - quloqda shovqin/g'uvillash.\n   2) Sensonevral karlik - xurujlar bilan o'zgarib turadi, ko'pincha past chastotalardan boshlanadi.\n   3) Vertigo - epizodik, 20 daqiqadan bir necha soatgacha.\n🔸 Ko'pincha quloqda to'lishish/bosim hissi (aural fullness).\n\n🩺 Testlar (sensonevral naqsh):\n• Weber - NORMAL (sog'lom) quloqda balandroq.\n• Rinne - AC > BC.\n\n🧠 \"Suv toshqini\" bo'lgan quloq: shovqinlaydi (tinnitus), eshitmaydi (karlik) va aylanadi (vertigo).\n\n💡 USMLE: qaytalanuvchi soatlab davom etadigan vertigo + o'zgaruvchan karlik + tinnitus -> Menyer. BPPV (soniyalar, eshitish normal) va nevritdan (bir martalik, kunlar) farqlang.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_54.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        },
+        {
+          "sarlavha": "Meniere disease: treatment",
+          "bandlar": [
+            "Avoid high salt -> decreases swelling",
+            "Avoid caffeine and nicotine (vasoconstrictors)",
+            "Vasoconstriction decreases flow from the inner ear",
+            "Diuretics reduce endolymph volume"
+          ],
+          "izoh": "💊 Menyer kasalligini davolash - endolimfa hajmini kamaytirish.\n\n🔸 Tuzni cheklash (kam natriyli parhez): natriy suvni ushlaydi; tuz kam bo'lsa, labirint shishi kamayadi.\n🔸 Kofein va nikotindan saqlanish: ular vazokonstriktorlar - ichki quloqdan qon/suyuqlik oqimini kamaytiradi va belgilarni kuchaytiradi.\n🔸 Diuretiklar (masalan, tiazidlar, atsetazolamid): organizmdagi suyuqlikni va endolimfa hajmini kamaytiradi.\n🔸 (Og'ir hollarda xuruj paytida vestibulyar supressantlar, intratimpanik dorilar yoki jarrohlik qo'llanadi.)\n\n🧠 \"Quloqda suv ko'p -> tuz kam, suv kam (diuretik), tomir siquvchi (kofein, nikotin) yo'q\".\n\n💡 USMLE: Menyer tashxisidan keyin birinchi qatordagi tavsiya - turmush tarzi: kam tuz, kofein/nikotin/alkogoldan voz kechish; so'ng diuretik.",
+          "rasm": {
+            "fayl": "usmle_rasmlar/d24_55.jpg",
+            "manba": "Sxema: USMLE Pulsi"
+          }
+        }
+      ],
+      "savollar": [
+        {
+          "vinyetka": "A 28-year-old woman has progressive hearing loss in her left ear over 2 years. Her mother wore a hearing aid from age 35. The tympanic membranes look normal. A tuning fork on the vertex is heard louder in the left ear, and in the left ear bone conduction is better than air conduction.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Otosclerosis",
+            "Acoustic neuroma",
+            "Presbycusis",
+            "Meniere disease",
+            "Noise-induced hearing loss"
+          ],
+          "togri": 0,
+          "izoh": "Weber kasal quloqqa + Rinne BC>AC = konduktiv; yosh ayol, oilaviy, nog'ora parda normal -> otoskleroz (stapes qotgan).",
+          "vinyetka_uz": "28 yoshli ayolda 2 yil davomida chap quloqda eshitish asta pasaygan. Onasi 35 yoshidan eshitish apparati taqqan. Nog'ora pardalar normal. Boshning tepasiga qo'yilgan kamerton chap quloqda balandroq eshitiladi, chap quloqda suyak o'tkazuvchanligi havodan yaxshiroq.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "otoskleroz",
+            "akustik nevroma",
+            "presbiakuziya",
+            "Menyer kasalligi",
+            "shovqindan karlik"
+          ]
+        },
+        {
+          "vinyetka": "A 47-year-old man reports gradually worsening hearing in his right ear, ringing in that ear and mild unsteadiness for a year. Weber lateralizes to the left; Rinne is AC > BC on both sides. MRI shows an enhancing mass at the right cerebellopontine angle extending into the internal acoustic meatus.",
+          "savol": "From which cells does this tumor arise?",
+          "javoblar": [
+            "Schwann cells",
+            "Arachnoid cap cells",
+            "Astrocytes",
+            "Ependymal cells",
+            "Oligodendrocytes"
+          ],
+          "togri": 0,
+          "izoh": "Pontoserebellar burchak + bir tomonlama sensonevral karlik + tinnitus = vestibulyar shvannoma (Shvann hujayralari, S-100+).",
+          "vinyetka_uz": "47 yoshli erkak bir yildan beri o'ng quloqda eshitish asta yomonlashayotgani, shu quloqda shovqin va yengil beqarorlikdan shikoyat qiladi. Weber chapga og'adi; Rinne ikkala tomonda AC > BC. MRI da o'ng pontoserebellar burchakda ichki eshituv yo'liga kiruvchi kontrast to'playdigan o'sma.",
+          "savol_uz": "Bu o'sma qaysi hujayralardan kelib chiqadi?",
+          "javoblar_uz": [
+            "Shvann hujayralari",
+            "araxnoidal hujayralar",
+            "astrotsitlar",
+            "ependima hujayralari",
+            "oligodendrotsitlar"
+          ]
+        },
+        {
+          "vinyetka": "A 55-year-old man complains of poor hearing on the left. A tuning fork placed on his forehead is heard louder in the right ear. Rinne testing shows air conduction greater than bone conduction in both ears. Otoscopy is normal.",
+          "savol": "Which type of hearing loss does he have?",
+          "javoblar": [
+            "Left sensorineural",
+            "Left conductive",
+            "Right sensorineural",
+            "Right conductive",
+            "Bilateral conductive"
+          ],
+          "togri": 0,
+          "izoh": "Weber o'ngga (sog'lom quloq) + Rinne ikkala tomonda AC>BC -> chap quloqda sensonevral karlik.",
+          "vinyetka_uz": "55 yoshli erkak chap quloqda yomon eshitishdan shikoyat qiladi. Peshonaga qo'yilgan kamerton o'ng quloqda balandroq eshitiladi. Rinne testida ikkala quloqda havo o'tkazuvchanligi suyakdan yuqori. Otoskopiya normal.",
+          "savol_uz": "Unda qaysi turdagi karlik bor?",
+          "javoblar_uz": [
+            "chap sensonevral",
+            "chap konduktiv",
+            "o'ng sensonevral",
+            "o'ng konduktiv",
+            "ikki tomonlama konduktiv"
+          ]
+        },
+        {
+          "vinyetka": "A 45-year-old factory worker who has operated loud metal presses for 20 years without ear protection notices trouble hearing high-pitched sounds. Audiometry shows bilateral sensorineural loss with a notch around 4000 Hz.",
+          "savol": "Damage to which structure best explains this?",
+          "javoblar": [
+            "Hair cells at the base of the cochlea",
+            "Hair cells at the cochlear apex",
+            "Tympanic membrane",
+            "Stapes footplate",
+            "Medial geniculate body"
+          ],
+          "togri": 0,
+          "izoh": "Shovqin Corti a'zosi tukli hujayralarini shikastlaydi; avval chig'anoq asosi (yuqori chastota) zararlanadi.",
+          "vinyetka_uz": "20 yil davomida quloq himoyasisiz kuchli metall presslarda ishlagan 45 yoshli zavod ishchisi ingichka (yuqori) tovushlarni yomon eshitayotganini sezadi. Audiometriyada ikki tomonlama sensonevral karlik, ~4000 Hz atrofida chuqurcha.",
+          "savol_uz": "Bu holatni qaysi tuzilma shikasti eng yaxshi tushuntiradi?",
+          "javoblar_uz": [
+            "chig'anoq asosidagi tukli hujayralar",
+            "chig'anoq cho'qqisidagi tukli hujayralar",
+            "nog'ora parda",
+            "stapes asosi",
+            "medial tizzasimon tana"
+          ]
+        },
+        {
+          "vinyetka": "A 74-year-old woman says she can hear people talking but cannot understand them, especially in restaurants. Her family says the TV is too loud. Otoscopy is normal. Weber is midline and Rinne is AC > BC bilaterally.",
+          "savol": "Which audiogram finding is most likely?",
+          "javoblar": [
+            "Symmetric bilateral high-frequency loss",
+            "Unilateral low-frequency loss",
+            "Conductive loss with air-bone gap",
+            "Flat loss at all frequencies, one ear",
+            "Isolated low-frequency loss in both ears"
+          ],
+          "togri": 0,
+          "izoh": "Presbiakuziya: ikki tomonlama, simmetrik sensonevral; chig'anoq asosi (yuqori chastota) yo'qoladi, cho'qqi saqlanadi.",
+          "vinyetka_uz": "74 yoshli ayol odamlar gapirayotganini eshitadi, lekin tushunmaydi, ayniqsa restoranlarda. Oilasi televizor juda baland deydi. Otoskopiya normal. Weber o'rtada, Rinne ikkala tomonda AC > BC.",
+          "savol_uz": "Audiogrammada eng ehtimolli topilma qaysi?",
+          "javoblar_uz": [
+            "simmetrik ikki tomonlama yuqori chastota yo'qolishi",
+            "bir tomonlama past chastota yo'qolishi",
+            "havo-suyak farqi bilan konduktiv",
+            "bir quloqda barcha chastotada tekis yo'qotish",
+            "ikkala quloqda faqat past chastota yo'qolishi"
+          ]
+        },
+        {
+          "vinyetka": "A 66-year-old man has a small infarct limited to the right transverse temporal gyri. He has no weakness or sensory loss.",
+          "savol": "Which auditory deficit is expected?",
+          "javoblar": [
+            "No deafness; impaired sound localization",
+            "Complete deafness in the right ear",
+            "Complete deafness in the left ear",
+            "Bilateral deafness",
+            "Loss of high frequencies in the right ear"
+          ],
+          "togri": 0,
+          "izoh": "Eshitish yo'li superior olivadan boshlab bilateral -> bir tomonlama Heschl shikasti karlik bermaydi, tovush yo'nalishi qiyinlashadi.",
+          "vinyetka_uz": "66 yoshli erkakda faqat o'ng ko'ndalang chakka burmalari (Heschl) bilan chegaralangan kichik infarkt. Kuchsizlik yoki sezgi buzilishi yo'q.",
+          "savol_uz": "Qaysi eshitish buzilishi kutiladi?",
+          "javoblar_uz": [
+            "karlik yo'q; tovush yo'nalishi buziladi",
+            "o'ng quloqda to'liq karlik",
+            "chap quloqda to'liq karlik",
+            "ikki tomonlama karlik",
+            "o'ng quloqda yuqori chastota yo'qolishi"
+          ]
+        },
+        {
+          "vinyetka": "A researcher traces auditory fibers in the brainstem. Fibers ascending in the lateral lemniscus synapse in a midbrain nucleus, which then projects through a brachium to a thalamic nucleus.",
+          "savol": "Which thalamic nucleus receives this projection?",
+          "javoblar": [
+            "Medial geniculate nucleus",
+            "Lateral geniculate nucleus",
+            "Ventral posterolateral nucleus",
+            "Ventral posteromedial nucleus",
+            "Pulvinar"
+          ],
+          "togri": 0,
+          "izoh": "Lateral lemnisk -> pastki tepacha -> brachium colliculi inf. -> MGN (Medial = Music) -> Heschl burmalari.",
+          "vinyetka_uz": "Tadqiqotchi miya ustunidagi eshitish tolalarini kuzatadi. Lateral lemniskda ko'tarilgan tolalar o'rta miyadagi yadroda sinaps qiladi, u esa brachium orqali talamus yadrosiga signal yuboradi.",
+          "savol_uz": "Bu signalni talamusning qaysi yadrosi qabul qiladi?",
+          "javoblar_uz": [
+            "medial tizzasimon yadro (MGN)",
+            "lateral tizzasimon yadro (LGN)",
+            "VPL yadrosi",
+            "VPM yadrosi",
+            "pulvinar"
+          ]
+        },
+        {
+          "vinyetka": "A 68-year-old woman has brief episodes of intense spinning when she rolls over in bed or looks up. Each lasts under a minute. Hearing is normal. With her head turned right and rapidly lowered, after a 7-second delay she develops vertigo and torsional nystagmus that fades over 30 seconds.",
+          "savol": "What is the best next step in management?",
+          "javoblar": [
+            "Epley maneuver",
+            "MRI of the brain",
+            "Oral prednisone",
+            "Low-salt diet and diuretic",
+            "IV thrombolysis"
+          ],
+          "togri": 0,
+          "izoh": "Latent davr + charchovchi torsion nistagm = BPPV (o'ng posterior kanal); davolash - Epley manevri.",
+          "vinyetka_uz": "68 yoshli ayolda to'shakda ag'darilganda yoki yuqoriga qaraganda qisqa kuchli aylanish xurujlari bo'ladi. Har biri bir daqiqadan kam. Eshitish normal. Boshi o'ngga burilib tez yotqizilganda, 7 soniyalik kechikishdan keyin vertigo va 30 soniyada so'nuvchi torsion nistagm paydo bo'ladi.",
+          "savol_uz": "Davolashdagi eng to'g'ri keyingi qadam qaysi?",
+          "javoblar_uz": [
+            "Epley manevri",
+            "bosh miya MRI",
+            "og'iz orqali prednizolon",
+            "kam tuzli parhez va diuretik",
+            "v/i tromboliz"
+          ]
+        },
+        {
+          "vinyetka": "A 61-year-old man has positional vertigo. The Dix-Hallpike test is typical for the most common cause of vertigo.",
+          "savol": "What is the underlying mechanism of his condition?",
+          "javoblar": [
+            "Calcium carbonate debris in a semicircular canal",
+            "Endolymphatic hydrops",
+            "Viral inflammation of CN VIII",
+            "Ischemia of the lateral medulla",
+            "Schwann cell tumor of CN VIII"
+          ],
+          "togri": 0,
+          "izoh": "BPPV - kanalolitiaz: utrikulusdan uzilgan kalsiy karbonat otokoniyalari yarim doira kanalga (ko'pincha posterior) tushadi.",
+          "vinyetka_uz": "61 yoshli erkakda pozitsion vertigo. Dix-Hallpike sinamasi vertigoning eng ko'p uchraydigan sababi uchun tipik.",
+          "savol_uz": "Uning kasalligi asosidagi mexanizm qaysi?",
+          "javoblar_uz": [
+            "yarim doira kanalda kalsiy karbonat bo'laklari",
+            "endolimfatik gidrops",
+            "CN VIII ning virusli yallig'lanishi",
+            "lateral uzunchoq miya ishemiyasi",
+            "CN VIII ning Shvann hujayra o'smasi"
+          ]
+        },
+        {
+          "vinyetka": "A 70-year-old man with hypertension and diabetes has sudden severe vertigo and vomiting. He cannot walk without support. Exam shows purely vertical nystagmus, skew deviation and right-sided dysmetria on finger-to-nose testing. Hearing is normal.",
+          "savol": "What is the most appropriate next step?",
+          "javoblar": [
+            "Urgent MRI of the brain",
+            "Epley maneuver",
+            "Reassurance and meclizine",
+            "Audiometry",
+            "Low-salt diet"
+          ],
+          "togri": 0,
+          "izoh": "Vertikal nistagm + skew deviation + dismetriya = MARKAZIY vertigo (miyacha insulti?) -> shoshilinch MRI.",
+          "vinyetka_uz": "Gipertoniya va diabeti bor 70 yoshli erkakda to'satdan kuchli vertigo va qusish. Tayanchsiz yura olmaydi. Ko'rikda sof vertikal nistagm, skew deviation va barmoq-burun sinamasida o'ngda dismetriya. Eshitish normal.",
+          "savol_uz": "Eng to'g'ri keyingi qadam qaysi?",
+          "javoblar_uz": [
+            "shoshilinch bosh miya MRI",
+            "Epley manevri",
+            "tinchlantirish va meklizin",
+            "audiometriya",
+            "kam tuzli parhez"
+          ]
+        },
+        {
+          "vinyetka": "A 34-year-old woman had a cold 10 days ago. Yesterday she developed constant severe vertigo with nausea and vomiting. She has horizontal-torsional nystagmus that does not change direction with gaze. Hearing is normal and there are no other neurologic findings.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Vestibular neuritis",
+            "Labyrinthitis",
+            "Meniere disease",
+            "Benign positional vertigo",
+            "Cerebellar infarction"
+          ],
+          "togri": 0,
+          "izoh": "Virusdan keyin to'satdan doimiy vertigo, eshitish NORMAL, markaziy belgi yo'q -> vestibulyar nevrit (o'zi o'tadi).",
+          "vinyetka_uz": "34 yoshli ayol 10 kun oldin shamollagan. Kecha doimiy kuchli vertigo, ko'ngil aynishi va qusish boshlangan. Qarash bilan yo'nalishini o'zgartirmaydigan gorizontal-torsion nistagm bor. Eshitish normal, boshqa nevrologik belgilar yo'q.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "vestibulyar nevrit",
+            "labirintit",
+            "Menyer kasalligi",
+            "benign pozitsion vertigo",
+            "miyacha infarkti"
+          ]
+        },
+        {
+          "vinyetka": "A 29-year-old man develops sudden vertigo, vomiting and ringing in his left ear one week after an upper respiratory infection. He has horizontal nystagmus and no other neurologic deficits. Weber lateralizes to the right; Rinne is AC > BC bilaterally.",
+          "savol": "What is the most likely diagnosis?",
+          "javoblar": [
+            "Labyrinthitis",
+            "Vestibular neuritis",
+            "Benign positional vertigo",
+            "Otosclerosis",
+            "Lateral medullary syndrome"
+          ],
+          "togri": 0,
+          "izoh": "Vertigo + chap sensonevral karlik (Weber o'ngga) + tinnitus, virusdan keyin -> labirintit (chig'anoq ham zararlangan).",
+          "vinyetka_uz": "29 yoshli erkakda yuqori nafas yo'llari infeksiyasidan bir hafta o'tib to'satdan vertigo, qusish va chap quloqda shovqin paydo bo'lgan. Gorizontal nistagm bor, boshqa nevrologik belgilar yo'q. Weber o'ngga og'adi; Rinne ikkala tomonda AC > BC.",
+          "savol_uz": "Eng ehtimolli tashxis qaysi?",
+          "javoblar_uz": [
+            "labirintit",
+            "vestibulyar nevrit",
+            "benign pozitsion vertigo",
+            "otoskleroz",
+            "lateral uzunchoq miya sindromi"
+          ]
+        },
+        {
+          "vinyetka": "A 42-year-old woman has recurrent attacks of vertigo lasting 2-3 hours, with roaring tinnitus and fullness in her right ear. Hearing in that ear fluctuates and has slowly worsened. Weber lateralizes to the left; Rinne is AC > BC bilaterally.",
+          "savol": "What is the underlying pathology?",
+          "javoblar": [
+            "Endolymphatic hydrops",
+            "Otoconia in the posterior canal",
+            "Fixation of the stapes",
+            "Viral vestibular neuritis",
+            "Cerebellar hemorrhage"
+          ],
+          "togri": 0,
+          "izoh": "Qaytalanuvchi soatlik vertigo + tinnitus + o'zgaruvchan sensonevral karlik + to'lishish -> Menyer: endolimfatik gidrops.",
+          "vinyetka_uz": "42 yoshli ayolda 2-3 soat davom etadigan qaytalanuvchi vertigo xurujlari, o'ng quloqda gumburlovchi shovqin va to'lishish hissi bor. Shu quloqda eshitish o'zgarib turadi va asta yomonlashgan. Weber chapga og'adi; Rinne ikkala tomonda AC > BC.",
+          "savol_uz": "Asosiy patologiya qaysi?",
+          "javoblar_uz": [
+            "endolimfatik gidrops",
+            "posterior kanalda otokoniya",
+            "stapesning qotib qolishi",
+            "virusli vestibulyar nevrit",
+            "miyacha qon quyilishi"
+          ]
+        },
+        {
+          "vinyetka": "A 50-year-old man is diagnosed with Meniere disease after recurrent episodes of vertigo, tinnitus and fluctuating low-frequency sensorineural hearing loss. He drinks 5 cups of coffee daily and smokes.",
+          "savol": "Which initial management is most appropriate?",
+          "javoblar": [
+            "Low salt, no caffeine/nicotine, diuretic",
+            "Epley maneuver",
+            "Long-term high-dose glucocorticoids",
+            "Stapedectomy",
+            "Broad-spectrum antibiotics"
+          ],
+          "togri": 0,
+          "izoh": "Menyer: tuzni cheklash (shish kamayadi), kofein/nikotin to'xtatish (vazokonstriktor), diuretik - endolimfa hajmi kamayadi.",
+          "vinyetka_uz": "50 yoshli erkakka qaytalanuvchi vertigo, tinnitus va o'zgaruvchan past chastotali sensonevral karlik tufayli Menyer kasalligi tashxisi qo'yilgan. U kuniga 5 chashka qahva ichadi va chekadi.",
+          "savol_uz": "Qaysi boshlang'ich davolash eng to'g'ri?",
+          "javoblar_uz": [
+            "kam tuz, kofein/nikotinsiz, diuretik",
+            "Epley manevri",
+            "uzoq muddat yuqori dozali steroid",
+            "stapedektomiya",
+            "keng spektrli antibiotiklar"
+          ]
+        },
+        {
+          "vinyetka": "A 58-year-old woman is comatose after a cardiac arrest. Her head is elevated 30 degrees and ice water is irrigated into her right external auditory canal. Both eyes slowly deviate to the right and stay there; no fast phase is seen.",
+          "savol": "What does this response indicate?",
+          "javoblar": [
+            "Intact brainstem vestibulo-ocular pathways",
+            "Bilateral MLF lesions",
+            "Lower brainstem destruction",
+            "Psychogenic unresponsiveness",
+            "Right vestibular nerve transection"
+          ],
+          "togri": 0,
+          "izoh": "Komada sovuq suv -> ikkala ko'z suv tomonga (tez faza yo'q) = vestibulyar nerv, yadrolar, MLF, CN III/VI butun.",
+          "vinyetka_uz": "58 yoshli ayol yurak to'xtashidan keyin komada. Boshi 30° ko'tarilib, o'ng tashqi eshituv yo'liga muzli suv quyiladi. Ikkala ko'z asta o'ngga og'adi va o'sha yerda qoladi; tez faza yo'q.",
+          "savol_uz": "Bu javob nimani bildiradi?",
+          "javoblar_uz": [
+            "miya ustuni vestibulo-okulyar yo'llari butun",
+            "ikki tomonlama MLF shikasti",
+            "pastki miya ustuni yemirilgan",
+            "psixogen javobsizlik",
+            "o'ng vestibulyar nerv kesilgan"
+          ]
+        },
+        {
+          "vinyetka": "A comatose 35-year-old man with a pontine hemorrhage undergoes cold caloric testing of the left ear. The left eye deviates to the left, but the right eye remains in the midline.",
+          "savol": "Which structures are most likely damaged?",
+          "javoblar": [
+            "Medial longitudinal fasciculi",
+            "Abducens nuclei",
+            "Vestibular nuclei",
+            "Left vestibular nerve",
+            "Frontal eye fields"
+          ],
+          "togri": 0,
+          "izoh": "Faqat abduksiya qiluvchi ko'z og'adi, adduksiya yo'q -> MLF uzilgan (VI yadrodan qarama-qarshi III ga signal yetmaydi).",
+          "vinyetka_uz": "Pons qon quyilishi bo'lgan, komadagi 35 yoshli erkakda chap quloqqa sovuq kalorik sinama o'tkaziladi. Chap ko'z chapga og'adi, o'ng ko'z esa o'rtada qoladi.",
+          "savol_uz": "Qaysi tuzilmalar shikastlangan bo'lishi ehtimoli yuqori?",
+          "javoblar_uz": [
+            "medial bo'ylama tutamlar (MLF)",
+            "abdusens yadrolari",
+            "vestibulyar yadrolar",
+            "chap vestibulyar nerv",
+            "frontal ko'z maydonlari"
+          ]
+        },
+        {
+          "vinyetka": "During a vestibular assessment, an awake, healthy volunteer has warm water irrigated into his right ear. Nystagmus is observed.",
+          "savol": "In which direction is the fast phase of the nystagmus?",
+          "javoblar": [
+            "Toward the right",
+            "Toward the left",
+            "Upward",
+            "Downward",
+            "No nystagmus in an awake person"
+          ],
+          "togri": 0,
+          "izoh": "COWS: Warm - Same -> iliq suv o'ng quloqqa -> tez faza o'ngga (o'ngga uruvchi nistagm).",
+          "vinyetka_uz": "Vestibulyar tekshiruv paytida hushidagi sog'lom ko'ngilli odamning o'ng qulog'iga iliq suv quyiladi. Nistagm kuzatiladi.",
+          "savol_uz": "Nistagmning tez fazasi qaysi tomonga yo'nalgan?",
+          "javoblar_uz": [
+            "o'ngga",
+            "chapga",
+            "yuqoriga",
+            "pastga",
+            "uyg'oq odamda nistagm bo'lmaydi"
+          ]
+        }
+      ],
+      "kartalar": [
+        {
+          "savol": "Suyakchalar tartibi (nog'ora pardadan oval darchagacha)?",
+          "javob": "Malleus -> incus -> stapes (bolg'acha, sandon, uzangi)"
+        },
+        {
+          "savol": "Yuqori chastotalar chig'anoqning qayerida qabul qilinadi?",
+          "javob": "Basis cochleae - asos (tor va qattiq membrana)"
+        },
+        {
+          "savol": "Past chastotalar qayerda qabul qilinadi?",
+          "javob": "Apex - cho'qqi, helicotrema yonida (keng, egiluvchan)"
+        },
+        {
+          "savol": "Eshitish yo'li mnemonikasi?",
+          "javob": "E. COLI M: CN VIII, nuclei cochleares, oliva superior, lemniscus lateralis, colliculus inferior, MGN -> Heschl"
+        },
+        {
+          "savol": "Birlamchi eshitish po'stlog'i?",
+          "javob": "Gyri temporales transversi (Heschl), Brodmann 41-42"
+        },
+        {
+          "savol": "Konduktiv karlikda Weber va Rinne?",
+          "javob": "Weber - kasal quloqqa; Rinne - BC > AC"
+        },
+        {
+          "savol": "Sensonevral karlikda Weber va Rinne?",
+          "javob": "Weber - sog'lom quloqqa; Rinne - AC > BC (ikkalasi pasaygan)"
+        },
+        {
+          "savol": "Yarim doira kanallar va otolit a'zolari nimani sezadi?",
+          "javob": "Canales - aylanish; utriculus/sacculus - to'g'ri chiziqli harakat va gravitatsiya"
+        },
+        {
+          "savol": "Otolitlar nimadan iborat?",
+          "javob": "Kalsiy karbonat (CaCO3) kristallari - otoconia"
+        },
+        {
+          "savol": "COWS nimani anglatadi?",
+          "javob": "Cold - Opposite, Warm - Same (uyg'oq odamda tez faza yo'nalishi)"
+        },
+        {
+          "savol": "BPPV tashxisi va davosi?",
+          "javob": "Dix-Hallpike (kechikkan, charchovchi torsion nistagm); Epley manevri"
+        },
+        {
+          "savol": "Menyer triadasi va mexanizmi?",
+          "javob": "Tinnitus + sensonevral karlik + vertigo; endolimfatik gidrops"
+        }
+      ],
+      "rasm_testlar": [
+        {
+          "fayl": "usmle_rasmlar/t24_01.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "O'ng pardali labirint (Spalteholz). '?' bilan belgilangan, uchala yarim doira yo'l ochiladigan va to'g'ri chiziqli gorizontal harakat hamda boshning egilishini sezadigan otolit a'zosi qaysi?",
+          "javoblar": [
+            "Utriculus - utrikulus (elliptik xaltacha)",
+            "Sacculus - sakkulus (sferik xaltacha)",
+            "Ampulla membranacea - pardali ampula",
+            "Ductus cochlearis - chig'anoq yo'li"
+          ],
+          "togri": 0,
+          "izoh": "Utrikulusga uchala ductus semicircularis ochiladi; makulasi gorizontal - oldinga-orqaga tezlanish va bosh egilishini sezadi. BPPV otokoniyasi shu yerdan uziladi."
+        },
+        {
+          "fayl": "usmle_rasmlar/t24_02.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "Chig'anoq gumbazi ochilgan (Spalteholz). '?' bilan belgilangan, cho'qqida scala vestibuli va scala tympani ni bir-biriga qo'shadigan teshik qaysi? Bu soha qaysi chastotalarni qabul qiladi?",
+          "javoblar": [
+            "Helicotrema - cho'qqi teshigi (past chastotalar)",
+            "Hamulus laminae spiralis - spiral plastinka ilmog'i",
+            "Fenestra cochleae - dumaloq darcha (yuqori chastotalar)",
+            "Modiolus - chig'anoq o'qi"
+          ],
+          "togri": 0,
+          "izoh": "Helicotrema - cho'qqida scala vestibuli va tympani tutashadigan joy. Cho'qqida membrana keng va egiluvchan -> PAST chastotalar; asos - yuqori."
+        },
+        {
+          "fayl": "usmle_rasmlar/t24_03.jpg",
+          "manba": "Rasm: Spalteholz, Handatlas der Anatomie III (1921), public domain",
+          "savol": "O'rta miya va talamus orqadan (Spalteholz). '?' bilan belgilangan, pastki tepachadan (brachium quadrigeminum inferius orqali) eshitish signalini qabul qilib, Heschl burmalariga uzatadigan talamus yadrosi qaysi?",
+          "javoblar": [
+            "Corpus geniculatum mediale - medial tizzasimon tana",
+            "Corpus geniculatum laterale - lateral tizzasimon tana",
+            "Pulvinar thalami - talamus yostiqchasi",
+            "Colliculus superior - yuqori tepacha"
+          ],
+          "togri": 0,
+          "izoh": "MGN (Medial = Music) - eshitish yo'lining talamus stansiyasi: colliculus inferior -> MGN -> radiatio acustica -> Heschl. LGN - ko'rish."
+        }
+      ],
+      "xulosa": [
+        "Quloq uch qism: tashqi (suprasi, yo'l, nog'ora parda), o'rta (malleus -> incus -> stapes, tovushni kuchaytiradi), ichki (chig'anoq - eshitish, vestibulum - muvozanat).",
+        "Tonotopiya: chig'anoq asosi tor va qattiq - YUQORI chastota; cho'qqi (helicotrema) keng va egiluvchan - PAST chastota.",
+        "Eshitish yo'li \"E. COLI M\": CN VIII -> koxlear yadrolar -> superior oliva (trapezoid tana) -> lateral lemnisk -> pastki tepacha -> MGN -> Heschl burmalari.",
+        "Superior olivadan yo'l ikki tomonlama: bir tomonlama po'stloq shikasti karlik bermaydi; chig'anoq/CN VIII shikasti - ipsilateral karlik.",
+        "Konduktiv (kir, otit, otoskleroz): Weber kasal quloqqa, Rinne BC > AC. Sensonevral (nevroma, shovqin, keksalik): Weber sog'lom quloqqa, Rinne AC > BC.",
+        "Shovqin va presbiakuziya - avval yuqori chastota yo'qoladi (chig'anoq asosi); presbiakuziya ikki tomonlama, simmetrik.",
+        "Yarim doira kanallar (ampula, endolimfa) - aylanish; utrikulus/sakkulus (otolitlar - CaCO3) - to'g'ri chiziqli harakat va gravitatsiya.",
+        "Nistagm tez faza bo'yicha nomlanadi; gorizontal/torsion - periferik, sof vertikal - markaziy. Komada sovuq suv -> ko'zlar suv tomonga; MLF uzilsa faqat abduksiya. COWS - uyg'oqda.",
+        "Markaziy vertigo: vertikal/yo'nalish o'zgaruvchi nistagm, darhol boshlanadi, skew deviation, dismetriya -> MRI. Periferik: kechikadi, charchaydi, boshqa belgi yo'q.",
+        "BPPV - kanalolitiaz (Dix-Hallpike, Epley); vestibulyar nevrit - eshitish saqlanadi; labirintit - karlik bilan; Menyer - gidrops: tinnitus + karlik + vertigo, kam tuz, diuretik."
+      ]
     }
   ],
   "takrorlashsiz_yakshanbalar": [

@@ -13668,5 +13668,1644 @@
     "Timolol qorachiqni toraytiradi deb javob berish."
    ]
   }
+ ],
+ "24": [
+  {
+   "fayl": "usmle_rasmlar/m24_01.jpg",
+   "sarlavha": "The ear house: drum, hammer chain and the piano snail",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#e3f2fd",
+     "#fff8e1"
+    ],
+    "yer": "#d7ccc8",
+    "shakllar": [
+     {
+      "rect": [
+       0.02,
+       0.18,
+       0.3,
+       0.9
+      ],
+      "rang": "#ffe0b2",
+      "r": 20,
+      "chet": "#8d6e63"
+     },
+     {
+      "rect": [
+       0.3,
+       0.18,
+       0.5,
+       0.9
+      ],
+      "rang": "#dcedc8",
+      "r": 0,
+      "chet": "#8d6e63"
+     },
+     {
+      "rect": [
+       0.5,
+       0.18,
+       0.98,
+       0.9
+      ],
+      "rang": "#bbdefb",
+      "r": 20,
+      "chet": "#8d6e63"
+     },
+     {
+      "poly": [
+       [
+        0.53,
+        0.72
+       ],
+       [
+        0.96,
+        0.62
+       ],
+       [
+        0.96,
+        0.88
+       ],
+       [
+        0.53,
+        0.78
+       ]
+      ],
+      "rang": "#f8bbd0",
+      "chet": "#ad1457"
+     },
+     {
+      "matn": "AURIS EXTERNA",
+      "xy": [
+       0.16,
+       0.23
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "AURIS MEDIA",
+      "xy": [
+       0.4,
+       0.23
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "AURIS INTERNA",
+      "xy": [
+       0.74,
+       0.23
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Membrana tympani",
+      "xy": [
+       0.2,
+       0.84
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Malleus - Incus - Stapes",
+      "xy": [
+       0.4,
+       0.66
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Basis: altae",
+      "xy": [
+       0.6,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Apex: bassae",
+      "xy": [
+       0.9,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. VIII",
+      "xy": [
+       0.9,
+       0.3
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🥁",
+      "xy": [
+       0.17,
+       0.62
+      ],
+      "s": 140,
+      "n": 1
+     },
+     {
+      "e": "🔨",
+      "xy": [
+       0.4,
+       0.46
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "📢",
+      "xy": [
+       0.4,
+       0.8
+      ],
+      "s": 95,
+      "n": 3
+     },
+     {
+      "e": "🐌",
+      "xy": [
+       0.72,
+       0.42
+      ],
+      "s": 150,
+      "n": 4
+     },
+     {
+      "e": "🐦",
+      "xy": [
+       0.6,
+       0.62
+      ],
+      "s": 85,
+      "n": 5
+     },
+     {
+      "e": "🐘",
+      "xy": [
+       0.9,
+       0.5
+      ],
+      "s": 120,
+      "n": 6
+     },
+     {
+      "e": "🌾",
+      "xy": [
+       0.76,
+       0.7
+      ],
+      "s": 80,
+      "n": 7
+     },
+     {
+      "e": "⚡",
+      "xy": [
+       0.9,
+       0.18
+      ],
+      "s": 80,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Baraban",
+     "manosi": "Nog'ora parda (membrana tympani) - tashqi quloq oxiri",
+     "mexanizm": "Havo to'lqini pardani baraban terisidek tebratadi",
+     "usmle": "Parda yirtilsa (kuchli portlash) - konduktiv karlik",
+     "adashtirma": "Nog'ora parda o'rta quloq emas, tashqi quloqning chegarasi"
+    },
+    {
+     "obraz": "Bolg'a (zanjir boshi)",
+     "manosi": "Suyakchalar: malleus -> incus -> stapes",
+     "mexanizm": "Malleus dastasi pardaga yopishgan, stapes asosi oval darchada",
+     "usmle": "Zanjir buzilsa (otit, otoskleroz) - konduktiv karlik",
+     "adashtirma": "Stapes oval darchada, dumaloq darchada emas"
+    },
+    {
+     "obraz": "Ruporcha",
+     "manosi": "O'rta quloq tovushni KUCHAYTIRADI",
+     "mexanizm": "Katta parda -> kichik oval darcha (~17x) + richag -> bosim ~20x",
+     "usmle": "Havo-suyuqlik impedansi moslashadi",
+     "adashtirma": "Kuchaytirish ichki quloqda emas, o'rta quloqda"
+    },
+    {
+     "obraz": "Shilliqqurt",
+     "manosi": "Chig'anoq (cochlea) - suyuqlikka to'la spiral",
+     "mexanizm": "Scala vestibuli/tympani (perilimfa), ductus cochlearis (endolimfa)",
+     "usmle": "Chig'anoq kasalligi - sensonevral karlik",
+     "adashtirma": "Chig'anoq - eshitish; vestibulum - muvozanat"
+    },
+    {
+     "obraz": "Chug'urchuq qushcha (ingichka ovoz)",
+     "manosi": "Asos - tor va qattiq -> YUQORI chastota",
+     "mexanizm": "Tarang tor tez tebranadi",
+     "usmle": "Shovqin va keksalik avval asosni yemiradi -> yuqori tovush yo'qoladi",
+     "adashtirma": "Yuqori chastota cho'qqida deb o'ylash - xato"
+    },
+    {
+     "obraz": "Fil (yo'g'on ovoz)",
+     "manosi": "Cho'qqi (helicotrema) - keng, egiluvchan -> PAST chastota",
+     "mexanizm": "Bo'sh, keng membrana sekin tebranadi",
+     "usmle": "Presbiakuziyada past chastota saqlanadi",
+     "adashtirma": "Helicotrema asosda emas, cho'qqida"
+    },
+    {
+     "obraz": "Bug'doy boshoqlari (egiladi)",
+     "manosi": "Corti a'zosi tukli hujayralari (stereocilia)",
+     "mexanizm": "Bazilyar membrana tebranadi -> tukchalar membrana tectoria ga tegib egiladi",
+     "usmle": "Tukli hujayralar qayta tiklanmaydi",
+     "adashtirma": "Tukli hujayralar suyakchalarda emas, ductus cochlearis da"
+    },
+    {
+     "obraz": "Chaqmoq",
+     "manosi": "Signal CN VIII (n. cochlearis) orqali miya ustuniga",
+     "mexanizm": "Ganglion spirale -> n. cochlearis -> koxlear yadrolar",
+     "usmle": "CN VIII shikasti - ipsilateral sensonevral karlik",
+     "adashtirma": "CN VIII ichida vestibulyar nerv ham bor"
+    }
+   ],
+   "formula": "Baraban bolg'ani uradi, rupor kuchaytiradi, shilliqqurt ichida qushcha eshik oldida (yuqori), fil ichkarida (past), boshoqlar egilib chaqmoq chaqadi.",
+   "faktlar": [
+    "Tashqi quloq: suprasi, tashqi eshituv yo'li, nog'ora parda.",
+    "O'rta quloq: malleus -> incus -> stapes; tovushni o'tkazadi va kuchaytiradi.",
+    "Ichki quloq: chig'anoq (eshitish) + vestibulyar apparat (muvozanat), ikkalasi CN VIII.",
+    "Asos - tor, qattiq, yuqori chastota; cho'qqi (helicotrema) - keng, egiluvchan, past chastota.",
+    "Tukli hujayralar bazilyar membrana ustida; ular nobud bo'lsa - doimiy sensonevral karlik."
+   ],
+   "xatolar": [
+    "Yuqori chastotani chig'anoq cho'qqisiga joylashtirish.",
+    "O'rta quloq muammosini sensonevral deb atash.",
+    "Stapes dumaloq darchaga o'rnashgan deb o'ylash."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m24_02.jpg",
+   "sarlavha": "E. COLI M: the sound train climbs to the concert hall",
+   "sahna": {
+    "ufq": 0.35,
+    "osmon": [
+     "#e8eaf6",
+     "#fffde7"
+    ],
+    "yer": "#c5e1a5",
+    "shakllar": [
+     {
+      "chiziq": [
+       [
+        0.08,
+        0.92
+       ],
+       [
+        0.25,
+        0.78
+       ],
+       [
+        0.45,
+        0.7
+       ],
+       [
+        0.55,
+        0.55
+       ],
+       [
+        0.7,
+        0.42
+       ],
+       [
+        0.82,
+        0.3
+       ],
+       [
+        0.9,
+        0.16
+       ]
+      ],
+      "rang": "#5d4037",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.32,
+        0.86
+       ],
+       [
+        0.62,
+        0.66
+       ]
+      ],
+      "rang": "#7b1fa2",
+      "en": 8,
+      "uzuk": true
+     },
+     {
+      "chiziq": [
+       [
+        0.62,
+        0.86
+       ],
+       [
+        0.32,
+        0.66
+       ]
+      ],
+      "rang": "#7b1fa2",
+      "en": 8,
+      "uzuk": true
+     },
+     {
+      "matn": "N. VIII (angulus pontocerebellaris)",
+      "xy": [
+       0.17,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nuclei cochleares",
+      "xy": [
+       0.25,
+       0.66
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Oliva superior",
+      "xy": [
+       0.6,
+       0.94
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Corpus trapezoideum",
+      "xy": [
+       0.47,
+       0.6
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Lemniscus lateralis",
+      "xy": [
+       0.3,
+       0.5
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Colliculus inferior",
+      "xy": [
+       0.72,
+       0.56
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Corpus geniculatum mediale",
+      "xy": [
+       0.66,
+       0.3
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Gyri temporales transversi",
+      "xy": [
+       0.82,
+       0.05
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🎱",
+      "xy": [
+       0.08,
+       0.82
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🐚",
+      "xy": [
+       0.25,
+       0.78
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "🫒",
+      "xy": [
+       0.6,
+       0.83
+      ],
+      "s": 95,
+      "n": 3
+     },
+     {
+      "e": "🌉",
+      "xy": [
+       0.47,
+       0.75
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🚀",
+      "xy": [
+       0.47,
+       0.5
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "⛰️",
+      "xy": [
+       0.72,
+       0.45
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "🎵",
+      "xy": [
+       0.82,
+       0.32
+      ],
+      "s": 85,
+      "n": 7
+     },
+     {
+      "e": "🏛️",
+      "xy": [
+       0.93,
+       0.15
+      ],
+      "s": 110,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "8-raqamli bilyard shari",
+     "manosi": "E - Eighth nerve (CN VIII)",
+     "mexanizm": "Pontoserebellar burchakda (lateral pons) miya ustuniga kiradi",
+     "usmle": "Burchak o'smasi (shvannoma) - karlik + tinnitus + VII, V",
+     "adashtirma": "CN VII ham shu burchakda - yonma-yon"
+    },
+    {
+     "obraz": "Dengiz chig'anog'i",
+     "manosi": "C - Cochlear nuclei (dorsal, ventral)",
+     "mexanizm": "Birinchi sinaps; faqat o'z tomonidagi quloqdan signal oladi",
+     "usmle": "Shu darajagacha shikast - ipsilateral karlik",
+     "adashtirma": "Koxlear yadrodan yuqorisi bilateral"
+    },
+    {
+     "obraz": "Zaytun",
+     "manosi": "O - superior Olive",
+     "mexanizm": "Ikkala quloq signalini solishtiradi",
+     "usmle": "Tovush yo'nalishini aniqlash",
+     "adashtirma": "Pastki oliva - miyacha bilan bog'liq, eshitish emas"
+    },
+    {
+     "obraz": "Ko'prik",
+     "manosi": "Corpus trapezoideum - kesishuvchi tolalar",
+     "mexanizm": "Ponsda chapdan o'ngga, o'ngdan chapga o'tadi",
+     "usmle": "Shu nuqtadan yo'l ikki tomonlama",
+     "adashtirma": "Bu xiazma emas - eshitishda to'liq kesishish yo'q"
+    },
+    {
+     "obraz": "Raketa (yuqoriga)",
+     "manosi": "L - Lateral lemniscus",
+     "mexanizm": "Ko'tariluvchi eshitish tutami",
+     "usmle": "Pastki tepachada tugaydi",
+     "adashtirma": "Medial lemnisk - tana sezgisi, eshitish emas"
+    },
+    {
+     "obraz": "Kichik tepalik",
+     "manosi": "I - Inferior colliculus (o'rta miya)",
+     "mexanizm": "Eshitish refleks markazi; brachium orqali MGN ga",
+     "usmle": "Inferior = I hear; superior = sight",
+     "adashtirma": "Yuqori tepacha - ko'rish"
+    },
+    {
+     "obraz": "Nota belgisi",
+     "manosi": "M - MGN (corpus geniculatum mediale)",
+     "mexanizm": "Talamus eshitish stansiyasi",
+     "usmle": "Medial = Music, Lateral = Light",
+     "adashtirma": "LGN - ko'rish; MGN - eshitish"
+    },
+    {
+     "obraz": "Konsert zali",
+     "manosi": "Heschl burmalari (Brodmann 41, 42)",
+     "mexanizm": "Birlamchi eshitish po'stlog'i, chakka bo'lagi",
+     "usmle": "Bir tomonlama shikast karlik bermaydi (bilateral)",
+     "adashtirma": "Wernicke - nutqni tushunish, eshitishning o'zi emas"
+    }
+   ],
+   "formula": "Sakkizinchi shar chig'anoqqa urilib, zaytun ko'prigidan o'tdi, raketada tepalikka chiqib, nota bilan konsert zaliga kirdi: E-C-O-L-I-M.",
+   "faktlar": [
+    "CN VIII -> koxlear yadrolar -> superior oliva -> lateral lemnisk -> pastki tepacha -> MGN -> Heschl.",
+    "Trapezoid tana - ponsda kesishuvchi eshitish tolalari.",
+    "Superior olivadan yo'l ikki tomonlama; bir tomonlama markaziy shikast karlik bermaydi.",
+    "Ipsilateral karlik: chig'anoq, CN VIII yoki koxlear yadro shikasti.",
+    "AICA (lateral pons, a. labyrinthi) infarkti - ipsilateral karlik + yuz falaji."
+   ],
+   "xatolar": [
+    "MGN ni LGN bilan chalkashtirish.",
+    "Bir tomonlama Heschl shikasti qarama-qarshi quloqni kar qiladi deb o'ylash.",
+    "Lateral lemniskni medial lemnisk bilan almashtirish."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m24_03.jpg",
+   "sarlavha": "Hearing-loss clinic: blocked doors vs broken microphones",
+   "sahna": {
+    "ufq": 0.45,
+    "osmon": [
+     "#fff3e0",
+     "#fffde7"
+    ],
+    "yer": "#e0e0e0",
+    "shakllar": [
+     {
+      "rect": [
+       0.02,
+       0.14,
+       0.49,
+       0.96
+      ],
+      "rang": "#ffe0b2",
+      "r": 24,
+      "chet": "#e65100"
+     },
+     {
+      "rect": [
+       0.51,
+       0.14,
+       0.98,
+       0.96
+      ],
+      "rang": "#bbdefb",
+      "r": 24,
+      "chet": "#1565c0"
+     },
+     {
+      "matn": "CONDUCTIVA",
+      "xy": [
+       0.25,
+       0.19
+      ],
+      "olcham": 22,
+      "rang": "#e65100",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "SENSORINEURALIS",
+      "xy": [
+       0.75,
+       0.19
+      ],
+      "olcham": 22,
+      "rang": "#1565c0",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Weber -> auris laesa",
+      "xy": [
+       0.25,
+       0.83
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Rinne: BC > AC",
+      "xy": [
+       0.25,
+       0.89
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Weber -> auris sana; Rinne: AC > BC",
+      "xy": [
+       0.75,
+       0.93
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Angulus pontocerebellaris",
+      "xy": [
+       0.62,
+       0.7
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🍯",
+      "xy": [
+       0.1,
+       0.36
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🦠",
+      "xy": [
+       0.25,
+       0.4
+      ],
+      "s": 95,
+      "n": 2
+     },
+     {
+      "e": "🧱",
+      "xy": [
+       0.4,
+       0.36
+      ],
+      "s": 95,
+      "n": 3
+     },
+     {
+      "e": "🍴",
+      "xy": [
+       0.14,
+       0.7
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🦴",
+      "xy": [
+       0.37,
+       0.7
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🍄",
+      "xy": [
+       0.62,
+       0.45
+      ],
+      "s": 110,
+      "n": 6
+     },
+     {
+      "e": "🏭",
+      "xy": [
+       0.8,
+       0.4
+      ],
+      "s": 110,
+      "n": 7
+     },
+     {
+      "e": "👴",
+      "xy": [
+       0.88,
+       0.68
+      ],
+      "s": 110,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Asal (yopishqoq kir)",
+     "manosi": "Quloq kiri (cerumen) bilan to'silish",
+     "mexanizm": "Havo to'lqini nog'ora pardaga yetmaydi",
+     "usmle": "Suv kirgach to'satdan bir quloqda karlik; olib tashlansa tiklanadi",
+     "adashtirma": "Kir - tashqi quloq, sensonevral emas"
+    },
+    {
+     "obraz": "Mikrob",
+     "manosi": "Otitis media - o'rta quloqda suyuqlik",
+     "mexanizm": "Parda va suyakchalar erkin tebranmaydi",
+     "usmle": "Qizargan, bo'rtgan parda; S. pneumoniae, H. influenzae",
+     "adashtirma": "Otitis externa - eshituv yo'li, o'rta quloq emas"
+    },
+    {
+     "obraz": "G'isht (qotgan)",
+     "manosi": "Otoskleroz - stapes atrofida suyak o'sishi",
+     "mexanizm": "Stapes asosi oval darchaga qotib qoladi",
+     "usmle": "Yosh ayol, oilaviy, parda NORMAL",
+     "adashtirma": "Otitdan farqi: parda toza"
+    },
+    {
+     "obraz": "Vilka (kamerton)",
+     "manosi": "Weber - kamerton boshning tepasida",
+     "mexanizm": "Konduktivda tovush kasal quloqda balandroq",
+     "usmle": "Sensonevralda - sog'lom quloqda",
+     "adashtirma": "Weber yolg'iz turini aniqlamaydi"
+    },
+    {
+     "obraz": "Suyak",
+     "manosi": "Rinne: konduktivda suyak (BC) havodan (AC) ustun",
+     "mexanizm": "Havo yo'li to'silgan, suyak yo'li ishlaydi",
+     "usmle": "Normal va sensonevralda AC > BC",
+     "adashtirma": "AC > BC sensonevralni istisno qilmaydi"
+    },
+    {
+     "obraz": "Qo'ziqorin (burchakda o'sgan)",
+     "manosi": "Akustik nevroma - CN VIII shvannomasi",
+     "mexanizm": "Pontoserebellar burchakda Shvann hujayralaridan",
+     "usmle": "Bir tomonlama karlik + tinnitus; ikki tomonlama = NF2",
+     "adashtirma": "Meningioma ham burchakda, lekin araxnoidal hujayradan"
+    },
+    {
+     "obraz": "Zavod",
+     "manosi": "Shovqindan karlik",
+     "mexanizm": "Stereosiliyali tukli hujayralar shikastlanadi",
+     "usmle": "Avval yuqori chastota (~4 kHz); portlash - parda yirtilishi",
+     "adashtirma": "Shovqin - sensonevral, faqat portlashda konduktiv qo'shiladi"
+    },
+    {
+     "obraz": "Bobo",
+     "manosi": "Presbiakuziya",
+     "mexanizm": "Chig'anoq asosidagi tukli hujayralar nobud bo'ladi",
+     "usmle": "Ikki tomonlama, simmetrik, yuqori chastota; past saqlanadi",
+     "adashtirma": "Asimmetrik bo'lsa - nevromani o'ylang"
+    }
+   ],
+   "formula": "Asal, mikrob va g'isht eshikni to'sadi (konduktiv: vilka kasal quloqqa, suyak g'olib); qo'ziqorin, zavod va bobo mikrofonni buzadi (sensonevral: vilka sog'lom quloqqa).",
+   "faktlar": [
+    "Konduktiv: kir, otit, otoskleroz; Weber kasal quloqqa, Rinne BC > AC.",
+    "Sensonevral: chig'anoq, CN VIII; Weber sog'lom quloqqa, Rinne AC > BC.",
+    "Otoskleroz - yosh ayol, oilaviy, normal nog'ora parda, stapes qotgan.",
+    "Akustik nevroma - burchak o'smasi, ikki tomonlama bo'lsa NF2.",
+    "Shovqin va presbiakuziya - yuqori chastota birinchi yo'qoladi."
+   ],
+   "xatolar": [
+    "Weber og'gan quloqni har doim kasal quloq deb hisoblash.",
+    "Rinne AC > BC bo'lsa eshitish normal deb xulosa qilish.",
+    "Presbiakuziyani bir tomonlama deb o'ylash."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m24_04.jpg",
+   "sarlavha": "Balance amusement park: wheels spin, elevators lift, crystals slide",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#b3e5fc",
+     "#e1f5fe"
+    ],
+    "yer": "#aed581",
+    "shakllar": [
+     {
+      "ellipse": [
+       0.05,
+       0.12,
+       0.38,
+       0.62
+      ],
+      "rang": "#ffffff00",
+      "chet": "#1565c0",
+      "en": 8
+     },
+     {
+      "rect": [
+       0.62,
+       0.62,
+       0.95,
+       0.9
+      ],
+      "rang": "#cfd8dc",
+      "r": 16,
+      "chet": "#455a64"
+     },
+     {
+      "matn": "Canales semicirculares: ROTATIO",
+      "xy": [
+       0.22,
+       0.08
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Ampulla + cupula",
+      "xy": [
+       0.22,
+       0.7
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Utriculus",
+      "xy": [
+       0.5,
+       0.92
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Sacculus",
+      "xy": [
+       0.6,
+       0.12
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Otoconia (CaCO3)",
+      "xy": [
+       0.42,
+       0.55
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Nuclei vestibulares",
+      "xy": [
+       0.78,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "N. VIII",
+      "xy": [
+       0.9,
+       0.34
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🎡",
+      "xy": [
+       0.22,
+       0.36
+      ],
+      "s": 170,
+      "n": 1
+     },
+     {
+      "e": "🌊",
+      "xy": [
+       0.1,
+       0.82
+      ],
+      "s": 100,
+      "n": 2
+     },
+     {
+      "e": "📶",
+      "xy": [
+       0.3,
+       0.84
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🚗",
+      "xy": [
+       0.5,
+       0.78
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🛗",
+      "xy": [
+       0.6,
+       0.3
+      ],
+      "s": 110,
+      "n": 5
+     },
+     {
+      "e": "💎",
+      "xy": [
+       0.43,
+       0.38
+      ],
+      "s": 85,
+      "n": 6
+     },
+     {
+      "e": "📡",
+      "xy": [
+       0.78,
+       0.74
+      ],
+      "s": 110,
+      "n": 7
+     },
+     {
+      "e": "🔌",
+      "xy": [
+       0.9,
+       0.24
+      ],
+      "s": 90,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Charxpalak",
+     "manosi": "Yarim doira kanallar - AYLANISH",
+     "mexanizm": "3 ta kanal 3 tekislikda (x, y, z)",
+     "usmle": "Lateral kanal - gorizontal aylanish, kalorik sinama",
+     "adashtirma": "To'g'ri chiziqli harakatni kanallar emas, otolitlar sezadi"
+    },
+    {
+     "obraz": "To'lqin",
+     "manosi": "Endolimfa inersiya bilan orqada qoladi",
+     "mexanizm": "Kanal bosh bilan buriladi, suyuqlik kechikadi -> kupula egiladi",
+     "usmle": "Kanallar endolimfaga to'la",
+     "adashtirma": "Perilimfa emas, endolimfa"
+    },
+    {
+     "obraz": "Signal ustunchalari",
+     "manosi": "Ampula tukli hujayralari: signal ko'p/kam",
+     "mexanizm": "Bir tomonga egilish - ko'proq, qarama-qarshi - kamroq impuls",
+     "usmle": "Ikki tomon nomutanosibligi - vertigo",
+     "adashtirma": "Tinch holatda ham bazal faollik bor"
+    },
+    {
+     "obraz": "Tormoz bergan mashina",
+     "manosi": "Utrikulus - gorizontal to'g'ri chiziqli tezlanish",
+     "mexanizm": "Makula gorizontal; bosh egilishini ham sezadi",
+     "usmle": "BPPV otokoniyasi utrikulusdan uziladi",
+     "adashtirma": "Utrikulus aylanishni sezmaydi"
+    },
+    {
+     "obraz": "Lift",
+     "manosi": "Sakkulus - vertikal tezlanish va gravitatsiya",
+     "mexanizm": "Makula vertikal",
+     "usmle": "Lift, sakrash, gravitatsiya",
+     "adashtirma": "Sakkulus va utrikulus - ikkalasi otolit a'zosi"
+    },
+    {
+     "obraz": "Kristall",
+     "manosi": "Otolitlar - kalsiy karbonat kristallari",
+     "mexanizm": "Og'ir kristallar membranani tortib tukchalarni egadi",
+     "usmle": "Kanalga tushsa - BPPV",
+     "adashtirma": "Otolitlar kanallarda emas, makulada bo'lishi kerak"
+    },
+    {
+     "obraz": "Antenna-dispetcher",
+     "manosi": "Vestibulyar yadrolar (IV qorincha tubi)",
+     "mexanizm": "Chiqishlar: miyacha, CN III/IV/VI (MLF), talamus",
+     "usmle": "Lateral uzunchoq miya infarkti - vertigo, nistagm",
+     "adashtirma": "Yadrolar pons/uzunchoq miyada, o'rta miyada emas"
+    },
+    {
+     "obraz": "Ikki simli vilka",
+     "manosi": "CN VIII - bitta g'ilofda ikki nerv",
+     "mexanizm": "Vestibulyar nerv yadrolarga va to'g'ridan-to'g'ri miyachaga",
+     "usmle": "Faqat vestibulyar qism yallig'lansa - nevrit, eshitish saqlanadi",
+     "adashtirma": "Koxlear qism ham zararlansa - labirintit"
+    }
+   ],
+   "formula": "Charxpalakda to'lqin chayqaladi va signal ustunlari o'zgaradi; mashina tormozlaydi, lift ko'tariladi, kristallar siljiydi; antenna-dispetcher ikki simli vilkadan xabar oladi.",
+   "faktlar": [
+    "Kanallar - aylanish (ampula, kupula, endolimfa).",
+    "Utrikulus - gorizontal, sakkulus - vertikal to'g'ri chiziqli tezlanish va gravitatsiya.",
+    "Otolitlar - CaCO3 kristallari, tukli hujayralar ustida.",
+    "Vestibulyar yadrolar IV qorincha tubi ostida; chiqishlari: miyacha, III/IV/VI, talamus.",
+    "Vestibulyar nerv miyachaga ham to'g'ridan-to'g'ri boradi."
+   ],
+   "xatolar": [
+    "Aylanishni otolit a'zolariga, to'g'ri chiziqli harakatni kanallarga berish.",
+    "Kanallar perilimfa bilan to'la deb o'ylash.",
+    "Vestibulyar nevritda eshitish pasayadi deb hisoblash."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m24_05.jpg",
+   "sarlavha": "Eye theater: the turtle drifts, the rabbit names, ice and cows test the stage",
+   "sahna": {
+    "ufq": 0.55,
+    "osmon": [
+     "#ede7f6",
+     "#fce4ec"
+    ],
+    "yer": "#bcaaa4",
+    "shakllar": [
+     {
+      "rect": [
+       0.04,
+       0.55,
+       0.96,
+       0.62
+      ],
+      "rang": "#6d4c41"
+     },
+     {
+      "chiziq": [
+       [
+        0.12,
+        0.42
+       ],
+       [
+        0.3,
+        0.42
+       ]
+      ],
+      "rang": "#2e7d32",
+      "en": 6,
+      "strelka": true
+     },
+     {
+      "chiziq": [
+       [
+        0.42,
+        0.42
+       ],
+       [
+        0.32,
+        0.42
+       ]
+      ],
+      "rang": "#c62828",
+      "en": 10,
+      "strelka": true
+     },
+     {
+      "matn": "VOR",
+      "xy": [
+       0.1,
+       0.12
+      ],
+      "olcham": 20,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Fasis lenta",
+      "xy": [
+       0.2,
+       0.33
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Fasis rapida = nomen",
+      "xy": [
+       0.38,
+       0.33
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Verticalis = centralis",
+      "xy": [
+       0.6,
+       0.1
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Coma: oculi ad aquam frigidam",
+      "xy": [
+       0.22,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Vigilans: COWS",
+      "xy": [
+       0.5,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "FLM",
+      "xy": [
+       0.72,
+       0.68
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Truncus inferior",
+      "xy": [
+       0.9,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🎥",
+      "xy": [
+       0.1,
+       0.24
+      ],
+      "s": 100,
+      "n": 1
+     },
+     {
+      "e": "🐢",
+      "xy": [
+       0.18,
+       0.48
+      ],
+      "s": 90,
+      "n": 2
+     },
+     {
+      "e": "🐇",
+      "xy": [
+       0.4,
+       0.48
+      ],
+      "s": 90,
+      "n": 3
+     },
+     {
+      "e": "🚨",
+      "xy": [
+       0.6,
+       0.26
+      ],
+      "s": 100,
+      "n": 4
+     },
+     {
+      "e": "🧊",
+      "xy": [
+       0.22,
+       0.8
+      ],
+      "s": 100,
+      "n": 5
+     },
+     {
+      "e": "🐄",
+      "xy": [
+       0.5,
+       0.8
+      ],
+      "s": 120,
+      "n": 6
+     },
+     {
+      "e": "✂️",
+      "xy": [
+       0.72,
+       0.8
+      ],
+      "s": 90,
+      "n": 7
+     },
+     {
+      "e": "⚰️",
+      "xy": [
+       0.9,
+       0.8
+      ],
+      "s": 100,
+      "n": 8
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Stabilizatorli kamera",
+     "manosi": "VOR - bosh harakatida nigohni barqaror ushlaydi",
+     "mexanizm": "Bosh o'ngga -> ko'zlar chapga (kanal -> VIII -> yadrolar -> VI + MLF -> III)",
+     "usmle": "Komada miya ustunini tekshirish usuli",
+     "adashtirma": "VOR - refleks, ixtiyoriy harakat emas"
+    },
+    {
+     "obraz": "Toshbaqa",
+     "manosi": "Sekin faza - vestibulyar nomutanosiblik",
+     "mexanizm": "Ko'zlar asta bir tomonga suriladi",
+     "usmle": "Komada faqat sekin faza qoladi",
+     "adashtirma": "Nistagm sekin faza bo'yicha nomlanmaydi"
+    },
+    {
+     "obraz": "Quyon",
+     "manosi": "Tez faza - po'stloq tuzatishi; nistagm NOMI shu",
+     "mexanizm": "Ko'zni tez o'rtaga qaytaradi",
+     "usmle": "Right-beating = tez faza o'ngga",
+     "adashtirma": "Pendulyar nistagmda tez faza yo'q (tug'ma)"
+    },
+    {
+     "obraz": "Sirena",
+     "manosi": "Sof vertikal (upbeat/downbeat) nistagm - MARKAZIY",
+     "mexanizm": "Miya ustuni yoki miyacha lezyoni",
+     "usmle": "Gorizontal/torsion - periferik",
+     "adashtirma": "Vertikal nistagmni BPPV deb o'tkazib yuborish xavfli"
+    },
+    {
+     "obraz": "Muz",
+     "manosi": "Komada sovuq suv: ikkala ko'z suv quyilgan tomonga",
+     "mexanizm": "Sovuq o'sha lateral kanalni tormozlaydi",
+     "usmle": "Miya ustuni yo'llari butun",
+     "adashtirma": "Komada tez faza bo'lmaydi"
+    },
+    {
+     "obraz": "Sigir",
+     "manosi": "COWS - uyg'oq odamda: Cold Opposite, Warm Same",
+     "mexanizm": "Tez faza yo'nalishi nomlanadi",
+     "usmle": "Sovuq chapga -> o'ngga uruvchi nistagm",
+     "adashtirma": "COWS komada qo'llanmaydi"
+    },
+    {
+     "obraz": "Qaychi",
+     "manosi": "MLF kesilgan: faqat abduksiya qiluvchi ko'z og'adi",
+     "mexanizm": "Adduksiya uchun VI yadrodan qarama-qarshi III ga MLF kerak",
+     "usmle": "Uyg'oq odamda - INO (tarqoq skleroz)",
+     "adashtirma": "Abduksiya (VI) saqlanadi"
+    },
+    {
+     "obraz": "Tobut",
+     "manosi": "Pastki miya ustuni shikasti: ko'zlar o'rtada, javob yo'q",
+     "mexanizm": "Refleks yoyi uzilgan",
+     "usmle": "Miya o'limi mezonlaridan biri",
+     "adashtirma": "Javob yo'qligi - yaxshi belgi emas"
+    }
+   ],
+   "formula": "Kamera barqaror; toshbaqa suradi, quyon nom beradi; sirena - vertikal xavf; muzga komada qaraladi, sigir uyg'oqlarni o'qitadi, qaychi MLF ni kesadi, tobut - javob yo'q.",
+   "faktlar": [
+    "Nistagm tez faza bo'yicha nomlanadi; pendulyar - tug'ma, tez fazasiz.",
+    "Gorizontal/torsion - periferik; sof vertikal - markaziy.",
+    "Komada sovuq suv -> ko'zlar suv tomonga (miya ustuni butun).",
+    "MLF uzilsa - faqat abduksiya; pastki miya ustuni shikasti - harakat yo'q.",
+    "Uyg'oqda COWS: Cold - Opposite, Warm - Same."
+   ],
+   "xatolar": [
+    "COWS ni komadagi bemorga qo'llash.",
+    "Nistagmni sekin faza yo'nalishi bo'yicha nomlash.",
+    "MLF shikastida abduksiya yo'qoladi deb o'ylash."
+   ]
+  },
+  {
+   "fayl": "usmle_rasmlar/m24_06.jpg",
+   "sarlavha": "Vertigo ER: the pleasant beach, the bomb, the sand timer and the flood",
+   "sahna": {
+    "ufq": 0.5,
+    "osmon": [
+     "#e0f7fa",
+     "#fff8e1"
+    ],
+    "yer": "#f5e6ca",
+    "shakllar": [
+     {
+      "rect": [
+       0.02,
+       0.13,
+       0.48,
+       0.48
+      ],
+      "rang": "#c8e6c9",
+      "r": 20,
+      "chet": "#2e7d32"
+     },
+     {
+      "rect": [
+       0.52,
+       0.13,
+       0.98,
+       0.48
+      ],
+      "rang": "#ffcdd2",
+      "r": 20,
+      "chet": "#c62828"
+     },
+     {
+      "matn": "PERIPHERICUS: benignus",
+      "xy": [
+       0.25,
+       0.17
+      ],
+      "olcham": 20,
+      "rang": "#1b5e20",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "CENTRALIS: periculosus",
+      "xy": [
+       0.75,
+       0.17
+      ],
+      "olcham": 20,
+      "rang": "#b71c1c",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Canalolithiasis",
+      "xy": [
+       0.13,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Dix-Hallpike",
+      "xy": [
+       0.33,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Epley",
+      "xy": [
+       0.5,
+       0.95
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Neuritis vestibularis",
+      "xy": [
+       0.66,
+       0.6
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Labyrinthitis",
+      "xy": [
+       0.84,
+       0.6
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     },
+     {
+      "matn": "Hydrops endolymphaticus",
+      "xy": [
+       0.84,
+       0.97
+      ],
+      "olcham": 18,
+      "rang": "#1a237e",
+      "fon": "#ffffffdd"
+     }
+    ],
+    "obrazlar": [
+     {
+      "e": "🏖️",
+      "xy": [
+       0.25,
+       0.33
+      ],
+      "s": 120,
+      "n": 1
+     },
+     {
+      "e": "💣",
+      "xy": [
+       0.75,
+       0.33
+      ],
+      "s": 110,
+      "n": 2
+     },
+     {
+      "e": "⏳",
+      "xy": [
+       0.12,
+       0.76
+      ],
+      "s": 100,
+      "n": 3
+     },
+     {
+      "e": "🛏️",
+      "xy": [
+       0.32,
+       0.76
+      ],
+      "s": 110,
+      "n": 4
+     },
+     {
+      "e": "🎳",
+      "xy": [
+       0.5,
+       0.76
+      ],
+      "s": 95,
+      "n": 5
+     },
+     {
+      "e": "🤧",
+      "xy": [
+       0.66,
+       0.74
+      ],
+      "s": 100,
+      "n": 6
+     },
+     {
+      "e": "🔇",
+      "xy": [
+       0.84,
+       0.74
+      ],
+      "s": 95,
+      "n": 7
+     },
+     {
+      "e": "💧",
+      "xy": [
+       0.72,
+       0.9
+      ],
+      "s": 75,
+      "n": 8
+     },
+     {
+      "e": "🧂",
+      "xy": [
+       0.95,
+       0.85
+      ],
+      "s": 70
+     }
+    ]
+   },
+   "raqamlar": [
+    {
+     "obraz": "Plyaj",
+     "manosi": "Periferik vertigo - odatda xavfsiz (ichki quloq)",
+     "mexanizm": "Aralash gorizontal-torsion, kechikadi, charchaydi, boshqa belgi yo'q",
+     "usmle": "Sabablar: BPPV, nevrit, Menyer",
+     "adashtirma": "Romberg barqaror, propriosepsiya normal"
+    },
+    {
+     "obraz": "Bomba",
+     "manosi": "Markaziy vertigo - XAVFLI (miya ustuni/miyacha)",
+     "mexanizm": "Vertikal yoki yo'nalish o'zgaruvchi nistagm, darhol, skew, dismetriya",
+     "usmle": "Vertebrobazilyar insult, miyacha qon quyilishi -> shoshilinch MRI",
+     "adashtirma": "Bitta markaziy belgi yetarli"
+    },
+    {
+     "obraz": "Qum soati",
+     "manosi": "BPPV - kanalolitiaz, 5-10 s latent davr",
+     "mexanizm": "Kalsiy bo'laklari (ko'pincha posterior kanal) dumalaydi",
+     "usmle": "Qisqa, pozitsion vertigo; eshitish normal",
+     "adashtirma": "Darhol boshlansa - markaziy"
+    },
+    {
+     "obraz": "Karavot",
+     "manosi": "Dix-Hallpike: o'tir, boshni bur, tez yot, bosh osilsin",
+     "mexanizm": "Posterior kanal gravitatsiya bo'ylab turadi",
+     "usmle": "Torsion nistagm, o'tirganda o'tadi, takrorda kamayadi",
+     "adashtirma": "Atipik javob - tasvirlash"
+    },
+    {
+     "obraz": "Bouling shari",
+     "manosi": "Epley manevri - otokoniyani utrikulusga dumalatish",
+     "mexanizm": "Ketma-ket bosh/tana holatlari",
+     "usmle": "BPPV davosi, dori kerak emas",
+     "adashtirma": "Meklizin BPPV ni davolamaydi"
+    },
+    {
+     "obraz": "Aksirgan yuz",
+     "manosi": "Vestibulyar nevrit - virusdan keyin",
+     "mexanizm": "CN VIII vestibulyar qismi neyropatiyasi",
+     "usmle": "Kunlab vertigo, eshitish SAQLANGAN, o'zi o'tadi",
+     "adashtirma": "Karlik bo'lsa - labirintit"
+    },
+    {
+     "obraz": "O'chirilgan karnay",
+     "manosi": "Labirintit - vertigo + karlik",
+     "mexanizm": "Butun labirint (chig'anoq ham) yallig'langan",
+     "usmle": "Virusdan keyin vertigo + sensonevral karlik",
+     "adashtirma": "Nevritda eshitish normal"
+    },
+    {
+     "obraz": "Tomchi (va tuzdon)",
+     "manosi": "Menyer - endolimfatik gidrops",
+     "mexanizm": "Endolimfa to'planib labirint shishadi",
+     "usmle": "Tinnitus + sensonevral karlik + soatlik vertigo; Weber sog'lomga, Rinne AC > BC; kam tuz, diuretik",
+     "adashtirma": "BPPV soniyalar, Menyer soatlar"
+    }
+   ],
+   "formula": "Plyaj tinch, bomba xavfli; qum soati kechikib oqadi, karavotda tekshiriladi, bouling bilan joyiga qaytadi; aksirsa - nevrit, karnay o'chsa - labirintit, tomchi toshsa - Menyer, tuzni kamaytir.",
+   "faktlar": [
+    "Periferik: aralash nistagm, kechikkan, charchovchi, boshqa belgi yo'q.",
+    "Markaziy: vertikal/yo'nalish o'zgaruvchi nistagm, darhol, skew deviation, dismetriya -> MRI.",
+    "BPPV: kanalolitiaz; Dix-Hallpike (5-10 s latent, torsion nistagm); Epley.",
+    "Vestibulyar nevrit - eshitish normal; labirintit - karlik bilan.",
+    "Menyer: gidrops; tinnitus + karlik + vertigo; tuz, kofein, nikotin cheklanadi, diuretik."
+   ],
+   "xatolar": [
+    "Vertikal nistagmli bemorga Epley qilib, insultni o'tkazib yuborish.",
+    "Vestibulyar nevrit va labirintitni eshitish bo'yicha ajratmaslik.",
+    "Menyerda Weber kasal quloqqa og'adi deb o'ylash (u sensonevral)."
+   ]
+  }
  ]
 }
