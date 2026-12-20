@@ -1,7 +1,7 @@
 {
   "izoh": "Faqat muallifi aniq iqtiboslar. 'manba' - asar nomi (aniq bo'lmasa bo'sh). 'turkum': jahon / ozbek / motivatsiya. 'turi': 'parcha' - uzunroq parcha (13:00 va 21:00 da chiqadi).",
   "ustuvor": ["Brayan Treysi", "Naval Ravikant", "Baltasar Grasian", "Lev Tolstoy", "Robert Grin", "Mark Avreliy", "Semyuel Smayls", "Arnold Bennett"],
-  "kitob_fayllar": ["The-Psychology-of-Selling.pdf", "The-Almanack-of-Naval-Ravikant.pdf", "Grasian-Hayot-donoligi-sanati.pdf", "The 48 Laws of Power - Robert Greene.pdf", "Mark-Avreliy-Meditations.pdf", "Smayls-Self-Help.pdf", "Arnold-Bennett-How-to-Live-on-24-Hours-a-Day.pdf"],
+  "kitob_fayllar": ["The-Psychology-of-Selling.pdf", "The-Almanack-of-Naval-Ravikant.pdf", "Grasian-Hayot-donoligi-sanati.pdf", "The 48 Laws of Power - Robert Greene.pdf", "Mark-Avreliy-Meditations.pdf", "Smayls-Self-Help.pdf", "Arnold-Bennett-How-to-Live-on-24-Hours-a-Day.pdf", "Mark-Avreliy-Meditations.txt", "Smayls-Self-Help.txt"],
   "iqtiboslar": [
     {"matn": "Barcha baxtli oilalar bir-biriga o‘xshaydi, har bir baxtsiz oila esa o‘zicha baxtsiz.", "muallif": "Lev Tolstoy", "manba": "Anna Karenina", "turkum": "jahon"},
     {"matn": "Eng kuchli ikki jangchi — sabr va vaqt.", "muallif": "Lev Tolstoy", "manba": "Urush va tinchlik", "turkum": "jahon"},
