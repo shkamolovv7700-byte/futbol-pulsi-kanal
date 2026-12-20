@@ -40,7 +40,8 @@ def save_state() -> None:
 
 
 # kitob haqida umumiy postlar: kitobning birinchi posti - tanishtiruv, oxirgisi - xulosa
-INFO = {"tanishtiruv": ("📚", "YANGI KITOB"), "xulosa": ("📌", "KITOB XULOSASI")}
+# "bob" - har bob/qism boshida uning qisqacha mazmuni (kitobni o'qimagan odam ham tasavvur qilsin)
+INFO = {"tanishtiruv": ("📚", "YANGI KITOB"), "bob": ("📘", "BOB MAZMUNI"), "xulosa": ("📌", "KITOB XULOSASI")}
 
 
 def is_long(q: dict) -> bool:
@@ -67,7 +68,13 @@ def next_quote(quotes: list[dict], priority: list[str] = (), long: bool = False)
             intro = [i for i in mine if quotes[i].get("turi") == "tanishtiruv"]
             if intro:  # kitob doim tanishtiruvdan boshlanadi (slot turidan qat'i nazar)
                 return intro[0], quotes[intro[0]]
-            idx = next((i for i in mine if is_long(quotes[i]) == long), mine[0])
+            # kitob tartibi buzilmasin: parcha faqat navbati yaqin kelgan bo'lsa (keyingi 4 ta ichida) chiqadi,
+            # aks holda parcha slotida ham navbatdagi qisqa post chiqadi
+            near = mine[:4] if long else mine
+            if len(mine) > 1:  # xulosa - kitobning eng oxirgi posti
+                mine = [i for i in mine if quotes[i].get("turi") != "xulosa"]
+                near = [i for i in near if quotes[i].get("turi") != "xulosa"]
+            idx = next((i for i in near if is_long(quotes[i]) == long), mine[0])
             return idx, quotes[idx]
     free = [i for i in free if is_long(quotes[i]) == long] or free
     order = ["jahon", "ozbek", "motivatsiya"]
