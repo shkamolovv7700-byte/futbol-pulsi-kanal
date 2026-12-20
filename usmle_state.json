@@ -36,11 +36,12 @@
       "17:postlar",
       "18:postlar",
       "aralash:17,18",
-      "19:postlar"
+      "19:postlar",
+      "19:savollar"
     ],
-    "pos": 17,
-    "joriy": "19:savollar",
-    "kun": "2026-12-19",
+    "pos": 0,
+    "joriy": "20:postlar",
+    "kun": "2026-12-21",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
@@ -55,7 +56,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 2823,
+    "last_id": 2881,
     "strikes": {},
     "reset_day": "2026-12-15"
   },
@@ -88,7 +89,8 @@
     "2026-12-16": "18:postlar",
     "2026-12-17": "aralash:17,18",
     "2026-12-18": "19:postlar",
-    "2026-12-19": "19:savollar"
+    "2026-12-19": "19:savollar",
+    "2026-12-21": "20:postlar"
   },
   "takrorlash": {
     "kun": "2026-12-21",
