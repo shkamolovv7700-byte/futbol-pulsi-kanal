@@ -399,7 +399,8 @@
     "https://daryo.uz/2026/12/18/ozbekiston-superligasining-yangi-taqvimi-va-transfer-oynalari-muddatlari-elon-qilindi/",
     "https://daryo.uz/2026/12/19/manchester-yunayted-tarixida-ilk-bor-ayol-mutaxassis-murabbiylar-shtabiga-kiritildi/",
     "https://daryo.uz/2026/12/20/real-endrikning-kelajagi-boyicha-qaror-qabul-qildi-globo/",
-    "yt:Vh0gj7PZ5iY"
+    "yt:Vh0gj7PZ5iY",
+    "https://sports.uz/oz/news/view/vinisius-junior-real-dan-keyin-qaysi-klubga-o-tmoqchi-ekanini-aytdi"
   ],
   "used_quiz": [
     23,
@@ -446,7 +447,6 @@
   ],
   "feed_initialized": true,
   "recent_titles": [
-    "Futbol bo‘yicha O‘zbekiston amputantlar jamoasi Jahon chempionatida qatnashish uchun Meksikaga yo‘l oldi",
     "Rossiya oʻyinchisi Oʻzbekiston futbolchilari salohiyatini qanday baholadi?",
     "Yanvarda yuboringlar! \"Napoli\" \"Barsa\"dan oʻyinchi soʻrayapti",
     "Flik \"Barsa\" futbolchilarini ketkazib yubordi",
@@ -505,9 +505,10 @@
     "Arshavin: “Liverpul” “Tottenhem”ni yuta olmaydi»",
     "O‘zbekiston Superligasining yangi taqvimi va transfer oynalari muddatlari e’lon qilindi",
     "“Manchester Yunayted” tarixida ilk bor ayol mutaxassis murabbiylar shtabiga kiritildi",
-    "“Real” Endrikning kelajagi bo‘yicha qaror qabul qildi — Globo"
+    "“Real” Endrikning kelajagi bo‘yicha qaror qabul qildi — Globo",
+    "Vinisius Junior «Real»dan keyin qaysi klubga o‘tmoqchi ekanini aytdi"
   ],
-  "last_slot": "2026-12-22 22:30",
+  "last_slot": "2026-12-23 14:30",
   "scorers_idx": 4,
   "last_video_source": "UEFA",
   "table_idx": 2,
@@ -1574,7 +1575,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1023,
+    "last_id": 1024,
     "strikes": {},
     "reset_day": "2026-12-22"
   },
