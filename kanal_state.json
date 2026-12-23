@@ -400,7 +400,8 @@
     "https://daryo.uz/2026/12/19/manchester-yunayted-tarixida-ilk-bor-ayol-mutaxassis-murabbiylar-shtabiga-kiritildi/",
     "https://daryo.uz/2026/12/20/real-endrikning-kelajagi-boyicha-qaror-qabul-qildi-globo/",
     "yt:Vh0gj7PZ5iY",
-    "https://sports.uz/oz/news/view/vinisius-junior-real-dan-keyin-qaysi-klubga-o-tmoqchi-ekanini-aytdi"
+    "https://sports.uz/oz/news/view/vinisius-junior-real-dan-keyin-qaysi-klubga-o-tmoqchi-ekanini-aytdi",
+    "yt:HPaZuGmNyzw"
   ],
   "used_quiz": [
     23,
@@ -508,9 +509,9 @@
     "“Real” Endrikning kelajagi bo‘yicha qaror qabul qildi — Globo",
     "Vinisius Junior «Real»dan keyin qaysi klubga o‘tmoqchi ekanini aytdi"
   ],
-  "last_slot": "2026-12-23 14:30",
+  "last_slot": "2026-12-23 22:00",
   "scorers_idx": 4,
-  "last_video_source": "UEFA",
+  "last_video_source": "Serie A",
   "table_idx": 2,
   "live": {
     "401879225": {
@@ -1575,7 +1576,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1024,
+    "last_id": 1025,
     "strikes": {},
     "reset_day": "2026-12-22"
   },
