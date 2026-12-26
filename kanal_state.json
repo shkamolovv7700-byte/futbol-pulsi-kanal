@@ -404,7 +404,8 @@
     "yt:HPaZuGmNyzw",
     "yt:fOQebcYASVQ",
     "yt:61Mvs0CrgYU",
-    "https://daryo.uz/2026/12/26/real-qishda-vinisiusni-qoyib-yuborishga-tayyor-sky-sports/"
+    "https://daryo.uz/2026/12/26/real-qishda-vinisiusni-qoyib-yuborishga-tayyor-sky-sports/",
+    "https://sports.uz/oz/news/view/chelsi-dan-hujumchini-olib-ketishlari-mumkin"
   ],
   "used_quiz": [
     23,
@@ -451,7 +452,6 @@
   ],
   "feed_initialized": true,
   "recent_titles": [
-    "Yanvarda yuboringlar! \"Napoli\" \"Barsa\"dan oʻyinchi soʻrayapti",
     "Flik \"Barsa\" futbolchilarini ketkazib yubordi",
     "O'zbekistonlik mashhur futbolchi hali maydonda so'nggi so'zini aytmaganini ta'kidladi",
     "“Rossiyaga qarshi o‘yinda O‘zbekiston favorit” — Valeriy Nepomnyashiy",
@@ -510,28 +510,14 @@
     "“Manchester Yunayted” tarixida ilk bor ayol mutaxassis murabbiylar shtabiga kiritildi",
     "“Real” Endrikning kelajagi bo‘yicha qaror qabul qildi — Globo",
     "Vinisius Junior «Real»dan keyin qaysi klubga o‘tmoqchi ekanini aytdi",
-    "“Real” qishda Vinisiusni qo‘yib yuborishga tayyor — Sky Sports"
+    "“Real” qishda Vinisiusni qo‘yib yuborishga tayyor — Sky Sports",
+    "«Chelsi»dan hujumchini olib ketishlari mumkin"
   ],
-  "last_slot": "2026-12-26 14:30",
+  "last_slot": "2026-12-26 21:00",
   "scorers_idx": 1,
   "last_video_source": "LaLiga",
   "table_idx": 2,
   "live": {
-    "401879225": {
-      "goals": [
-        "363-3236.0",
-        "363-5320.0",
-        "393-294.0",
-        "393-3036.0",
-        "393-4320.0"
-      ],
-      "ft": true,
-      "score": [
-        3,
-        2
-      ],
-      "lag": 0
-    },
     "401879226": {
       "goals": [
         "337-1089.0",
@@ -1572,6 +1558,17 @@
         2
       ],
       "lag": 0
+    },
+    "401878731": {
+      "goals": [
+        "367-714.0"
+      ],
+      "ft": false,
+      "score": [
+        1,
+        0
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1579,7 +1576,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1030,
+    "last_id": 1032,
     "strikes": {},
     "reset_day": "2026-12-22"
   },
