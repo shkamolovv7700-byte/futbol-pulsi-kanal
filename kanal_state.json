@@ -403,7 +403,8 @@
     "https://sports.uz/oz/news/view/vinisius-junior-real-dan-keyin-qaysi-klubga-o-tmoqchi-ekanini-aytdi",
     "yt:HPaZuGmNyzw",
     "yt:fOQebcYASVQ",
-    "yt:61Mvs0CrgYU"
+    "yt:61Mvs0CrgYU",
+    "https://daryo.uz/2026/12/26/real-qishda-vinisiusni-qoyib-yuborishga-tayyor-sky-sports/"
   ],
   "used_quiz": [
     23,
@@ -450,7 +451,6 @@
   ],
   "feed_initialized": true,
   "recent_titles": [
-    "Rossiya oʻyinchisi Oʻzbekiston futbolchilari salohiyatini qanday baholadi?",
     "Yanvarda yuboringlar! \"Napoli\" \"Barsa\"dan oʻyinchi soʻrayapti",
     "Flik \"Barsa\" futbolchilarini ketkazib yubordi",
     "O'zbekistonlik mashhur futbolchi hali maydonda so'nggi so'zini aytmaganini ta'kidladi",
@@ -509,9 +509,10 @@
     "O‘zbekiston Superligasining yangi taqvimi va transfer oynalari muddatlari e’lon qilindi",
     "“Manchester Yunayted” tarixida ilk bor ayol mutaxassis murabbiylar shtabiga kiritildi",
     "“Real” Endrikning kelajagi bo‘yicha qaror qabul qildi — Globo",
-    "Vinisius Junior «Real»dan keyin qaysi klubga o‘tmoqchi ekanini aytdi"
+    "Vinisius Junior «Real»dan keyin qaysi klubga o‘tmoqchi ekanini aytdi",
+    "“Real” qishda Vinisiusni qo‘yib yuborishga tayyor — Sky Sports"
   ],
-  "last_slot": "2026-12-25 22:00",
+  "last_slot": "2026-12-26 14:30",
   "scorers_idx": 1,
   "last_video_source": "LaLiga",
   "table_idx": 2,
@@ -1578,7 +1579,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1029,
+    "last_id": 1030,
     "strikes": {},
     "reset_day": "2026-12-22"
   },
