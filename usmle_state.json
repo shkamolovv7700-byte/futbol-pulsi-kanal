@@ -50,8 +50,8 @@
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
-    "oxirgi_vaqt": "2026-12-27T20:15",
-    "takrorlash_ok": 166,
+    "oxirgi_vaqt": "2026-12-27T20:20",
+    "takrorlash_ok": 167,
     "oxirgi_xato": "2026-11-22 14:41 postlar:7,8 pos: ImageProcessFailedError('Failure while processing image (caused by UploadMediaRequest)')",
     "oyna_bosh": 480,
     "mnemonika": 49
@@ -302,15 +302,9 @@
         "turi": "reja"
       }
     ],
-    "pos": 21
+    "pos": 22
   },
   "sorovlar": [
-    {
-      "id": 1418,
-      "dars": 10,
-      "k": 3,
-      "sana": "2026-11-29"
-    },
     {
       "id": 1421,
       "dars": 9,
@@ -2103,6 +2097,12 @@
       "id": 3942,
       "dars": 19,
       "k": 8,
+      "sana": "2026-12-27"
+    },
+    {
+      "id": 3944,
+      "dars": 19,
+      "k": 14,
       "sana": "2026-12-27"
     }
   ],
