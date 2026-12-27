@@ -519,20 +519,6 @@
   "last_video_source": "Premier League",
   "table_idx": 2,
   "live": {
-    "401874977": {
-      "goals": [
-        "110-1739.0",
-        "110-2378.0",
-        "110-2700.0",
-        "110-3235.0"
-      ],
-      "ft": true,
-      "score": [
-        4,
-        0
-      ],
-      "lag": 0
-    },
     "401876387": {
       "goals": [
         "160-1869.0",
@@ -1560,11 +1546,26 @@
       "lag": 0
     },
     "401879195": {
-      "goals": [],
-      "ft": false,
+      "goals": [
+        "360-2813.0",
+        "360-3028.0"
+      ],
+      "ft": true,
       "score": [
-        0,
+        2,
         0
+      ],
+      "lag": 0
+    },
+    "401878735": {
+      "goals": [
+        "359-4217.0",
+        "384-4768.0"
+      ],
+      "ft": true,
+      "score": [
+        1,
+        1
       ],
       "lag": 0
     }
@@ -1574,7 +1575,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1035,
+    "last_id": 1037,
     "strikes": {},
     "reset_day": "2026-12-22"
   },
@@ -2614,6 +2615,16 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/D%C3%A1vid_Hancko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "author": "Carlo Bruil Fotografie",
       "license": "CC BY 2.0"
+    },
+    "Youri Tielemans": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_%28cropped%29.jpg/1280px-Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0"
+    },
+    "Marcus Rashford": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg/1280px-Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0"
     }
   },
   "matchday": {
