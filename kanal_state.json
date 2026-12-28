@@ -406,7 +406,8 @@
     "yt:61Mvs0CrgYU",
     "https://daryo.uz/2026/12/26/real-qishda-vinisiusni-qoyib-yuborishga-tayyor-sky-sports/",
     "https://sports.uz/oz/news/view/chelsi-dan-hujumchini-olib-ketishlari-mumkin",
-    "yt:Ig0Vyf5J3zc"
+    "yt:Ig0Vyf5J3zc",
+    "yt:ekt7I28J2iw"
   ],
   "used_quiz": [
     23,
@@ -514,9 +515,9 @@
     "“Real” qishda Vinisiusni qo‘yib yuborishga tayyor — Sky Sports",
     "«Chelsi»dan hujumchini olib ketishlari mumkin"
   ],
-  "last_slot": "2026-12-27 22:00",
+  "last_slot": "2026-12-28 16:00",
   "scorers_idx": 2,
-  "last_video_source": "Premier League",
+  "last_video_source": "LaLiga",
   "table_idx": 2,
   "live": {
     "401876387": {
@@ -1575,7 +1576,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1038,
+    "last_id": 1039,
     "strikes": {},
     "reset_day": "2026-12-28"
   },
