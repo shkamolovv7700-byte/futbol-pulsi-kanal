@@ -516,10 +516,10 @@
     "«Chelsi»dan hujumchini olib ketishlari mumkin",
     "Hammasi hal bo‘ldi! \"Real\" futbolchisi boshqa jamoa sharafini himoya qiladi"
   ],
-  "last_slot": "2026-12-29 9:00",
+  "last_slot": "2026-12-29 17:00",
   "scorers_idx": 2,
   "last_video_source": "LaLiga",
-  "table_idx": 2,
+  "table_idx": 3,
   "live": {
     "401876387": {
       "goals": [
@@ -1577,7 +1577,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1040,
+    "last_id": 1041,
     "strikes": {},
     "reset_day": "2026-12-29"
   },
