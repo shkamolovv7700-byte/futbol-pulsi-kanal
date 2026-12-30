@@ -516,7 +516,7 @@
     "«Chelsi»dan hujumchini olib ketishlari mumkin",
     "Hammasi hal bo‘ldi! \"Real\" futbolchisi boshqa jamoa sharafini himoya qiladi"
   ],
-  "last_slot": "2026-12-30 15:30",
+  "last_slot": "2026-12-30 22:30",
   "scorers_idx": 3,
   "last_video_source": "LaLiga",
   "table_idx": 3,
@@ -1574,7 +1574,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1042,
+    "last_id": 1044,
     "strikes": {},
     "reset_day": "2026-12-29"
   },
@@ -2624,11 +2624,19 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg/1280px-Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Bryan Berlin",
       "license": "CC BY-SA 4.0"
+    },
+    "Villa Park": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Birmingham_aston_villa_park_stadium.jpg/1280px-Birmingham_aston_villa_park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Arne Müseler",
+      "license": "CC BY-SA 3.0 de"
+    },
+    "Leif Davis": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Davis_220826.jpg/1280px-Davis_220826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "COYB123",
+      "license": "CC BY 4.0"
     }
   },
   "matchday": {
-    "401915559": "2026-10-22",
-    "401915557": "2026-10-22",
     "401878768": "2026-10-24",
     "401874948": "2026-10-24",
     "401878767": "2026-10-24",
@@ -2676,7 +2684,9 @@
     "401882769": "2026-12-13",
     "401884700": "2026-12-18",
     "401879200": "2026-12-19",
-    "401884699": "2026-12-19"
+    "401884699": "2026-12-19",
+    "401879194": "2026-12-30",
+    "401879189": "2026-12-30"
   },
   "kickoff": {
     "401876422": "2026-10-27",
