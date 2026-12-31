@@ -46,11 +46,12 @@
       "22:savollar",
       "23:postlar",
       "23:savollar",
-      "24:postlar"
+      "24:postlar",
+      "24:savollar"
     ],
-    "pos": 17,
-    "joriy": "24:savollar",
-    "kun": "2026-12-31",
+    "pos": 0,
+    "joriy": null,
+    "kun": "2027-01-01",
     "boshlanish": 0,
     "urinish": 0,
     "qoshimcha": 0,
