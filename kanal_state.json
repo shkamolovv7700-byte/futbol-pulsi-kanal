@@ -408,7 +408,8 @@
     "https://sports.uz/oz/news/view/chelsi-dan-hujumchini-olib-ketishlari-mumkin",
     "yt:Ig0Vyf5J3zc",
     "yt:ekt7I28J2iw",
-    "https://sports.uz/oz/news/view/hammasi-hal-bo-ldi-real-futbolchisi-boshqa-jamoa-sharafini-himoya-qiladi"
+    "https://sports.uz/oz/news/view/hammasi-hal-bo-ldi-real-futbolchisi-boshqa-jamoa-sharafini-himoya-qiladi",
+    "yt:xYyK_HAqFxE"
   ],
   "used_quiz": [
     23,
@@ -516,86 +517,11 @@
     "«Chelsi»dan hujumchini olib ketishlari mumkin",
     "Hammasi hal bo‘ldi! \"Real\" futbolchisi boshqa jamoa sharafini himoya qiladi"
   ],
-  "last_slot": "2027-01-02 15:00",
+  "last_slot": "2027-01-02 22:00",
   "scorers_idx": 5,
-  "last_video_source": "LaLiga",
+  "last_video_source": "Serie A",
   "table_idx": 3,
   "live": {
-    "401874769": {
-      "goals": [
-        "104-1396.0",
-        "104-2123.0",
-        "104-5400.0",
-        "104-674.0"
-      ],
-      "ft": true,
-      "score": [
-        4,
-        0
-      ],
-      "lag": 0
-    },
-    "401884727": {
-      "goals": [
-        "124-476.0",
-        "131-4113.0",
-        "131-4757.0"
-      ],
-      "ft": true,
-      "score": [
-        1,
-        2
-      ],
-      "lag": 0
-    },
-    "401876393": {
-      "goals": [
-        "176-2700.0",
-        "176-289.0"
-      ],
-      "ft": true,
-      "score": [
-        0,
-        2
-      ],
-      "lag": 0
-    },
-    "401874994": {
-      "goals": [
-        "2572-2700.0",
-        "2572-3777.0",
-        "2572-4757.0"
-      ],
-      "ft": true,
-      "score": [
-        3,
-        0
-      ],
-      "lag": 0
-    },
-    "401875019": {
-      "goals": [
-        "103-476.0"
-      ],
-      "ft": true,
-      "score": [
-        0,
-        1
-      ],
-      "lag": 0
-    },
-    "401878749": {
-      "goals": [
-        "367-3575.0",
-        "370-1216.0"
-      ],
-      "ft": true,
-      "score": [
-        1,
-        1
-      ],
-      "lag": 0
-    },
     "401874984": {
       "goals": [
         "107-2622.0"
@@ -1572,6 +1498,78 @@
         4
       ],
       "lag": 0
+    },
+    "401878728": {
+      "goals": [
+        "331-2935.0",
+        "331-4109.0",
+        "331-4886.0",
+        "331-491.0",
+        "360-2792.0",
+        "360-3038.0"
+      ],
+      "ft": true,
+      "score": [
+        4,
+        2
+      ],
+      "lag": 0
+    },
+    "401879185": {
+      "goals": [
+        "359-3233.0",
+        "359-4948.0"
+      ],
+      "ft": true,
+      "score": [
+        2,
+        0
+      ],
+      "lag": 0
+    },
+    "401879181": {
+      "goals": [
+        "364-4131.0",
+        "364-5400.0",
+        "388-2484.0"
+      ],
+      "ft": true,
+      "score": [
+        2,
+        1
+      ],
+      "lag": 0
+    },
+    "401882750": {
+      "goals": [
+        "101-2647.0",
+        "1068-1223.0",
+        "1068-4046.0"
+      ],
+      "ft": true,
+      "score": [
+        1,
+        2
+      ],
+      "lag": 0
+    },
+    "401876367": {
+      "goals": [],
+      "ft": false,
+      "score": [
+        0,
+        0
+      ],
+      "lag": 0
+    },
+    "401875076": {
+      "goals": [],
+      "ft": false,
+      "score": [
+        0,
+        0
+      ],
+      "lag": 0
     }
   },
   "group_id": 4485846895,
@@ -1579,7 +1577,7 @@
     "admins": [
       8456959367
     ],
-    "last_id": 1048,
+    "last_id": 1056,
     "strikes": {},
     "reset_day": "2026-12-29"
   },
@@ -2649,7 +2647,6 @@
     "Sergio Camello (footballer)": null
   },
   "matchday": {
-    "401878767": "2026-10-24",
     "401875036": "2026-10-25",
     "401878765": "2026-10-25",
     "401884760": "2026-10-25",
@@ -2698,7 +2695,8 @@
     "401879194": "2026-12-30",
     "401879189": "2026-12-30",
     "401878728": "2027-01-02",
-    "401882750": "2027-01-02"
+    "401882750": "2027-01-02",
+    "401874986": "2027-01-02"
   },
   "kickoff": {
     "401876422": "2026-10-27",
